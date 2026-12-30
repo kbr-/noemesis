@@ -15,7 +15,7 @@ from notebooks import catalogue
 from notebook_site import manifest, snapshot
 from notebook_math import strip_tags_tight
 
-SOURCE_URL = 'https://github.com/kbr-/math-research'
+SOURCE_URL = 'https://github.com/kbr-/noemesis'
 OUTPUT_FILES = {'index.html', 'revision.json', '.nojekyll', 'notebooks.json', 'notebook-source.html', 'llms.txt'}
 COLLECTION = 'Noemesis research notebooks'
 RESEARCH_LICENSE = ('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/')

@@ -1115,7 +1115,7 @@ class LeadQueueTest(unittest.TestCase):
                                  .replace('id="d"', 'id="e"')], [])
             lq.check(build_head, built('<a href="work/arm-check/">task</a>'), nb, root)
             lq.check(build_head, built('<a href="research/results/out.txt">built</a>'), nb, root)
-            github = 'https://github.com/kbr-/math-research/blob/main/'     # the notebooks' file links
+            github = 'https://github.com/kbr-/noemesis/blob/main/'     # the notebooks' file links
             lq.check(build_head, built(f'<a href="{github}research/results/out.txt">built</a>'), nb, root)
             for body in ('<a href="#t1">an anchor is no build</a>', 'lem:known', '<a href="work/none/">x</a>',
                          f'<a href="{github}research/results/none.txt">x</a>', '<a href="https://example.org/a">x</a>'):

@@ -298,7 +298,7 @@ So perform the following, in a loop:
   publication grant, following AGENTS.md's scope/expiry rules. A grant covering Spin applies to its
   checkpoints until it expires or is revoked; this reference does not renew an expired grant. Stay
   on main.
-- regarding the above: I want to see https://kbr.is-a.dev/math-research/ updated with lots of
+- regarding the above: I want to see https://kbr.dev/noemesis/ updated with lots of
   delicious new research when I wake up
 - **IMPORTANT: if compaction happens, do the resuming**, i.e. "Run python3 tools/resume.py, read
   every listed bounded part and the included restart guide, and load other sources only as needed

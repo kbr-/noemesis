@@ -46,7 +46,7 @@ class RegistryAnswerTest(unittest.TestCase):
             page = root / 'notebook.html'
             page.write_text('<section><h4 id="proof">A</h4><p>Exact statement.</p></section>')
             claim['reviews']['mathematical_status'] = make_review(
-                data, claim, 'mathematical_status', ['https://kbr.is-a.dev/math-research/#proof'],
+                data, claim, 'mathematical_status', ['https://kbr.dev/noemesis/#proof'],
                 revision='a' * 40, date='2026-09-19', reviewer='Test', note='Read', evidence=Evidence(root))
             (root / staged_claims.REGISTRY).write_text(json.dumps(cr.validate(data)))
             self.assertEqual(staged_claims.stale([claim['id'], 'lem:absent'], root), ([], ['lem:absent']))

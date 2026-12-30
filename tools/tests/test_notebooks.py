@@ -33,10 +33,19 @@ class NotebooksTest(unittest.TestCase):
         self.assertEqual(raw,[],'read --notebook through notebooks.notebook_file, which also takes a thread name')
     def test_main_compatibility(self):
         self.assertEqual(catalogue(self.root)['main']['source'],'notebook.html')
-        self.assertEqual(local_target('https://kbr.is-a.dev/math-research/#shared',self.root),(self.root/'notebook.html','shared'))
+        self.assertEqual(local_target('https://kbr.dev/noemesis/#shared',self.root),(self.root/'notebook.html','shared'))
+    def test_earlier_public_addresses_resolve_like_the_current_one(self):
+        p=self.side()
+        for base in ('https://kbr.is-a.dev/math-research/','https://kbr-.github.io/math-research/'):
+            self.assertEqual(local_target(base+'#shared',self.root),(self.root/'notebook.html','shared'))
+            self.assertEqual(local_target(base+'branches/side/#side-only',self.root),(p/'notebook.html','side-only'))
+        for repository in ('noemesis','math-research'):
+            self.assertEqual(local_target(f'https://github.com/kbr-/{repository}/blob/main/a.html#x',self.root),(self.root/'a.html','x'))
+        for other in ('https://kbr.dev/','https://kbr.dev/sigma/','https://kbr.dev/noemesis-other/'):
+            self.assertIsNone(local_target(other,self.root))
     def test_qualified_and_ambiguous(self):
         p=self.side()
-        self.assertEqual(local_target('https://kbr.is-a.dev/math-research/branches/side/#side-only',self.root),(p/'notebook.html','side-only'))
+        self.assertEqual(local_target('https://kbr.dev/noemesis/branches/side/#side-only',self.root),(p/'notebook.html','side-only'))
         self.assertEqual(resolve_anchor('side-only',root=self.root)['name'],'side')
         with self.assertRaises(ValueError):resolve_anchor('shared',root=self.root)
         self.assertEqual(resolve_anchor('shared','side',self.root)['name'],'side')

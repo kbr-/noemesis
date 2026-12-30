@@ -20,7 +20,7 @@ class SidePages(unittest.TestCase):
         self.ctx={k:'<p>Side content \\(\\alpha\\).</p>' for k in SECTIONS};self.ctx['goal']='Side goal';self.ctx['remaining-route']='<li data-route-item="side-test">Test</li>'
         create('alpha','Alpha',self.ctx,self.root)
     def test_nested_routes_and_no_private_payload(self):
-        out=self.root/'site';build(out,'https://example.github.io/math-research/',self.root)
+        out=self.root/'site';build(out,'https://example.github.io/noemesis/',self.root)
         side=(out/'branches/alpha/index.html').read_text()
         self.assertIn('"catalogue": "../../notebooks.json"',side)
         self.assertIn('href="../../"',side)
@@ -29,7 +29,7 @@ class SidePages(unittest.TestCase):
         self.assertEqual({p.name for p in (out/'branches/alpha').iterdir()},{'index.html','revision.json','notebook-source.html'})
         self.assertEqual(len(json.loads((out/'notebooks.json').read_text())),2)
         self.assertIn('<strong>Cite as:</strong> Kamil Braun, <cite>Alpha</cite>, Noemesis research notebooks, '
-                      '<a href="https://example.github.io/math-research/branches/alpha/">',side)
+                      '<a href="https://example.github.io/noemesis/branches/alpha/">',side)
         self.assertIn('id="cite-this-notebook"',(out/'branches/alpha/notebook-source.html').read_text())
     def test_live_refresh_is_scoped(self):
         main=snapshot(self.root)[2];side=snapshot(self.root,'alpha')[2]

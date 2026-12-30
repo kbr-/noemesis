@@ -123,7 +123,7 @@ class FrameworkQueue(unittest.TestCase):
         self.assertEqual(lq.pending_subideas(self.side.read_text()), [('check', 'new:s2')])
         shared = fq.parse(self.main.read_text())
         self.assertEqual([fq.key(n) for n in shared], ['side::build:new:s1'])
-        self.assertIn('https://kbr.is-a.dev/math-research/branches/side/#new', shared[0].text)
+        self.assertIn('https://kbr.dev/noemesis/branches/side/#new', shared[0].text)
         self.assertEqual(self.cli('append', self.side), 0)
         self.assertEqual(len(fq.parse(self.main.read_text())), 1)
         with self.assertRaisesRegex(ValueError, 'staged main'):
@@ -150,7 +150,7 @@ class FrameworkQueue(unittest.TestCase):
         updated = self.side.read_text()
         moved = fq.parse(self.main.read_text())[0]
         self.assertEqual(fq.attribute(moved.attrs, 'data-framework-parent'), 'check:math')
-        self.assertEqual(moved.text, '<a href="https://kbr.is-a.dev/math-research/branches/side/#source">Full tool description</a> and later notes.')
+        self.assertEqual(moved.text, '<a href="https://kbr.dev/noemesis/branches/side/#source">Full tool description</a> and later notes.')
         from notebook_site import source as public_source
         self.assertIn('href="branches/side/#source"', public_source(self.root, 'main'))
         self.assertEqual(lq.shape(lq.parse_tree(updated)[1]), [(('check', 'math'), [])])

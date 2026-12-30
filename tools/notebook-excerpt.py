@@ -11,7 +11,7 @@ import re
 import sys
 import subprocess
 from recovery_evidence import observe
-from notebooks import PUBLIC, selected, resolve_anchor, selection_file
+from notebooks import public_path, selected, resolve_anchor, selection_file
 from notebook_math import MATH, protect_math
 
 
@@ -233,8 +233,6 @@ class Notebook(HTMLParser):
             owner = owner['scope']
         target_start = (owner or target)['start']
         record = self.anchor('research-record')
-        canonical = urlsplit(PUBLIC + route)
-        public_path = canonical.path.rstrip('/')
         local_paths = {'', 'notebook.html', 'index.html', source_path, '/' + source_path}
         counts, entries = {}, {}
         for href, article in self.links:
@@ -245,9 +243,7 @@ class Notebook(HTMLParser):
             except ValueError:
                 continue  # Not a resolvable self-link; link validation is separate.
             if parsed.scheme or parsed.netloc:
-                same_book = (parsed.scheme in {'http', 'https'}
-                             and parsed.netloc in {canonical.netloc, 'kbr-.github.io'}
-                             and unquote(parsed.path).rstrip('/') == public_path)
+                same_book = public_path(href) == route.rstrip('/')
             else:
                 same_book = unquote(parsed.path).removeprefix('./') in local_paths
             if same_book and record['start'] < article['start'] < record['close']:

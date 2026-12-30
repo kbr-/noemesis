@@ -48,7 +48,7 @@ all result declarations:
 ```lean
 /-
 Claim: lem:mod-interpolation
-Source: https://kbr.is-a.dev/math-research/#mod-pruned-polynomial
+Source: https://kbr.dev/noemesis/#mod-pruned-polynomial
 Scope: State the exact coverage and any differences from the informal claim.
 Declarations: MathResearch.mod_interpolation
 -/

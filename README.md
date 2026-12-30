@@ -10,12 +10,12 @@ than by its good intentions.
 It is a repository, not a service. The research record, the claim registry, the tools and the rules
 are ordinary files in Git; the agent is Codex CLI or Claude Code.
 
-**[Read the research online](https://kbr.is-a.dev/math-research/)** · [What it has
+**[Read the research online](https://kbr.dev/noemesis/)** · [What it has
 produced](#what-it-has-produced) · [How it keeps the record honest](#how-it-keeps-the-record-honest)
 · [Limits](#limits) · [Run it](#run-it)
 
 [![Selected notebook excerpts showing the research agenda, a working proof, exact finite checks, and
-measured timing.](docs/assets/notebook-preview.png)](https://kbr.is-a.dev/math-research/)
+measured timing.](docs/assets/notebook-preview.png)](https://kbr.dev/noemesis/)
 
 *Selected excerpts from the 13 September 2026 notebook checkpoint, arranged side by side.*
 
@@ -29,7 +29,7 @@ size lower bounds were previously known only for restricted refutations (tree-li
 bounded-depth). The main results and their dependencies are formalized in Lean 4; the paper includes
 the verification map and reproduction instructions, and the [TeX
 sources](publications/bit-php-resolution-over-parities/) and the [formalized
-theorem](https://kbr.is-a.dev/math-research/#lean-publication-bit-PHP-superpolynomial) are in this
+theorem](https://kbr.dev/noemesis/#lean-publication-bit-PHP-superpolynomial) are in this
 repository.
 
 The paper's abstract states that the proof "was developed with substantial AI assistance within an
@@ -54,7 +54,7 @@ formalized only when its full statement and every proof dependency is verified.
 
 **The main goal is open.** The first case study asks for superpolynomial proof-size lower bounds for
 the pigeonhole principle in fixed-depth AC⁰[p]-Frege systems. The
-[notebook](https://kbr.is-a.dev/math-research/) states what is proved, what is not, and what the
+[notebook](https://kbr.dev/noemesis/) states what is proved, what is not, and what the
 next step is. Failed attempts, obstructions and retractions stay in the record.
 
 ## How it keeps the record honest
@@ -114,7 +114,7 @@ dependencies, writes per-claim Lean files, and verifies them: an incremental bui
 errors, each declaration's type and axioms checked, only `propext`, `Classical.choice` and
 `Quot.sound` allowed, no `sorry`, never `native_decide`. Large computations enter as certificates
 checked in the kernel. Formalization feeds back: the notebook's [Gaps identified by
-formalization](https://kbr.is-a.dev/math-research/#formalization-gaps) lists missing hypotheses and
+formalization](https://kbr.dev/noemesis/#formalization-gaps) lists missing hypotheses and
 wrong statements it exposed. See the [formalization rules](formalization/AGENTS.md) and
 [guide](formalization/README.md).
 
@@ -157,7 +157,7 @@ Three examples of a correction becoming a check:
 
 ## Read the research
 
-The **[published notebook](https://kbr.is-a.dev/math-research/)** needs no setup or account. Start
+The **[published notebook](https://kbr.dev/noemesis/)** needs no setup or account. Start
 with its living overview, then follow claim links into the full record and the evidence. Side
 notebooks, each with its own goal and record and sharing the claim registry, are listed on every
 page.
@@ -165,8 +165,8 @@ page.
 ### Browse locally
 
 ```bash
-git clone https://github.com/kbr-/math-research.git
-cd math-research
+git clone https://github.com/kbr-/noemesis.git
+cd noemesis
 python3 server.py
 ```
 

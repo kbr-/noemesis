@@ -419,11 +419,9 @@ def local_target(target, root=ROOT, items=None):
         return notebook
     p = urlparse(target)
     if p.scheme in ('http', 'https'):
-        if p.netloc in ('kbr.is-a.dev', 'kbr-.github.io') and p.path.rstrip('/') == '/math-research':
-            return root / 'notebook.html', unquote(p.fragment)
-        prefix = '/kbr-/math-research/blob/main/'
-        if p.netloc == 'github.com' and p.path.startswith(prefix):
-            return root / unquote(p.path[len(prefix):]), unquote(p.fragment)
+        for prefix in ('/kbr-/noemesis/blob/main/', '/kbr-/math-research/blob/main/'):
+            if p.netloc == 'github.com' and p.path.startswith(prefix):
+                return root / unquote(p.path[len(prefix):]), unquote(p.fragment)
         return None
     require(not p.scheme and not p.netloc, f'Unsupported link scheme: {target}')
     path = (root / 'research' / unquote(p.path or 'CLAIM_INDEX.md')).resolve()

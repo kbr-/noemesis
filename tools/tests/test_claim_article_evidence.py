@@ -24,7 +24,7 @@ class ArticleEvidenceTests(unittest.TestCase):
     def test_actual_legacy_source_refresh_remains_raw(self):
         from claim_reviews import Evidence
         from claim_registry import ROOT
-        target = 'https://kbr.is-a.dev/math-research/#local-zero-cofactor-pruning'
+        target = 'https://kbr.dev/noemesis/#local-zero-cofactor-pruning'
         evidence = Evidence(ROOT)
         item = evidence.snapshot(target)
         self.assertEqual(item, {'target': target, 'sha256': evidence.sha256(target)})

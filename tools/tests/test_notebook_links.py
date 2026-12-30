@@ -82,7 +82,7 @@ class EvidenceRefreshTest(unittest.TestCase):
                            '</article>\n<article id="plain"><p>No links.</p></article>\n' + body[end:])
         from claim_reviews import Evidence
         evidence = Evidence(self.root)
-        url = 'https://kbr.is-a.dev/math-research/branches/alpha/#'
+        url = 'https://kbr.dev/noemesis/branches/alpha/#'
         self.items = {name: {'target': url + anchor, 'sha256': evidence.sha256(url + anchor)}
                       for name, anchor in [('current', 'linked'), ('plain', 'plain'), ('stale', 'linked')]}
         self.items['stale']['sha256'] = '0' * 64

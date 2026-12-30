@@ -1,7 +1,7 @@
 # Open problems and benchmarks
 
 Literature navigation for significance assessment, not the project's live status
-or a publication-candidate queue. The [notebook](https://kbr.is-a.dev/math-research/)
+or a publication-candidate queue. The [notebook](https://kbr.dev/noemesis/)
 owns current mathematics; the [claim registry](claims/README.md) owns claim-level
 assessments. Follow a benchmark anchor from a claim's significance references when
 useful. Absence from this map is not evidence of insignificance or novelty.
@@ -52,8 +52,8 @@ tautologicity is unresolved; this is not a PHP lower bound or an explicit hard
 tautology family with established tautologicity.
 
 **Local connection / next check.** Read the notebook's
-[remaining route](https://kbr.is-a.dev/math-research/#remaining-route) and
-[ordinary-to-bit encoding audit](https://kbr.is-a.dev/math-research/#unary-to-bit-Frege-encoding-clarification).
+[remaining route](https://kbr.dev/noemesis/#remaining-route) and
+[ordinary-to-bit encoding audit](https://kbr.dev/noemesis/#unary-to-bit-Frege-encoding-clarification).
 The latter concerns Frege substitution, not affine Res(⊕) queries. Before a novelty
 claim, search fixed-prime/fixed-depth results and verify the exact PHP encoding.
 
@@ -73,8 +73,8 @@ give a pure quadratic lower bound as well as depth-restricted superpolynomial
 bounds; quadratic alone does not reach the endpoint above.
 
 **Local connection / next check.** The
-[publication theorem](https://kbr.is-a.dev/math-research/#publication-Res-parity-bit-PHP-theorem)
-and its [formalization](https://kbr.is-a.dev/math-research/#lean-publication-bit-PHP-superpolynomial)
+[publication theorem](https://kbr.dev/noemesis/#publication-Res-parity-bit-PHP-theorem)
+and its [formalization](https://kbr.dev/noemesis/#lean-publication-bit-PHP-superpolynomial)
 are local candidates for this benchmark. Consult their current registry assessments
 and [publication prerequisites](../publications/bit-php-resolution-over-parities/PUBLICATION_PREREQUISITES.md); this map neither
 certifies novelty nor upgrades internal verification to independent review.
@@ -94,8 +94,8 @@ Neither restriction-free size follows merely by dropping a depth or regularity
 hypothesis from these results.
 
 **Local connection / next check.** See the
-[bit-PHP publication audit](https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds)
-and [supplementary literature audit](https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature).
+[bit-PHP publication audit](https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds)
+and [supplementary literature audit](https://kbr.dev/noemesis/#publication-additional-regularity-literature).
 Before comparison, align CNF axioms, weakening conventions, N versus n, and proof
 depth versus formula depth; refresh the candidate's literature audit separately.
 
@@ -113,12 +113,12 @@ were checked as well. This targeted check found no matching unrestricted unary t
 it is not an exhaustive best-bound survey or certification of novelty.
 
 **Local connection / next check.** The new
-[working ordinary-PHP theorem](https://kbr.is-a.dev/math-research/#ordinary-unary-PHP-Res-parity-superpolynomial)
+[working ordinary-PHP theorem](https://kbr.dev/noemesis/#ordinary-unary-PHP-Res-parity-superpolynomial)
 uses a graph restriction, graph-adapted separated weights and the generic affine-DAG
 compiler on that same graph. Its registry entry owns candidate status and the remaining
-independent-review/prior-art work; the [dated audit](https://kbr.is-a.dev/math-research/#ordinary-unary-parity-prior-art-scope)
+independent-review/prior-art work; the [dated audit](https://kbr.dev/noemesis/#ordinary-unary-parity-prior-art-scope)
 records the checked scope. It is not obtained by silently substituting the
-[bit-PHP result](https://kbr.is-a.dev/math-research/#publication-Res-parity-bit-PHP-theorem):
+[bit-PHP result](https://kbr.dev/noemesis/#publication-Res-parity-bit-PHP-theorem):
 the usual unary-to-bit substitution does not preserve affine queries.
 
 ## res-parity-size-width
@@ -141,7 +141,7 @@ at most S. These are different assertions from an unrestricted same-formula
 rank-width-to-size theorem.
 
 **Local connection / next check.** Start with the
-[additional literature audit](https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature).
+[additional literature audit](https://kbr.dev/noemesis/#publication-additional-regularity-literature).
 Before using any proposed conversion, read its full theorem and test its exact
 hypotheses against these separations. No new conversion is claimed here.
 
@@ -153,7 +153,7 @@ TR94-018](https://eccc.weizmann.ac.il/report/1994/018/) and the
 [Ben-Sasson–Harsha presentation, TR03-004](https://eccc.weizmann.ac.il/report/2003/004/download)
 are entry points; the latter states a bound exp(n^δ) with positive δ depending
 on fixed depth/system. This is a baseline, not a new open problem. The
-[main route](https://kbr.is-a.dev/math-research/#remaining-route) must handle MODp
+[main route](https://kbr.dev/noemesis/#remaining-route) must handle MODp
 gates; a new proof for the no-MOD subsystem alone does not close that gap.
 
 ## Maintenance

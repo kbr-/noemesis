@@ -11,7 +11,10 @@ from pathlib import Path
 from urllib.parse import urlparse, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = 'https://kbr.is-a.dev/math-research/'
+PUBLIC = 'https://kbr.dev/noemesis/'
+# Saved evidence and the claim registry cite the notebook at these hosts and paths too.
+PUBLIC_HOSTS = ('kbr.dev', 'kbr.is-a.dev', 'kbr-.github.io')
+PUBLIC_PATH = re.compile(r'/(?:noemesis|math-research)(/.*)?\Z')
 NAME = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*\Z')
 
 
@@ -102,15 +105,24 @@ def paths(root=ROOT):
     return [Path(root)/item['source'] for item in catalogue(root).values()]
 
 
+def public_path(target):
+    """The path below the site's root of one of our public notebook URLs ('' for main), else None."""
+    p = urlparse(target)
+    if p.scheme not in ('http','https') or p.netloc not in PUBLIC_HOSTS:
+        return None
+    match = PUBLIC_PATH.match(unquote(p.path).rstrip('/'))
+    return None if match is None else (match.group(1) or '').lstrip('/')
+
+
 def public_target(target, root=ROOT, items=None):
     """Resolve our public notebook URLs; external URLs return None. `items` as for selected."""
-    p = urlparse(target)
-    if p.scheme not in ('http','https') or p.netloc not in ('kbr.is-a.dev','kbr-.github.io'):
+    path = public_path(target)
+    if path is None:
         return None
-    path = unquote(p.path).rstrip('/')
-    if path == '/math-research':
+    p = urlparse(target)
+    if not path:
         return Path(root)/'notebook.html', unquote(p.fragment)
-    prefix = '/math-research/branches/'
+    prefix = 'branches/'
     if path.startswith(prefix):
         name = path[len(prefix):]
         item = selected(name, root, items)

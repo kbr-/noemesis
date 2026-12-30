@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT))
 from server import render
 from tools.build_pages import build, OUTPUT_FILES
 
-SITE = 'https://example.github.io/math-research/'
+SITE = 'https://example.github.io/noemesis/'
 
 
 class PagesBuild(unittest.TestCase):
@@ -67,8 +67,8 @@ class PagesBuild(unittest.TestCase):
         build(self.out, SITE, root=self.root)
         page = (self.out / 'index.html').read_text()
         self.assertIn('"revisionUrl": "./revision.json"', page)
-        self.assertEqual(urljoin('https://example.github.io/math-research/', './revision.json'),
-                         'https://example.github.io/math-research/revision.json')
+        self.assertEqual(urljoin('https://example.github.io/noemesis/', './revision.json'),
+                         'https://example.github.io/noemesis/revision.json')
 
     def test_citations_follow_the_introduction_and_every_entry(self):
         (self.root / 'notebook.html').write_text(
@@ -200,13 +200,13 @@ class PagesBuild(unittest.TestCase):
         self.assertIn(f'- [Main research notebook]({SITE}): active\n- [Alpha bounds]({SITE}branches/alpha/): '
                       'completed\n', text)
         self.assertIn('- Cite as: Kamil Braun, NOTEBOOK TITLE, Noemesis research notebooks, PAGE URL', text)
-        self.assertIn('- [Source repository, with CITATION.cff](https://github.com/kbr-/math-research)', text)
+        self.assertIn('- [Source repository, with CITATION.cff](https://github.com/kbr-/noemesis)', text)
         self.assertIn('- [License: CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)', text)
         self.assertFalse((self.out / 'branches/alpha/llms.txt').exists())
 
     def test_refuses_a_site_url_without_https(self):
         with self.assertRaises(ValueError):
-            build(self.out, 'http://example.github.io/math-research/', root=self.root)
+            build(self.out, 'http://example.github.io/noemesis/', root=self.root)
         with self.assertRaises(ValueError):
             build(self.out, 'https:///', root=self.root)
         self.assertFalse((self.out / 'index.html').exists())

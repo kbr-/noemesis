@@ -255,7 +255,7 @@ class BuildTest(unittest.TestCase):
             '<article id="entry-b"><p><strong>Lemma.</strong> Every level \\(j\\) has \\(b_j\\ge\\binom{R-1}j\\).</p>'
             '\\[x\\]<p>Proof.</p></article>')
         spec = self.spec([self.item('lem:b')])
-        spec['source']['targets'] = ['https://example.org/math-research/#entry-b']
+        spec['source']['targets'] = ['https://example.org/noemesis/#entry-b']
         path = self.root / 'spec.json'; path.write_text(json.dumps(spec))
         os.utime(path, (1, 1))                                       # the spec is older than the notebook
         lines, newer = statement_drift(spec, path, self.root)
@@ -265,9 +265,9 @@ class BuildTest(unittest.TestCase):
         self.assertIn('\\[x\\]', lines[1])                           # a display following the statement is kept
         os.utime(path, None); os.utime(self.root / 'notebook.html', (1, 1))
         self.assertFalse(statement_drift(spec, path, self.root)[1])
-        spec['source']['targets'] = ['https://example.org/math-research/#entry-missing']
+        spec['source']['targets'] = ['https://example.org/noemesis/#entry-missing']
         self.assertIn('not yet in notebook.html', statement_drift(spec, path, self.root)[0][0])
-        self.assertEqual(source_notebook('https://e.org/math-research/branches/side-x/#a1', self.root),
+        self.assertEqual(source_notebook('https://e.org/noemesis/branches/side-x/#a1', self.root),
                          (self.root / 'research/branches/side-x/notebook.html', 'a1'))
         # the form the specs write (17 October 2026: it matched nothing and fell to the main notebook)
         self.assertEqual(source_notebook('branches/side-x/notebook.html#a1', self.root),
@@ -276,7 +276,7 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(source_notebook('source.md', self.root), (None, None))
         (self.root / 'notebook.html').write_text('<article id="entry-c"><p><strong>Imported statement.</strong> '
                                                  'For \\(q<h\\) the bound holds.</p></article>')
-        spec['source']['targets'] = ['https://example.org/math-research/#entry-c']
+        spec['source']['targets'] = ['https://example.org/noemesis/#entry-c']
         lines = statement_drift(spec, path, self.root)[0]
         self.assertIn('For \\(q<h\\) the bound holds.', lines[1])      # imports compared, TeX comparison kept
 

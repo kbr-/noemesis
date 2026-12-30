@@ -4,8 +4,8 @@ message: >-
   Preserve applicable license notices and credit the original sources as well.
 type: software
 title: "Noemesis: A Framework for Autonomous Mathematical Research"
-url: "https://github.com/kbr-/math-research"
-repository-code: "https://github.com/kbr-/math-research"
+url: "https://github.com/kbr-/noemesis"
+repository-code: "https://github.com/kbr-/noemesis"
 authors:
   - family-names: Braun
     given-names: Kamil

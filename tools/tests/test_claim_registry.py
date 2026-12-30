@@ -31,9 +31,9 @@ merge_tool = tool('merge_appends', 'merge-formalization-appends.py')
 def source():
     return ('# Index\n\n' + cr.HEADER +
             '| `lem:partial` | Bound |S| with `x|y` | Partial Lean scope; stronger hypotheses only | '
-            '[Proof](https://kbr.is-a.dev/math-research/#proof), [Lean](../formalization/a.lean) |\n\n' +
+            '[Proof](https://kbr.dev/noemesis/#proof), [Lean](../formalization/a.lean) |\n\n' +
             '| `ex:correction` | Correct earlier bound | Refutation, not a full retraction | '
-            '[Correction](https://kbr.is-a.dev/math-research/#correction) |\n')
+            '[Correction](https://kbr.dev/noemesis/#correction) |\n')
 
 
 def endpoint(label):
@@ -206,7 +206,7 @@ class ClaimRegistryTests(unittest.TestCase):
             original='<section><h4 id="proof">A</h4><p>Exact statement.</p></section>'
             path.write_text(original)
             claim['reviews']['mathematical_status']=make_review(data,claim,'mathematical_status',
-                ['https://kbr.is-a.dev/math-research/#proof'],revision='a'*40,date='2026-09-19',
+                ['https://kbr.dev/noemesis/#proof'],revision='a'*40,date='2026-09-19',
                 reviewer='Test',note='Read statement',evidence=Evidence(root))
             cr.validate(data)
             self.assertEqual(coverage(data,root)['counts']['mathematical_status']['reviewed'],1)
@@ -297,7 +297,7 @@ class ClaimRegistryTests(unittest.TestCase):
         self.assertIn('absent edges', view['relationship_coverage'])
         edge = {'id': 'edge1', 'source': endpoint('ex:correction'),
                 'target': endpoint('lem:partial'), 'type': 'corrects',
-                'evidence': ['https://kbr.is-a.dev/math-research/#correction'], 'review_status': 'reviewed'}
+                'evidence': ['https://kbr.dev/noemesis/#correction'], 'review_status': 'reviewed'}
         d['relationships'] = [edge]
         cr.validate(d)
         edge['target']['id'] = 'missing'

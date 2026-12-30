@@ -59,7 +59,7 @@ async function check(changed) {
       },
       documentElement: { scrollHeight: 1500 },
     },
-    location: { href: live ? 'http://localhost:8000/' : 'https://example.github.io/math-research/', reload() { reloads++; } },
+    location: { href: live ? 'http://localhost:8000/' : 'https://example.github.io/noemesis/', reload() { reloads++; } },
     sessionStorage: { getItem: () => null, setItem() {}, removeItem() {} },
     scrollY: 0,
     innerHeight: 400,
@@ -98,7 +98,7 @@ async function check(changed) {
   context.startNotebookMath = () => {};
   await context.MathJax.startup.pageReady();
   await new Promise(resolve => setImmediate(resolve));
-  assert.equal(new URL(requests[0]).pathname, live ? '/revision' : '/math-research/revision.json');
+  assert.equal(new URL(requests[0]).pathname, live ? '/revision' : '/noemesis/revision.json');
   assert.equal(status.textContent, live ? 'Live · watching for changes' : 'Published notebook');
   // A changed revision never reloads by itself: the local server offers a reload, Pages shows nothing.
   assert.equal(reloads, 0);

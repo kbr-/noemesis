@@ -17,8 +17,8 @@ record while sharing claims and infrastructure with the main project. Merging
 its work preserves that notebook, including its living sections; it does not
 replace the main goal or discard the side thread's current state.
 
-The main notebook remains at `/math-research/`. Side notebooks are available at
-`/math-research/branches/<name>/` on GitHub Pages and at the corresponding route
+The main notebook remains at `/noemesis/`. Side notebooks are available at
+`/noemesis/branches/<name>/` on GitHub Pages and at the corresponding route
 under the local server's configured base path. Research-thread names are stable
 identifiers, independent of temporary Git branches and worktree paths.
 

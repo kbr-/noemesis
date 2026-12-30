@@ -126,13 +126,13 @@ class ExcerptTest(unittest.TestCase):
 <a href="#target">self</a></article>
 <article id="entry-2026-09-03"><h3>Later</h3>
 <a href="#target">one</a>
-<a href="https://kbr.is-a.dev/math-research/branches/demo/#%74arget">two</a>
+<a href="https://kbr.dev/noemesis/branches/demo/#%74arget">two</a>
 <a href="https://kbr-.github.io/math-research/branches/demo/#target">three</a>
 <a href="research/branches/demo/notebook.html#target">four</a>
 <a href="notebook.html#target">five</a>
-<a href="https://kbr.is-a.dev/math-research/#target">different notebook</a>
+<a href="https://kbr.dev/noemesis/#target">different notebook</a>
 <a href="other.html#target">different file</a>
-<a href="https://example.com/math-research/branches/demo/#target">external</a>
+<a href="https://example.com/noemesis/branches/demo/#target">external</a>
 <a href="https://[invalid/#target">invalid URL</a>
 <!-- <a href="#target">comment</a> -->
 <p>\(<a href="#target">math</a>\)</p>

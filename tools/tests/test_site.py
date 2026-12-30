@@ -65,7 +65,7 @@ class PublishedClient(unittest.TestCase):
             (root / 'notebook.html').write_text('<h1>Example</h1>\\[x^2 + y^2 = z^2\\]')
             (root / 'LICENSES/MIT.txt').write_text((ROOT / 'LICENSES/MIT.txt').read_text())
             (root / 'CITATION.cff').write_text((ROOT / 'CITATION.cff').read_text())
-            build(Path(temp) / 'site', 'https://example.github.io/math-research/', root=root)
+            build(Path(temp) / 'site', 'https://example.github.io/noemesis/', root=root)
             result, _ = node('test_pages_client.js', str(Path(temp) / 'site/index.html'))
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 

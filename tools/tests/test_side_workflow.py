@@ -24,14 +24,14 @@ class SideWorkflow(unittest.TestCase):
         (self.root/'notebook.html').write_text('<section id="research-record"><article id="origin">old</article></section>')
         subprocess.run(['git','init','-q'],cwd=self.root,check=True)
     def test_create_selection_budgets_and_origin(self):
-        create('test','Test',self.ctx,self.root,origin='https://kbr.is-a.dev/math-research/#origin')
+        create('test','Test',self.ctx,self.root,origin='https://kbr.dev/noemesis/#origin')
         self.assertTrue(check(self.root,'test')['passed'])
         text=(self.root/'research/branches/test/notebook.html').read_text()
         self.assertNotIn('<article',text)
         select('test',self.root);self.assertEqual(selected(root=self.root)['name'],'test')
         self.assertEqual(selected('main',self.root)['name'],'main')
         with self.assertRaises(ValueError):create('test','Test',self.ctx,self.root)
-        with self.assertRaises(ValueError):create('other','Test',self.ctx,self.root,origin='https://kbr.is-a.dev/math-research/#missing')
+        with self.assertRaises(ValueError):create('other','Test',self.ctx,self.root,origin='https://kbr.dev/noemesis/#missing')
     def test_a_thread_gets_budgets_for_sections_the_root_configuration_does_not_name(self):
         path=self.root/'research/context-budgets.json';config=json.loads(path.read_text())
         for key in ('before-this-notebook','open-statements','formalization-gaps'):config['regions'].pop(key,None)
@@ -113,8 +113,8 @@ class SideIntegration(SideWorkflow):
         from claim_reviews import Evidence
         create('test','Test',self.ctx,self.root)
         p=self.root/'research/branches/test/notebook.html'
-        p.write_text(p.read_text().replace('<h2>Research record</h2>', '<h2>Research record</h2><article id="side-entry"><h4 id="result">Result</h4><p>Working proof uses <a href="https://kbr.is-a.dev/math-research/#origin">original</a>.</p></article>'))
-        d=upgrade(import_markdown('# Index\n\n'+HEADER+'| `lem:a` | A | Working | [Proof](https://kbr.is-a.dev/math-research/branches/test/#result) |\n| `lem:b` | B | Working | [Proof](https://kbr.is-a.dev/math-research/#origin) |\n'))
+        p.write_text(p.read_text().replace('<h2>Research record</h2>', '<h2>Research record</h2><article id="side-entry"><h4 id="result">Result</h4><p>Working proof uses <a href="https://kbr.dev/noemesis/#origin">original</a>.</p></article>'))
+        d=upgrade(import_markdown('# Index\n\n'+HEADER+'| `lem:a` | A | Working | [Proof](https://kbr.dev/noemesis/branches/test/#result) |\n| `lem:b` | B | Working | [Proof](https://kbr.dev/noemesis/#origin) |\n'))
         dependencies=module('claim-dependencies')
         packet=dependencies.metadata_packet(d,'lem:a',self.root)
         self.assertIn('/branches/test/',str(packet))
@@ -122,7 +122,7 @@ class SideIntegration(SideWorkflow):
         self.assertTrue(any(c['target_claim_candidates']==['lem:b'] for c in report['citations']))
         report=dependencies.scan(d,self.root)
         self.assertTrue(any(c['source']=='lem:a' and 'lem:b' in c['targets'] for c in report['candidates']))
-        self.assertTrue(Evidence(self.root).sha256('https://kbr.is-a.dev/math-research/branches/test/#result'))
+        self.assertTrue(Evidence(self.root).sha256('https://kbr.dev/noemesis/branches/test/#result'))
 
 
 if __name__ == '__main__':

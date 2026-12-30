@@ -37,13 +37,13 @@ for name in ['alpha', 'beta']:
     s = p.read_text(); n = s.rfind('</section>'); p.write_text(s[:n] + entries + s[n:])
 if sys.argv[2] == 'static':
     from build_pages import build
-    build(root / 'site', 'https://example.github.io/math-research/', root)
+    build(root / 'site', 'https://example.github.io/noemesis/', root)
 `, root, site ? 'static' : 'live']);
 }
 
 async function staticServer(root) {
   const server = http.createServer((req, res) => {
-    let file = decodeURIComponent(req.url.split('?')[0]).replace(/^\/math-research\//, '');
+    let file = decodeURIComponent(req.url.split('?')[0]).replace(/^\/noemesis\//, '');
     if (!file || file.endsWith('/')) file += 'index.html';
     const dest = path.resolve(root, 'site', file);
     if (!dest.startsWith(path.resolve(root, 'site') + path.sep)) { res.writeHead(404); res.end(); return; }
@@ -53,7 +53,7 @@ async function staticServer(root) {
     } catch { res.writeHead(404); res.end(); }
   });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
-  return {url: `http://127.0.0.1:${server.address().port}/math-research/`,
+  return {url: `http://127.0.0.1:${server.address().port}/noemesis/`,
     close: () => { server.closeAllConnections(); server.close(); }};
 }
 
@@ -67,7 +67,7 @@ async function liveServer(root) {
     server.stdout.once('data', resolve);
     server.once('exit', () => reject(new Error('Live server failed')));
   });
-  return {url: `http://127.0.0.1:${port}/math-research/`, close: () => server.kill()};
+  return {url: `http://127.0.0.1:${port}/noemesis/`, close: () => server.kill()};
 }
 
 const sideNotebooks = mode => async browser => {

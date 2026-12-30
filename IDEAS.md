@@ -966,7 +966,7 @@ Resume costs 50–60k tokens before any work starts.
 
 - `research/CLAIM_INDEX.md`: 280 KB, 719 rows in one flat table, about 390 bytes per row, so
   roughly 70k tokens. About 22% of the bytes are URLs: every row carries two to four full
-  `https://kbr.is-a.dev/math-research/#...` links. No topic sections, no grouping.
+  `https://kbr.dev/noemesis/#...` links. No topic sections, no grouping.
 - Resume reading: the instruction files that every request carries (`AGENTS.md` 18 KB,
   `COMPUTATION_RULES.md` 13 KB, `research/AGENTS.md` 3 KB, `formalization/AGENTS.md` 7 KB when
   assigned) are about 40 KB, roughly 10k tokens; `RESUME.md` plus the living sections are 34 KB,
@@ -1032,7 +1032,7 @@ follow.
 
 **The idea (20 September 2026).** Give each side research branch its own notebook,
 initially with an empty research record and living sections adjusted to its goal.
-Serve it locally and on GitHub Pages at `/math-research/branches/<name>/`, alongside
+Serve it locally and on GitHub Pages at `/noemesis/branches/<name>/`, alongside
 the main notebook. Support multiple such notebooks while sharing the claim registry
 and other framework infrastructure. This avoids temporarily replacing the main
 notebook's goal and then discarding the side branch's living sections at integration.

@@ -34,7 +34,7 @@ HTML contents (not section wrappers). Use MathJax delimiters for mathematics.
 ```sh
 python3 tools/branch.py create thread-name --title 'Readable title' \
   --context /tmp/thread-context.json --parent main \
-  --origin 'https://kbr.is-a.dev/math-research/#originating-entry' --select
+  --origin 'https://kbr.dev/noemesis/#originating-entry' --select
 python3 tools/notebook_context.py --notebook thread-name
 python3 tools/claim-index.py validate
 ```
@@ -74,7 +74,7 @@ The timing binding and unique marker check prevent accidental cross-thread write
 sections, keep full dated arguments there, and use the shared claim registry.
 
 Public claim-source URLs use
-`https://kbr.is-a.dev/math-research/branches/thread-name/#anchor`.
+`https://kbr.dev/noemesis/branches/thread-name/#anchor`.
 A side notebook names a repository file by its path from the repository root, as the main
 notebook does (`research/results/...`, never `../../results/...`); `tools/notebook_links.py
 check NOTEBOOK` lists links that break this, and `fix` repairs those written from the
@@ -100,7 +100,7 @@ not a duplicate proof or a new ID for the same claim.
 ## Read and publish
 
 `python3 server.py --port 8001` serves main at `/` and side notebooks at
-`/branches/<name>/`; `/math-research/`-prefixed routes also work locally. Every
+`/branches/<name>/`; `/noemesis/`-prefixed routes also work locally. Every
 page has a notebook directory and status. Live refresh watches its own source.
 
 The Pages builder emits main and side pages under the project prefix, plus an
