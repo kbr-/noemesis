@@ -1,6 +1,6 @@
 # Actual cofactor and old point-support audit
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-cofactor-point-support-audit)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-cofactor-point-support-audit)
 contains the support proof, sharp three-point control, source specialization-span
 argument, old matching separator, and remaining proof-specific obligation.
 

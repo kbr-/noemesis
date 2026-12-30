@@ -1,6 +1,6 @@
 /-
 Claim: third-party:BLVZ-chessboard-filling
-Source: https://kbr.is-a.dev/math-research/#third-party-chessboard-filling-interface
+Source: https://kbr.dev/noemesis/#third-party-chessboard-filling-interface
 Scope: Exact finite F₂ reduced-cycle filling interface H for s≥2 and N≥2s-1. Definitions only in this module; ChessboardFillingProof.lean proves H.
 Kind: interface
 Declarations: MathResearch.ThirdParty.ChessboardFilling

@@ -3,7 +3,7 @@ POSITION 330 thm:pair-separated-NS-PC-transfer
 Summary: Pairwise separation of the specified within-block product spaces extends every old PC-D-annihilating functional and transfers old NS consequences through the same D
 Assessment: Working simultaneous transfer in 3h<D<=4h over F2; no family-count charge and no augmented-PC-input assertion
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#pair-separated-NS-PC-transfer
+Source: https://kbr.dev/noemesis/#pair-separated-NS-PC-transfer
 9107: Working theorem. In (PAIR-band), assume
 9108: \[ W_a\cap W_b=0\quad(a\ne b). \tag{PAIR-separation} \]
 9119: In particular an augmented degree-\(D\) NS refutation yields an old-base degree-\(D\) PC refutation. The degree bound has no family-count or fan-in factor. No corresponding conclusion is asserted for an augmented PC derivation.
@@ -22,7 +22,7 @@ POSITION 331 cor:source-cofactor-pair-support
 Summary: A supplied NS certificate yields the displayed pair-kernel coefficient relations; separation only on its surviving complete-diagonal-support edges suffices for old-target PC transfer
 Assessment: Working certificate-specific refinement in the same degree band, retaining original cofactor budgets
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#source-cofactor-pair-graph
+Source: https://kbr.dev/noemesis/#source-cofactor-pair-graph
 9150: Let \(C_{b,i}(Y,R)\) be the supplied cofactor of \(E_{b,i}\) in a degree-\(D\) NS certificate for an old target. Its degree is at most \(h+u-1\). Boolean-reduce fresh variables in the cofactors without increasing this bound; the correction times the original companion remains a fresh-field certificate through \(D\). Put
 9151: \[ R_{a,j}=\prod_{\nu=1}^h r_{a,\nu,j},\qquad c_{b,i;a,j}=T_{a,j}(C_{b,i}),\qquad A^{a\to b}_j=\sum_i c_{b,i;a,j}g_{b,i}\in U_b. \tag{PAIR-source-coefficients} \]
 9164: Proof. Apply \(T_{ab,jk}\) to the complete identity. An old target contributes zero. Old-axiom multiples remain in \(\mathcal I_{D-2h}=\mathcal I_H\), and fresh Boolean equations vanish. A companion of a third block would require its cofactor to supply \(2h\) fresh coordinates, exceeding \(h+u-1\), so it contributes zero. For a companion in block \(b\), the surviving pure cross-support coefficient is \(c_{b,i;a,j}g_{b,i}g_{b,k}^h\). Reduce \(g_{b,k}^h\) to \(g_{b,k}\) through degree at most \(h+u=H\). Any extra proper support from block \(b\) introduces both \(g_{b,k}\) and \(1-g_{b,k}\), hence an old Boolean consequence within that domain. The reverse block gives the second summand. This proves the relation.
@@ -39,7 +39,7 @@ POSITION 332 ex:pair-separated-ENS-applications
 Summary: All 15 and 21 input-square pairs are separated in the N=11,13 fixtures, giving augmented NS degree exclusions at h=1,D=4 and h=2,D=7
 Assessment: Exact hypotheses and conditional-theorem applications; 36 clause-control pairs instead intersect in dimension one
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#pair-separated-finite-applications
+Source: https://kbr.dev/noemesis/#pair-separated-finite-applications
 9178: The eleven-hole inputs are exactly the preceding independent affine fixture . Although its global relative degree-two intersection is zero, its smaller within-block product spaces are pairwise disjoint. Since \(N\ge2D-1\) in both rows, the theorem supplies normalized degree-\(D\) joint designs and excludes NS refutations through degrees four and seven respectively. No augmented PC exclusion or full large-\(n\) source theorem follows from these finite applications.
 9179: In the corresponding collision-span controls, every product space contains one and each pair intersection has dimension exactly one: none of the 15 or 21 pairs is separated. This is the intended failed-hypothesis control, not a failed computation. Those systems remain covered by the older clause-pruning mechanism; the new separation condition is sufficient, not necessary.
 9180: The evidence record saves all 72 pair comparisons, emitted inputs, old quotient data, product labels, reduction traces, and reproduction metadata. Product labels plus their complete traces reconstruct each basis row without repeating a large derived matrix. The new mode reuses the existing checker. Its original mode was rerun solely as a code-regression check, and its complete 19.7 MB output matched the archived result byte for byte. Compilation and all checks passed under the shared limits, with no installations.
@@ -56,7 +56,7 @@ POSITION 333 lem:faithful-affine-pair-kernel
 Summary: If the old base adds no relation to the sum of two Boolean input-square spaces, the first-boundary polynomial-array kernel is zero for distinct spans and one-dimensional for equal spans
 Assessment: Working classification over F2, nonzero affine spans excluding one; includes strict nesting, offsets, and redundant generators
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#faithful-affine-pair-kernel
+Source: https://kbr.dev/noemesis/#faithful-affine-pair-kernel
 9213: Faithful-pair hypothesis. The natural map
 9214: \[ \rho_{h+1}:\widehat W_a+\widehat W_b \longrightarrow \mathcal P_{\le h+1}/\mathcal I_{h+1}(\mathcal F) \tag{FAITH-pair} \]
 9220: is injective. This allows the product spaces to overlap, provided the old base introduces no extra quadratic relation in their sum. It compares Boolean function classes with a bounded old NS quotient, not with the unrestricted ideal.
@@ -73,7 +73,7 @@ POSITION 334 lem:equal-span-singleton-coordinate
 Summary: Supported singleton components can share one feasible scalar on every equal-input-span class without increasing their degree domains
 Assessment: Working root-coupling duality; arbitrary independently selected components need not agree
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#equal-span-singleton-coordinate
+Source: https://kbr.dev/noemesis/#equal-span-singleton-coordinate
 9246: Working coordination lemma. For a fixed old functional \(\lambda\) annihilating \(\mathcal C_{3h+1}(\mathcal F)\), singleton components can be chosen with one common feasible \(\theta_V\) for all tuples spanning the same \(V\), without increasing any degree ceiling.
 9251: This polynomial space depends only on \(V\), not on its displayed generators. Extend the root-coupling domain by the constant polynomial, and consider
 9252: \[ \Phi_{(g_i)}:U(V)+\mathbb F_2\,1 \longrightarrow\bigoplus_i \bigl(\mathcal P_{\le B_0}/\mathcal C_{B_0}\bigr), \qquad G\longmapsto([Gg_i])_i. \]
@@ -86,7 +86,7 @@ POSITION 335 thm:faithful-pair-NS-PC-transfer
 Summary: Faithful pair spaces at D=3h+1 extend every old PC-annihilating functional and transfer old augmented NS consequences to old PC at degree D
 Assessment: Working simultaneous F2 theorem with no family-count charge; may mix faithful and separated pairs
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer
+Source: https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer
 9263: Working theorem. In the one-level setup of Section 1, suppose (FAITH-pair) holds for every distinct pair. Then every old functional annihilating \(\mathcal C_D(\mathcal F)\), \(D=3h+1\), extends to a functional annihilating the augmented degree-\(D\) NS space and preserving all old values. In particular,
 9264: \[ \mathcal I_D(\mathcal F\cup\mathcal E\cup\mathcal R) \cap\mathbb F_2[Y]_{\le D} \subseteq\mathcal C_D(\mathcal F). \tag{FAITH-transfer} \]
 9270: Here \(\mathcal R\) consists of the fresh Boolean equations. The input is an NS consequence; this is not an augmented-PC transfer theorem. There is no family-count degree charge.
@@ -107,7 +107,7 @@ POSITION 336 cor:affine-source-cofactor-transfer
 Summary: In 3h<D<=4h, faithful pairs suffice for a supplied old-target NS certificate when its extracted pair arrays Boolean-reduce to affine polynomials
 Assessment: Working certificate-specific corollary; actual source reduction remains an obligation, no full-design assertion beyond the first boundary
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#affine-source-cofactor-transfer
+Source: https://kbr.dev/noemesis/#affine-source-cofactor-transfer
 9281: Working corollary. Suppose that, on every required pair, (FAITH-pair) holds with quotient \(\mathcal I_H\), and each displayed array polynomial Boolean-reduces to an affine polynomial. Then that certificate's old target belongs to \(\mathcal C_D(\mathcal F)\). Alternatively, a pair may satisfy the earlier separation test, without the affine-reduction assumption on that pair. This statement concerns the supplied certificate; for \(u>1\) it does not assert a full joint-design extension.
 9291: The replacement by affine representatives does not affect these values: the singletons annihilate \(\mathcal I_L\), and \(u\le L\). On a separated pair, the earlier square argument instead puts every array polynomial in \(\mathcal I_L\), giving the same cancellation.
 9292: Apply just the root-plus-singleton functional \(\Lambda_0(P)=\lambda(P(Y,0))+\sum_{a,j}\mu_{a,j}(T_{a,j}P)\) to the whole certificate. Old-axiom and fresh-field multiples vanish. Root cofactors cancel by the root equations. Cofactors with nonempty own support cancel by supported Booleanity, while incomplete or non-diagonal foreign supports contribute zero. Its remaining extension contribution is exactly \(\sum_{a\ne b,j}\mu_{a,j}(A^{a\to b}_j)\), which cancels pairwise as just proved. Thus every \(\lambda\) annihilating old \(\mathcal C_D\) annihilates the target, proving the corollary by duality.
@@ -122,7 +122,7 @@ POSITION 337 ex:translated-affine-ENS-family
 Summary: A certified N=11, h=1 family of 66 translated/nested/basis-changed blocks has 2145 overlapping pairs and zero affordable common relative class, yet has no NS degree-four refutation
 Assessment: Exact ambient ranks and pair traces plus the faithful-pair theorem; finite example, 2^r translations, no augmented PC claim
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#translated-affine-family-application
+Source: https://kbr.dev/noemesis/#translated-affine-family-application
 9296: Use the six affine inputs \(U_1,\ldots,U_6\) from group zero of the eleven-hole independent fixture . The ambient certificate records their exact coefficients and extracts the following facts from the previously saved complete rank certificates. No old large matrix computation was repeated.
 9307: has dimension \(22\) and embeds in the old quotient. Here “degree-two space” is a truncated vector space, not an assertion that it is closed under arbitrary multiplication.
 9314: The global shared-class tests also fail here. Every old Boolean assignment has some value \(U=c\), so it lies in the zero space of the corresponding translated tuple. The union of these zero spaces is the whole cube; its common Boolean vanishing space is zero at every degree. This observation alone does not settle relative membership in the full PHP base, so use the certified injectivity of \(M\).
@@ -142,7 +142,7 @@ POSITION 338 ex:faithful-pair-coherence-controls
 Summary: Eight exact pair kernels distinguish representation redundancy and old column relations; matched scalar choices give degree-four joint designs while mismatched choices violate pair duality
 Assessment: Complete kernel traces and three 256-moment controls with 60 companion checks each; failed faithfulness can be harmless
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#faithful-pair-exact-controls
+Source: https://kbr.dev/noemesis/#faithful-pair-exact-controls
 9332: The new compiled checker solves seven pure-Boolean pair kernels and one failed-hypothesis column control, retaining all equations, elimination traces, and kernel vectors. The seven cases are separated spaces, strict nesting, proper overlap, identical tuples, an invertible basis change, affine offsets, and a redundant equal-span tuple. Their polynomial-array kernel dimensions are respectively \(0,0,0,1,1,0,1\). The redundant case has coefficient-kernel dimension three, with two zero-representation directions, as required by the distinction in Section 1.
 9333: Old quadratic relations can matter without preventing transfer. In the control \(V_a=\langle a\rangle\), \(V_b=\langle a,b\rangle\), with the old equation \(ab=0\), the array \(A=a\), \(B_a=a\), \(B_b=0\) is an extra nonzero kernel for distinct spans. The domain consists of \(00,01,10\); the checker obtains dimension one. Faithfulness fails. This particular new relation is harmless for compatible components: the root equations give \(\lambda(a)=\mu_{a,a}(a)=\mu_{b,a}(a)\), since \(\mu_{b,b}(ab)=0\). Its dual value is therefore zero. Failure of the sufficient hypothesis is not itself failure of transfer; the known column normalizers also cover this simple structure.
 9334: Equal-span choices really require coordination. For a separate satisfiable Boolean control, take three old variables \(x_0,x_1,x_2\), root evaluation at \(000\), two identical tuples \((x_0,x_1,x_2)\), and \(h=1,D=4\). Define \(\nu_j\) as the sum over the nonzero three-bit points whose first set bit is \(j\), and put \(\mu_j(P)=\nu_j(x_jP)=\nu_j(P)\). The combined sum over all seven nonzero points annihilates every nonconstant monomial of degree at most two: the relevant counts are four or two, both even. These components satisfy the root and own-block equations and have \(\theta=1\). All-zero components also satisfy them and have \(\theta=0\).
@@ -157,7 +157,7 @@ POSITION 339 prop:quadratic-input-rectangle-test
 Summary: Every old functional-PHP quadratic relation on affine inputs has an alternating Hessian satisfying explicit coefficient rectangle equations; zero rectangle kernel certifies injection of the unital quadratic input space
 Assessment: Working sufficient test over F2, N>=4, input independence modulo rows; no converse asserted
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#quadratic-input-rectangle-constraints
+Source: https://kbr.dev/noemesis/#quadratic-input-rectangle-constraints
 9380: This says precisely that the input linear parts are independent modulo the span of the row vectors. Consequently \(1,U_1,\ldots,U_r\) have no nonzero affine relation modulo the old row equations. The old degree-two space has no additional affine consequences, by filtration stability at \(B=2\).
 9392: Proof. Reduce Boolean squares and the row/column exclusions. The coefficient of the legal matching monomial \(x_{ij}x_{ab}\), \(i\ne a,j\ne b\), is \(A_{ij}^{\mathsf T}CA_{ab}\). Every remaining degree-two NS consequence is a sum of row equations multiplied by affine polynomials. On a fixed row pair \(i,a\), its matching coefficients therefore have the form \(s_j+t_b\): only the two corresponding row generators can contribute. Summing around a rectangle using disjoint column pairs cancels these potentials. All four monomials are legal matchings, giving (RECT-equations). Boolean and exclusion generators contribute no matching coefficient. This uses original degree-two NS generators, not closure under multiplication of previously derived equations.
 9399: is injective. Indeed an old relation must have \(C=0\); its remaining affine part is zero by (RECT-linear), old affine stability, and \(1\notin\mathcal I_2\). The input coordinates themselves are independent, so the source space has dimension \(1+r+\binom r2\). Nonzero rectangle kernels are only candidates for old relations: lower-degree terms and the other NS consistency conditions still have to be matched. No converse is asserted.

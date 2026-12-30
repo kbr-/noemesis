@@ -1,6 +1,6 @@
 # Strict source leaves from interfaces confined to their levels
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-virtual-strict-support)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-virtual-strict-support)
 contains the complete conditional theorem and proof. This is an analytic cycle;
 no new mathematical suite or exponentially large example was constructed.
 

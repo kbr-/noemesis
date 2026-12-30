@@ -1,6 +1,6 @@
 /-
 Claim: third-party:BBDM-hyperplane-cover-large-k
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-complete-degree
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-complete-degree
 Scope: Polynomial form of the upper bound in Bishnoi, Boyadzhiyska, Das and Mészáros, "Subspace coverings
 with multiplicities" (arXiv:2101.11947v1, Theorem 1.2(a) with d = 1), for k ≥ 2^(n−1): writing
 k = a·2^(n−1) + b with 0 ≤ b < 2^(n−1), the product of a copies of all 2^n − 1 affine hyperplanes avoiding

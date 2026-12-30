@@ -1,6 +1,6 @@
 # Ternary triples and the exact coefficient-degree frontier
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-ternary-affine-triples)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-ternary-affine-triples)
 contains the universal integer identity, its original-degree certificates, and
 the general polynomial coefficient-degree/accuracy frontier over the proper ideal.
 

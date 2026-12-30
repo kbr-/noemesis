@@ -3,23 +3,23 @@
   "files": [
     {
       "path": "formalization/claims/AffineForm.lean",
-      "bytes": 3868,
-      "sha256": "c5f4ad458e4bf4e1ed8c7719440eb2fa0c97d4ac443501c1f5a30a1d1a5076bb"
+      "bytes": 3858,
+      "sha256": "71cbdbbba00fd38d0e33dedf0cbc981096f2f61cebf0d39cf6f3a085b83ae1f9"
     },
     {
       "path": "formalization/claims/AffineSystemLinearAlgebra.lean",
-      "bytes": 7206,
-      "sha256": "28172b3ffadd537ba1ce547c795ce8c52ef8bce05cc7226c5035ee7437cf764f"
+      "bytes": 7196,
+      "sha256": "9e458c95c50174c82a39a81771f8a77155b9a1b267fc9c068b549a8358e4d5d9"
     },
     {
       "path": "research/results/r07_affine_20260915_01/affine-form-verification.txt",
-      "bytes": 3648,
-      "sha256": "c591ebc121df881f226bca1844d9425dc85e8453aadd61b2a5aecc95ebeeacbb"
+      "bytes": 3638,
+      "sha256": "8797738ba2547a74c891ca99fd65ff87ce4c45d8699d22c010c27df7fdf3fe32"
     },
     {
       "path": "research/results/r07_affine_20260915_01/affine-system-verification.txt",
-      "bytes": 5105,
-      "sha256": "bb538fc769bc0410a5425197d39ae0ebfec423c3f0d789132cfad128a6021b78"
+      "bytes": 5095,
+      "sha256": "c655e35ea3e2c9a67918563f4df51c2a9ee2ee34c75c92491d969a6ee713b426"
     },
     {
       "path": "research/results/r07_affine_20260915_01/scope.md",

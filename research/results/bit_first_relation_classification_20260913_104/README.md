@@ -1,6 +1,6 @@
 # The first transported bit relation layer
 
-The [notebook proof](https://kbr-.github.io/math-research/#entry-2026-09-13-bit-first-layer-classification)
+The [notebook proof](https://kbr-.github.io/noemesis/#entry-2026-09-13-bit-first-layer-classification)
 identifies J_ell with I_ell(Q_n): bit Booleanity consequences plus the
 independent span of compact pair-equality axioms, for n=2^ell and ell>=2.
 For ell<=B<=n/2, compact-base NS and PC through B have no additional

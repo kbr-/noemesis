@@ -11,7 +11,7 @@
         "id": "lem:field-first-certificate-values",
         "summary": "Binary commutative division-free unbounded-fanin IPS C(x,Y), size S/depth d/actual joint degree D_C, for ordered m equations with every r>=1 old Boolean field first, source size s/depth delta/degrees delta_i and Lambda=sum delta_i. For q=2^a>=4,e=q-1, P=prod(1-F_i^e), A=sum_i F_i^(e-1)prod_(j<i)(1-F_j^e)Y_i, C'=A+PC is same-labeled binary IPS, Hilbert-like if C is, size O(S+s+mq+m²), depth<=max(d,delta)+5, degree<=D_C+e Lambda; supplied formulas cost O(S+qm(s+m)+1). At all F_q scalar old/placeholder points, C' is the first nonzero equation's inverse times its placeholder. Field-first order makes this a one-coordinate lookup at nonbinary old points; at binary points evaluate original binary source. In a basis containing1, encoded Boolean evaluation costs T=O(s+r q²a²+(r+m)²a+1), depth delta+O(1), without evaluating C. Q nonadaptive queries of total entry size E/depth eta and Boolean probe U/depth u invariant under this exact normalization have value circuits O(E+QT+U), depth eta+delta+u+O(1). Polynomial in original encoding N only when all listed parameters are; not necessarily polynomial in smaller Boolean input length. No generic arithmetic-probe evaluation, formal extraction, exact matched-image inclusion, preserved fixed degree/depth class, or all-certificate hardness follows.",
         "assessment": "Sole medium reviewer passed the self-contained prefix proof, source-sensitive encoded evaluator, full query interface, size/depth/formula/joint-degree ledger and exact GAP controls. Same reviewer read and passed explicit unbounded Boolean fan-in and flattened arithmetic-sum corrections, and the formal-information-loss calibration. Lookup is paid and field-first; no generic extension arithmetic evaluation or binary extraction. No independent novelty claim.",
-        "record": "[Field-first certificate values](https://kbr.is-a.dev/math-research/#entry-2026-10-15-extension-prefix-values)",
+        "record": "[Field-first certificate values](https://kbr.dev/noemesis/#entry-2026-10-15-extension-prefix-values)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "cor:invariant-probe-prefix-values",
         "summary": "Over F2[x], let m>=1 generators F_i have a joint size-s depth-delta binary circuit and generate the unit ideal. Let size-S depth-d polynomial circuit H(x,Z), of arbitrary placeholder degree, have common polynomial h on every formal coefficient certificate. Put P=product(1-F_i), q_i=product_(j<i)(1-F_j), G_t=sum_(j<t)P^j, T_t=H(x,G_t q), t>=1. Then h-T_t belongs to (P^t); T_t has binary circuit size O(S+s+m^2+t^2+1), depth<=d+delta+6, and agrees with h at every Boolean old point. No supplied certificate is used to construct T_t. This gives cheap Boolean common values and implicit residual-power approximations, not the formal polynomial h or cheap complete jet extraction.",
         "assessment": "Working costed composition of the recorded prefix and jet normalization with a full-class invariant probe. No degree restriction is needed because congruent tuples remain congruent under polynomial substitution. The formal quotient and proof-image-sensitive alternatives remain open; no independent novelty or Frege progress claimed.",
-        "record": "[Invariant probe values](https://kbr.is-a.dev/math-research/#entry-2026-10-13-probe-prefix-values)",
+        "record": "[Invariant probe values](https://kbr.dev/noemesis/#entry-2026-10-13-probe-prefix-values)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,7 +160,7 @@
         "id": "lem:prime-field-residual-normalization",
         "summary": "For fixed prime p, input circuits F_i over F_p of total size s/depth Delta, and Boolean B_j=x_j^2-x_j, put A=product_i(1-F_i^(p-1)). A general IPS certificate of size S/depth d yields a circuit Q(x,Z), linear in Z, with Q(x,0)=0 and Q(x,B)=A, at polynomial size in S+s+n+m and depth O(d+Delta+1). Conversely Q yields a full certificate with input coefficients F_i^(p-2) product_(l<i)(1-F_l^(p-1)). The forward proof explicitly linearizes general IPS by gate telescoping and constructs small Frobenius Boolean-defect certificates. No PC-degree, multilinearity-in-x or extension-field preservation is claimed.",
         "assessment": "Working complete formal transformation, passed by the sole fresh medium reviewer. This composes the earlier clause-normalization scaling with standard circuit telescoping and prime-field Frobenius certificates. It gives an equivalent residual-certificate task, not a lower bound or a cheap correction circuit. The older all-field literal-CNF theorem keeps its separate field and sharper-depth scope.",
-        "record": "[Algebraic transfer test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-algebraic-transfer-test)",
+        "record": "[Algebraic transfer test](https://kbr.dev/noemesis/#entry-2026-10-11-algebraic-transfer-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

@@ -19,8 +19,8 @@ class DependencyTests(unittest.TestCase):
         self.root=Path(self.temp.name)
         (self.root/'formalization/claims').mkdir(parents=True)
         self.data=upgrade(import_markdown('# Index\n\n'+HEADER+
-            '| `lem:a` | A | Working proof | [A](https://kbr.is-a.dev/math-research/#a), [Lean](../formalization/claims/A.lean) |\n'+
-            '| `lem:b` | B | Working proof | [B](https://kbr.is-a.dev/math-research/#b), [Lean](../formalization/claims/B.lean) |\n'))
+            '| `lem:a` | A | Working proof | [A](https://kbr.dev/noemesis/#a), [Lean](../formalization/claims/A.lean) |\n'+
+            '| `lem:b` | B | Working proof | [B](https://kbr.dev/noemesis/#b), [Lean](../formalization/claims/B.lean) |\n'))
         (self.root/'notebook.html').write_text('<section><article id="entry-a"><h4 id="a">A</h4>'
             '<p>Does not depend on <a href="#b">B</a>; this is a contrast.</p></article>'
             '<article id="entry-b"><h4 id="b">B</h4><p>Statement.</p></article></section>')

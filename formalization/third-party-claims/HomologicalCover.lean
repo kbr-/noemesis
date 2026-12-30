@@ -1,6 +1,6 @@
 /-
 Claim: third-party:homological-cover-lemma
-Source: https://kbr.is-a.dev/math-research/#lean-homological-cover-lemma
+Source: https://kbr.dev/noemesis/#lean-homological-cover-lemma
 Scope: Finite F₂ augmented homological cover lemma, stated by exact cell-count filling with all required nerve and intersection hypotheses.
 Declarations: MathResearch.ThirdParty.Augmented.homological_cover
 -/

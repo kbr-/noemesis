@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Adjacent moving coefficient controls](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-adjacent-moving-coefficient)",
+    "record": "[Adjacent moving coefficient controls](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-adjacent-moving-coefficient)",
     "label": "Adjacent moving coefficient controls",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-adjacent-moving-coefficient",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-adjacent-moving-coefficient",
       "tools/bmd_adjacent_moving_coefficient_20261005.gp",
       "results/bmd-adjacent-moving-coefficient-20261005/controls.txt",
       "results/bmd-adjacent-moving-coefficient-20261005/review.txt"

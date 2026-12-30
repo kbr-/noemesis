@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Caterpillar discriminant](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-caterpillar-discriminant)",
+    "record": "[Caterpillar discriminant](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-caterpillar-discriminant)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-caterpillar-discriminant",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20260929-zd/provenance.json"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-caterpillar-discriminant",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20260929-zd/provenance.json"
     ],
     "label": "Caterpillar discriminant"
   },

@@ -1,6 +1,6 @@
 # Signed row trades and full old matching moments
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-signed-row-trades-relative-moments)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-signed-row-trades-relative-moments)
 contains the full statements, proofs, finite bounds, and remaining gap.
 
 The elementary row-trade lemma spans every zero-marginal array on r rows and

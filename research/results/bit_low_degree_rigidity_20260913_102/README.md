@@ -1,6 +1,6 @@
 # Bit relations below the label width
 
-The [full notebook proof](https://kbr-.github.io/math-research/#entry-2026-09-13-bit-low-degree-rigidity)
+The [full notebook proof](https://kbr-.github.io/noemesis/#entry-2026-09-13-bit-low-degree-rigidity)
 shows that, for n=2^ell and ell>=2, every transported relation in J_d with
 d<ell is a bit Booleanity consequence. Compact equality polynomials give
 non-Boolean relations at degree exactly ell.

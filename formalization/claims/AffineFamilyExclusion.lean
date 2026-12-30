@@ -1,6 +1,6 @@
 /-
 Claim: audit:ordinary-restriction-affine-family
-Source: https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion
+Source: https://kbr.dev/noemesis/#lean-affine-family-exclusion
 Scope: Finite-parameter binary affine-family exclusion from the actual kernel, weighted removal, and cube separator. Includes polynomial proper inventory and arbitrary fixed polylogarithmic degree, by a uniform parameter argument.
 Declarations: MathResearch.affine_family_exclusion_of_square MathResearch.affine_family_exclusion MathResearch.affine_family_polylog_exclusion
 -/

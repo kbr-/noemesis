@@ -21,7 +21,7 @@ Total: **220 complete**, **20 unresolved**.
 
 Evidence:
 
-- `thm:cube-eight-all-odd-normality`: [Complete dimension-eight normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees) (working_proof).
+- `thm:cube-eight-all-odd-normality`: [Complete dimension-eight normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees) (working_proof).
 - `thm:nine-ternary-normality`: [Complete ternary dimension nine](branches/binary-multiplicity-degree/notebook.html#entry-2026-10-08-cube-nine-ternary-complete) (working_proof).
 - `thm:nine-quinary-normality`: [Complete quinary dimension nine](branches/binary-multiplicity-degree/notebook.html#entry-2026-10-08-cube-nine-quinary-complete) (working_proof).
 - `thm:nine-septenary-normality`: [Complete septenary dimension nine](branches/binary-multiplicity-degree/notebook.html#entry-2026-10-08-cube-nine-septenary-complete) (working_proof).

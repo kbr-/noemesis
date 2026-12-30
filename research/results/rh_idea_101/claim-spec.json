@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Gaussian comb hiding](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-gaussian-comb-hiding)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-gaussian-comb-hiding"],
+    "record": "[Gaussian comb hiding](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-gaussian-comb-hiding)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-gaussian-comb-hiding"],
     "label": "In the model of prime sums at one height: a finite comb of close points with real parts falling off quadratically hides a strictly rightmost point on a window of lengths, with a number of points proportional to the logarithm of the accuracy"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

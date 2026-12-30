@@ -2,7 +2,7 @@
 
 Research cycle `constant_auxiliary_cleanup_20260911_32`, 11 September 2026.
 The full local identities, global composition proof, and limitations are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-constant-auxiliary-cleanup).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-constant-auxiliary-cleanup).
 The constant normalizers are instances of the existing modes; this cycle checks
 their propagation and integration with the preceding private-ancestor invariant.
 

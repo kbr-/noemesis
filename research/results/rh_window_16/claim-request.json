@@ -11,13 +11,13 @@
         "id": "lem:relaxed-positivity-obstruction",
         "summary": "For continuous even real g of compact support with integrable boundary function phi >= -eta: u = Re h satisfies u + eta >= cos(pi y) cos(pi delta) exp(-pi|gamma - gamma0|)(u(gamma0 + i delta) + eta) in the strip. If also u >= 0 outside a window around gamma0 and the sum of u over a multiset Z is at most B, then c u(gamma0 + i delta) > B + eta N with N at least the number of points of Z in the window forces cos(pi delta) D_W < c. And from N(t,t+1) <= A0 log(|t|+3), N(T,2T) = (T/2pi) l(T) + O(log T) and an on-line fraction kappa on (T+1, 2T-1], the window's weighted count D_W is at least m_W(T)/2, about (1 - exp(-pi min(W,1))) kappa log T/(2 pi^2), on a subset of [T,2T] of measure at least T m_W(T)/(8 A0 log(2T+4)).",
         "assessment": "Working elementary proofs: the previous obstruction applied to u + eta, and an averaging argument. Shows, in the model of one depth and one count, that relaxing the positivity near the point gains nothing, and derives an averaged count from two classical statements as assumed in the density project's hypothesis file; no obstruction for windows shorter than about 1/log T; nonvacuity of the relaxed class not shown. The on-line fraction is a hypothesis; the density import reports one, unaudited.",
-        "record": "[Relaxed positivity obstruction](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction)",
+        "record": "[Relaxed positivity obstruction](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Not formalized; no Lean work assigned.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
           ],
           "artifacts": []
         },
@@ -30,7 +30,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
           ],
           "next_action": "Extend part 2 to depths and counts on sub-regions, exhibit or exclude an admissible function of the relaxed class, and state what bound on off-line zeros of the window an intermediate certificate needs."
         }
@@ -40,7 +40,7 @@
           "state": "reviewed",
           "note": "Complete proofs in the entry; part 3 conditional on its three stated hypotheses.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
           ],
           "next_action": null
         },
@@ -48,7 +48,7 @@
           "state": "reviewed",
           "note": "No formalization.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
           ],
           "next_action": null
         },
@@ -56,7 +56,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
           ],
           "next_action": null
         },
@@ -64,7 +64,7 @@
           "state": "reviewed",
           "note": "Context: an obstruction to a method. Novelty not claimed.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
           ],
           "next_action": null
         },
@@ -72,7 +72,7 @@
           "state": "reviewed",
           "note": "Extends the strip positivity obstruction to relaxed positivity and supplies its count.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
           ],
           "next_action": null
         }
@@ -83,13 +83,13 @@
         "id": "lem:strip-positivity-obstruction",
         "summary": "For continuous even real g of compact support with phi(s) = Re h(s + i/2) >= 0, h the transform of g: Re h(t+iy) = (1/2pi) int phi(s) K_y(t-s) ds with K_y(t) = 2 pi cos(pi y) cosh(pi t)/(sinh^2(pi t) + cos^2(pi y)); hence Re h(gamma + iy) >= cos(pi y) cos(pi delta) exp(-pi |gamma - gamma0|) Re h(gamma0 + i delta) in the open strip; and if the sum of Re h over a multiset Z of points of the strip is at most B while c Re h(gamma0 + i delta) > B, then cos(pi delta) sum over Z of cos(pi y_rho) exp(-pi |gamma_rho - gamma0|) < c.",
         "assessment": "Working elementary proof (Fourier inversion, an explicit Poisson kernel of the strip, Harnack with constants), with a numerical control of the kernel and of the inequality. Limits explicit-formula certificates that require nonnegativity on the whole critical strip: they can exclude a point at distance delta from the line only where the weighted count of actual zeros near its height is below 4/cos(pi delta). The size of that count for zeta is recalled, not derived. Believed classical; no novelty claimed.",
-        "record": "[Strip positivity obstruction](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction)",
+        "record": "[Strip positivity obstruction](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Not formalized; no Lean work assigned.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
           ],
           "artifacts": []
         },
@@ -102,7 +102,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
           ],
           "next_action": "Decide what a certificate needs when positivity is required only outside a window around the height."
         }
@@ -112,7 +112,7 @@
           "state": "reviewed",
           "note": "Complete proof in the entry; one recalled integral checked numerically to 1.8e-10.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
           ],
           "next_action": null
         },
@@ -120,7 +120,7 @@
           "state": "reviewed",
           "note": "No formalization.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
           ],
           "next_action": null
         },
@@ -128,7 +128,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
           ],
           "next_action": null
         },
@@ -136,7 +136,7 @@
           "state": "reviewed",
           "note": "Context: an obstruction to a method, elementary. Novelty not claimed.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
           ],
           "next_action": null
         },
@@ -144,7 +144,7 @@
           "state": "reviewed",
           "note": "The model's negative direction for the Gram form used positivity on the line only; this lemma shows the price of positivity on the strip. Positivity relaxed in a window with a count; an averaged weighted count of zeros: new relationship with lem:relaxed-positivity-obstruction.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
+            "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"
           ],
           "next_action": null
         }
@@ -155,7 +155,7 @@
         "id": "thm:anthropic-critical-line-density",
         "summary": "Source Theorems A/B: as T tends to infinity, at least C=3/2-(1/sqrt(2))cot(1/sqrt(2))=0.67250... of nontrivial zeta zeros counted with multiplicity are simple and on the critical line, and at least (1+C)/2=0.83625... are distinct; dyadic and cumulative bounds. Same constants for each fixed primitive Dirichlet character, not uniformly growing conductor.",
         "assessment": "Imported theorem (context), Alpöge-Furman arXiv:2608.13637v2; argument attributed to Claude. Complete licensed Lean source project retained. Elementary rank/inertia reduction and window constants reconstructed; full analytic moment/localization estimates and kernel replay unaudited here. Two intermediate prose discrepancies recorded; neither treated as a refutation of the headline. No RH proof asserted.",
-        "record": "[Density proof import](https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import)",
+        "record": "[Density proof import](https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import)",
         "mathematical_status": "context",
         "formalization": {
           "status": "statement_only",
@@ -176,7 +176,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
+            "https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
           ],
           "next_action": "Audit weighted prime-side moment and endpoint estimates against the recorded prose discrepancies, or replay the exact supplied formal closure before adopting this as a verified dependency."
         }
@@ -186,7 +186,7 @@
           "state": "reviewed",
           "note": "Context records an unconditional source assertion; the local deduction is conditional on exact trace and Hilbert-Schmidt premises, not on RH.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
+            "https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
           ],
           "next_action": null
         },
@@ -194,7 +194,7 @@
           "state": "reviewed",
           "note": "Full project retained with Apache license and NOTICE; no dependency installation, local build or comparator replay.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
+            "https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
           ],
           "next_action": null
         },
@@ -202,7 +202,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
+            "https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
           ],
           "next_action": null
         },
@@ -210,7 +210,7 @@
           "state": "reviewed",
           "note": "Attributed external result, not an original research/publication claim. Exact multiplicity denominators and fixed-character scope preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
+            "https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
           ],
           "next_action": null
         },
@@ -218,7 +218,7 @@
           "state": "reviewed",
           "note": "Depends on the elementary matrix inequality in the reproduced deduction, alongside unregistered external analytic inputs. No dependence on OpenAI zero-free imports is inferred. Imported theorem remains contextual, exact cumulative and q>1 wrapper scopes incorporated; descriptive source citation replaces a letter-code reference. All five dispositions match the final reviewed entry. The Gram form's prime side as a weighted square integral: new relationship with lem:prime-side-form-bound. Positivity relaxed in a window with a count; an averaged weighted count of zeros: new relationship with lem:relaxed-positivity-obstruction.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
+            "https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"
           ],
           "next_action": null
         }
@@ -241,7 +241,7 @@
       },
       "scope": "Uses its Poisson representation and kernel inequality.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+        "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -266,7 +266,7 @@
       },
       "scope": "With eta = 0 and the window the whole line it is that lemma's part 3.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+        "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -291,7 +291,7 @@
       },
       "scope": "Part 3's on-line fraction is of the kind that import reports; its hypothesis file supplies the two count statements.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
+        "https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"
       ],
       "review_status": "reviewed",
       "review": {

@@ -11,7 +11,7 @@
         "id": "cor:flow-mixture-rigidity",
         "summary": "On the charged ternary graph, arbitrary normalized F4 weights on compatible defect sets, uniform within each corrected-flow fiber, that annihilate ordinary old-generator multiples through D force every defect marginal with sum vertex degrees<=D to vanish. With a=floor(D/Delta), max(4,2Delta)<=L<=D and 2L/epsilon<=a, all moments through2L and the degree-L pairing coincide with the canonical charged quotient. Fixed weighted error maps with weight+error+column degree<=L therefore have the same kernels and ranks for every such mixture. Degree-r defect tilts have mass Q(0) and retain equality when the small potential has support<=a-r.",
         "assessment": "Working elementary application of the existing flow character and phase-block proofs. Gives no source-size rank estimate. Uniform within-fiber averaging is essential; general nonuniform flow weights are excluded. Small uniform slices with kDelta<=D fail the explicit star-product old certificate. The remaining upper band and actual PC closure are open; ordinary NS annihilation is not identified with PC closure.",
-        "record": "[Flow mixture rigidity](https://kbr.is-a.dev/math-research/#entry-2026-10-09-flow-mixture-rigidity)",
+        "record": "[Flow mixture rigidity](https://kbr.dev/noemesis/#entry-2026-10-09-flow-mixture-rigidity)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "thm:defect-slice-design",
         "summary": "For the charged ternary expander on n=2^m-1 vertices, max(4,2Delta)<=D<epsilon*n/8, nonzero total sigma, k=2^r with1<=r<m and2D/epsilon<k, sum F4 evaluations over all k-subsets S and flows div y=c-(sigma/k)1_S. This is normalized, binary on binary one-hot polynomials; through character support2D its moment is0 off the cut space and omega^(c.t) for the unique potential of support<n/2. Through degreeD it equals the constant coordinate of the existing R_D and annihilates JD and its binary pullback.",
         "assessment": "Working full finite-field character calculation: affine fiber orthogonality, majority color class from expansion, then Lucas slice cancellation. Representation of existing old hardness, not a stronger lower bound or equality of scalar kernel with JD. Full sampling cardinality is odd; conditional/path denominators need not be.",
-        "record": "[Defect slice lift](https://kbr.is-a.dev/math-research/#entry-2026-10-08-defect-slice-lift)",
+        "record": "[Defect slice lift](https://kbr.dev/noemesis/#entry-2026-10-08-defect-slice-lift)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "cor:charged-slice-pairing",
         "summary": "Under defect-slice-design hypotheses, B(f,g)=mu(fg) on old degree<=D has radical exactly JD and is nondegenerate on Q_D; the binary one-hot pullback has a nondegenerate F2 pairing. Products through2D are evaluated by the global slice-flow sum, not a pseudoideal asserted proper at2D. The character matrix mu(m_alpha m_-beta) has one rank-one phase block per cut-code class.",
         "assessment": "Working phase-block matrix proof and binary scalar-extension rank argument. Does not guarantee nonsingularity on arbitrary subspaces/kernels, degree-free adjoints or algebra closure. A canonical charged-space instance, distinct from the generic matching and finite-family pairing statements.",
-        "record": "[Defect slice lift](https://kbr.is-a.dev/math-research/#entry-2026-10-08-defect-slice-lift)",
+        "record": "[Defect slice lift](https://kbr.dev/noemesis/#entry-2026-10-08-defect-slice-lift)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -236,7 +236,7 @@
         "id": "lem:binary-slice-marginals",
         "summary": "For n=2^m-1, k=2^r, 1<=r<m, over any characteristic-two field, Lambda(f)=sum_(|S|=k) f(1_S) equals f(0) for every Boolean polynomial of degree<k. It is normalized and every nonempty marginal of order<k vanishes.",
         "assessment": "Recovered elementary Lucas/Frobenius congruence mechanism: binom(n,a) and binom(n,k) odd, pair counting makes binom(n-a,k-a) have parity binom(k,a), which vanishes for 0<a<k. No edge-moment lift yet.",
-        "record": "[Restriction architecture review](https://kbr.is-a.dev/math-research/#entry-2026-10-08-restriction-architecture-review)",
+        "record": "[Restriction architecture review](https://kbr.dev/noemesis/#entry-2026-10-08-restriction-architecture-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -311,7 +311,7 @@
         "id": "thm:conditional-slice-count",
         "summary": "For the defect-slice flow law, pin F edges to a. The fiber count is3^(|E\\F|-n+c(H)) times the number of k-subsets with lambda|S intersect C|=sum_C residual charge on every component C of H=G\\F. Connected H gives odd fibers for every a and real pin probability3^-|F|. For |F|<=D, the outside-giant vertex union has size<=|F|/epsilon<k, so mu(L_F,a) equals1 iff all small components have zero residual charge. If d=D-|F|>=max(2,Delta), the colon-by-pin preimage is a proper degree-d pseudoideal containing all restricted old one-hot generators.",
         "assessment": "Working exact incidence count, Lucas evaluation of the compatibility predicate, and bounded-absorption/generator-transfer proof. Compatibility recovers existing conjunction cut criterion; no new image-rank formula. The unrestricted connected-fiber count is separate from the degree-paid hardness conclusion.",
-        "record": "[Slice conditioning](https://kbr.is-a.dev/math-research/#entry-2026-10-08-slice-conditioning)",
+        "record": "[Slice conditioning](https://kbr.dev/noemesis/#entry-2026-10-08-slice-conditioning)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

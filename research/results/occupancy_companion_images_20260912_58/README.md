@@ -1,6 +1,6 @@
 # Exact affine accuracy for occupancy companions
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-occupancy-affine-accuracy)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-occupancy-affine-accuracy)
 contains the universal proof: row averaging reduces a putative affine one-row
 normalizer to a quadratic in column statistics; freezing forces zero values on
 small zero-column slices; binomial reconstruction contradicts its value at the

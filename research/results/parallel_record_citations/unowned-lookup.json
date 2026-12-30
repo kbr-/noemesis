@@ -43,7 +43,7 @@
         "title": "One modus-ponens step: exact cofactors and the remaining elimination gap",
         "line": 142
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-reuse",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-reuse",
       "text": "lem:reuse",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -103,7 +103,7 @@
         "title": "One modus-ponens step: exact cofactors and the remaining elimination gap",
         "line": 142
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction",
       "text": "lem:fieldreduction",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -161,7 +161,7 @@
         "title": "6. Checks, outcome, and next obligation",
         "line": 254
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_mp_composition.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_mp_composition.cpp",
       "text": "exact polynomial checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -190,7 +190,7 @@
         "title": "6. Checks, outcome, and next obligation",
         "line": 254
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mp_composition_20260911_01/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mp_composition_20260911_01/README.md",
       "text": "the result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -219,7 +219,7 @@
         "title": "6. Checks, outcome, and next obligation",
         "line": 254
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mp_composition_20260911_01/checks.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mp_composition_20260911_01/checks.jsonl",
       "text": "checks.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -248,7 +248,7 @@
         "title": "Eliminating one implication block while preserving the conclusion boundary",
         "line": 277
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-reuse",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-reuse",
       "text": "PC reuse lemma",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -263,7 +263,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "lta=\\max\\{0,\\max_i\\deg f_i\\}\\); omit zero terms. Every degree is ordinary total degree before specialization or domain reduction. The proof uses the historical PC reuse lemma , weighted substitution lemma , <a href=\"https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md",
+      "context": "lta=\\max\\{0,\\max_i\\deg f_i\\}\\); omit zero terms. Every degree is ordinary total degree before specialization or domain reduction. The proof uses the historical PC reuse lemma , weighted substitution lemma , <a href=\"https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md",
       "accepted_relationship": false
     },
     {
@@ -277,7 +277,7 @@
         "title": "Eliminating one implication block while preserving the conclusion boundary",
         "line": 277
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-substitution",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-substitution",
       "text": "weighted substitution lemma",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -292,7 +292,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "the historical PC reuse lemma , weighted substitution lemma , domain reduction , and <a href=\"https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01",
+      "context": "the historical PC reuse lemma , weighted substitution lemma , domain reduction , and <a href=\"https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01",
       "accepted_relationship": false
     },
     {
@@ -306,7 +306,7 @@
         "title": "Eliminating one implication block while preserving the conclusion boundary",
         "line": 277
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction",
       "text": "domain reduction",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -321,7 +321,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "ref=\"https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-substitution\">weighted substitution lemma , domain reduction , and selectors . This is a local extension of the recorded elimination method, not a novelty claim. <h4 id=\"boundary-old-conse",
+      "context": "ref=\"https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-substitution\">weighted substitution lemma , domain reduction , and selectors . This is a local extension of the recorded elimination method, not a novelty claim. <h4 id=\"boundary-old-conse",
       "accepted_relationship": false
     },
     {
@@ -335,7 +335,7 @@
         "title": "Eliminating one implication block while preserving the conclusion boundary",
         "line": 277
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-selectors",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-selectors",
       "text": "selectors",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -364,7 +364,7 @@
         "title": "4. Obstructions and controls",
         "line": 336
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-prefixcertificate",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-prefixcertificate",
       "text": "prefix-pebbling refutation",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -393,7 +393,7 @@
         "title": "4. Obstructions and controls",
         "line": 336
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/08_batching.md#thm-nested",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/08_batching.md#thm-nested",
       "text": "nested-span replay",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -408,7 +408,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "r-/math-research/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-prefixcertificate\">prefix-pebbling refutation . The stronger existing nested-span replay still removes its whole chain for one charge, and its base still has PC degree at most three . The new argument neither upgrades ordinary desig",
+      "context": "r-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-prefixcertificate\">prefix-pebbling refutation . The stronger existing nested-span replay still removes its whole chain for one charge, and its base still has PC degree at most three . The new argument neither upgrades ordinary desig",
       "accepted_relationship": false
     },
     {
@@ -422,7 +422,7 @@
         "title": "4. Obstructions and controls",
         "line": 336
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-pebblingpc",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-pebblingpc",
       "text": "PC degree at most three",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -451,7 +451,7 @@
         "title": "5. Exact proof traces and remaining gap",
         "line": 342
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_boundary_replay.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_boundary_replay.cpp",
       "text": "boundary checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -480,7 +480,7 @@
         "title": "5. Exact proof traces and remaining gap",
         "line": 342
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/implication_boundary_20260911_01/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/implication_boundary_20260911_01/checks-01.jsonl",
       "text": "checks-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -509,7 +509,7 @@
         "title": "5. Exact proof traces and remaining gap",
         "line": 342
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/implication_boundary_20260911_01/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/implication_boundary_20260911_01/README.md",
       "text": "The result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -524,7 +524,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "href=\"https://github.com/kbr-/math-research/blob/main/research/results/implication_boundary_20260911_01/checks-01.jsonl\">checks-01.jsonl (1,935,583 bytes). The result record gives reproduction commands, trace semantics, and provenance. An initial successful compilation reported indentation warnings; these were corrected, and the final compilation passed with warnings treated as errors. The transformation suite passed on its first execution. <",
+      "context": "href=\"https://github.com/kbr-/noemesis/blob/main/research/results/implication_boundary_20260911_01/checks-01.jsonl\">checks-01.jsonl (1,935,583 bytes). The result record gives reproduction commands, trace semantics, and provenance. An initial successful compilation reported indentation warnings; these were corrected, and the final compilation passed with warnings treated as errors. The transformation suite passed on its first execution. <",
       "accepted_relationship": false
     },
     {
@@ -538,7 +538,7 @@
         "title": "7. Checks and the next question",
         "line": 471
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_target_annihilators.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_target_annihilators.cpp",
       "text": "exact checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -567,7 +567,7 @@
         "title": "7. Checks and the next question",
         "line": 471
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/boundary_overlap_20260911_02/checks-03.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/boundary_overlap_20260911_02/checks-03.jsonl",
       "text": "checks-03.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -596,7 +596,7 @@
         "title": "7. Checks and the next question",
         "line": 471
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/boundary_overlap_20260911_02/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/boundary_overlap_20260911_02/README.md",
       "text": "the result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -611,7 +611,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "s://github.com/kbr-/math-research/blob/main/research/results/boundary_overlap_20260911_02/checks-03.jsonl\">checks-03.jsonl , with commands and provenance in the result record . The first compilation failed on indentation warnings; the first matrix run then exposed an affine-coefficient indexing bug. Both were corrected. The corrected matrix suite passed, and the expanded suite with spread checks also passed. Earlier outputs are retained separately.",
+      "context": "s://github.com/kbr-/noemesis/blob/main/research/results/boundary_overlap_20260911_02/checks-03.jsonl\">checks-03.jsonl , with commands and provenance in the result record . The first compilation failed on indentation warnings; the first matrix run then exposed an affine-coefficient indexing bug. Both were corrected. The corrected matrix suite passed, and the expanded suite with spread checks also passed. Earlier outputs are retained separately.",
       "accepted_relationship": false
     },
     {
@@ -737,7 +737,7 @@
         "title": "6. Checks, scope, and the next step",
         "line": 961
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_php_leaf_translation.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_php_leaf_translation.cpp",
       "text": "compiled exact checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -764,7 +764,7 @@
         "title": "6. Checks, scope, and the next step",
         "line": 961
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/php_leaf_translation_20260911_06/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/php_leaf_translation_20260911_06/checks-01.jsonl",
       "text": "checks-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -791,7 +791,7 @@
         "title": "6. Checks, scope, and the next step",
         "line": 961
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/php_leaf_translation_20260911_06/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/php_leaf_translation_20260911_06/README.md",
       "text": "commands, source provenance, and data conventions",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -818,7 +818,7 @@
         "title": "6. Checks and the limits of the result",
         "line": 1130
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_axiom_normalizers.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_axiom_normalizers.cpp",
       "text": "compiled symbolic checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -847,7 +847,7 @@
         "title": "6. Checks and the limits of the result",
         "line": 1130
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/tautology_normalization_20260911_07/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/tautology_normalization_20260911_07/checks-01.jsonl",
       "text": "polynomials, certificates, and degree ledgers",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -876,7 +876,7 @@
         "title": "6. Checks and the limits of the result",
         "line": 1130
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/tautology_normalization_20260911_07/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/tautology_normalization_20260911_07/README.md",
       "text": "reproduction data",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -891,7 +891,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "ub.com/kbr-/math-research/blob/main/research/results/tautology_normalization_20260911_07/checks-01.jsonl\">polynomials, certificates, and degree ledgers and reproduction data are retained. Distribution companion images are represented completely by their input and error factors; the program checks the common normalization identity rather than unnecessarily expanding every outer product. Outcome. Large flattened input tup",
+      "context": "ub.com/kbr-/noemesis/blob/main/research/results/tautology_normalization_20260911_07/checks-01.jsonl\">polynomials, certificates, and degree ledgers and reproduction data are retained. Distribution companion images are represented completely by their input and error factors; the program checks the common normalization identity rather than unnecessarily expanding every outer product. Outcome. Large flattened input tup",
       "accepted_relationship": false
     },
     {
@@ -934,7 +934,7 @@
         "title": "Constant substitutions remove the MOD-axiom blocks",
         "line": 1151
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/04_packing.md#lem-packedcoeff",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/04_packing.md#lem-packedcoeff",
       "text": "packed zero-test construction",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -963,7 +963,7 @@
         "title": "6. Checks and the remaining obstruction",
         "line": 1256
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_mod_schema_pruning.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_mod_schema_pruning.cpp",
       "text": "compiled exact checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -992,7 +992,7 @@
         "title": "6. Checks and the remaining obstruction",
         "line": 1256
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mod_schema_pruning_20260911_08/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mod_schema_pruning_20260911_08/checks-01.jsonl",
       "text": "checks-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1021,7 +1021,7 @@
         "title": "6. Checks and the remaining obstruction",
         "line": 1256
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mod_schema_pruning_20260911_08/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mod_schema_pruning_20260911_08/README.md",
       "text": "the result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1108,7 +1108,7 @@
         "title": "6. Exact checks, process assessment, and remaining gap",
         "line": 1375
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_direct_php_boundary.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_direct_php_boundary.cpp",
       "text": "compiled checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1136,7 +1136,7 @@
         "title": "6. Exact checks, process assessment, and remaining gap",
         "line": 1375
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/direct_php_simulation_20260911_09/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/direct_php_simulation_20260911_09/checks-01.jsonl",
       "text": "checks-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1164,7 +1164,7 @@
         "title": "6. Exact checks, process assessment, and remaining gap",
         "line": 1375
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/direct_php_simulation_20260911_09/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/direct_php_simulation_20260911_09/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1192,7 +1192,7 @@
         "title": "6. Verification and the remaining coverage problem",
         "line": 1480
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_relative_core_cover.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_relative_core_cover.cpp",
       "text": "compiled exact checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1220,7 +1220,7 @@
         "title": "6. Verification and the remaining coverage problem",
         "line": 1480
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/relative_implication_chains_20260911_10/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/relative_implication_chains_20260911_10/checks-01.jsonl",
       "text": "checks-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1248,7 +1248,7 @@
         "title": "6. Verification and the remaining coverage problem",
         "line": 1480
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/relative_implication_chains_20260911_10/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/relative_implication_chains_20260911_10/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1276,7 +1276,7 @@
         "title": "6. Verification and the remaining coverage problem",
         "line": 1480
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/domain_polynomial.hpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/domain_polynomial.hpp",
       "text": "one shared header",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1290,7 +1290,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": ".md\">result record gives coordinates, commands, provenance, and exact coverage. The existing mixed-domain certificate routine was extracted into one shared header . Because this changed the earlier MOD checker's implementation, that affected checker was rerun once; its output matched the previously accepted file byte for byte. The retained <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/relative_implication_chains_20260911_10/mod-domain-",
+      "context": ".md\">result record gives coordinates, commands, provenance, and exact coverage. The existing mixed-domain certificate routine was extracted into one shared header . Because this changed the earlier MOD checker's implementation, that affected checker was rerun once; its output matched the previously accepted file byte for byte. The retained <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/relative_implication_chains_20260911_10/mod-domain-",
       "accepted_relationship": false
     },
     {
@@ -1304,7 +1304,7 @@
         "title": "6. Verification and the remaining coverage problem",
         "line": 1480
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/relative_implication_chains_20260911_10/mod-domain-recheck.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/relative_implication_chains_20260911_10/mod-domain-recheck.jsonl",
       "text": "comparison output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1368,7 +1368,7 @@
         "title": "12. Checks, process assessment, and next obligation",
         "line": 1694
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_copy_agreement.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_copy_agreement.cpp",
       "text": "multi-prime identity checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1404,7 +1404,7 @@
         "title": "12. Checks, process assessment, and next obligation",
         "line": 1694
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/proof_core_boundaries_20260911_11/copy-agreement-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/proof_core_boundaries_20260911_11/copy-agreement-01.jsonl",
       "text": "copy-agreement-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1440,7 +1440,7 @@
         "title": "12. Checks, process assessment, and next obligation",
         "line": 1694
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_copy_pc_ns.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_copy_pc_ns.cpp",
       "text": "NS/PC checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1462,7 +1462,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "github.com/kbr-/math-research/blob/main/research/results/proof_core_boundaries_20260911_11/copy-agreement-01.jsonl\">copy-agreement-01.jsonl . The NS/PC checker uses the existing exact binary linear-algebra and mixed-domain kernels. Besides the separation above, it verifies that the nontrivial old copy difference lies in the degree-four NS span, checks the ordinary degree-four PC operations, and rejects corruption of each separating functional. These checks validat",
+      "context": "github.com/kbr-/noemesis/blob/main/research/results/proof_core_boundaries_20260911_11/copy-agreement-01.jsonl\">copy-agreement-01.jsonl . The NS/PC checker uses the existing exact binary linear-algebra and mixed-domain kernels. Besides the separation above, it verifies that the nontrivial old copy difference lies in the degree-four NS span, checks the ordinary degree-four PC operations, and rejects corruption of each separating functional. These checks validat",
       "accepted_relationship": false
     },
     {
@@ -1476,7 +1476,7 @@
         "title": "12. Checks, process assessment, and next obligation",
         "line": 1694
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/proof_core_boundaries_20260911_11/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/proof_core_boundaries_20260911_11/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1512,7 +1512,7 @@
         "title": "2. Degree and support ledger",
         "line": 1755
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/signed_boundary_audit_20260911_12/checks-02.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/signed_boundary_audit_20260911_12/checks-02.jsonl",
       "text": "complete output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1538,7 +1538,7 @@
         "title": "2. Degree and support ledger",
         "line": 1755
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/signed_boundary_audit_20260911_12/degree-support.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/signed_boundary_audit_20260911_12/degree-support.json",
       "text": "compact ledger",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1564,7 +1564,7 @@
         "title": "5. Evidence, timing attribution, and next step",
         "line": 1790
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_signed_boundaries.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_signed_boundaries.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1590,7 +1590,7 @@
         "title": "5. Evidence, timing attribution, and next step",
         "line": 1790
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/pc_boundary.hpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/pc_boundary.hpp",
       "text": "one shared header",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1602,7 +1602,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "https://github.com/kbr-/math-research/blob/main/research/tools/check_signed_boundaries.cpp\">checker reuses the existing PC replay engine, now factored into one shared header . The one regression run required by that extraction is byte-identical to the archived 40-case replay suite. No notebook rendering or site build was run. Reproduction, coordinates, failures, and provenance are in the <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/signed_boundary_aud",
+      "context": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_signed_boundaries.cpp\">checker reuses the existing PC replay engine, now factored into one shared header . The one regression run required by that extraction is byte-identical to the archived 40-case replay suite. No notebook rendering or site build was run. Reproduction, coordinates, failures, and provenance are in the <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/signed_boundary_aud",
       "accepted_relationship": false
     },
     {
@@ -1616,7 +1616,7 @@
         "title": "5. Evidence, timing attribution, and next step",
         "line": 1790
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/signed_boundary_audit_20260911_12/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/signed_boundary_audit_20260911_12/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1642,7 +1642,7 @@
         "title": "5. Evidence, timing attribution, and next step",
         "line": 1790
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/signed_boundary_audit_20260911_12/preparation-audit.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/signed_boundary_audit_20260911_12/preparation-audit.json",
       "text": "metadata-only audit",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1668,7 +1668,7 @@
         "title": "5. Exact controls and remaining gap",
         "line": 1965
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_projection_booleanity.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_projection_booleanity.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1695,7 +1695,7 @@
         "title": "5. Exact controls and remaining gap",
         "line": 1965
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/argument_booleanity_20260911_14/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/argument_booleanity_20260911_14/checks-01.jsonl",
       "text": "full output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1722,7 +1722,7 @@
         "title": "5. Exact controls and remaining gap",
         "line": 1965
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/argument_booleanity_20260911_14/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/argument_booleanity_20260911_14/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1749,7 +1749,7 @@
         "title": "6. Evidence and the next route",
         "line": 2076
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_direct_requests.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_direct_requests.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1776,7 +1776,7 @@
         "title": "6. Evidence and the next route",
         "line": 2076
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/direct_companion_requests_20260911_15/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/direct_companion_requests_20260911_15/checks-01.jsonl",
       "text": "checks-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1803,7 +1803,7 @@
         "title": "6. Evidence and the next route",
         "line": 2076
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/direct_companion_requests_20260911_15/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/direct_companion_requests_20260911_15/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1830,7 +1830,7 @@
         "title": "6. Exact support controls and next step",
         "line": 2178
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_leaf_support_levels.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_leaf_support_levels.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1857,7 +1857,7 @@
         "title": "6. Exact support controls and next step",
         "line": 2178
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/occurrence_mp_replay_20260911_16/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/occurrence_mp_replay_20260911_16/checks-01.jsonl",
       "text": "checks-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1884,7 +1884,7 @@
         "title": "6. Exact support controls and next step",
         "line": 2178
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/occurrence_mp_replay_20260911_16/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/occurrence_mp_replay_20260911_16/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1911,7 +1911,7 @@
         "title": "6. Exact checks and process assessment",
         "line": 2403
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_inherited_consequent.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_inherited_consequent.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1937,7 +1937,7 @@
         "title": "6. Exact checks and process assessment",
         "line": 2403
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/inherited_consequent_20260911_18/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/inherited_consequent_20260911_18/checks-01.jsonl",
       "text": "complete output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1963,7 +1963,7 @@
         "title": "6. Exact checks and process assessment",
         "line": 2403
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/inherited_consequent_20260911_18/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/inherited_consequent_20260911_18/README.md",
       "text": "reproduction record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -1989,7 +1989,7 @@
         "title": "5. Exact traces, controls, and remaining task",
         "line": 2489
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_mod_frontier.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_mod_frontier.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2015,7 +2015,7 @@
         "title": "5. Exact traces, controls, and remaining task",
         "line": 2489
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mod_frontier_interfaces_20260911_19/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mod_frontier_interfaces_20260911_19/checks-01.jsonl",
       "text": "complete output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2041,7 +2041,7 @@
         "title": "5. Exact traces, controls, and remaining task",
         "line": 2489
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mod_frontier_interfaces_20260911_19/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mod_frontier_interfaces_20260911_19/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2067,7 +2067,7 @@
         "title": "5. Exact conversion traces and next step",
         "line": 2580
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_signed_mod_scalar.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_signed_mod_scalar.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2093,7 +2093,7 @@
         "title": "5. Exact conversion traces and next step",
         "line": 2580
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/signed_mod_scalar_20260911_20/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/signed_mod_scalar_20260911_20/checks-01.jsonl",
       "text": "complete output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2119,7 +2119,7 @@
         "title": "5. Exact conversion traces and next step",
         "line": 2580
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/signed_mod_scalar_20260911_20/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/signed_mod_scalar_20260911_20/README.md",
       "text": "reproduction record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2145,7 +2145,7 @@
         "title": "5. Recursive images, nonconstant arguments, and private-root controls",
         "line": 2641
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_survivor_resharing.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_survivor_resharing.cpp",
       "text": "quotient checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2171,7 +2171,7 @@
         "title": "5. Recursive images, nonconstant arguments, and private-root controls",
         "line": 2641
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_private_survivor.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_private_survivor.cpp",
       "text": "private-root checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2197,7 +2197,7 @@
         "title": "5. Recursive images, nonconstant arguments, and private-root controls",
         "line": 2641
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/survivor_resharing_20260911_21/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/survivor_resharing_20260911_21/checks-01.jsonl",
       "text": "the quotient output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2209,7 +2209,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "nded. Both compilations and all 16 cases passed. Complete blocks, variable maps, axiom images, scalar polynomials, models, and controls are saved in the quotient output and the private-root output . The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/survivor_resharing_20260911_21/",
+      "context": "nded. Both compilations and all 16 cases passed. Complete blocks, variable maps, axiom images, scalar polynomials, models, and controls are saved in the quotient output and the private-root output . The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/survivor_resharing_20260911_21/",
       "accepted_relationship": false
     },
     {
@@ -2223,7 +2223,7 @@
         "title": "5. Recursive images, nonconstant arguments, and private-root controls",
         "line": 2641
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/survivor_resharing_20260911_21/private-controls-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/survivor_resharing_20260911_21/private-controls-01.jsonl",
       "text": "the private-root output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2249,7 +2249,7 @@
         "title": "5. Recursive images, nonconstant arguments, and private-root controls",
         "line": 2641
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/survivor_resharing_20260911_21/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/survivor_resharing_20260911_21/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2261,7 +2261,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "ef=\"https://github.com/kbr-/math-research/blob/main/research/results/survivor_resharing_20260911_21/private-controls-01.jsonl\">the private-root output . The result record gives reproduction and provenance. These are exact local controls, not a full arbitrary-proof compiler. Next step. Audit which canonical argument classes are still requested by source-leaf proofs and private-root replay after literal MP alignment. Test a con",
+      "context": "ef=\"https://github.com/kbr-/noemesis/blob/main/research/results/survivor_resharing_20260911_21/private-controls-01.jsonl\">the private-root output . The result record gives reproduction and provenance. These are exact local controls, not a full arbitrary-proof compiler. Next step. Audit which canonical argument classes are still requested by source-leaf proofs and private-root replay after literal MP alignment. Test a con",
       "accepted_relationship": false
     },
     {
@@ -2275,7 +2275,7 @@
         "title": "7. Exact mixed-role certificates and limitations",
         "line": 2755
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_mixed_booleanity.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_mixed_booleanity.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2302,7 +2302,7 @@
         "title": "7. Exact mixed-role certificates and limitations",
         "line": 2755
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/canonical_role_conflicts_20260911_22/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/canonical_role_conflicts_20260911_22/checks-01.jsonl",
       "text": "output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2315,7 +2315,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "fiable controls; the row cases use only their indicated row equation, not an inconsistent PHP board. Compilation and all checks passed. The complete output retains the source gates as a complete factored DAG, every coefficient assignment, all explicit image polynomials and NS cofactors, original degree ledgers, and the countermodels. The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/canonical_role_conflict",
+      "context": "fiable controls; the row cases use only their indicated row equation, not an inconsistent PHP board. Compilation and all checks passed. The complete output retains the source gates as a complete factored DAG, every coefficient assignment, all explicit image polynomials and NS cofactors, original degree ledgers, and the countermodels. The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/canonical_role_conflict",
       "accepted_relationship": false
     },
     {
@@ -2329,7 +2329,7 @@
         "title": "7. Exact mixed-role certificates and limitations",
         "line": 2755
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/canonical_role_conflicts_20260911_22/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/canonical_role_conflicts_20260911_22/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2356,7 +2356,7 @@
         "title": "8. Controls, rejected shortcut, and the remaining gap",
         "line": 2905
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_input_generator_cover.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_input_generator_cover.cpp",
       "text": "input-generator checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2386,7 +2386,7 @@
         "title": "8. Controls, rejected shortcut, and the remaining gap",
         "line": 2905
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_weighted_core_product.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_weighted_core_product.cpp",
       "text": "weighted-product checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2416,7 +2416,7 @@
         "title": "8. Controls, rejected shortcut, and the remaining gap",
         "line": 2905
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_ideal_core_cover.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_ideal_core_cover.cpp",
       "text": "ideal-core checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2446,7 +2446,7 @@
         "title": "8. Controls, rejected shortcut, and the remaining gap",
         "line": 2905
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/wide_or_composition_20260911_23/generator-covers-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/wide_or_composition_20260911_23/generator-covers-01.jsonl",
       "text": "generator-covers-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2462,7 +2462,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "urce parent is preserved in factored form before its immediate affine specialization. All three compilations and all checks passed. Full data are in generator-covers-01.jsonl , weighted-products-01.jsonl , and <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/wide_or_comp",
+      "context": "urce parent is preserved in factored form before its immediate affine specialization. All three compilations and all checks passed. Full data are in generator-covers-01.jsonl , weighted-products-01.jsonl , and <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/wide_or_comp",
       "accepted_relationship": false
     },
     {
@@ -2476,7 +2476,7 @@
         "title": "8. Controls, rejected shortcut, and the remaining gap",
         "line": 2905
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/wide_or_composition_20260911_23/weighted-products-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/wide_or_composition_20260911_23/weighted-products-01.jsonl",
       "text": "weighted-products-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2492,7 +2492,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "ref=\"https://github.com/kbr-/math-research/blob/main/research/results/wide_or_composition_20260911_23/generator-covers-01.jsonl\">generator-covers-01.jsonl , weighted-products-01.jsonl , and ideal-cores-01.jsonl . The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/wide_or_compositio",
+      "context": "ref=\"https://github.com/kbr-/noemesis/blob/main/research/results/wide_or_composition_20260911_23/generator-covers-01.jsonl\">generator-covers-01.jsonl , weighted-products-01.jsonl , and ideal-cores-01.jsonl . The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/wide_or_compositio",
       "accepted_relationship": false
     },
     {
@@ -2506,7 +2506,7 @@
         "title": "8. Controls, rejected shortcut, and the remaining gap",
         "line": 2905
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/wide_or_composition_20260911_23/ideal-cores-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/wide_or_composition_20260911_23/ideal-cores-01.jsonl",
       "text": "ideal-cores-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2522,7 +2522,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "ttps://github.com/kbr-/math-research/blob/main/research/results/wide_or_composition_20260911_23/weighted-products-01.jsonl\">weighted-products-01.jsonl , and ideal-cores-01.jsonl . The result record gives all parameters, encoding, and provenance. These are exact local certificates and finite optimization controls; general qu",
+      "context": "ttps://github.com/kbr-/noemesis/blob/main/research/results/wide_or_composition_20260911_23/weighted-products-01.jsonl\">weighted-products-01.jsonl , and ideal-cores-01.jsonl . The result record gives all parameters, encoding, and provenance. These are exact local certificates and finite optimization controls; general qu",
       "accepted_relationship": false
     },
     {
@@ -2536,7 +2536,7 @@
         "title": "8. Controls, rejected shortcut, and the remaining gap",
         "line": 2905
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/wide_or_composition_20260911_23/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/wide_or_composition_20260911_23/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2627,7 +2627,7 @@
         "title": "4. Exact checks, source record, and process correction",
         "line": 2983
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_distribution_refinement.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_distribution_refinement.cpp",
       "text": "new checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2656,7 +2656,7 @@
         "title": "4. Exact checks, source record, and process correction",
         "line": 2983
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/directional_distribution_20260911_24/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/directional_distribution_20260911_24/checks-01.jsonl",
       "text": "checks-01.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2685,7 +2685,7 @@
         "title": "4. Exact checks, source record, and process correction",
         "line": 2983
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/directional_distribution_20260911_24/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/directional_distribution_20260911_24/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2807,7 +2807,7 @@
         "title": "4. Exact checks and the remaining request problem",
         "line": 3068
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_mod_accuracy_two.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_mod_accuracy_two.cpp",
       "text": "new exact checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2835,7 +2835,7 @@
         "title": "4. Exact checks and the remaining request problem",
         "line": 3068
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mod_accuracy_two_20260911_25/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mod_accuracy_two_20260911_25/checks-01.jsonl",
       "text": "complete output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -2863,7 +2863,7 @@
         "title": "4. Exact checks and the remaining request problem",
         "line": 3068
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mod_accuracy_two_20260911_25/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mod_accuracy_two_20260911_25/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3030,7 +3030,7 @@
         "title": "5. Complete traces include genuinely goal-dependent cases",
         "line": 3811
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_mod_goal_normalizers.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_mod_goal_normalizers.cpp",
       "text": "new checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3057,7 +3057,7 @@
         "title": "5. Complete traces include genuinely goal-dependent cases",
         "line": 3811
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mod_goal_normalizers_20260911_34/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mod_goal_normalizers_20260911_34/checks-01.jsonl",
       "text": "complete output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3084,7 +3084,7 @@
         "title": "5. Complete traces include genuinely goal-dependent cases",
         "line": 3811
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mod_goal_normalizers_20260911_34/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mod_goal_normalizers_20260911_34/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3111,7 +3111,7 @@
         "title": "7. Evidence and the next remaining obligation",
         "line": 3923
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/goal_booleanity_portfolio_20260911_35/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/goal_booleanity_portfolio_20260911_35/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3138,7 +3138,7 @@
         "title": "5. Explicit scope controls and the remaining source audit",
         "line": 4326
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/virtual_boolean_frames_20260912_39/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/virtual_boolean_frames_20260912_39/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3194,7 +3194,7 @@
         "title": "7. What the criterion does and does not provide",
         "line": 4508
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/virtual_strict_support_20260912_41/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/virtual_strict_support_20260912_41/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3220,7 +3220,7 @@
         "title": "6. Scope and the next endpoint",
         "line": 4581
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/virtual_axiom_boundaries_20260912_42/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/virtual_axiom_boundaries_20260912_42/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3449,7 +3449,7 @@
         "title": "5. Evidence and remaining scope",
         "line": 5277
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/ens_input_reduction_20260912_48/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/ens_input_reduction_20260912_48/checks-01.jsonl",
       "text": "preceding saved exact evidence",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3474,7 +3474,7 @@
         "title": "5. Evidence and remaining scope",
         "line": 5277
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/php_reduced_booleanity_gap_20260912_49/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/php_reduced_booleanity_gap_20260912_49/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3499,7 +3499,7 @@
         "title": "7. Evidence, limits, and process",
         "line": 5393
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/ens_input_reduction_20260912_48/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/ens_input_reduction_20260912_48/checks-01.jsonl",
       "text": "saved NS certificates and complete PC traces",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3527,7 +3527,7 @@
         "title": "7. Evidence, limits, and process",
         "line": 5393
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/nonsharp_boolean_packing_20260912_50/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/nonsharp_boolean_packing_20260912_50/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3583,7 +3583,7 @@
         "title": "5. Analytic controls, dependencies, and scope",
         "line": 6886
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/aggregate_exception_budget_20260912_65/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/aggregate_exception_budget_20260912_65/README.md",
       "text": "evidence and scope record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3715,7 +3715,7 @@
         "title": "5. The user's question about PHP as the target",
         "line": 7083
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/normalizer_output_profiles_20260912_67/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/normalizer_output_profiles_20260912_67/README.md",
       "text": "evidence record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3794,7 +3794,7 @@
         "title": "4. What can safely be consolidated",
         "line": 7411
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/column_literal_selector_profiles_20260912_71/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/column_literal_selector_profiles_20260912_71/README.md",
       "text": "evidence record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3924,7 +3924,7 @@
         "title": "5. The resulting framework improvement",
         "line": 7486
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/route_viability_audit_20260912_72/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/route_viability_audit_20260912_72/README.md",
       "text": "audit record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3974,7 +3974,7 @@
         "title": "1. What the original proof actually learns",
         "line": 7510
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#thm-one-elimination",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#thm-one-elimination",
       "text": "one-block proof",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -3998,7 +3998,7 @@
         "title": "1. What the original proof actually learns",
         "line": 7510
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/08_batching.md#thm-nested",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/08_batching.md#thm-nested",
       "text": "nested-span argument",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -4274,7 +4274,7 @@
         "title": "1. What the targeted literature check supplies",
         "line": 7815
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/modular_restriction_source_audit_20260912_76/sources.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/modular_restriction_source_audit_20260912_76/sources.json",
       "text": "source record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -4316,7 +4316,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "r-/math-research/blob/main/research/results/modular_restriction_source_audit_20260912_76/sources.json\">source record . The directly relevant source below is Krajíček, Extended Nullstellensatz proof systems , v3 , whose local copy is available under CC BY 4.0. 2. The sufficient probability rate, with a weighted version A normalized degree-\\(D\\) ordinary design \\(\\omega\\) is an \\(\\mathbb F_p\\)-linear map on polynomials of degree at most \\(D\\), annihilating \\(\\mathca",
+      "context": "r-/noemesis/blob/main/research/results/modular_restriction_source_audit_20260912_76/sources.json\">source record . The directly relevant source below is Krajíček, Extended Nullstellensatz proof systems , v3 , whose local copy is available under CC BY 4.0. 2. The sufficient probability rate, with a weighted version A normalized degree-\\(D\\) ordinary design \\(\\omega\\) is an \\(\\mathbb F_p\\)-linear map on polynomials of degree at most \\(D\\), annihilating \\(\\mathca",
       "accepted_relationship": false
     },
     {
@@ -4330,7 +4330,7 @@
         "title": "6. Evidence and assessment",
         "line": 7902
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/modular_restriction_source_audit_20260912_76/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/modular_restriction_source_audit_20260912_76/README.md",
       "text": "audit record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -4414,7 +4414,7 @@
         "title": "4. Evidence and research decision",
         "line": 8098
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/chessboard_marginal_extension_20260912_78/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/chessboard_marginal_extension_20260912_78/README.md",
       "text": "source/application record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -4467,7 +4467,7 @@
         "title": "4. Research decision and evidence",
         "line": 8372
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/source_query_scope_20260912_81/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/source_query_scope_20260912_81/README.md",
       "text": "audit record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -4523,7 +4523,7 @@
         "title": "13 September 2026 — Common vanishing polynomials exclude high-rank affine families",
         "line": 8661
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/06_moments.md#thm-window",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/06_moments.md#thm-window",
       "text": "degree-window construction",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -4551,7 +4551,7 @@
         "title": "13 September 2026 — Common vanishing polynomials exclude high-rank affine families",
         "line": 8661
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-prefixcertificate",
+      "target": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-prefixcertificate",
       "text": "prefix certificate",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -4721,7 +4721,7 @@
         "title": "5. Outcome and process correction",
         "line": 9697
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/collected_source_path_support_20260913_93/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/collected_source_path_support_20260913_93/README.md",
       "text": "audit record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -5013,7 +5013,7 @@
         "title": "6. Evidence, route verdict, and next question",
         "line": 11861
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/source_label_indicator_audit_20260913_111/source-map.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/source_label_indicator_audit_20260913_111/source-map.json",
       "text": "audit map",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -5041,7 +5041,7 @@
         "title": "6. Evidence, route verdict, and next question",
         "line": 11861
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/source_label_indicator_audit_20260913_111/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/source_label_indicator_audit_20260913_111/README.md",
       "text": "result note",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -5055,7 +5055,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "f=\"https://github.com/kbr-/math-research/blob/main/research/results/source_label_indicator_audit_20260913_111/source-map.json\">audit map , with scope in the result note . No new numerical experiment was needed for the displayed identities. Earlier decoder and source certificates were used through their archived proofs; no numerical checks were rerun or relabeled as new validation. One guessed source filename was absent; a bounded file inventor",
+      "context": "f=\"https://github.com/kbr-/noemesis/blob/main/research/results/source_label_indicator_audit_20260913_111/source-map.json\">audit map , with scope in the result note . No new numerical experiment was needed for the displayed identities. Earlier decoder and source certificates were used through their archived proofs; no numerical checks were rerun or relabeled as new validation. One guessed source filename was absent; a bounded file inventor",
       "accepted_relationship": false
     },
     {
@@ -5913,7 +5913,7 @@
         "title": "4. Dependency navigation for the linked proof",
         "line": 14251
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/CLAIM_INDEX.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/CLAIM_INDEX.md",
       "text": "claim index",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -6695,7 +6695,7 @@
         "title": "6. Review, retained evidence, and scope of completion",
         "line": 14270
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/bit_php_linked_publication_theorem_20260914_133/dependencies.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/bit_php_linked_publication_theorem_20260914_133/dependencies.json",
       "text": "dependency manifest",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -6721,7 +6721,7 @@
         "title": "6. Review, retained evidence, and scope of completion",
         "line": 14270
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/bit_php_linked_publication_theorem_20260914_133/literature-supplement.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/bit_php_linked_publication_theorem_20260914_133/literature-supplement.json",
       "text": "literature supplement",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -6747,7 +6747,7 @@
         "title": "3. Review and reproducibility",
         "line": 14380
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/bit_php_expanded_whitepaper_20260914_135/draft-review.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/bit_php_expanded_whitepaper_20260914_135/draft-review.json",
       "text": "Review metadata",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7129,7 +7129,7 @@
         "title": "15 September 2026 — Dependency-first formalization route for the bit-PHP paper",
         "line": 16186
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/BIT_PHP_FORMALIZATION_ROUTE.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/BIT_PHP_FORMALIZATION_ROUTE.md",
       "text": "BIT_PHP_FORMALIZATION_ROUTE.md",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7151,7 +7151,7 @@
         "title": "15 September 2026 — Dependency-first formalization route for the bit-PHP paper",
         "line": 16186
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/bit_php_formalization_route_20260914/dependency-order-check.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/bit_php_formalization_route_20260914/dependency-order-check.json",
       "text": "order/link check",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7173,7 +7173,7 @@
         "title": "15 September 2026 — Search for existing Lean coverage of the chessboard filling theorem",
         "line": 16209
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/BIT_PHP_FORMALIZATION_ROUTE.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/BIT_PHP_FORMALIZATION_ROUTE.md",
       "text": "publication formalization route",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7261,7 +7261,7 @@
         "title": "15 September 2026 — Search for existing Lean coverage of the chessboard filling theorem",
         "line": 16209
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/lean_chessboard_coverage_20260915/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/lean_chessboard_coverage_20260915/README.md",
       "text": "coverage record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7329,7 +7329,7 @@
         "title": "H: the precise prior-literature claim",
         "line": 16234
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/third-party-claims/ChessboardFilling.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/third-party-claims/ChessboardFilling.lean",
       "text": "ChessboardFilling.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7351,7 +7351,7 @@
         "title": "Proposed dependency route",
         "line": 16248
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/BIT_PHP_FORMALIZATION_ROUTE.md#third-party-boundary",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/BIT_PHP_FORMALIZATION_ROUTE.md#third-party-boundary",
       "text": "Third-party boundary section",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7373,7 +7373,7 @@
         "title": "Proposed dependency route",
         "line": 16248
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/third_party_H_route_20260915/interface-verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/third_party_H_route_20260915/interface-verification.txt",
       "text": "complete report",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7395,7 +7395,7 @@
         "title": "Proposed dependency route",
         "line": 16248
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/third_party_H_route_20260915/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/third_party_H_route_20260915/README.md",
       "text": "reproduction record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7417,7 +7417,7 @@
         "title": "6. Exact controls and process assessment",
         "line": 16373
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_signed_row_trades.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_signed_row_trades.cpp",
       "text": "compiled checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7444,7 +7444,7 @@
         "title": "6. Exact controls and process assessment",
         "line": 16373
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/source_module_coupling_20260915_151/signed-row-trades.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/source_module_coupling_20260915_151/signed-row-trades.jsonl",
       "text": "the full JSONL output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7471,7 +7471,7 @@
         "title": "6. Exact controls and process assessment",
         "line": 16373
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/source_module_coupling_20260915_151/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/source_module_coupling_20260915_151/README.md",
       "text": "evidence note",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7605,7 +7605,7 @@
         "title": "Supporting claim: support-exhaustive relabeling",
         "line": 16855
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/third-party-claims/ChessboardStarIntersections.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/third-party-claims/ChessboardStarIntersections.lean",
       "text": "ChessboardStarIntersections.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7630,7 +7630,7 @@
         "title": "Supporting claim: support-exhaustive relabeling",
         "line": 16855
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/AugmentedSubcomplexRelabeling.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/AugmentedSubcomplexRelabeling.lean",
       "text": "AugmentedSubcomplexRelabeling.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7655,7 +7655,7 @@
         "title": "Supporting claim: support-exhaustive relabeling",
         "line": 16855
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/h_chessboard_20260915_02",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/h_chessboard_20260915_02",
       "text": "Dependency map, exact theorem types, axiom audit and provenance",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7706,7 +7706,7 @@
         "title": "Complete alternative proof",
         "line": 16906
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/third-party-claims/HomologicalCover.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/third-party-claims/HomologicalCover.lean",
       "text": "HomologicalCover.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7730,7 +7730,7 @@
         "title": "Complete alternative proof",
         "line": 16906
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/h_homology_20260915_04/lean-verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/h_homology_20260915_04/lean-verification.txt",
       "text": "full audit",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7850,7 +7850,7 @@
         "title": "15 September 2026 — Integrating and auditing the parallel chessboard prerequisites",
         "line": 16928
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/h_integration_audit_20260915/claim-inventory.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/h_integration_audit_20260915/claim-inventory.json",
       "text": "inventory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7872,7 +7872,7 @@
         "title": "15 September 2026 — Integrating and auditing the parallel chessboard prerequisites",
         "line": 16928
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/h_integration_audit_20260915/lean-verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/h_integration_audit_20260915/lean-verification.txt",
       "text": "fresh combined verification report",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7880,7 +7880,7 @@
       "article_claim_candidates": [],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "dule. The thirteen new proof modules cover the eleven route prerequisites and two independently indexed supporting interfaces. No index omission was found. The fresh combined verification report passed for eighteen proof files and 105 audited declarations, with only standard Lean foundational axioms; original worker reports remain historical evidence. The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/h_integration_audi",
+      "context": "dule. The thirteen new proof modules cover the eleven route prerequisites and two independently indexed supporting interfaces. No index omission was found. The fresh combined verification report passed for eighteen proof files and 105 audited declarations, with only standard Lean foundational axioms; original worker reports remain historical evidence. The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/h_integration_audi",
       "accepted_relationship": false
     },
     {
@@ -7894,7 +7894,7 @@
         "title": "15 September 2026 — Integrating and auditing the parallel chessboard prerequisites",
         "line": 16928
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/h_integration_audit_20260915/scope.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/h_integration_audit_20260915/scope.md",
       "text": "audit scope",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -7992,7 +7992,7 @@
         "title": "15 September 2026 — Preserving the early research log in the notebook",
         "line": 17150
       },
-      "target": "https://github.com/kbr-/math-research/blob/97d5acd4450fa60bccb2e0aafd1e04c6ed353e78/research/notes/RESEARCH_LOG.md",
+      "target": "https://github.com/kbr-/noemesis/blob/97d5acd4450fa60bccb2e0aafd1e04c6ed353e78/research/notes/RESEARCH_LOG.md",
       "text": "original committed log",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8016,7 +8016,7 @@
         "title": "2026-09-11 / mp_composition_20260911_01 — exact local MP composition",
         "line": 17192
       },
-      "target": "https://kbr.is-a.dev/math-research/",
+      "target": "https://kbr.dev/noemesis/",
       "text": "the notebook",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8040,7 +8040,7 @@
         "title": "2026-09-11 / mp_composition_20260911_01 — exact local MP composition",
         "line": 17192
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mp_composition_20260911_01/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mp_composition_20260911_01/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8064,7 +8064,7 @@
         "title": "2026-09-11 / mp_composition_20260911_01 — exact local MP composition",
         "line": 17192
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mp_composition_20260911_01/checks.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mp_composition_20260911_01/checks.jsonl",
       "text": "checks.jsonl",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8088,7 +8088,7 @@
         "title": "2026-09-11 / mp_composition_20260911_01 — exact local MP composition",
         "line": 17192
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/mp_composition_20260911_01/timing.html",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/mp_composition_20260911_01/timing.html",
       "text": "timing table",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8112,7 +8112,7 @@
         "title": "2026-09-11 / implication_boundary_20260911_01 — one-block consequence and boundary transfer",
         "line": 17196
       },
-      "target": "https://kbr.is-a.dev/math-research/",
+      "target": "https://kbr.dev/noemesis/",
       "text": "the notebook",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8122,7 +8122,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "PC transformations with explicit freshness and degree hypotheses. The complete proofs, parameter accounting, controls, and unresolved global composition are in the notebook , entry entry-2026-09-11-implication-boundary . Stable subanchors: boundary-old-consequence , boundary-weighted-replay , boundary-mp-elimination , and boundary-controls . Evidence. The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/implication_bou",
+      "context": "PC transformations with explicit freshness and degree hypotheses. The complete proofs, parameter accounting, controls, and unresolved global composition are in the notebook , entry entry-2026-09-11-implication-boundary . Stable subanchors: boundary-old-consequence , boundary-weighted-replay , boundary-mp-elimination , and boundary-controls . Evidence. The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/implication_bou",
       "accepted_relationship": false
     },
     {
@@ -8136,7 +8136,7 @@
         "title": "2026-09-11 / implication_boundary_20260911_01 — one-block consequence and boundary transfer",
         "line": 17196
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/implication_boundary_20260911_01/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/implication_boundary_20260911_01/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8160,7 +8160,7 @@
         "title": "2026-09-11 / implication_boundary_20260911_01 — one-block consequence and boundary transfer",
         "line": 17196
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/implication_boundary_20260911_01/checks-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/implication_boundary_20260911_01/checks-01.jsonl",
       "text": "trace output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8170,7 +8170,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "kbr-/math-research/blob/main/research/results/implication_boundary_20260911_01/README.md\">result record documents the new compiled checker and the complete trace output . Forty transformations over \\(p\\) = 2, 3, 5, 7 and \\(h\\) = 1, 2 passed, including 24 old-consequence cases and 16 MP cases. The output preserves 96 proofs and 14,657 inference lines; all transformed traces reject a corrupted final line. Eight additional controls exercise the ann",
+      "context": "kbr-/noemesis/blob/main/research/results/implication_boundary_20260911_01/README.md\">result record documents the new compiled checker and the complete trace output . Forty transformations over \\(p\\) = 2, 3, 5, 7 and \\(h\\) = 1, 2 passed, including 24 old-consequence cases and 16 MP cases. The output preserves 96 proofs and 14,657 inference lines; all transformed traces reject a corrupted final line. Eight additional controls exercise the ann",
       "accepted_relationship": false
     },
     {
@@ -8184,7 +8184,7 @@
         "title": "2026-09-11 / implication_boundary_20260911_01 — one-block consequence and boundary transfer",
         "line": 17196
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/implication_boundary_20260911_01/summary.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/implication_boundary_20260911_01/summary.json",
       "text": "summary",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8208,7 +8208,7 @@
         "title": "2026-09-11 / implication_boundary_20260911_01 — one-block consequence and boundary transfer",
         "line": 17196
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/implication_boundary_20260911_01/timing.html",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/implication_boundary_20260911_01/timing.html",
       "text": "table",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8232,7 +8232,7 @@
         "title": "2026-09-11 / boundary_overlap_20260911_02 — target annihilators and matching restrictions",
         "line": 17200
       },
-      "target": "https://kbr.is-a.dev/math-research/",
+      "target": "https://kbr.dev/noemesis/",
       "text": "the notebook",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8256,7 +8256,7 @@
         "title": "2026-09-11 / boundary_overlap_20260911_02 — target annihilators and matching restrictions",
         "line": 17200
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/CLAIM_INDEX.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/CLAIM_INDEX.md",
       "text": "the claim index",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8280,7 +8280,7 @@
         "title": "2026-09-11 / boundary_overlap_20260911_02 — target annihilators and matching restrictions",
         "line": 17200
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/boundary_overlap_20260911_02/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/boundary_overlap_20260911_02/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8290,7 +8290,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "oof anchors are in the claim index . Evidence. The result record documents four exact ordinary-PHP C2 calculations, four subset-incidence ranks, 13 weighted coefficient identities and omission controls, and four finite spread families with all 160 pair checks. The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/boundary_overl",
+      "context": "oof anchors are in the claim index . Evidence. The result record documents four exact ordinary-PHP C2 calculations, four subset-incidence ranks, 13 weighted coefficient identities and omission controls, and four finite spread families with all 160 pair checks. The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/boundary_overl",
       "accepted_relationship": false
     },
     {
@@ -8304,7 +8304,7 @@
         "title": "2026-09-11 / boundary_overlap_20260911_02 — target annihilators and matching restrictions",
         "line": 17200
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/boundary_overlap_20260911_02/checks-03.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/boundary_overlap_20260911_02/checks-03.jsonl",
       "text": "full output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8328,7 +8328,7 @@
         "title": "2026-09-11 / boundary_overlap_20260911_02 — target annihilators and matching restrictions",
         "line": 17200
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/boundary_overlap_20260911_02/timing.html",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/boundary_overlap_20260911_02/timing.html",
       "text": "table",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8352,7 +8352,7 @@
         "title": "2026-09-11 / restriction_resistant_spread_20260911_03 — small-matching avoidance",
         "line": 17204
       },
-      "target": "https://kbr.is-a.dev/math-research/",
+      "target": "https://kbr.dev/noemesis/",
       "text": "the notebook",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8376,7 +8376,7 @@
         "title": "2026-09-11 / restriction_resistant_spread_20260911_03 — small-matching avoidance",
         "line": 17204
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/CLAIM_INDEX.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/CLAIM_INDEX.md",
       "text": "the claim index",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8386,7 +8386,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "ameters, and limits are in the notebook , entry entry-2026-09-11-resistant-spread , and indexed in the claim index . Evidence. The result record describes the exact seeded construction. The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/restriction_resi",
+      "context": "ameters, and limits are in the notebook , entry entry-2026-09-11-resistant-spread , and indexed in the claim index . Evidence. The result record describes the exact seeded construction. The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/restriction_resi",
       "accepted_relationship": false
     },
     {
@@ -8400,7 +8400,7 @@
         "title": "2026-09-11 / restriction_resistant_spread_20260911_03 — small-matching avoidance",
         "line": 17204
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/restriction_resistant_spread_20260911_03/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/restriction_resistant_spread_20260911_03/README.md",
       "text": "result record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8424,7 +8424,7 @@
         "title": "2026-09-11 / restriction_resistant_spread_20260911_03 — small-matching avoidance",
         "line": 17204
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/restriction_resistant_spread_20260911_03/certificate-01.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/restriction_resistant_spread_20260911_03/certificate-01.jsonl",
       "text": "certificate",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8434,7 +8434,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "br-/math-research/blob/main/research/results/restriction_resistant_spread_20260911_03/README.md\">result record describes the exact seeded construction. The certificate preserves the invertible matrix, seven rank-24 spaces, their restricted inputs, and 392 dual witnesses covering all 56 single-cell matchings. Compilation and execution passed on the first attempt. The example is extension data, not a PHP refutation, and does not excl",
+      "context": "br-/noemesis/blob/main/research/results/restriction_resistant_spread_20260911_03/README.md\">result record describes the exact seeded construction. The certificate preserves the invertible matrix, seven rank-24 spaces, their restricted inputs, and 392 dual witnesses covering all 56 single-cell matchings. Compilation and execution passed on the first attempt. The example is extension data, not a PHP refutation, and does not excl",
       "accepted_relationship": false
     },
     {
@@ -8448,7 +8448,7 @@
         "title": "2026-09-11 / restriction_resistant_spread_20260911_03 — small-matching avoidance",
         "line": 17204
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/restriction_resistant_spread_20260911_03/timing.html",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/restriction_resistant_spread_20260911_03/timing.html",
       "text": "table",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8497,7 +8497,7 @@
         "title": "5. A related published theorem needs different source bounds",
         "line": 17264
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/source_invariant_search_20260915_157/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/source_invariant_search_20260915_157/README.md",
       "text": "evidence note",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8522,7 +8522,7 @@
         "title": "4. What remains",
         "line": 17321
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/proof_specific_pruning_20260915_158/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/proof_specific_pruning_20260915_158/README.md",
       "text": "audit note",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8601,7 +8601,7 @@
         "title": "Grid injectivity and boundary cases",
         "line": 17605
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/BooleanReduction.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/BooleanReduction.lean",
       "text": "BooleanReduction.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8625,7 +8625,7 @@
         "title": "Grid injectivity and boundary cases",
         "line": 17605
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_20260915_01/verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_20260915_01/verification.txt",
       "text": "targeted incremental audit",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8649,7 +8649,7 @@
         "title": "Grid injectivity and boundary cases",
         "line": 17605
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_20260915_01",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_20260915_01",
       "text": "Scope, proof design and reproduction evidence",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8753,7 +8753,7 @@
         "title": "Every moment assignment, and the actual bounded functional space",
         "line": 17919
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/MatchingNormalForm.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingNormalForm.lean",
       "text": "MatchingNormalForm.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8778,7 +8778,7 @@
         "title": "Every moment assignment, and the actual bounded functional space",
         "line": 17919
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/MatchingMomentCompleteness.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingMomentCompleteness.lean",
       "text": "MatchingMomentCompleteness.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8789,7 +8789,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "/github.com/kbr-/math-research/blob/main/formalization/claims/MatchingNormalForm.lean\">MatchingNormalForm.lean is a separately indexed reusable dependency. MatchingMomentCompleteness.lean proves both directions, constructs moment functionals, recovers moments, and proves the bounded-domain equivalence. These are project formalizations of the recorded normal-form and completeness arguments, without a novelty assertion. <a href=\"https://github.com/kbr-/math-r",
+      "context": "/github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingNormalForm.lean\">MatchingNormalForm.lean is a separately indexed reusable dependency. MatchingMomentCompleteness.lean proves both directions, constructs moment functionals, recovers moments, and proves the bounded-domain equivalence. These are project formalizations of the recorded normal-form and completeness arguments, without a novelty assertion. <a href=\"https://github.com/kbr-/math-r",
       "accepted_relationship": false
     },
     {
@@ -8803,7 +8803,7 @@
         "title": "Every moment assignment, and the actual bounded functional space",
         "line": 17919
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_20260915_03",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_20260915_03",
       "text": "Exact types, transitive axiom reports, scope and source hashes",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -8982,7 +8982,7 @@
         "title": "Stable filtration, ordinary PC closure and normalization",
         "line": 18262
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/MatchingMomentCycles.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingMomentCycles.lean",
       "text": "MatchingMomentCycles.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9009,7 +9009,7 @@
         "title": "Stable filtration, ordinary PC closure and normalization",
         "line": 18262
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/MatchingMomentRelabeling.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingMomentRelabeling.lean",
       "text": "MatchingMomentRelabeling.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9022,7 +9022,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "nd provenance. MatchingMomentCycles.lean , MatchingMomentRelabeling.lean , and MatchingMomentExtension.lean are separately indexed dependencies; <a href=\"https://github.com/kbr-/math-research/blob/main/formalization/claims/MatchingFiltrati",
+      "context": "nd provenance. MatchingMomentCycles.lean , MatchingMomentRelabeling.lean , and MatchingMomentExtension.lean are separately indexed dependencies; <a href=\"https://github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingFiltrati",
       "accepted_relationship": false
     },
     {
@@ -9036,7 +9036,7 @@
         "title": "Stable filtration, ordinary PC closure and normalization",
         "line": 18262
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/MatchingMomentExtension.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingMomentExtension.lean",
       "text": "MatchingMomentExtension.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9049,7 +9049,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "s.lean , MatchingMomentRelabeling.lean , and MatchingMomentExtension.lean are separately indexed dependencies; MatchingFiltration.lean supplies the full R10 endpoint. Their <a href=\"https://github.com/kbr-/math-research/blob/main/research/results",
+      "context": "s.lean , MatchingMomentRelabeling.lean , and MatchingMomentExtension.lean are separately indexed dependencies; MatchingFiltration.lean supplies the full R10 endpoint. Their <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results",
       "accepted_relationship": false
     },
     {
@@ -9063,7 +9063,7 @@
         "title": "Stable filtration, ordinary PC closure and normalization",
         "line": 18262
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/MatchingFiltration.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingFiltration.lean",
       "text": "MatchingFiltration.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9076,7 +9076,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "ithub.com/kbr-/math-research/blob/main/formalization/claims/MatchingMomentExtension.lean\">MatchingMomentExtension.lean are separately indexed dependencies; MatchingFiltration.lean supplies the full R10 endpoint. Their type/axiom audits, source hashes and complete measured evidence verify all dependencies without a custom axiom or unfinished proof. These are",
+      "context": "ithub.com/kbr-/noemesis/blob/main/formalization/claims/MatchingMomentExtension.lean\">MatchingMomentExtension.lean are separately indexed dependencies; MatchingFiltration.lean supplies the full R10 endpoint. Their type/axiom audits, source hashes and complete measured evidence verify all dependencies without a custom axiom or unfinished proof. These are",
       "accepted_relationship": false
     },
     {
@@ -9090,7 +9090,7 @@
         "title": "Stable filtration, ordinary PC closure and normalization",
         "line": 18262
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_20260915_04",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_20260915_04",
       "text": "type/axiom audits, source hashes and complete measured evidence",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9103,7 +9103,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "https://github.com/kbr-/math-research/blob/main/formalization/claims/MatchingFiltration.lean\">MatchingFiltration.lean supplies the full R10 endpoint. Their type/axiom audits, source hashes and complete measured evidence verify all dependencies without a custom axiom or unfinished proof. These are project formalizations of the recorded moment argument, using the attributed checked chessboard theorem; no novelty claim is made for the background topology. <s",
+      "context": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/MatchingFiltration.lean\">MatchingFiltration.lean supplies the full R10 endpoint. Their type/axiom audits, source hashes and complete measured evidence verify all dependencies without a custom axiom or unfinished proof. These are project formalizations of the recorded moment argument, using the attributed checked chessboard theorem; no novelty claim is made for the background topology. <s",
       "accepted_relationship": false
     },
     {
@@ -9117,7 +9117,7 @@
         "title": "Bit isolation and the residual parameter ledger",
         "line": 18476
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/DisjointCoordinatePairs.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/DisjointCoordinatePairs.lean",
       "text": "DisjointCoordinatePairs.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9141,7 +9141,7 @@
         "title": "Bit isolation and the residual parameter ledger",
         "line": 18476
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_20260915_05/verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_20260915_05/verification.txt",
       "text": "nine-declaration type/axiom audit",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9165,7 +9165,7 @@
         "title": "Bit isolation and the residual parameter ledger",
         "line": 18476
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_20260915_05",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_20260915_05",
       "text": "Scope and provenance",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9215,7 +9215,7 @@
         "title": "Ordinary NS transport with every generator multiple charged",
         "line": 18535
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/BinaryCubeDegreeDrop.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/BinaryCubeDegreeDrop.lean",
       "text": "BinaryCubeDegreeDrop.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9225,7 +9225,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "residual functional annihilating the latter NS space gives a source annihilator by composition with \\(\\Delta\\). Verification and scope. BinaryCubeDegreeDrop.lean defines the actual cube homomorphisms and their linear sum, proves cancellation and ordinary-degree loss, proves fixed-factor extraction, and transports NS certificates and annihilators. The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_2",
+      "context": "residual functional annihilating the latter NS space gives a source annihilator by composition with \\(\\Delta\\). Verification and scope. BinaryCubeDegreeDrop.lean defines the actual cube homomorphisms and their linear sum, proves cancellation and ordinary-degree loss, proves fixed-factor extraction, and transports NS certificates and annihilators. The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_2",
       "accepted_relationship": false
     },
     {
@@ -9239,7 +9239,7 @@
         "title": "Ordinary NS transport with every generator multiple charged",
         "line": 18535
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_20260915_06/generalized-verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_20260915_06/generalized-verification.txt",
       "text": "final fourteen-declaration audit",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9263,7 +9263,7 @@
         "title": "Ordinary NS transport with every generator multiple charged",
         "line": 18535
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/r_boolean_matching_20260915_06",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/r_boolean_matching_20260915_06",
       "text": "Scope and source provenance",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9313,7 +9313,7 @@
         "title": "15 September 2026 — Revising the bit-PHP whitepaper around the formalized proof",
         "line": 18810
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/publications/bit-php-resolution-over-parities/whitepaper.pdf",
+      "target": "https://github.com/kbr-/noemesis/blob/main/publications/bit-php-resolution-over-parities/whitepaper.pdf",
       "text": "whitepaper",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9383,7 +9383,7 @@
         "title": "15 September 2026 — Revising the bit-PHP whitepaper around the formalized proof",
         "line": 18810
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/whitepaper_formal_revision_20260915/statement-links.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/whitepaper_formal_revision_20260915/statement-links.json",
       "text": "statement-to-source map",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9405,7 +9405,7 @@
         "title": "15 September 2026 — Publication readiness review under Lean validation path B",
         "line": 18832
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/publications/bit-php-resolution-over-parities/PUBLICATION_PREREQUISITES.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/publications/bit-php-resolution-over-parities/PUBLICATION_PREREQUISITES.md",
       "text": "checklist",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9471,7 +9471,7 @@
         "title": "15 September 2026 — Publication readiness review under Lean validation path B",
         "line": 18832
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/publications/bit-php-resolution-over-parities/reviewed-files.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/publications/bit-php-resolution-over-parities/reviewed-files.json",
       "text": "source/PDF hashes",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9515,7 +9515,7 @@
         "title": "15 September 2026 — Fresh kernel replay completes publication validation path B",
         "line": 18856
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/publication_kernel_replay_20260915/replay.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/publication_kernel_replay_20260915/replay.json",
       "text": "replay result and provenance",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9694,7 +9694,7 @@
         "title": "4. Consequence for the current construction attempt",
         "line": 19074
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/source_joint_extension_20260915_162/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/source_joint_extension_20260915_162/README.md",
       "text": "The audit record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9825,7 +9825,7 @@
         "title": "4. Evidence and remaining obligation",
         "line": 19447
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_retained_interface.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_retained_interface.cpp",
       "text": "compiled checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9849,7 +9849,7 @@
         "title": "4. Evidence and remaining obligation",
         "line": 19447
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/retained_interface_test_20260915_166/retained-interface-moments.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/retained_interface_test_20260915_166/retained-interface-moments.jsonl",
       "text": "complete interface output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9859,7 +9859,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "maining obligation The compiled checker and complete interface output preserve the source registry, degree-five matrices, all interface data, normalized duals, and ordinary degree-six witnesses. The earlier <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/retained_interface_test_20260915_1",
+      "context": "maining obligation The compiled checker and complete interface output preserve the source registry, degree-five matrices, all interface data, normalized duals, and ordinary degree-six witnesses. The earlier <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/retained_interface_test_20260915_1",
       "accepted_relationship": false
     },
     {
@@ -9873,7 +9873,7 @@
         "title": "4. Evidence and remaining obligation",
         "line": 19447
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/retained_interface_test_20260915_166/retained-interface-checks.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/retained_interface_test_20260915_166/retained-interface-checks.jsonl",
       "text": "target-only run",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -9897,7 +9897,7 @@
         "title": "4. Evidence and remaining obligation",
         "line": 19447
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/retained_interface_test_20260915_166/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/retained_interface_test_20260915_166/README.md",
       "text": "reproduction note",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10026,7 +10026,7 @@
         "title": "17 September 2026 — Lean formalization of the exponential bit-PHP bound, with an explicit threshold",
         "line": 19530
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/lean_bitphp_exponential_20260917/dependency-scope-map.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/lean_bitphp_exponential_20260917/dependency-scope-map.md",
       "text": "dependency-and-scope map",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10102,7 +10102,7 @@
         "title": "Full proof as formalized",
         "line": 19542
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/BitPHPExponential.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/BitPHPExponential.lean",
       "text": "BitPHPExponential.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10112,7 +10112,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "dent confirmation of it. The main ordinary-PHP Frege goal, the remaining route, and the proposed main step are unchanged. Verification. BitPHPExponential.lean exports MathResearch.bitPHP_exponential_room , MathResearch.bitPHP_exponential , and MathResearch.bitPHP_exponential_base_two . The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/lean_bitphp_exponential_20260917/lean-verificatio",
+      "context": "dent confirmation of it. The main ordinary-PHP Frege goal, the remaining route, and the proposed main step are unchanged. Verification. BitPHPExponential.lean exports MathResearch.bitPHP_exponential_room , MathResearch.bitPHP_exponential , and MathResearch.bitPHP_exponential_base_two . The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/lean_bitphp_exponential_20260917/lean-verificatio",
       "accepted_relationship": false
     },
     {
@@ -10126,7 +10126,7 @@
         "title": "Full proof as formalized",
         "line": 19542
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/lean_bitphp_exponential_20260917/lean-verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/lean_bitphp_exponential_20260917/lean-verification.txt",
       "text": "type and transitive axiom report",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10214,7 +10214,7 @@
         "cor:bit-PHP-exponential-parameter-bound"
       ],
       "target_status": "indexed_anchor",
-      "context": "f=\"#generic-affine-subspace-consequence-transfer\">generic dimension-budget consequence theorem of the 16 September assessment, in a cycle separate from the exponential corollary , as a prerequisite for mentioning it in the preprint. It does not advance the main Frege obligations. Stop once the indexed theorem and its stated specializations are checked in Lean with standard axioms only and the printed types have been compared with the notebook. The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/lean_generi",
+      "context": "f=\"#generic-affine-subspace-consequence-transfer\">generic dimension-budget consequence theorem of the 16 September assessment, in a cycle separate from the exponential corollary , as a prerequisite for mentioning it in the preprint. It does not advance the main Frege obligations. Stop once the indexed theorem and its stated specializations are checked in Lean with standard axioms only and the printed types have been compared with the notebook. The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/lean_generi",
       "accepted_relationship": false
     },
     {
@@ -10228,7 +10228,7 @@
         "title": "17 September 2026 — Lean formalization of the generic affine subspace-consequence theorem",
         "line": 19589
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/lean_generic_subspace_20260917/dependency-scope-map.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/lean_generic_subspace_20260917/dependency-scope-map.md",
       "text": "dependency-and-scope map",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10356,7 +10356,7 @@
         "title": "Proof as formalized",
         "line": 19603
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/GenericAffineSubspaceConsequence.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/GenericAffineSubspaceConsequence.lean",
       "text": "GenericAffineSubspaceConsequence.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10380,7 +10380,7 @@
         "title": "Proof as formalized",
         "line": 19603
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/lean_generic_subspace_20260917/lean-verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/lean_generic_subspace_20260917/lean-verification.txt",
       "text": "type and transitive axiom report",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10485,7 +10485,7 @@
         "title": "17 September 2026 — Lean formalization of the generic CNF bridge and a proof-size criterion for affine DAG refutations",
         "line": 19630
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/lean_generic_cnf_bridge_20260917/dependency-scope-map.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/lean_generic_cnf_bridge_20260917/dependency-scope-map.md",
       "text": "dependency-and-scope map",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10591,7 +10591,7 @@
         "title": "17 September 2026 — Lean formalization of the density form of the generic criterion and of the short-proof control",
         "line": 19676
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/lean_generic_density_form_20260917/dependency-scope-map.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/lean_generic_density_form_20260917/dependency-scope-map.md",
       "text": "dependency-and-scope map",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10616,7 +10616,7 @@
         "title": "17 September 2026 — Revision 1 of the bit-PHP preprint: implementing the version-1 feedback",
         "line": 19718
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/publications/bit-php-resolution-over-parities/FEEDBACK.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/publications/bit-php-resolution-over-parities/FEEDBACK.md",
       "text": "FEEDBACK.md",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10734,7 +10734,7 @@
         "title": "What changed in the manuscript",
         "line": 19721
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/publications/bit-php-resolution-over-parities/DEVELOPMENT_HISTORY.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/publications/bit-php-resolution-over-parities/DEVELOPMENT_HISTORY.md",
       "text": "DEVELOPMENT_HISTORY.md",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10756,7 +10756,7 @@
         "title": "Literature check and its limits",
         "line": 19731
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/preprint_revision1_20260917/working-notes.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/preprint_revision1_20260917/working-notes.md",
       "text": "working notes",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10824,7 +10824,7 @@
         "title": "18 September 2026 — Preprint revision 1: fixes after an AI review, and a fresh kernel replay of every cited formal result",
         "line": 19753
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/BitPHPPreprintRevision1.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/BitPHPPreprintRevision1.lean",
       "text": "claims/BitPHPPreprintRevision1.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10846,7 +10846,7 @@
         "title": "18 September 2026 — Preprint revision 1: fixes after an AI review, and a fresh kernel replay of every cited formal result",
         "line": 19753
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/preprint_rev1_review_fixes_20260917/replay.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/preprint_rev1_review_fixes_20260917/replay.json",
       "text": "replay record",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10868,7 +10868,7 @@
         "title": "18 September 2026 — Preprint revision 1: fixes after an AI review, and a fresh kernel replay of every cited formal result",
         "line": 19753
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/preprint_rev1_review_fixes_20260917/lean-verification.txt",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/preprint_rev1_review_fixes_20260917/lean-verification.txt",
       "text": "verifier output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -10991,7 +10991,7 @@
         "title": "3. Evidence and remaining obligation",
         "line": 19984
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/second_level_coefficient_requirements_20260918_170/level-one-bases.jsonl",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/second_level_coefficient_requirements_20260918_170/level-one-bases.jsonl",
       "text": "output",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -11001,7 +11001,7 @@
       ],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "over level-one bases is the conjecture above in dual form. 3. Evidence and remaining obligation The output of suite cycle170-level-one of the checker and its <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/second_le",
+      "context": "over level-one bases is the conjecture above in dual form. 3. Evidence and remaining obligation The output of suite cycle170-level-one of the checker and its <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/second_le",
       "accepted_relationship": false
     },
     {
@@ -11015,7 +11015,7 @@
         "title": "3. Evidence and remaining obligation",
         "line": 19984
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/tools/check_fresh_block_conservativity.cpp",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/tools/check_fresh_block_conservativity.cpp",
       "text": "checker",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -11039,7 +11039,7 @@
         "title": "3. Evidence and remaining obligation",
         "line": 19984
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/second_level_coefficient_requirements_20260918_170/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/second_level_coefficient_requirements_20260918_170/README.md",
       "text": "note",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -11618,7 +11618,7 @@
         "title": "2. The light-row lemma transfers",
         "line": 20364
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/random_flat_switching_20260918_179/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/random_flat_switching_20260918_179/README.md",
       "text": "three recorded random-flat runs",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -13142,7 +13142,7 @@
         "title": "18 September 2026 — Below size \\(n^{2-\\varepsilon}\\) every role-separated mixed reader has fewer than \\(N/48\\) heavy rounds, with arbitrary light tails; above it, multi-row tails switch when no light row carries light-host mass above \\(n^{2-\\varepsilon}/\\mathrm{polylog}\\)",
         "line": 21214
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/multirow_tails_20260918_200/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/multirow_tails_20260918_200/README.md",
       "text": "2255 rich bad paths, 0 round-trip failures",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -13961,7 +13961,7 @@
         "title": "6. The tool and the runs",
         "line": 21639
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/pair_space_20260918_209/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/pair_space_20260918_209/README.md",
       "text": "records",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -16926,7 +16926,7 @@
         "title": "19 September 2026 — Complete structural claim-index migration and table repair",
         "line": 22813
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/notes/INDEX_MIGRATION.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/notes/INDEX_MIGRATION.md",
       "text": "INDEX_MIGRATION.md",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -16948,7 +16948,7 @@
         "title": "19 September 2026 — Complete structural claim-index migration and table repair",
         "line": 22813
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/claims/index.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/claims/index.json",
       "text": "research/claims/index.json",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -16970,7 +16970,7 @@
         "title": "19 September 2026 — Complete structural claim-index migration and table repair",
         "line": 22813
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_migration_20260919/reconciliation.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_migration_20260919/reconciliation.json",
       "text": "reconciliation",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17016,7 +17016,7 @@
         "title": "19 September 2026 — Complete structural claim-index migration and table repair",
         "line": 22813
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/claims/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/claims/README.md",
       "text": "registry guide",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17038,7 +17038,7 @@
         "title": "19 September 2026 — Complete structural claim-index migration and table repair",
         "line": 22813
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_migration_20260919/qualified-lookup.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_migration_20260919/qualified-lookup.json",
       "text": "telescoping lookup",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17060,7 +17060,7 @@
         "title": "19 September 2026 — Complete structural claim-index migration and table repair",
         "line": 22813
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_migration_20260919/validation.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_migration_20260919/validation.json",
       "text": "final validation",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17082,7 +17082,7 @@
         "title": "19 September 2026 — Complete structural claim-index migration and table repair",
         "line": 22813
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_migration_20260919/claims-export.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_migration_20260919/claims-export.json",
       "text": "machine export",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17104,7 +17104,7 @@
         "title": "19 September 2026 — Complete structural claim-index migration and table repair",
         "line": 22813
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_migration_20260919/ranked-lookup.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_migration_20260919/ranked-lookup.json",
       "text": "ranked lookup",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17126,7 +17126,7 @@
         "title": "19 September 2026 — Minimal claim listings, review provenance, and the first curated records",
         "line": 22840
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_curation_20260919/claim-inventory.tsv",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_curation_20260919/claim-inventory.tsv",
       "text": "claim-inventory.tsv",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17218,7 +17218,7 @@
         "title": "19 September 2026 — Minimal claim listings, review provenance, and the first curated records",
         "line": 22840
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_curation_20260919/coverage.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_curation_20260919/coverage.json",
       "text": "coverage report",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17240,7 +17240,7 @@
         "title": "19 September 2026 — Minimal claim listings, review provenance, and the first curated records",
         "line": 22840
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_curation_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_curation_20260919/README.md",
       "text": "the evidence directory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17262,7 +17262,7 @@
         "title": "19 September 2026 — Automated dependency evidence and recorded formalization coverage",
         "line": 22867
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_formalization_metadata_20260919/dependency-candidates.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_formalization_metadata_20260919/dependency-candidates.json",
       "text": "inventory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17284,7 +17284,7 @@
         "title": "19 September 2026 — Automated dependency evidence and recorded formalization coverage",
         "line": 22867
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_formalization_metadata_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_formalization_metadata_20260919/README.md",
       "text": "evidence directory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17306,7 +17306,7 @@
         "title": "19 September 2026 — Typed dependency queries and graph consistency diagnostics",
         "line": 22892
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_graph_queries_20260919/graph-audit.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_graph_queries_20260919/graph-audit.json",
       "text": "current five-edge audit",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17328,7 +17328,7 @@
         "title": "19 September 2026 — Typed dependency queries and graph consistency diagnostics",
         "line": 22892
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_graph_queries_20260919/exclusion-impact.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_graph_queries_20260919/exclusion-impact.json",
       "text": "exclusion-impact query",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17350,7 +17350,7 @@
         "title": "19 September 2026 — Initial claim curation and compact metadata evidence packets",
         "line": 22913
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch_20260919/README.md",
       "text": "batch evidence",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17372,7 +17372,7 @@
         "title": "19 September 2026 — Enforce metadata maintenance without hiding the historical backlog",
         "line": 22936
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_maintenance_contract_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_maintenance_contract_20260919/README.md",
       "text": "evidence directory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17394,7 +17394,7 @@
         "title": "19 September 2026 — Evaluate evidence packets for research and review the curation route",
         "line": 22959
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_packet_evaluation_20260919/evaluation.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_packet_evaluation_20260919/evaluation.json",
       "text": "five saved packets and evaluation",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17416,7 +17416,7 @@
         "title": "19 September 2026 — Curate normalization, simulation and copy-agreement metadata",
         "line": 22982
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch2_20260919/curation.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch2_20260919/curation.json",
       "text": "curation report",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17438,7 +17438,7 @@
         "title": "19 September 2026 — Curate normalization, simulation and copy-agreement metadata",
         "line": 22982
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch2_20260919/packets-reviewed.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch2_20260919/packets-reviewed.json",
       "text": "packets-reviewed.json",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17460,7 +17460,7 @@
         "title": "19 September 2026 — Curate normalization, simulation and copy-agreement metadata",
         "line": 22982
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch2_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch2_20260919/README.md",
       "text": "evidence directory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17482,7 +17482,7 @@
         "title": "19 September 2026 — Catch notebook claims omitted from the registry",
         "line": 23005
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_registration_gate_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_registration_gate_20260919/README.md",
       "text": "evidence directory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17504,7 +17504,7 @@
         "title": "19 September 2026 — Curate copy, signed-interface and cleanup metadata",
         "line": 23026
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch3_20260919/curation.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch3_20260919/curation.json",
       "text": "exact classification report",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17526,7 +17526,7 @@
         "title": "19 September 2026 — Curate copy, signed-interface and cleanup metadata",
         "line": 23026
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch3_20260919/packets.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch3_20260919/packets.json",
       "text": "packets",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17534,7 +17534,7 @@
       "article_claim_candidates": [],
       "target_claim_candidates": [],
       "target_status": "external_or_file",
-      "context": "href=\"https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch3_20260919/curation.json\">exact classification report and saved packets retain the evidence. Graph status. No canonical edge was inferred in this classification pass. Each new batch record has a specific pending relationship review identifying its source regions and the need to distinguish direct prerequisites, correction/refinement",
+      "context": "href=\"https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch3_20260919/curation.json\">exact classification report and saved packets retain the evidence. Graph status. No canonical edge was inferred in this classification pass. Each new batch record has a specific pending relationship review identifying its source regions and the need to distinguish direct prerequisites, correction/refinement",
       "accepted_relationship": false
     },
     {
@@ -17548,7 +17548,7 @@
         "title": "19 September 2026 — Curate copy, signed-interface and cleanup metadata",
         "line": 23026
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch3_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch3_20260919/README.md",
       "text": "reproduction directory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17690,7 +17690,7 @@
         "title": "19 September 2026 — Curate probe, interface, row and column-profile metadata",
         "line": 23049
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch4_20260919/curation.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch4_20260919/curation.json",
       "text": "classification decisions",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17712,7 +17712,7 @@
         "title": "19 September 2026 — Curate probe, interface, row and column-profile metadata",
         "line": 23049
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch4_20260919/packets.json",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch4_20260919/packets.json",
       "text": "compact source packets",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17734,7 +17734,7 @@
         "title": "19 September 2026 — Curate column-freezing, profile-layout and source-bridge metadata",
         "line": 23071
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch5_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch5_20260919/README.md",
       "text": "batch evidence",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17756,7 +17756,7 @@
         "title": "19 September 2026 — Curate moment, query-obstruction and source-scope metadata",
         "line": 23093
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_metadata_batch6_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_metadata_batch6_20260919/README.md",
       "text": "batch evidence",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17778,7 +17778,7 @@
         "title": "19 September 2026 — Close a dependency cluster and review the migration route",
         "line": 23116
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_dependency_review_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_dependency_review_20260919/README.md",
       "text": "evidence directory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17800,7 +17800,7 @@
         "title": "19 September 2026 — Close normalizer and finite-certificate dependency inventories",
         "line": 23139
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_normalizer_dependencies_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_normalizer_dependencies_20260919/README.md",
       "text": "curation evidence",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -17822,7 +17822,7 @@
         "title": "19 September 2026 — Close source-clause and axiom-preprocessing dependencies",
         "line": 23162
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/index_source_dependencies_20260919/README.md",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/index_source_dependencies_20260919/README.md",
       "text": "evidence directory",
       "source_ownership": "unowned",
       "source_claim_candidates": [],

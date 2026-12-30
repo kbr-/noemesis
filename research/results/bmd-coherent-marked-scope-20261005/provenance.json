@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/bmd-coherent-marked-scope-20261005/claim-spec.json",
-      "bytes": 3468,
-      "sha256": "892edc4c4ae44d6d135ca86b57c97fa28d7da63029b5b3cf6e3c11ec8e6b8f8a"
+      "bytes": 3448,
+      "sha256": "9c50c903d8a5ce30a0f5517bc16921ec19f05a98d8290e08cb00bf647849fbcb"
     },
     {
       "path": "research/results/bmd-coherent-marked-scope-20261005/review.txt",

@@ -11,7 +11,7 @@ Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Scope: claims.PerOrderYCoefficient
 Claim file: claims/PerOrderYCoefficient.lean
 Claim: supporting module for thm:per-order-value-all-dimensions (a variant of lem:y-coefficient-degree-formula)
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#y-coefficient-degree-formula
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#y-coefficient-degree-formula
 Scope: Over F_2 in n variables, fix K and put xhat(Y) = Σ_{s<K} Y^(2^s) (the truncated root of
 X² + X = Y), with 2^K ≥ k. If P has Hasse multiplicity ≥ k at every nonzero point of F_2^n and
 P = Σ_ε x^ε A_ε(y) with y_i = x_i² + x_i, then with w = P(xhat(y_1), …, xhat(y_n)),

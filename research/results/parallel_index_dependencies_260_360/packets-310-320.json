@@ -13,13 +13,13 @@
       "references": [
         {
           "label": "Proof and retained tensor argument",
-          "target": "https://kbr-.github.io/math-research/#least-degree-Boolean-contraction",
+          "target": "https://kbr-.github.io/noemesis/#least-degree-Boolean-contraction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#least-degree-Boolean-contraction",
+          "target": "https://kbr.dev/noemesis/#least-degree-Boolean-contraction",
           "source_sha256": "7889241b923efd9cd75df90c096b0ff2e0a9033ae452f3c8e66a938a64c53c37",
           "widened": false,
           "excerpts": [
@@ -87,13 +87,13 @@
       "references": [
         {
           "label": "Sampler and proof",
-          "target": "https://kbr-.github.io/math-research/#degree-mixture-shallow-generator",
+          "target": "https://kbr-.github.io/noemesis/#degree-mixture-shallow-generator",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#degree-mixture-shallow-generator",
+          "target": "https://kbr.dev/noemesis/#degree-mixture-shallow-generator",
           "source_sha256": "a544d9a47ba25dd1ce60d83bbcf7d93a79c3af1fbb53ffded90cae62bac3bb3e",
           "widened": false,
           "excerpts": [
@@ -132,13 +132,13 @@
           "lem:least-degree-Boolean-contraction"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#degree-mixture-shallow-generator",
+        "locator": "https://kbr.dev/noemesis/#degree-mixture-shallow-generator",
         "token": "SHALLOW-contraction-bias",
-        "id": "9e6b223e30c5276f0e6c50c6",
+        "id": "e3f8dbda4cd47c14447c5066",
         "source_sha256": "a544d9a47ba25dd1ce60d83bbcf7d93a79c3af1fbb53ffded90cae62bac3bb3e",
-        "source_claim_sha256": "ec99101bdf956e522e5f2ee932df8e94c02064039e9f549596d72b149385c712",
+        "source_claim_sha256": "9bf4af2a7a0f438d55873d4013bf17f4db1853975d57d0e9810509a358254f92",
         "target_claim_sha256": {
-          "lem:least-degree-Boolean-contraction": "85c67883f644df678eee7d1689289ab0fc9dbb7f2458db66f1f631b13809f1fa"
+          "lem:least-degree-Boolean-contraction": "0a5533c532679dc39f4b1422364d91a544b8043b5b97ef67712765c4236321fe"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -155,12 +155,12 @@
             "claims": [
               "lem:least-degree-Boolean-contraction"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#least-degree-Boolean-contraction",
+            "locator": "https://kbr.dev/noemesis/#least-degree-Boolean-contraction",
             "sha256": "7889241b923efd9cd75df90c096b0ff2e0a9033ae452f3c8e66a938a64c53c37",
             "widened": false
           }
         ],
-        "candidate_sha256": "15c81b223be7015adeafba95e1012ed13f7dd70659ce856cdf9e515f34c1da0c"
+        "candidate_sha256": "5a09c51c35d9826f09112c6df2e6f08856289c9c00b54b43573bcad2d2937817"
       },
       {
         "source": "thm:degree-mixture-shallow-generator",
@@ -168,13 +168,13 @@
           "lem:small-bias-covariance-probe"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#degree-mixture-shallow-generator",
+        "locator": "https://kbr.dev/noemesis/#degree-mixture-shallow-generator",
         "token": "#small-bias-covariance-probe",
-        "id": "5504bf8e9372de40ccb55a2a",
+        "id": "8b19ba1be2215c37e124949a",
         "source_sha256": "a544d9a47ba25dd1ce60d83bbcf7d93a79c3af1fbb53ffded90cae62bac3bb3e",
-        "source_claim_sha256": "ec99101bdf956e522e5f2ee932df8e94c02064039e9f549596d72b149385c712",
+        "source_claim_sha256": "9bf4af2a7a0f438d55873d4013bf17f4db1853975d57d0e9810509a358254f92",
         "target_claim_sha256": {
-          "lem:small-bias-covariance-probe": "e81602e15bd8e86816d95e11a09470b3e67720482ce4519f880bf989d5959cb9"
+          "lem:small-bias-covariance-probe": "52cfea31c076b5e301d9457658ee631db4c1a3a9b896094dc9f58bc664d9b105"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -186,7 +186,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "933ca8d102219d131c428f2f760b7091073610c8869c720bb923860292ac49f2"
+        "candidate_sha256": "30b94a2f99c7ef4bbc2071bd7d6b21b1d9dc10b8b6c349dfed5b4f5e2c2a4e8f"
       }
     ]
   },
@@ -204,13 +204,13 @@
       "references": [
         {
           "label": "Parameters and route verdict",
-          "target": "https://kbr-.github.io/math-research/#shallow-ENS-query-obstruction",
+          "target": "https://kbr-.github.io/noemesis/#shallow-ENS-query-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#shallow-ENS-query-obstruction",
+          "target": "https://kbr.dev/noemesis/#shallow-ENS-query-obstruction",
           "source_sha256": "f6e0355acaa2ecefb2eca171ac12a86f577dcdb96b424ac5a863598efd355921",
           "widened": false,
           "excerpts": [
@@ -235,14 +235,14 @@
           "thm:succinct-ENS-rate-obstruction"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#shallow-ENS-query-obstruction",
+        "locator": "https://kbr.dev/noemesis/#shallow-ENS-query-obstruction",
         "token": "#succinct-ENS-rate-obstruction",
-        "id": "4d5cc2081adeb6fac6887a53",
+        "id": "b762908fbab7254dea62b6f9",
         "source_sha256": "f6e0355acaa2ecefb2eca171ac12a86f577dcdb96b424ac5a863598efd355921",
-        "source_claim_sha256": "ffe40d45e1c403dbdf88320dd0098e75500f0553ded60b9717288d734564362b",
+        "source_claim_sha256": "6056c74da8ed3206ca7c9b4cdde5d4cbb73c7e1fbf3e2bc153a7a5c3ab7f765c",
         "target_claim_sha256": {
-          "cor:circuit-restricted-source-query-criterion": "9d937974ee2804ecb99f87e8c5141a7f42c5f028537a040ddfda7f7aa5b91cbe",
-          "thm:succinct-ENS-rate-obstruction": "13e3a07e364ecca587310fe9e3bb475ad8ebae4ac068da189a1f73cb806e2072"
+          "cor:circuit-restricted-source-query-criterion": "89324ecec82489d0b69fe67038f431d54d08d27ee6ab5776cf59cf60919a833f",
+          "thm:succinct-ENS-rate-obstruction": "5b01fbed1b3175ebd7fa31731577df84bfdcd740182d61cb25a75f9e17fa643d"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": true,
@@ -256,7 +256,7 @@
         "existing_relationships": [
           "thm:depth-four-ENS-query-obstruction::refines::thm:succinct-ENS-rate-obstruction"
         ],
-        "candidate_sha256": "4fa0be04e018bdaef8e26030f5f74d048499b59b288e57030d1313c6152f754b"
+        "candidate_sha256": "8b68a003bde17a86893db4df074c018a0d5ceb1e4809c9de837bb496b82dd80b"
       }
     ]
   },
@@ -274,14 +274,14 @@
       "references": [
         {
           "label": "Checks and evidence",
-          "target": "https://kbr-.github.io/math-research/#degree-mixture-finite-checks",
+          "target": "https://kbr-.github.io/noemesis/#degree-mixture-finite-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#degree-mixture-finite-checks",
-          "source_sha256": "6e87f81cbb23fb1e492944976c7f5c5a010823822b18f26e0fa8acb5ecfa4b00",
+          "target": "https://kbr.dev/noemesis/#degree-mixture-finite-checks",
+          "source_sha256": "7fa00eec6cc48e04ed9b97e8cdfbf0de692df6897680db763c2366249d1cb9fa",
           "widened": false,
           "excerpts": [
             {
@@ -333,13 +333,13 @@
       "references": [
         {
           "label": "Extension, duality, and PC proof",
-          "target": "https://kbr-.github.io/math-research/#functional-PHP-stable-filtration",
+          "target": "https://kbr-.github.io/noemesis/#functional-PHP-stable-filtration",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#functional-PHP-stable-filtration",
+          "target": "https://kbr.dev/noemesis/#functional-PHP-stable-filtration",
           "source_sha256": "e1a3ea6a0402625e0f7857069e25aea3353e5b6f7100129ff0eb7be7d70146f4",
           "widened": false,
           "excerpts": [
@@ -398,13 +398,13 @@
           "thm:chessboard-quadratic-design-extension"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#functional-PHP-stable-filtration",
+        "locator": "https://kbr.dev/noemesis/#functional-PHP-stable-filtration",
         "token": "#chessboard-quadratic-extension",
-        "id": "230d4705553cec2f9ca3e843",
+        "id": "8c4b2df4ebf6c7877858979d",
         "source_sha256": "e1a3ea6a0402625e0f7857069e25aea3353e5b6f7100129ff0eb7be7d70146f4",
-        "source_claim_sha256": "b92ca93128372008d758d6b39de1fe57431e7c7522ad69384d8954297e7f34df",
+        "source_claim_sha256": "2b2a5bb59950542951414bf427b2c44a4f1b482b8e06e9f55d591d16c5fed18b",
         "target_claim_sha256": {
-          "thm:chessboard-quadratic-design-extension": "c3ba0f0655b612b193d111c5690cf002fb70066e1cb1eb7123572964594aad25"
+          "thm:chessboard-quadratic-design-extension": "4aab6ae05a5fd8af4c1bf6218708783e4a2b2a25b74a68cab83ce1ab2b6facd0"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -416,7 +416,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "577c1571133cfe17c9948f24e6729a1f920c90e00c20cbeee8511256552ce324"
+        "candidate_sha256": "64c7880ac8d232276417e183183b84b26453d10b2b6d192bcefc43d19a80322a"
       },
       {
         "source": "thm:functional-PHP-stable-filtration",
@@ -424,13 +424,13 @@
           "thm:chessboard-quadratic-design-extension"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#functional-PHP-stable-filtration",
+        "locator": "https://kbr.dev/noemesis/#functional-PHP-stable-filtration",
         "token": "#chessboard-connectivity-source",
-        "id": "a19df95717990d745bfb965a",
+        "id": "52913d23013a0d1c7077d796",
         "source_sha256": "e1a3ea6a0402625e0f7857069e25aea3353e5b6f7100129ff0eb7be7d70146f4",
-        "source_claim_sha256": "b92ca93128372008d758d6b39de1fe57431e7c7522ad69384d8954297e7f34df",
+        "source_claim_sha256": "2b2a5bb59950542951414bf427b2c44a4f1b482b8e06e9f55d591d16c5fed18b",
         "target_claim_sha256": {
-          "thm:chessboard-quadratic-design-extension": "c3ba0f0655b612b193d111c5690cf002fb70066e1cb1eb7123572964594aad25"
+          "thm:chessboard-quadratic-design-extension": "4aab6ae05a5fd8af4c1bf6218708783e4a2b2a25b74a68cab83ce1ab2b6facd0"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -442,7 +442,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "d876e93d4fb78527f00add2b5f8b3d591ace3920e2eda2beec41989962f5301f"
+        "candidate_sha256": "5e0fb417e5ab93776ef4eed142f70094c79c069d1c9131149787cdef0ef3fec0"
       },
       {
         "source": "thm:functional-PHP-stable-filtration",
@@ -450,13 +450,13 @@
           "prop:matching-moment-homology-extension"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#functional-PHP-stable-filtration",
+        "locator": "https://kbr.dev/noemesis/#functional-PHP-stable-filtration",
         "token": "#matching-moment-homology-extension",
-        "id": "b6fc1f253b02e37b686ff181",
+        "id": "658760063ed928ffc6b5025e",
         "source_sha256": "e1a3ea6a0402625e0f7857069e25aea3353e5b6f7100129ff0eb7be7d70146f4",
-        "source_claim_sha256": "b92ca93128372008d758d6b39de1fe57431e7c7522ad69384d8954297e7f34df",
+        "source_claim_sha256": "2b2a5bb59950542951414bf427b2c44a4f1b482b8e06e9f55d591d16c5fed18b",
         "target_claim_sha256": {
-          "prop:matching-moment-homology-extension": "7b84461712cd32198f6cc86af7ae2017dfc831b7f2ed9c458eac6dbe6d84a3e3"
+          "prop:matching-moment-homology-extension": "1e434d9ccf8d22f1bb457162d9beb8f4f5de9144567096cce43476b8940c9950"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -468,7 +468,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "d42d6855a5ca6f686d0eee87a33e59218df49c6ef1d957a7bf74149223bece94"
+        "candidate_sha256": "dae47b5330f6c2575cd83b0a91ddcf386914cfe03b3dd186af97fc81b2b34cb4"
       },
       {
         "source": "thm:functional-PHP-stable-filtration",
@@ -476,13 +476,13 @@
           "ex:functional-NS-quadratic-marginals"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#functional-PHP-stable-filtration",
+        "locator": "https://kbr.dev/noemesis/#functional-PHP-stable-filtration",
         "token": "#functional-design-marginal-checks",
-        "id": "ca451d6fe4bc08c951f6e44f",
+        "id": "aeddc82b1aa40632cbebab57",
         "source_sha256": "e1a3ea6a0402625e0f7857069e25aea3353e5b6f7100129ff0eb7be7d70146f4",
-        "source_claim_sha256": "b92ca93128372008d758d6b39de1fe57431e7c7522ad69384d8954297e7f34df",
+        "source_claim_sha256": "2b2a5bb59950542951414bf427b2c44a4f1b482b8e06e9f55d591d16c5fed18b",
         "target_claim_sha256": {
-          "ex:functional-NS-quadratic-marginals": "e152665736ece9c86816451313ebda730977b9964e053e0ebcdb6c0c3841e1de"
+          "ex:functional-NS-quadratic-marginals": "5e1ab29b6fb97c43aff5f063870c59cac672076dcf2ebd84531cd4bdf4321b80"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -494,7 +494,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "6975d130cf8c5f5f66a8a255514689de6ba949fa218f0a25ca47480ce100efac"
+        "candidate_sha256": "8d6603e1d88b7ef3625c253191b660dc022af7b3785e27529990f057955ab492"
       }
     ]
   },
@@ -512,14 +512,14 @@
       "references": [
         {
           "label": "Affine membership and complete degree ledger",
-          "target": "https://kbr-.github.io/math-research/#affine-common-vanishing-learning",
+          "target": "https://kbr-.github.io/noemesis/#affine-common-vanishing-learning",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-common-vanishing-learning",
-          "source_sha256": "2569abe1a0f56d78e178e56e783da9ec48a5112741e7188033b6a72efc738e00",
+          "target": "https://kbr.dev/noemesis/#affine-common-vanishing-learning",
+          "source_sha256": "610329f8c73afc79692729b9110a1ffa909b2be28ddcdce8986a039350a28ed8",
           "widened": false,
           "excerpts": [
             {
@@ -576,13 +576,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#affine-family-dimension-exclusion",
+          "target": "https://kbr-.github.io/noemesis/#affine-family-dimension-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-family-dimension-exclusion",
+          "target": "https://kbr.dev/noemesis/#affine-family-dimension-exclusion",
           "source_sha256": "fb2619d22467bbcf2a5322c71026d62208c5548ad6719a3163f2d59fac3415ed",
           "widened": false,
           "excerpts": [
@@ -631,13 +631,13 @@
           "thm:functional-PHP-stable-filtration"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#affine-family-dimension-exclusion",
+        "locator": "https://kbr.dev/noemesis/#affine-family-dimension-exclusion",
         "token": "AFF-stability",
-        "id": "8c152b0b97d0dcb5940cd21a",
+        "id": "40c3d8734ec502847830b1f5",
         "source_sha256": "fb2619d22467bbcf2a5322c71026d62208c5548ad6719a3163f2d59fac3415ed",
-        "source_claim_sha256": "5e28bca9063ea139de5d91d1b676c10d20e3ca7a777232645e8cc07e39c60525",
+        "source_claim_sha256": "869376533ce0b064d68be6a120a4a274cc5f7888b5f34e2973cb6e20eff68472",
         "target_claim_sha256": {
-          "thm:functional-PHP-stable-filtration": "b92ca93128372008d758d6b39de1fe57431e7c7522ad69384d8954297e7f34df"
+          "thm:functional-PHP-stable-filtration": "2b2a5bb59950542951414bf427b2c44a4f1b482b8e06e9f55d591d16c5fed18b"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -654,12 +654,12 @@
             "claims": [
               "thm:functional-PHP-stable-filtration"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#functional-PHP-stable-filtration",
+            "locator": "https://kbr.dev/noemesis/#functional-PHP-stable-filtration",
             "sha256": "e1a3ea6a0402625e0f7857069e25aea3353e5b6f7100129ff0eb7be7d70146f4",
             "widened": false
           }
         ],
-        "candidate_sha256": "d087132ea5686b61484990b95afdb656c3fc7c92c2d751a45df2dd0636b2dfdc"
+        "candidate_sha256": "e6a232ff93d9be04b9e52d50cbb22d62745fce4376889a1076704f963712a6bc"
       },
       {
         "source": "thm:affine-family-dimension-exclusion",
@@ -667,13 +667,13 @@
           "lem:affine-common-vanishing-learning"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#affine-family-dimension-exclusion",
+        "locator": "https://kbr.dev/noemesis/#affine-family-dimension-exclusion",
         "token": "AFF-learning",
-        "id": "6536bfd6e0ab017282be2f04",
+        "id": "e2af14009a5ec4eebda1aee1",
         "source_sha256": "fb2619d22467bbcf2a5322c71026d62208c5548ad6719a3163f2d59fac3415ed",
-        "source_claim_sha256": "5e28bca9063ea139de5d91d1b676c10d20e3ca7a777232645e8cc07e39c60525",
+        "source_claim_sha256": "869376533ce0b064d68be6a120a4a274cc5f7888b5f34e2973cb6e20eff68472",
         "target_claim_sha256": {
-          "lem:affine-common-vanishing-learning": "ec39506fe081f6b954ee889c704fed1458b613f3f9817e415f3bc8075c899660"
+          "lem:affine-common-vanishing-learning": "2d27d78834195c5799ef5a3cd064968bdd8345c153abf5d0471405ba4ad64362"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -690,12 +690,12 @@
             "claims": [
               "lem:affine-common-vanishing-learning"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#affine-common-vanishing-learning",
-            "sha256": "2569abe1a0f56d78e178e56e783da9ec48a5112741e7188033b6a72efc738e00",
+            "locator": "https://kbr.dev/noemesis/#affine-common-vanishing-learning",
+            "sha256": "610329f8c73afc79692729b9110a1ffa909b2be28ddcdce8986a039350a28ed8",
             "widened": false
           }
         ],
-        "candidate_sha256": "9e24dc2916e37f3583ce5e613ab4a17b29ca39168798ba36f1d5d1c83c22cd92"
+        "candidate_sha256": "650b7d730a119220222b4b6d0e2ec0723dd8efdfcd70d6daae6b2656635686e7"
       },
       {
         "source": "thm:affine-family-dimension-exclusion",
@@ -703,13 +703,13 @@
           "cor:functional-auxiliary-PC-bridge"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#affine-family-dimension-exclusion",
+        "locator": "https://kbr.dev/noemesis/#affine-family-dimension-exclusion",
         "token": "#functional-auxiliary-PC-bridge",
-        "id": "4b7dfbcd236dede4018d7e39",
+        "id": "6e2dc52da6984748428be23a",
         "source_sha256": "fb2619d22467bbcf2a5322c71026d62208c5548ad6719a3163f2d59fac3415ed",
-        "source_claim_sha256": "5e28bca9063ea139de5d91d1b676c10d20e3ca7a777232645e8cc07e39c60525",
+        "source_claim_sha256": "869376533ce0b064d68be6a120a4a274cc5f7888b5f34e2973cb6e20eff68472",
         "target_claim_sha256": {
-          "cor:functional-auxiliary-PC-bridge": "d1c11e0f4ddb336533afc4e79bdec32eb730362138029487ffbdcb2635b3ea91"
+          "cor:functional-auxiliary-PC-bridge": "7cfeb96951ce920a5e9011916cfaf002aa9ed0e5d2a947ea942ec70f9130b969"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -721,7 +721,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "2563d358c66d5b105953b9cf6cb026216a4a6213a2a275d2a2b73bab18acdccc"
+        "candidate_sha256": "5b719c90f261f37c1eab578d2744ddfd2b30d3c490e7361f0cc4690c6720a028"
       }
     ]
   },
@@ -739,13 +739,13 @@
       "references": [
         {
           "label": "Bounds and resistant-family application",
-          "target": "https://kbr-.github.io/math-research/#high-rank-affine-family-coverage",
+          "target": "https://kbr-.github.io/noemesis/#high-rank-affine-family-coverage",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#high-rank-affine-family-coverage",
+          "target": "https://kbr.dev/noemesis/#high-rank-affine-family-coverage",
           "source_sha256": "0bb72a0d8eadc2861a2bb419745b181d83f1f38ee3f663abbf332a75356264e1",
           "widened": false,
           "excerpts": [
@@ -784,13 +784,13 @@
           "thm:affine-family-dimension-exclusion"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#high-rank-affine-family-coverage",
+        "locator": "https://kbr.dev/noemesis/#high-rank-affine-family-coverage",
         "token": "AFF-dimension",
-        "id": "06906441dcd21c63d3b28baa",
+        "id": "b704414f1d3341ffcb55da31",
         "source_sha256": "0bb72a0d8eadc2861a2bb419745b181d83f1f38ee3f663abbf332a75356264e1",
-        "source_claim_sha256": "b07b5b918e6ab45d3f04fb43dc74194bef6d263fb65dc3b0c5e7133055c579f2",
+        "source_claim_sha256": "e1d9331c7a23b2a2d553a29f699a3fb6eb2941ba96a121a2d563a263f2c4668c",
         "target_claim_sha256": {
-          "thm:affine-family-dimension-exclusion": "5e28bca9063ea139de5d91d1b676c10d20e3ca7a777232645e8cc07e39c60525"
+          "thm:affine-family-dimension-exclusion": "869376533ce0b064d68be6a120a4a274cc5f7888b5f34e2973cb6e20eff68472"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -811,12 +811,12 @@
             "claims": [
               "thm:affine-family-dimension-exclusion"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#affine-family-dimension-exclusion",
+            "locator": "https://kbr.dev/noemesis/#affine-family-dimension-exclusion",
             "sha256": "fb2619d22467bbcf2a5322c71026d62208c5548ad6719a3163f2d59fac3415ed",
             "widened": false
           }
         ],
-        "candidate_sha256": "cec714e56fe92a1b839e81f73a9be523bf315130678b9c16feddfca74f8dbb9c"
+        "candidate_sha256": "7577cd24331ee68ee30e98bc9f1a7afd59e8dbd8f16f4de7729c8475bb96c7b8"
       },
       {
         "source": "cor:high-rank-affine-family-coverage",
@@ -824,13 +824,13 @@
           "thm:uniform-residual-affine-rank-families"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#high-rank-affine-family-coverage",
+        "locator": "https://kbr.dev/noemesis/#high-rank-affine-family-coverage",
         "token": "#affine-residual-robust-family",
-        "id": "54200a8b56957c46c4a339d2",
+        "id": "4577b74dd48ce702f691cf6c",
         "source_sha256": "0bb72a0d8eadc2861a2bb419745b181d83f1f38ee3f663abbf332a75356264e1",
-        "source_claim_sha256": "b07b5b918e6ab45d3f04fb43dc74194bef6d263fb65dc3b0c5e7133055c579f2",
+        "source_claim_sha256": "e1d9331c7a23b2a2d553a29f699a3fb6eb2941ba96a121a2d563a263f2c4668c",
         "target_claim_sha256": {
-          "thm:uniform-residual-affine-rank-families": "40810816a620245bfec8e55d9be609ffcd9a95d421b1727e93327e9fa8af09e8"
+          "thm:uniform-residual-affine-rank-families": "10e214d874ad2807a6282223c584f588c11b6c3ffb00a777d78ef765db2bd53c"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -842,7 +842,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "8df6bdfe889bfca750a9cb5a36c1c9f82191374f17567714ca765b1cec3315a8"
+        "candidate_sha256": "2f84e5f116b940d2d736cf2529dc19424b455da4748f903db32e291185483c25"
       },
       {
         "source": "cor:high-rank-affine-family-coverage",
@@ -850,13 +850,13 @@
           "cor:affine-square-root-core-obstruction"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#high-rank-affine-family-coverage",
+        "locator": "https://kbr.dev/noemesis/#high-rank-affine-family-coverage",
         "token": "#affine-residual-criterion-obstruction",
-        "id": "3f6c8da1c3f1b53dfb6cc70f",
+        "id": "084149a00c9b310afadcbdc4",
         "source_sha256": "0bb72a0d8eadc2861a2bb419745b181d83f1f38ee3f663abbf332a75356264e1",
-        "source_claim_sha256": "b07b5b918e6ab45d3f04fb43dc74194bef6d263fb65dc3b0c5e7133055c579f2",
+        "source_claim_sha256": "e1d9331c7a23b2a2d553a29f699a3fb6eb2941ba96a121a2d563a263f2c4668c",
         "target_claim_sha256": {
-          "cor:affine-square-root-core-obstruction": "0dde43eef32365758c02cb158eceb746a74e1b57fa89218e9f83d65b1a0fa6d9"
+          "cor:affine-square-root-core-obstruction": "ed40da277febca735f37d417c8bbba3fafdb901d18d792ff12af3a822ea93741"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -868,7 +868,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "38eb2fbfe69dfacd904014b917bf504864e7edab0ce64d8fb29b0be2dccc6353"
+        "candidate_sha256": "21b06222a151fed059e77893186975840660330d7598d8ffc02bf5644d38c2c7"
       }
     ]
   },
@@ -886,14 +886,14 @@
       "references": [
         {
           "label": "Checks and scope",
-          "target": "https://kbr-.github.io/math-research/#affine-vanishing-parameter-checks",
+          "target": "https://kbr-.github.io/noemesis/#affine-vanishing-parameter-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-vanishing-parameter-checks",
-          "source_sha256": "0d19e6a6adbced8628316449fd251dd12dd00de4a7ab0e32247945b869a907a1",
+          "target": "https://kbr.dev/noemesis/#affine-vanishing-parameter-checks",
+          "source_sha256": "915ab6dcef9ec0766ef056ed19842e0eb024001a97c8536022fb44db61a980c5",
           "widened": false,
           "excerpts": [
             {
@@ -955,13 +955,13 @@
       "references": [
         {
           "label": "Construction and proof",
-          "target": "https://kbr-.github.io/math-research/#multiscale-affine-rank-family",
+          "target": "https://kbr-.github.io/noemesis/#multiscale-affine-rank-family",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#multiscale-affine-rank-family",
+          "target": "https://kbr.dev/noemesis/#multiscale-affine-rank-family",
           "source_sha256": "a6948cdb3a4b0a6113b7f6f29d95dd6ad492173b06452bbcfa3505cac162c8dd",
           "widened": false,
           "excerpts": [
@@ -1010,13 +1010,13 @@
           "thm:uniform-residual-affine-rank-families"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#multiscale-affine-rank-family",
+        "locator": "https://kbr.dev/noemesis/#multiscale-affine-rank-family",
         "token": "#affine-residual-robust-family",
-        "id": "b6a377d5a801edd81b570e30",
+        "id": "20c83494e60a2e4f02b8ef85",
         "source_sha256": "a6948cdb3a4b0a6113b7f6f29d95dd6ad492173b06452bbcfa3505cac162c8dd",
-        "source_claim_sha256": "e28c4d3779f8dad0cd802688089b723667c48adf9f2545a48567fd43c987ac9c",
+        "source_claim_sha256": "e16fe1164898b34b0a5f94f8092681eea799754a4bc5c52d3342dfeb40cebd58",
         "target_claim_sha256": {
-          "thm:uniform-residual-affine-rank-families": "40810816a620245bfec8e55d9be609ffcd9a95d421b1727e93327e9fa8af09e8"
+          "thm:uniform-residual-affine-rank-families": "10e214d874ad2807a6282223c584f588c11b6c3ffb00a777d78ef765db2bd53c"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1028,7 +1028,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "ece2508ef633b505c0d738ce1abd4b3389ee8c8058c739c44527864145da7a71"
+        "candidate_sha256": "66e73b88fe5a57924b6275c06f5552e4bcdfa03b0db2481f12092f042982a4fd"
       }
     ]
   }

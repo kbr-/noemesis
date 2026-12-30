@@ -21,11 +21,11 @@
     {
       "id": "thm:active-window-old-extension-reduction",
       "position": 648,
-      "claim_sha256": "3a16308b9ef0b02118f539122364b0b587494820aebe23db82d007f9aed36899",
+      "claim_sha256": "88a4a368615a6c0c300414c847434d92df916192cd7af4dba7da370d25ca5cfc",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-source-active-moment-windows",
-        "https://kbr.is-a.dev/math-research/#active-window-old-extension-reduction"
+        "https://kbr.dev/noemesis/#costed-source-active-moment-windows",
+        "https://kbr.dev/noemesis/#active-window-old-extension-reduction"
       ],
       "note": "Coverage inequality is proved termwise at actual witness costs; extension preserves all queried module values, without conditioning-natural sections.",
       "next_action": null
@@ -33,11 +33,11 @@
     {
       "id": "cor:full-binary-source-active-window",
       "position": 649,
-      "claim_sha256": "9ae7a9dbee02ba1d050d972c9dea88961b05ca5c9ce46b9fb0025d40ed7130eb",
+      "claim_sha256": "a1abc2ff0767fa30b58bcde3a35c3e4c61ac92d149c916730051b95374cc1ce9",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-binary-source-active-window-application",
-        "https://kbr.is-a.dev/math-research/#active-window-band-control-and-scope"
+        "https://kbr.dev/noemesis/#full-binary-source-active-window-application",
+        "https://kbr.dev/noemesis/#active-window-band-control-and-scope"
       ],
       "note": "Actual legal cofactor set stays indexed by the original degree-D witness cost; no cheaper concrete OR witness is inferred.",
       "next_action": null
@@ -45,11 +45,11 @@
     {
       "id": "audit:adaptive-query-fixed-distribution-gap",
       "position": 650,
-      "claim_sha256": "70099bebc3423ee523f72765b6249d06ac812e064af8c76758b3fe7c3c1cd567",
+      "claim_sha256": "6831fb667c62ddcb83dc716c3a69b30fc93b9e54d17fa04ede52757ac71966ee",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#old-query-case-split-budget",
-        "https://kbr.is-a.dev/math-research/#adaptive-query-fixed-distribution-gap"
+        "https://kbr.dev/noemesis/#old-query-case-split-budget",
+        "https://kbr.dev/noemesis/#adaptive-query-fixed-distribution-gap"
       ],
       "note": "Adaptive path existence is proved by case splitting; normalized designs use standard finite-dimensional duality. A favorable design selected after the tree is not a single admissible distribution.",
       "next_action": null
@@ -57,11 +57,11 @@
     {
       "id": "thm:finite-polynomial-graph-cover-barrier",
       "position": 651,
-      "claim_sha256": "f54fd3f563573aee4d1ffc6ece9da81a49766762bdeaac9d2bcf77990ea50fa7",
+      "claim_sha256": "b9f0a8247d979687b2858af5dbd78997a548b4cbfec8ef3da98f5dad469a2ed8",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#finite-polynomial-graph-cover-barrier",
-        "https://kbr.is-a.dev/math-research/#complete-ENS-cover-degree-obstruction"
+        "https://kbr.dev/noemesis/#finite-polynomial-graph-cover-barrier",
+        "https://kbr.dev/noemesis/#complete-ENS-cover-degree-obstruction"
       ],
       "note": "Choice of one nonvanishing equation per cover entry and the graph-point product are explicit; number of equations per entry is unrestricted.",
       "next_action": null
@@ -69,11 +69,11 @@
     {
       "id": "lem:finite-cover-NS-combination",
       "position": 652,
-      "claim_sha256": "a8d617487dd2bcf1016209f82792621e57dde39adada4dbf15117e4a09c73034",
+      "claim_sha256": "e32e784c14a25670345031f9e44348a5c7660851edbe8be5d5dd1ff0224fca0f",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#finite-cover-NS-combination",
-        "https://kbr.is-a.dev/math-research/#finite-cover-existence-and-scope"
+        "https://kbr.dev/noemesis/#finite-cover-NS-combination",
+        "https://kbr.dev/noemesis/#finite-cover-existence-and-scope"
       ],
       "note": "NS telescoping/product combination and degree-preserving Boolean division are proved directly. No polynomial certificate-size or general menu impossibility claim.",
       "next_action": null
@@ -81,10 +81,10 @@
     {
       "id": "audit:proof-specific-pruning-reuse",
       "position": 653,
-      "claim_sha256": "ade669b70fb69a1fe5cd1b8b79d079d99ad6836c6118bc53963d72a26bebc457",
+      "claim_sha256": "a2ed3c1cd118e5a7068376de6f04edd21af08222f048fbc16ae8fd5e9fd2aea3",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#proof-specific-pruning-reuse-audit"
+        "https://kbr.dev/noemesis/#proof-specific-pruning-reuse-audit"
       ],
       "note": "Historical reuse audit found no additional coverage; renamed/pruned certificate hypotheses still require proof-specific verification.",
       "next_action": null
@@ -92,11 +92,11 @@
     {
       "id": "obs:matrix-Boolean-normalization-degree",
       "position": 654,
-      "claim_sha256": "9ad64cb11de9727b4c6477d58ad56cd648f0eb4f0c98f39b7a591496839507d5",
+      "claim_sha256": "15e59ab6191f2f0441fbaea215e28f75b2795a155909cd3ce12d6a1194c04145",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matrix-flat-normalizer-degree-control",
-        "https://kbr.is-a.dev/math-research/#matrix-approximate-majority-normalization-barrier"
+        "https://kbr.dev/noemesis/#matrix-flat-normalizer-degree-control",
+        "https://kbr.dev/noemesis/#matrix-approximate-majority-normalization-barrier"
       ],
       "note": "Flat-normalizer lower bound is direct Boolean uniqueness. Approximate-majority part allows arbitrary matrix size but only scalar Boolean-nonzero weight.",
       "next_action": null
@@ -104,10 +104,10 @@
     {
       "id": "obs:aggregate-companion-input-cycle",
       "position": 655,
-      "claim_sha256": "45601985c46208059ebac14d61cc7318d4aff774a983a05d412a9821826782ff",
+      "claim_sha256": "a24ee255a6e32cb852f57e7303129468ff7e924b5dfa53a0400b6d07433a6a0e",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#aggregate-companion-input-cycle"
+        "https://kbr.dev/noemesis/#aggregate-companion-input-cycle"
       ],
       "note": "Regrouping is an explicit ordinary identity; it does not create legitimate earlier inputs for triangular elimination.",
       "next_action": null
@@ -115,10 +115,10 @@
     {
       "id": "lem:affine-boundary-type-certificates",
       "position": 656,
-      "claim_sha256": "a7e2a57208fb2945aba5326241fd198802a3093f9c10127450973465fdc4617b",
+      "claim_sha256": "fbb5cae95d98e47fcb0748d3b94b34252c941c800958c756e5da39b11fd2a092",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-boundary-type-certificates"
+        "https://kbr.dev/noemesis/#affine-boundary-type-certificates"
       ],
       "note": "Constant affine inconsistency certificate, coordinate field division and explicit prefix expansion prove the bound in place; rank is unrestricted. Standard affine-coordinate and field-reduction interfaces are not new assertions.",
       "next_action": null
@@ -126,11 +126,11 @@
     {
       "id": "thm:comparison-component-boundary-compression",
       "position": 657,
-      "claim_sha256": "ba57d4cc69f6f08a8b6cc985eaf07f1f1322a1d47eb80a1621d2f397819d7d4b",
+      "claim_sha256": "ec416f77b997c9e8919450e8e76d2f27f161103e9d12fa2f76e901b5569acb81",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#comparison-component-boundary-interpolation",
-        "https://kbr.is-a.dev/math-research/#boundary-component-source-transfer"
+        "https://kbr.dev/noemesis/#comparison-component-boundary-interpolation",
+        "https://kbr.dev/noemesis/#boundary-component-source-transfer"
       ],
       "note": "Truth-table interpolation, weighted Boolean reduction and global uniform scaling are explicit. Genuine-root outside uses force boundary retention; no arbitrary flattened-certificate inference.",
       "next_action": null
@@ -138,11 +138,11 @@
     {
       "id": "cor:one-boundary-affine-comparison-compression",
       "position": 658,
-      "claim_sha256": "4e1ca965e0aa2dfcf3af6ebea2f740ed8582fd0e1d6a9700c177df0431c18689",
+      "claim_sha256": "2b3d23d864c66489d21da4fdd9cf193c3755f68e55750f610f72c2295dfabef0",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#one-boundary-affine-comparison-compression",
-        "https://kbr.is-a.dev/math-research/#boundary-component-source-checks"
+        "https://kbr.dev/noemesis/#one-boundary-affine-comparison-compression",
+        "https://kbr.dev/noemesis/#boundary-component-source-checks"
       ],
       "note": "Explicit affine interpolation yields values0,1,P,1-P and source-degree preservation; full certificate/model controls remain finite evidence for exact scoped interfaces.",
       "next_action": null
@@ -150,12 +150,12 @@
     {
       "id": "audit:bit-PHP-publication-scope",
       "position": 551,
-      "claim_sha256": "9707e38e59eb048a0911ad85bb3acba61110d3eaa23d9aab6b8cf6a5382eb7e8",
+      "claim_sha256": "22fcca1f04609d496445bd7bb680e557a74561366c2e80b8c968c02c895f9492",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "note": "This is a historical internal scope/novelty audit, not a fresh proof or external-review result. Literature and BLVZ sources are recorded separately below.",
       "next_action": null
@@ -163,10 +163,10 @@
     {
       "id": "obs:unary-to-bit-Frege-encoding",
       "position": 552,
-      "claim_sha256": "80ff965ec3eefaabd2b950a589345d2e640cd566ade2d33b99b21cf9c2e0aad5",
+      "claim_sha256": "91a1bf7c54a0d610918e178b0b60c280963b2abd559e997049f614a00934bebc",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unary-to-bit-Frege-encoding-clarification"
+        "https://kbr.dev/noemesis/#unary-to-bit-Frege-encoding-clarification"
       ],
       "note": "Uniform bit-label substitution, short pigeon tautologies and power-of-two restriction are proved explicitly; no Res(parity)-language preservation is asserted.",
       "next_action": null
@@ -174,10 +174,10 @@
     {
       "id": "audit:additional-Res-parity-regularity-literature",
       "position": 554,
-      "claim_sha256": "5a73d7a160617195b18592ece7c7796c13db9c5b3a27bc376eb023e471de433b",
+      "claim_sha256": "4a4a7e7ffa820457702c3942052d37e95de709135af89101b7eaebb8939a40e0",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature"
+        "https://kbr.dev/noemesis/#publication-additional-regularity-literature"
       ],
       "note": "Historical primary-source scope supplement, not a fresh exhaustive novelty verdict.",
       "next_action": null
@@ -199,8 +199,8 @@
       "type": "depends_on",
       "scope": "Supplies exact complete costed-module normal-form equations.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-source-active-moment-windows",
-        "https://kbr.is-a.dev/math-research/#active-window-old-extension-reduction"
+        "https://kbr.dev/noemesis/#costed-source-active-moment-windows",
+        "https://kbr.dev/noemesis/#active-window-old-extension-reduction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -225,8 +225,8 @@
       "type": "depends_on",
       "scope": "Extends each queried component from its active old window independently.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-source-active-moment-windows",
-        "https://kbr.is-a.dev/math-research/#active-window-old-extension-reduction"
+        "https://kbr.dev/noemesis/#costed-source-active-moment-windows",
+        "https://kbr.dev/noemesis/#active-window-old-extension-reduction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -251,8 +251,8 @@
       "type": "depends_on",
       "scope": "Completes a joint active-window solution to full degree D.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-binary-source-active-window-application",
-        "https://kbr.is-a.dev/math-research/#active-window-band-control-and-scope"
+        "https://kbr.dev/noemesis/#full-binary-source-active-window-application",
+        "https://kbr.dev/noemesis/#active-window-band-control-and-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -277,8 +277,8 @@
       "type": "depends_on",
       "scope": "Supplies full binary compiler costs 3L and Booleanity2L.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-binary-source-active-window-application",
-        "https://kbr.is-a.dev/math-research/#active-window-band-control-and-scope"
+        "https://kbr.dev/noemesis/#full-binary-source-active-window-application",
+        "https://kbr.dev/noemesis/#active-window-band-control-and-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -303,8 +303,8 @@
       "type": "depends_on",
       "scope": "Compatible boundary/row-local pass preserves those supplied costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-binary-source-active-window-application",
-        "https://kbr.is-a.dev/math-research/#active-window-band-control-and-scope"
+        "https://kbr.dev/noemesis/#full-binary-source-active-window-application",
+        "https://kbr.dev/noemesis/#active-window-band-control-and-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -329,8 +329,8 @@
       "type": "cites",
       "scope": "Checks the earlier smaller-band design is not an active solution of new constraints.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-binary-source-active-window-application",
-        "https://kbr.is-a.dev/math-research/#active-window-band-control-and-scope"
+        "https://kbr.dev/noemesis/#full-binary-source-active-window-application",
+        "https://kbr.dev/noemesis/#active-window-band-control-and-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -355,8 +355,8 @@
       "type": "refines",
       "scope": "Extends its component-completion idea to every queried support window, without proving joint feasibility.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-binary-source-active-window-application",
-        "https://kbr.is-a.dev/math-research/#active-window-band-control-and-scope"
+        "https://kbr.dev/noemesis/#full-binary-source-active-window-application",
+        "https://kbr.dev/noemesis/#active-window-band-control-and-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -381,8 +381,8 @@
       "type": "depends_on",
       "scope": "Uses recorded Boolean Frobenius certificate in exact case-split degree budget.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#old-query-case-split-budget",
-        "https://kbr.is-a.dev/math-research/#adaptive-query-fixed-distribution-gap"
+        "https://kbr.dev/noemesis/#old-query-case-split-budget",
+        "https://kbr.dev/noemesis/#adaptive-query-fixed-distribution-gap"
       ],
       "review_status": "reviewed",
       "review": {
@@ -407,8 +407,8 @@
       "type": "depends_on",
       "scope": "Identifies scalar-specialized source queries and leaves.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#old-query-case-split-budget",
-        "https://kbr.is-a.dev/math-research/#adaptive-query-fixed-distribution-gap"
+        "https://kbr.dev/noemesis/#old-query-case-split-budget",
+        "https://kbr.dev/noemesis/#adaptive-query-fixed-distribution-gap"
       ],
       "review_status": "reviewed",
       "review": {
@@ -433,8 +433,8 @@
       "type": "depends_on",
       "scope": "Gives actual fixed-distribution quantifier/rate required by the route.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#old-query-case-split-budget",
-        "https://kbr.is-a.dev/math-research/#adaptive-query-fixed-distribution-gap"
+        "https://kbr.dev/noemesis/#old-query-case-split-budget",
+        "https://kbr.dev/noemesis/#adaptive-query-fixed-distribution-gap"
       ],
       "review_status": "reviewed",
       "review": {
@@ -459,8 +459,8 @@
       "type": "cites",
       "scope": "Refutes the coarse shallow-query guarantee.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#old-query-case-split-budget",
-        "https://kbr.is-a.dev/math-research/#adaptive-query-fixed-distribution-gap"
+        "https://kbr.dev/noemesis/#old-query-case-split-budget",
+        "https://kbr.dev/noemesis/#adaptive-query-fixed-distribution-gap"
       ],
       "review_status": "reviewed",
       "review": {
@@ -485,8 +485,8 @@
       "type": "cites",
       "scope": "Active-window feasibility remains a separate unsolved construction problem.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#old-query-case-split-budget",
-        "https://kbr.is-a.dev/math-research/#adaptive-query-fixed-distribution-gap"
+        "https://kbr.dev/noemesis/#old-query-case-split-budget",
+        "https://kbr.dev/noemesis/#adaptive-query-fixed-distribution-gap"
       ],
       "review_status": "reviewed",
       "review": {
@@ -511,8 +511,8 @@
       "type": "depends_on",
       "scope": "All-field certifier argument bounds the nonzero wrong-output product.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#finite-polynomial-graph-cover-barrier",
-        "https://kbr.is-a.dev/math-research/#complete-ENS-cover-degree-obstruction"
+        "https://kbr.dev/noemesis/#finite-polynomial-graph-cover-barrier",
+        "https://kbr.dev/noemesis/#complete-ENS-cover-degree-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -537,8 +537,8 @@
       "type": "applies",
       "scope": "Complete evaluation source instantiates the graph-cover obstruction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#finite-polynomial-graph-cover-barrier",
-        "https://kbr.is-a.dev/math-research/#complete-ENS-cover-degree-obstruction"
+        "https://kbr.dev/noemesis/#finite-polynomial-graph-cover-barrier",
+        "https://kbr.dev/noemesis/#complete-ENS-cover-degree-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -563,8 +563,8 @@
       "type": "applies",
       "scope": "The final approximate-majority menu accounting applies the cover-degree lower bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#finite-cover-NS-combination",
-        "https://kbr.is-a.dev/math-research/#finite-cover-existence-and-scope"
+        "https://kbr.dev/noemesis/#finite-cover-NS-combination",
+        "https://kbr.dev/noemesis/#finite-cover-existence-and-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -589,7 +589,7 @@
       "type": "depends_on",
       "scope": "Already supplies the proposed certificate-dependent removal.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#proof-specific-pruning-reuse-audit"
+        "https://kbr.dev/noemesis/#proof-specific-pruning-reuse-audit"
       ],
       "review_status": "reviewed",
       "review": {
@@ -614,7 +614,7 @@
       "type": "depends_on",
       "scope": "Covers isolated Booleanity uses under actual information-flow hypotheses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#proof-specific-pruning-reuse-audit"
+        "https://kbr.dev/noemesis/#proof-specific-pruning-reuse-audit"
       ],
       "review_status": "reviewed",
       "review": {
@@ -639,7 +639,7 @@
       "type": "depends_on",
       "scope": "Existing domain witnesses remove Booleanity-only companion terms.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#proof-specific-pruning-reuse-audit"
+        "https://kbr.dev/noemesis/#proof-specific-pruning-reuse-audit"
       ],
       "review_status": "reviewed",
       "review": {
@@ -664,7 +664,7 @@
       "type": "cites",
       "scope": "Supplied local OR witness has nonzero companion support; no global support invariance follows.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#proof-specific-pruning-reuse-audit"
+        "https://kbr.dev/noemesis/#proof-specific-pruning-reuse-audit"
       ],
       "review_status": "reviewed",
       "review": {
@@ -689,8 +689,8 @@
       "type": "depends_on",
       "scope": "Complete source semantics forces matrix output to C times identity on scalar-weight support.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matrix-flat-normalizer-degree-control",
-        "https://kbr.is-a.dev/math-research/#matrix-approximate-majority-normalization-barrier"
+        "https://kbr.dev/noemesis/#matrix-flat-normalizer-degree-control",
+        "https://kbr.dev/noemesis/#matrix-approximate-majority-normalization-barrier"
       ],
       "review_status": "reviewed",
       "review": {
@@ -715,8 +715,8 @@
       "type": "depends_on",
       "scope": "Partial representation bound applies to a diagonal output entry.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matrix-flat-normalizer-degree-control",
-        "https://kbr.is-a.dev/math-research/#matrix-approximate-majority-normalization-barrier"
+        "https://kbr.dev/noemesis/#matrix-flat-normalizer-degree-control",
+        "https://kbr.dev/noemesis/#matrix-approximate-majority-normalization-barrier"
       ],
       "review_status": "reviewed",
       "review": {
@@ -741,7 +741,7 @@
       "type": "depends_on",
       "scope": "Uses its actual collected three-block witness to exhibit cyclic coefficient dependencies.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#aggregate-companion-input-cycle"
+        "https://kbr.dev/noemesis/#aggregate-companion-input-cycle"
       ],
       "review_status": "reviewed",
       "review": {
@@ -766,8 +766,8 @@
       "type": "depends_on",
       "scope": "Certifies infeasible boundary types through the original degree ledger.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#comparison-component-boundary-interpolation",
-        "https://kbr.is-a.dev/math-research/#boundary-component-source-transfer"
+        "https://kbr.dev/noemesis/#comparison-component-boundary-interpolation",
+        "https://kbr.dev/noemesis/#boundary-component-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -792,8 +792,8 @@
       "type": "depends_on",
       "scope": "Supplies audited free costed modular identity for source reconstruction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#comparison-component-boundary-interpolation",
-        "https://kbr.is-a.dev/math-research/#boundary-component-source-transfer"
+        "https://kbr.dev/noemesis/#comparison-component-boundary-interpolation",
+        "https://kbr.dev/noemesis/#boundary-component-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -818,8 +818,8 @@
       "type": "applies",
       "scope": "Its singleton-value OR templates supply the stated Boolean-parameter use case.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#comparison-component-boundary-interpolation",
-        "https://kbr.is-a.dev/math-research/#boundary-component-source-transfer"
+        "https://kbr.dev/noemesis/#comparison-component-boundary-interpolation",
+        "https://kbr.dev/noemesis/#boundary-component-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -844,8 +844,8 @@
       "type": "depends_on",
       "scope": "Uses qualified one-boundary source transfer and retention hypotheses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#one-boundary-affine-comparison-compression",
-        "https://kbr.is-a.dev/math-research/#boundary-component-source-checks"
+        "https://kbr.dev/noemesis/#one-boundary-affine-comparison-compression",
+        "https://kbr.dev/noemesis/#boundary-component-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -870,8 +870,8 @@
       "type": "applies",
       "scope": "Finite checks include positive-inconsistent, containment and full-field covering type certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#one-boundary-affine-comparison-compression",
-        "https://kbr.is-a.dev/math-research/#boundary-component-source-checks"
+        "https://kbr.dev/noemesis/#one-boundary-affine-comparison-compression",
+        "https://kbr.dev/noemesis/#boundary-component-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -896,9 +896,9 @@
       "type": "cites",
       "scope": "Resolution rule interface reviewed in the historical publication audit.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -923,9 +923,9 @@
       "type": "cites",
       "scope": "Semantic weakening interface reviewed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -950,9 +950,9 @@
       "type": "cites",
       "scope": "Alternative two-premise convention reviewed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -977,9 +977,9 @@
       "type": "cites",
       "scope": "Usual-CNF initial encoding and ordinary image degrees reviewed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1004,9 +1004,9 @@
       "type": "cites",
       "scope": "Complete old annihilator constraints reviewed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1031,9 +1031,9 @@
       "type": "cites",
       "scope": "Residual row-set extension scope reviewed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1058,9 +1058,9 @@
       "type": "cites",
       "scope": "Separating direction reviewed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1085,9 +1085,9 @@
       "type": "cites",
       "scope": "Literal ordinary restriction kernel and weighted replay reviewed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1112,7 +1112,7 @@
       "type": "cites",
       "scope": "Clarifies that restricted-rank nonpreservation does not negate ordinary Frege encoding reduction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unary-to-bit-Frege-encoding-clarification"
+        "https://kbr.dev/noemesis/#unary-to-bit-Frege-encoding-clarification"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1137,7 +1137,7 @@
       "type": "cites",
       "scope": "Supplements preceding provisional literature comparison without replacing it.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature"
+        "https://kbr.dev/noemesis/#publication-additional-regularity-literature"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1162,9 +1162,9 @@
       "type": "cites",
       "scope": "Regular size and unrestricted affine-width bounds; not unrestricted superpolynomial size.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1189,9 +1189,9 @@
       "type": "cites",
       "scope": "Bit-PHP bounds restricted by proof-DAG depth.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1216,9 +1216,9 @@
       "type": "cites",
       "scope": "Merged conference depth-restricted size result and historical introduction attribution.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1243,9 +1243,9 @@
       "type": "cites",
       "scope": "Exact source calculus and explicit general-size open-problem context.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1270,9 +1270,9 @@
       "type": "cites",
       "scope": "Imported residual matching filling scope checked by the historical audit.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
-        "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict"
+        "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
+        "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1297,7 +1297,7 @@
       "type": "cites",
       "scope": "Attribution of familiar bit-label substitution; current Frege transfer argument is supplied locally.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unary-to-bit-Frege-encoding-clarification"
+        "https://kbr.dev/noemesis/#unary-to-bit-Frege-encoding-clarification"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1322,7 +1322,7 @@
       "type": "cites",
       "scope": "Regular-versus-general separation, not unrestricted hard instances.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature"
+        "https://kbr.dev/noemesis/#publication-additional-regularity-literature"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1347,7 +1347,7 @@
       "type": "cites",
       "scope": "Nearly quadratic proof-depth bound retains a depth restriction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature"
+        "https://kbr.dev/noemesis/#publication-additional-regularity-literature"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1372,7 +1372,7 @@
       "type": "cites",
       "scope": "Tree-like width-restricted tradeoffs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature"
+        "https://kbr.dev/noemesis/#publication-additional-regularity-literature"
       ],
       "review_status": "reviewed",
       "review": {

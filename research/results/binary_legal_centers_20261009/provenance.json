@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_legal_centers_20261009/claim-spec.json",
-      "bytes": 2565,
-      "sha256": "13d6c99d0066326f95917150183bdd7a95df9d2f4a3ce9f0355787342ec856d1"
+      "bytes": 2555,
+      "sha256": "2659c699d0d12fe9de4f0dd82a2a08dd36cb06c0e72bb893b9b244e354b6e2b1"
     },
     {
       "path": "research/results/binary_legal_centers_20261009/entry.html",

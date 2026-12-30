@@ -1,6 +1,6 @@
 # Functional auxiliary base and signed-literal restrictions
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-functional-literal-restrictions)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-functional-literal-restrictions)
 contains the full statements and proofs. An explicit functional auxiliary base
 retains Razborov's PC degree lower bound. Matching-switch and negative-survival
 counts give simultaneous coverage of every polynomial-size literal collection

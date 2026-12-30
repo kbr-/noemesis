@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Twist-averaged extraction](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-twist-averaged-extraction)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-twist-averaged-extraction"],
+    "record": "[Twist-averaged extraction](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-twist-averaged-extraction)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-twist-averaged-extraction"],
     "label": "Recovering sums from a mean square over rows written as a power part times a primitive part: an inequality for all primitive parts at once, a two-sided form under a sieve for primitive rows, and the family of heights as the case without recurrence"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

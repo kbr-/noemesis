@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Complete dimension-eight normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees)",
+    "record": "[Complete dimension-eight normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees)",
     "label": "Complete dimension-eight normality",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees",
       "results/bmd-eight-low-complement-20261006/inventory.txt",
       "results/bmd-eight-low-complement-20261006/inventory.gp",
       "results/bmd-eight-low-complement-20261006/certificates.txt",
@@ -104,7 +104,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-pure-power-repair",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-pure-power-repair",
           "results/bmd-eight-exceptional-deformation-20261006/kernel.txt",
           "results/bmd-eight-exceptional-deformation-20261006/high-cuts.txt",
           "results/bmd-eight-exceptional-deformation-20261006/first-variation.txt",
@@ -125,7 +125,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ternary-all-degrees",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ternary-all-degrees",
           "results/bmd-eight-ternary-low-20261006/certificates.txt",
           "results/bmd-eight-ternary-low-20261006/review.txt",
           "results/bmd-20261005-f/direct-eval.txt"
@@ -140,7 +140,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-quinary-all-degrees",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-quinary-all-degrees",
           "results/bmd-eight-quinary-low-20261006/certificates.txt",
           "results/bmd-eight-quinary-low-20261006/review.txt"
         ],
@@ -154,7 +154,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-degrees",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-degrees",
           "tools/bmd_seven_low_degree_certificates_20261005.gp",
           "results/bmd-seven-low-degrees-20261005/certificates.txt",
           "results/bmd-20261009-ab/coface.txt",

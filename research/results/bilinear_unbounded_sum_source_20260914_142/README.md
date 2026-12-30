@@ -1,6 +1,6 @@
 # Disjoint leading pairs with shared quadratic tails
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-leading-pair-unbounded-sums)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-leading-pair-unbounded-sums)
 proves a working all-prime criterion for complete one-level quadratic sources
 and applies it to actual two-level unbounded sums. The inputs retain their
 shared tails: a reduction only needs disjoint leading quadratic monomials,

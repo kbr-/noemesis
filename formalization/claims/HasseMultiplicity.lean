@@ -1,6 +1,6 @@
 /-
 Claim: supporting module for third-party:DKSS-multiplicity-schwartz-zippel and thm:binary-multiplicity-degree-formula
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-lean-multiplicity-schwartz-zippel
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-lean-multiplicity-schwartz-zippel
 Scope: Hasse multiplicity of a formal multivariate polynomial at a point, defined as the order (least total
 degree of a nonzero coefficient, ⊤ for zero) of the Taylor shift P(a + x); coefficient characterization,
 behaviour under sums, products (superadditive, additive over a domain), constants and renaming.

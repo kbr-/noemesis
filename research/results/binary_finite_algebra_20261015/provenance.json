@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "research/results/binary_finite_algebra_20261015/claim-report.json",
-      "bytes": 5639,
-      "sha256": "21469a66bb29597442eb75640b1222148ef17c5e92d95e95cd6aedf2801c4a64"
+      "bytes": 5634,
+      "sha256": "2cf278769d1869d47bfa51089275b552c830b7d4b3c0877f4903f474d536da2c"
     },
     {
       "path": "research/results/binary_finite_algebra_20261015/claim-request.json",
-      "bytes": 17189,
-      "sha256": "efaf85c4175c7258dbf438f337399df4e9eba579eeff9658c021f4621a2de484"
+      "bytes": 17159,
+      "sha256": "1340d428a6a44f75e9218cd37110a720300a6a7066c03598b9fdfa5a96eb5385"
     },
     {
       "path": "research/results/binary_finite_algebra_20261015/claim-spec.json",
-      "bytes": 3825,
-      "sha256": "f39a921bd3c6fa8fea9cb922319419c70a4e11632f6f0a74f61ba69598c7e196"
+      "bytes": 3815,
+      "sha256": "bc270cb61b7e8c92b3a88f42016bc586e9e76b1697b6de073d59e9272ff7339c"
     },
     {
       "path": "research/results/binary_finite_algebra_20261015/dependency-source-statements.txt",

@@ -1,7 +1,7 @@
 # Independent targets after conditioning
 
 Full statements and proofs appear in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-conditioned-bit-quotient).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-conditioned-bit-quotient).
 The checks cover Boolean multiplication, bounded-row-degree coefficient duals,
 an actual compact-PHP relation outside the sufficient range, and exact formulas.
 They do not construct a large PHP quotient, the earlier existential weight, or

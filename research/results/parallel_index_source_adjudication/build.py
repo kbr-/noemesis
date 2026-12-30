@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'tools'))
 from claim_registry import load,validate,write_json
 from claim_reviews import make_review,Evidence
-p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);a=p.parse_args();folder=Path(__file__).parent;data=load();claims={c['id']:c for c in data['claims']};rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();passages=json.loads((folder/'passages.json').read_text())['passages'];WEB='https://kbr.is-a.dev/math-research/#'
+p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);a=p.parse_args();folder=Path(__file__).parent;data=load();claims={c['id']:c for c in data['claims']};rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();passages=json.loads((folder/'passages.json').read_text())['passages'];WEB='https://kbr.dev/noemesis/#'
 # Per candidate: label, exact historical scope, assessment, status, topics, significance rationale.
 specs=[
 (1,'prop:two-input-companion-factor-gap','For two binary affine inputs f,g, coefficients 1+g and 1 give factor H=(1+f)(1+g) whose companion products have Boolean NS certificates through three; on the saved first spread pair H is outside the base degree-two space.','Recorded analytic positive control plus a previously certified spread obstruction; not a claim of low-degree annihilation for all inputs of the larger spread tuple.','working_proof',['ens','polynomial-calculus','degree-accounting'],'general_tool','Separates cheap companion products from a cheap common factor in the exact substitution interface.'),

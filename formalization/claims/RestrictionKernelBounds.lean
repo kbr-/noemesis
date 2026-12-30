@@ -1,6 +1,6 @@
 /-
 Claim: lem:ordinary-restriction-kernel-bound
-Source: https://kbr.is-a.dev/math-research/#lean-ordinary-restriction-kernel-bound
+Source: https://kbr.dev/noemesis/#lean-ordinary-restriction-kernel-bound
 Scope: Concrete binomial/exponential and ceil-square-root-log bounds for the ordinary restriction dimension comparison.
 Declarations: MathResearch.restriction_choose_exp_bound MathResearch.kernel_ceil_exp_bound MathResearch.restriction_high_rank_bound MathResearch.kernelDegree_pos MathResearch.kernel_dimension_bound MathResearch.kernel_square_exp_bound MathResearch.kernel_ceil_square MathResearch.kernel_dimension_bound_of_square
 -/

@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/ac2_route_review_20261014/blind-results.txt",
-      "bytes": 4044,
-      "sha256": "b0cb7fa35425e5b35fa5bc26c0dca16826fd580fdb466e2677e53bc4f4841421"
+      "bytes": 4004,
+      "sha256": "e7966a10737eb34dad2f7d6714149f6b46eba188b2a6327acef3c58c28094ce9"
     },
     {
       "path": "research/results/ac2_route_review_20261014/defect-proof.txt",
@@ -43,8 +43,8 @@
     },
     {
       "path": "research/results/ac2_route_review_20261014/review-statements.txt",
-      "bytes": 8492,
-      "sha256": "ce3429c787bbde81a9279439c3008fc71d707b50fba3d01f3568d9f2176aca26"
+      "bytes": 8432,
+      "sha256": "b6862672ef2015280f5057c9af80e83bf6e148f35db8bd8f239a103d723ef545"
     },
     {
       "path": "research/results/ac2_route_review_20261014/review.txt",

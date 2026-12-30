@@ -13,18 +13,18 @@
     },
     {
       "path": "research/results/binary_inverse_counter_20261015/claim-report.json",
-      "bytes": 7308,
-      "sha256": "0f91567629717e8d6cc70d01ff15d8ad7c7a6ad45a29a76545df354296e7b90b"
+      "bytes": 7303,
+      "sha256": "640061406f27f7a8895e60bb2793516f08b0a51b3ea8e80b375669912dd3cea4"
     },
     {
       "path": "research/results/binary_inverse_counter_20261015/claim-request.json",
-      "bytes": 30631,
-      "sha256": "eac18aae4e21e8987fc570f3f8778995e56ac5eb1df5ea68b56cc199a25a5ef6"
+      "bytes": 30571,
+      "sha256": "dc7a2f3beb4074db3b813dfa940c84f19b90e08fa96a5655a62c9878acaf0af6"
     },
     {
       "path": "research/results/binary_inverse_counter_20261015/claim-spec.json",
-      "bytes": 4751,
-      "sha256": "50792611ce7afb1e2423988113cfee44c408e9fd7fb72f853f78ddc681fd3d02"
+      "bytes": 4741,
+      "sha256": "63de26037bed0a3b14715d07f65319ce8944cf24d71cd3b98707ec6aee9a609c"
     },
     {
       "path": "research/results/binary_inverse_counter_20261015/completion_check.sing",
@@ -38,8 +38,8 @@
     },
     {
       "path": "research/results/binary_inverse_counter_20261015/dependency-cnf.html",
-      "bytes": 1072,
-      "sha256": "7ebb2e384e0547bf2dfada99033d98c757b2d3579652111336422046fead4279"
+      "bytes": 1062,
+      "sha256": "98fe5b34e5faf24738e6dd50f6a51e34352587c866ff55ef4bfd8035c6312eb2"
     },
     {
       "path": "research/results/binary_inverse_counter_20261015/dependency-normalization.html",

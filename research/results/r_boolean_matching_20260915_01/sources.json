@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "formalization/claims/BooleanReduction.lean",
-      "bytes": 9382,
-      "sha256": "4e5d93eb2510b5ae15056910087019da701f0250b59ac78421094e7ec885438f"
+      "bytes": 9372,
+      "sha256": "ab4f5e72e4f59d1cdb1cf1e49b23ecc42af22a69f8bd6a9224b608277d36d936"
     },
     {
       "path": "formalization/claims/PolynomialCalculus.lean",
-      "bytes": 5091,
-      "sha256": "d4497f46ac69b42c808a710af8a5b8ffb82225abcb4888d15269d09a683a9e85"
+      "bytes": 5081,
+      "sha256": "0bb63500fcca38fba929e6326cbdbb1de5d97cad34e229b81236919d46b927eb"
     },
     {
       "path": "formalization/claims/PolynomialCalculusReuse.lean",
-      "bytes": 3778,
-      "sha256": "532576bb740b1b2f356e26a2929e054a8916e09bbd9d12e1318bf5ae856f7750"
+      "bytes": 3768,
+      "sha256": "8f2277270f3c2840360c5ba4a71c857cf7dd1e44334f733cffc4e53ed250d4fd"
     },
     {
       "path": "php_codex_handoff/manuscript/chapters/01_foundations.md",

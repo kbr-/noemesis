@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_conditioned_batch_test_20261010/claim-spec.json",
-      "bytes": 2167,
-      "sha256": "8ed4a6be432a3c3746198fb0d97dd6d9e5a421aebff9fc76c5cbcbe4a392de0c"
+      "bytes": 2157,
+      "sha256": "f966cc05bb5e12eff0b5fa69f1557e8a15fa82464c7f5f05e85fe02433feb492"
     },
     {
       "path": "research/results/binary_conditioned_batch_test_20261010/entry.html",

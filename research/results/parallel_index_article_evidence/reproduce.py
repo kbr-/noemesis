@@ -22,7 +22,7 @@ elif sys.argv[1]=='new':
  d['claims']=[c]
  (root/'notebook.html').write_text('<section id="research-record">\n<article id="entry-fixture" data-kind="research" data-route="side-test" data-claims="lem:fixture">\n<p class="entry-meta">Status: working fixture.</p>\n<p>Mathematical statement unchanged.</p>\n<!-- TIMING fixture_turn -->\n</article>\n</section>\n')
  e=Evidence(root)
- for f in FIELDS:c['reviews'][f]=make_review(d,c,f,['https://kbr.is-a.dev/math-research/#entry-fixture'],revision='a'*40,date='2026-09-19',reviewer='Fixture',note='Inspected isolated fixture.',evidence=e)
+ for f in FIELDS:c['reviews'][f]=make_review(d,c,f,['https://kbr.dev/noemesis/#entry-fixture'],revision='a'*40,date='2026-09-19',reviewer='Fixture',note='Inspected isolated fixture.',evidence=e)
 else:
  d=json.loads(p.read_text());print(json.dumps(coverage(d,root)));raise SystemExit
 p.write_text(json.dumps(d));(root/'research/CLAIM_INDEX.md').write_text(render(d))

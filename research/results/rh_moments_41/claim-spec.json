@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Endpoint moment order](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-endpoint-moment-order)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-endpoint-moment-order"],
+    "record": "[Endpoint moment order](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-endpoint-moment-order)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-endpoint-moment-order"],
     "label": "Endpoint moment order"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

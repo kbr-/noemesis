@@ -1,6 +1,6 @@
 /-
 Claim: third-party:chessboard-homological-bound
-Source: https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound
+Source: https://kbr.dev/noemesis/#lean-chessboard-homological-bound
 Scope: Full F₂ homological chessboard bound for every positive rectangular board, expressed as augmented cycle filling in every cell count k < min(a,b,floor((a+b+1)/3)). Homotopical connectivity is not claimed.
 Declarations: MathResearch.ThirdParty.Augmented.chessboard_homological_bound
 -/

@@ -1,6 +1,6 @@
 /-
 Claim: lem:binary-semantic-affine-cover
-Source: https://kbr.is-a.dev/math-research/#binary-semantic-affine-cover
+Source: https://kbr.dev/noemesis/#binary-semantic-affine-cover
 Scope: Binary semantic inference reduces to one weakening or two weakenings and one resolution; the basic derivation is sound and introduces at most two auxiliary clauses. Affine restriction preserves semantic inference. Compressed premises and conclusion each have at most dim(V)+1 literals. Separator, translation, and registry-description bounds are in dependency files. The concrete PC-degree simulation is not formalized here.
 Declarations: MathResearch.binary_semantic_affine_cover MathResearch.binary_semantic_three_steps MathResearch.parity_derivation_sound MathResearch.binary_auxiliary_count MathResearch.binary_semantic_restriction MathResearch.binary_semantic_compressed
 -/

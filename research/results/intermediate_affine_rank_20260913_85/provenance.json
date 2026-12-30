@@ -4,17 +4,17 @@
     {
       "path": "research/results/affine_MOD_restrictions_20260912_75/provenance.json",
       "bytes": 1288,
-      "sha256": "9024facf2fb4fb15d91568f02c118c40f236c526fc2bfd8d058b7fa674c2f8f3"
+      "sha256": "48a58efaf01d77a39225f32d4bbc01cc8bf6793900845bcf5201bc42ef068921"
     },
     {
       "path": "research/results/affine_NS_PC_bridge_20260913_84/provenance.json",
       "bytes": 1462,
-      "sha256": "fe4149d9b026d2970cf0e797808bfa3ba964fce5e6c3d1d993cee894c7b9b3a3"
+      "sha256": "d6d1495c14bf015f2a8f669337ba29ff87c873d2e40a362aececff2f8c5da05b"
     },
     {
       "path": "research/results/intermediate_affine_rank_20260913_85/README.md",
-      "bytes": 4255,
-      "sha256": "a9bb7cd56af1fdaf49adf397af08cca0a490584f55b1e47102406b0836762d9a"
+      "bytes": 4250,
+      "sha256": "3694a10861502ff42fe9a6eb7fef2c945a29420d24bdc31ecce5ec354ae4d7a6"
     },
     {
       "path": "research/results/intermediate_affine_rank_20260913_85/multiscale-checks.jsonl",

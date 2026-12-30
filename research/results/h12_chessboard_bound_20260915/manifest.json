@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "formalization/third-party-claims/ChessboardHomology.lean",
-      "bytes": 4959,
-      "sha256": "8cf486d72f25dc5c75246978a70d86fc2140896c9bfa83d1a92c0aecbcd5051f"
+      "bytes": 4949,
+      "sha256": "4fab7e2ee2c602b30d7ae0b20bb16aeba02c5071754e2aa435ba2f9ce648bd32"
     },
     {
       "path": "research/results/h12_chessboard_bound_20260915/scope.md",

@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/bmd-paired-source-recursion-20261006/claim-spec.json",
-      "bytes": 12293,
-      "sha256": "60b469227743acd88bb160ae46ad9e75201e54ce577e76108e7cab1dd0747ed5"
+      "bytes": 12193,
+      "sha256": "84bc186c7fc4f4dbc39c6581b440bc88b098fae137e3ffc1e9c081d27a4cbbfe"
     },
     {
       "path": "research/results/bmd-paired-source-recursion-20261006/controls.txt",

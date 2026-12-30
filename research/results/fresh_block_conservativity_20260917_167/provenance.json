@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/fresh_block_conservativity_20260917_167/README.md",
-      "bytes": 2423,
-      "sha256": "da6b8bbff25134950707b38d37e59919f2205ffdbf8f07c3126475e886829573"
+      "bytes": 2413,
+      "sha256": "5c2f46609188fc537af3594eb7007b75ea52ed200f09aae54966334d5ada8d81"
     },
     {
       "path": "research/results/fresh_block_conservativity_20260917_167/conservativity.jsonl",

@@ -1,7 +1,7 @@
 # Private MOD frontiers in the inherited occurrence schedule
 
 Recorded 11 September 2026. Full working statements and proofs are in
-[the notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-private-mod-frontiers).
+[the notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-private-mod-frontiers).
 The result integrates the matched frontier rule into the PC simulation. It does
 not establish coverage of every wide block or remove every surviving canonical
 copy of a selected formula.

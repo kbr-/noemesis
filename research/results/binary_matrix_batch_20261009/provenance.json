@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_matrix_batch_20261009/claim-spec.json",
-      "bytes": 5517,
-      "sha256": "e576f2b730ca465803fd6397362a466bffd742d50aa2f234992e9f11b00f03d6"
+      "bytes": 5507,
+      "sha256": "2e9959258a2d3aeb02c4fc06c36e6433cdb8881ef6c1e5f5abe9dc2ede13cabe"
     },
     {
       "path": "research/results/binary_matrix_batch_20261009/column_controls.g",
@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/binary_matrix_batch_20261009/entry.html",
-      "bytes": 15171,
-      "sha256": "b674e360eafb4d40d6b4fc1f8e31c0a9bc5964e8fc8fd095e7f0e5167aacbeec"
+      "bytes": 15166,
+      "sha256": "6228d57750ad0ca0165d90d9f8ed9f565067041f0db17e88890532f52d5fc535"
     },
     {
       "path": "research/results/binary_matrix_batch_20261009/next.html",

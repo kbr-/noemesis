@@ -1,6 +1,6 @@
 # Both-endpoints rule: scenarios and round-trip tests
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-both-endpoints-rule) records the
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-both-endpoints-rule) records the
 results. All runs use exact integer arithmetic and complete enumeration.
 
 - `scenario_column.json`: `python3 research/tools/check_adaptive_rule_counterexample.py --L 4 --L2 3

@@ -1,6 +1,6 @@
 /-
 Claim: cor:binary-multiplicity-degree-extended-range
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-extended-range
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-extended-range
 Scope: For n ≥ 1 and 1 ≤ k < 3·2^(n−1), the minimum degree of a k-admissible polynomial over F_2 in n
 variables is exactly 2k + n − 2 − ⌊log₂ k⌋. Below 2^(n−1) this is the degree formula; for
 2^(n−1) ≤ k < 3·2^(n−1) the note's bound 2k − ⌊k/2^(n−1)⌋ meets the construction.

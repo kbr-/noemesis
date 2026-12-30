@@ -1,6 +1,6 @@
 /-
 Claim: lem:squarefree-forbidden-pair-certificate
-Source: https://kbr.is-a.dev/math-research/#lean-squarefree-forbidden-pair-certificate
+Source: https://kbr.dev/noemesis/#lean-squarefree-forbidden-pair-certificate
 Scope: Any squarefree monomial containing an explicitly supplied distinct forbidden pair has an ordinary NS certificate through its cardinality, over F₂.
 Declarations: MathResearch.PolynomialCalculus.supportMonomial_pair_factor MathResearch.PolynomialCalculus.supportMonomial_pair_ns
 -/

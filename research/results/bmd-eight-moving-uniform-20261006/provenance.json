@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/bmd-eight-moving-uniform-20261006/claim-spec.json",
-      "bytes": 6949,
-      "sha256": "e161f60c4f623e71d6d8910bf13b4506b43f987c068d770d5b2bba4167e3ab06"
+      "bytes": 6909,
+      "sha256": "ab1f9c9705a486f50ad7ebd6f211e283e6506e6a767fac60a572bfe02fd0ef88"
     },
     {
       "path": "research/results/bmd-eight-moving-uniform-20261006/global-tail-control.txt",

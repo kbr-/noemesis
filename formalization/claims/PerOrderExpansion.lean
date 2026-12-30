@@ -1,6 +1,6 @@
 /-
 Claim: supporting module for thm:per-order-value-all-dimensions
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#binary-origin-jet-parametrization
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#binary-origin-jet-parametrization
 Scope: Over F_2 in n variables, with y_i = x_i^2 + x_i: every P has an expansion
 P = Σ_ε x^ε A_ε(y) (ε ranging over subsets of the variables, A_ε polynomials), and a nonzero
 coefficient of y^e in A_ε forces |ε| + 2|e| ≤ totalDegree P. This is the direction of part (a) of

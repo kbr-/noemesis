@@ -1,6 +1,6 @@
 /-
 Claim: lem:fresh-ENS-scalar-cleanup
-Source: https://kbr.is-a.dev/math-research/#lean-fresh-ENS-scalar-cleanup
+Source: https://kbr.dev/noemesis/#lean-fresh-ENS-scalar-cleanup
 Scope: Degree-preserving ordinary PC deletion of zero and binary unit-span fresh blocks, with all companion and coefficient Boolean axioms; retained polynomials unchanged.
 Declarations: MathResearch.freshENSScalar_old MathResearch.freshENS_scalar_cleanup MathResearch.freshENS_zero_cleanup MathResearch.freshENS_unit_cleanup MathResearch.freshENS_unitSpan_cleanup
 -/

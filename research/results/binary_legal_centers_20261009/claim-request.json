@@ -11,7 +11,7 @@
         "id": "prop:legal-row-centering",
         "summary": "Predictable invertible affine recentering of uniform coefficient rows preserves their joint law and every actual error-rank statistic. Over F2 in a Boolean degree-D pseudoideal, M degree-delta tuples admitting literal decompositions into degree-d references plus at most r high directions in their original constant spans have common weighted removal with r_a+t legal rows, if b+K+(r+1)delta+t*d<=D and M(1-eta)^t<1, eta=N_n(K-d)/(2N_n(K)). The common surviving weight is wf, deg f<=K; no prefix-weight survival is assumed.",
         "assessment": "Elementary probability invariance and weighted composition of existing adapted-core prefixes with conditional contraction. High directions are paid once in a deterministic prefix; later low-degree rows remain legal combinations of original inputs. Original proof degrees and earlier generator obligations remain separate. No uniformly cheap complement or unrestricted source estimate is supplied.",
-        "record": "[Legal row centers](https://kbr.is-a.dev/math-research/#entry-2026-10-09-legal-row-centers)",
+        "record": "[Legal row centers](https://kbr.dev/noemesis/#entry-2026-10-09-legal-row-centers)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,13 +86,13 @@
         "id": "lem:conditional-tilted-contraction",
         "summary": "Over any characteristic-p coefficient field, certified prime-valued inputs contract a positively degree-weighted conditional error rank by (1-1/p) z^delta H(R-delta), with one prime-field coefficient choice.",
         "assessment": "Working proof with literal Frobenius memberships, multiplication-compatible U_k and original a+R+p delta<=D ceiling. The choice is for the weighted sum, not simultaneous cutoff optima.",
-        "record": "[Conditional tilted contraction](https://kbr.is-a.dev/math-research/#entry-2026-10-07-conditional-tilted-contraction)",
+        "record": "[Conditional tilted contraction](https://kbr.dev/noemesis/#entry-2026-10-07-conditional-tilted-contraction)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-conditional-tilted-contraction"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-conditional-tilted-contraction"
           ],
           "artifacts": []
         },
@@ -107,7 +107,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-conditional-tilted-contraction"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-conditional-tilted-contraction"
           ],
           "next_action": "Bound conditional image growth or a smaller certified filtered multiplication displacement on actual retained mixtures."
         }
@@ -117,7 +117,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-conditional-tilted-contraction"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-conditional-tilted-contraction"
           ],
           "next_action": null
         },
@@ -125,7 +125,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-conditional-tilted-contraction"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-conditional-tilted-contraction"
           ],
           "next_action": null
         },
@@ -133,7 +133,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-conditional-tilted-contraction"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-conditional-tilted-contraction"
           ],
           "next_action": null
         },
@@ -141,7 +141,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-conditional-tilted-contraction"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-conditional-tilted-contraction"
           ],
           "next_action": null
         },
@@ -149,7 +149,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Partial-image contraction: new relationship with lem:partial-image-contraction. Rank-retaining weights: new relationship with lem:rank-retaining-multiplier. Representation goal review: new relationship with lem:common-kernel-blowups. Direct input shortening: new relationship with cor:input-row-shortening. Weighted chain branches: new relationship with lem:surviving-branch-removal. Weighted map descent: new relationship with thm:weighted-map-binary-descent. Weighted feature pullback: new relationship with lem:weighted-feature-removal. Legal row centers: new relationship with prop:legal-row-centering.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-conditional-tilted-contraction"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-conditional-tilted-contraction"
           ],
           "next_action": null
         }
@@ -160,7 +160,7 @@
         "id": "lem:rank-adapted-original-source-prefixes",
         "summary": "An affine core plus selected original nonlinear inputs yields complete original-input profiles when its cost fits the source weight",
         "assessment": "New prefix pullback with individual degree accounting; adapted inverse representations are essential to the stated proof",
-        "record": "[Proof](https://kbr.is-a.dev/math-research/#rank-adapted-original-source-prefixes)",
+        "record": "[Proof](https://kbr.dev/noemesis/#rank-adapted-original-source-prefixes)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -181,7 +181,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#rank-adapted-original-source-prefixes"
+            "https://kbr.dev/noemesis/#rank-adapted-original-source-prefixes"
           ],
           "next_action": null
         }
@@ -191,7 +191,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Rank-adapted original prefixes preserve individual input budgets with necessary inverse-basis pullback. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#rank-adapted-original-source-prefixes"
+            "https://kbr.dev/noemesis/#rank-adapted-original-source-prefixes"
           ],
           "next_action": null
         },
@@ -207,7 +207,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Rank-adapted original prefixes preserve individual input budgets with necessary inverse-basis pullback. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#rank-adapted-original-source-prefixes"
+            "https://kbr.dev/noemesis/#rank-adapted-original-source-prefixes"
           ],
           "next_action": null
         },
@@ -215,7 +215,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Rank-adapted original prefixes preserve individual input budgets with necessary inverse-basis pullback. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#rank-adapted-original-source-prefixes"
+            "https://kbr.dev/noemesis/#rank-adapted-original-source-prefixes"
           ],
           "next_action": null
         },
@@ -223,7 +223,7 @@
           "state": "reviewed",
           "note": "Degree-ordered adapted basis coefficients pull the existing product-profile witnesses back to original input budgets. Integrated only after pinned core/source validation. Legal row centers: new relationship with prop:legal-row-centering.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#rank-adapted-original-source-prefixes"
+            "https://kbr.dev/noemesis/#rank-adapted-original-source-prefixes"
           ],
           "next_action": null
         }
@@ -234,13 +234,13 @@
         "id": "lem:costed-retained-input-basis",
         "summary": "A fresh complete ENS level can be reduced to degree-adapted selected input tuples modulo supplied retained NS residual certificates at additive proof-degree loss Delta=max(0,c_ai+w_a_prime-e_ai), simultaneously across all blocks.",
         "assessment": "Working NS/PC reduction over every prime: selected inputs are actual source positions, g_ai=sum lambda f_aj+u_ai with selected degrees <=d_ai and u_ai in I_c_ai(Gamma). Keep their coefficient positions and zero all others, obtaining the selected product exactly. Original companion images have target certificates through max(e_ai,c_ai+w_a_prime), fields rename or vanish, and original proof cofactors or PC replay give D+Delta. An empty selected tuple has product one and w_a_prime=0. A degree-ordered quotient basis supplies the degree adaptation, but residual certificates and quotient dimensions are not automatic.",
-        "record": "[Flat-partition high-rank control and costed quotient](https://kbr.is-a.dev/math-research/#costed-retained-input-basis)",
+        "record": "[Flat-partition high-rank control and costed quotient](https://kbr.dev/noemesis/#costed-retained-input-basis)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Symbolic source identities and complete proof-degree ledger; no Lean or numerical verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-private-parent-high-test"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-private-parent-high-test"
           ],
           "artifacts": []
         },
@@ -256,7 +256,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-private-parent-high-test"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-private-parent-high-test"
           ],
           "next_action": null
         }
@@ -266,7 +266,7 @@
           "state": "reviewed",
           "note": "Working NS/PC reduction over every prime: selected inputs are actual source positions, g_ai=sum lambda f_aj+u_ai with selected degrees <=d_ai and u_ai in I_c_ai(Gamma). Keep their coefficient positions and zero all others, obtaining the selected product exactly. Original companion images have target certificates through max(e_ai,c_ai+w_a_prime), fields rename or vanish, and original proof cofactors or PC replay give D+Delta. An empty selected tuple has product one and w_a_prime=0. A degree-ordered quotient basis supplies the degree adaptation, but residual certificates and quotient dimensions are not automatic.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-private-parent-high-test"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-private-parent-high-test"
           ],
           "next_action": null
         },
@@ -274,7 +274,7 @@
           "state": "reviewed",
           "note": "Exact informal algebra only; prior comparison proofs are reused, not reported as new finite checks or Lean verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-private-parent-high-test"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-private-parent-high-test"
           ],
           "next_action": null
         },
@@ -282,7 +282,7 @@
           "state": "reviewed",
           "note": "Complete ENS inputs, retained consequence costs, affine-flat values and original-degree source maps.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-private-parent-high-test"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-private-parent-high-test"
           ],
           "next_action": null
         },
@@ -290,7 +290,7 @@
           "state": "reviewed",
           "note": "Makes cheap value-relation preprocessing legal with exact original-degree accounting and no sum over the number of fresh blocks; it does not itself provide a high-case separator.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-private-parent-high-test"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-private-parent-high-test"
           ],
           "next_action": null
         },
@@ -298,8 +298,8 @@
           "state": "reviewed",
           "note": "Existing scope unchanged; the certified PHP-quotient application was reviewed with its prior source conversion and explicit remaining high-rank gap. Profile architecture review: new relationship with prop:uniform-profile-gap. Minimal clause pruning: new relationship with lem:ideal-input-pruning. Legal row centers: new relationship with prop:legal-row-centering.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#costed-retained-input-basis",
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#PHP-quotient-rank-selector-exclusion"
+            "https://kbr.dev/noemesis/#costed-retained-input-basis",
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#PHP-quotient-rank-selector-exclusion"
           ],
           "next_action": null
         }
@@ -310,7 +310,7 @@
         "id": "lem:surviving-branch-removal",
         "summary": "Over F2 in a Boolean degree-D pseudoideal, finitely many degree-b weights with nonvanishing sum and weighted agreements of M actual degree-delta tuples with branch reference tuples of degree r admit one surviving branch, legal constant t-row choices and a degree-K multiplier when b+K+(t+1)delta<=D and M(1-eta)^t<1, eta=N_v(K-r)/(2N_v(K)). Branch count is absent; only one branch is selected.",
         "assessment": "Working composition of pseudoideal weighted contraction and explicit indexed-input telescoping, passed by the sole medium reviewer. Branch idempotence/orthogonality and large branch dimension are unnecessary. Actual degree remains charged in the comparison buffer; this is not a coefficient choice valid on every branch.",
-        "record": "[Weighted chain branches](https://kbr.is-a.dev/math-research/#entry-2026-10-08-weighted-chain-branches)",
+        "record": "[Weighted chain branches](https://kbr.dev/noemesis/#entry-2026-10-08-weighted-chain-branches)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

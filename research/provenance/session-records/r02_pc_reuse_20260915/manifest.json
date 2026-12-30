@@ -12,16 +12,16 @@
   {
     "original_path": "logs/r02_pc_reuse_20260915-ed306a0a48.output.txt",
     "canonical_path": "results/r02_pc_reuse_20260915/lean-verification.txt",
-    "sha256": "2331533e8d2073c4238b88edc9e3d605607c0e0374866544bf7cc895602467e8"
+    "sha256": "28356c31e1e9df2f61eabf109cac0a8d3b1e297bc1592ff86f258e0089bdb27e"
   },
   {
     "original_path": "logs/r02_pc_reuse_20260915-ca80e1e9c2.output.txt",
     "canonical_path": "results/r02_pc_reuse_20260915/lean-verification-retry.txt",
-    "sha256": "10069a0b214f1e209bc25692a6bba7efd4e6eb58ee86aa14b32b617af0f5fb08"
+    "sha256": "9592bfdcb6f2b59c0b8d9f6d027fb47a6efa4ee17a94d3aef97fe4c0d5584c2d"
   },
   {
     "original_path": "logs/r02_pc_reuse_20260915-e0c9c25b74.output.txt",
     "canonical_path": "results/r02_pc_reuse_20260915/lean-verification-final.txt",
-    "sha256": "4f1e0d5409b456e1b0b0556080a471516ecad11561f38783fffb5db01245e9eb"
+    "sha256": "cb7eb6386ddbfaea5ae28e4631818409388240afb4be5bdb79b9aa1a35d5ba64"
   }
 ]

@@ -1,6 +1,6 @@
 # Constant accuracy for the complete affine endpoint
 
-The [notebook theorem](https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion)
+The [notebook theorem](https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion)
 completes the row-cap-two dimension and residual-board arguments from cycle 134.
 Polynomially many complete affine-bit blocks have no polylog-degree PC
 refutation at constant accuracy h=2*(p-1), for each fixed prime p.

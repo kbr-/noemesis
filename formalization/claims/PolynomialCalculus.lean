@@ -1,7 +1,7 @@
 /-
 Claim: def:ordinary-polynomial-proof-foundations
 Kind: interface
-Source: https://kbr.is-a.dev/math-research/#ordinary-polynomial-proof-foundations
+Source: https://kbr.dev/noemesis/#ordinary-polynomial-proof-foundations
 Scope: Ordinary polynomial PC and degree-truncated NS interfaces over a field, with Boolean, weak unary, functional unary, and binary compact bases. Natural total degree assigns degree zero to zero. No PC=NS assertion is made. Finite-variable applications instantiate V by a finite type; the core also permits infinite variable types.
 Declarations: MathResearch.PolynomialCalculus.Derives MathResearch.PolynomialCalculus.degreeSpace MathResearch.PolynomialCalculus.pcSpace MathResearch.PolynomialCalculus.nsSpace MathResearch.PolynomialCalculus.booleanBase MathResearch.PolynomialCalculus.unaryBase MathResearch.PolynomialCalculus.functionalUnaryBase MathResearch.PolynomialCalculus.compactBitBase MathResearch.PolynomialCalculus.Derives.degree_le MathResearch.PolynomialCalculus.Derives.mono MathResearch.PolynomialCalculus.mem_pcSpace MathResearch.PolynomialCalculus.nsSpace_le_degreeSpace MathResearch.PolynomialCalculus.degreeSpace_eq_restrictTotalDegree MathResearch.PolynomialCalculus.nsSpace_mono MathResearch.PolynomialCalculus.nsSpace_generator
 -/

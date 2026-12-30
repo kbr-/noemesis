@@ -1,6 +1,6 @@
 /-
 Claim: lem:compact-bit-ordinary-PC-decoder
-Source: https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder
+Source: https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder
 Scope: For ℓ≥2, original-degree NS axiom-image certificates and degree-preserving transfer of arbitrary compact-base PC consequences to the functional unary base. Uses the separately verified all-ℓ injective degree-preserving coordinate decoder.
 Declarations: MathResearch.PolynomialCalculus.compactDecoder_boolean_ns MathResearch.PolynomialCalculus.compactDecoder_collision_ns MathResearch.PolynomialCalculus.compactDecoder_PC
 -/

@@ -11,7 +11,7 @@
         "id": "thm:bucket-copy-lift",
         "summary": "For any binary CNF Gamma on r>=1 declared vars X, full original clause/Boolean/commutator tuple F of total formula size T, delta=max(2,widthGamma), and placeholder-homogeneous-linear NC formula certificate C of size S>=2, depth d, original syntactic degree D0, add one W copy and clauses not w_j OR x_j,not x_j OR w_j; retain all fields/commutators on both copies. This fixed copied CNF has encoding N+O(r log(r+2)). Marked leaf expansion C=sum L_a Y_i R_a and ordered copy differences give a certificate Chat=sum L_a(X)Y_i R_a(W)+sum L_a(X)F_i(X)E_Ra(X,W,U), U_j=Y_Aj+Y_Bj+Y_[xj,wj]. Full size O(S^3+ST), depth<=d+6, joint syntactic degree<=D0+delta-1; raw full-generator substitution degree<=D0+delta. Each word is X-word/one placeholder/W-word, hence semantic three-bucket order. Identifying W=X and mapping added clause/Boolean/commutator placeholders to original fields/commutators or zero takes every copied certificate back without size/depth increase and retracts Chat exactly to C. Therefore polynomial-size fixed-depth placeholder-linear certificate existence is equivalent for original and semantically three-bucket copied families with stated forward overhead. A polynomial-size logarithmic-depth syntactically abecedarian formula follows from corrected fixed-three-bucket conversion; no fixed-depth syntactic conversion, exact sequent image or hard-target conclusion.",
         "assessment": "The sole fresh-context GPT-6.1-Sol medium reviewer passed the complete marked-context and copied-CNF construction, all original label mappings, size/depth/joint/raw degree ledgers and corrected fixed-three-bucket logarithmic-depth specialization. Native free-algebra/matrix controls passed. No corrections or unused hypotheses; no fixed-depth syntactic conversion or hard-target conclusion.",
-        "record": "[Bucket copy lift](https://kbr.is-a.dev/math-research/#entry-2026-10-15-bucket-copy-lift)",
+        "record": "[Bucket copy lift](https://kbr.dev/noemesis/#entry-2026-10-15-bucket-copy-lift)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "prop:bucket-sorting-gap",
         "summary": "For t>=1 take unit CNF g,not g,u_i,v_i (i<=2t) and its copied source from bucket-copy-lift, retaining every label. Put P=product_i(u_i+v_i), J=g²+g, U_g its three-label equality certificate, D=Y_gplus+Y_gminus+P(gY_J+Y_J gprime+J U_g). D is a complete binary placeholder-linear certificate of size O(t), depth<=6 and semantic three-bucket form. Stable sorting by U variables,V variables,g,all placeholders,all right-copy variables replaces P by sum_S u_S v_complement, and remains a complete certificate. Every NC formula for the sorted D plus any correction all of whose monomials contain a commutator placeholder has at least binomial(2t,t) variable leaves, at every depth: constant restriction Y_J=1,otherY=0,g=0,gprime=1 exposes the sorted P with a permutation cut submatrix. Size upper bound O(t4^t); original/copied encoding Theta(t log(t+2)), joint degree<=2t+3, raw substituted degree<=2t+4. This is a chosen-representative/specified-correction obstruction; Y_gplus+Y_gminus is a constant-size certificate, so no all-certificate, minimum-proof or Frege lower bound follows.",
         "assessment": "The sole fresh-context GPT-6.1-Sol medium reviewer passed the complete certificate identity, exact correction class, constant restriction and standard marked-leaf cut-rank proof including inhomogeneous formulas. Native t=1,2 coefficient matrices agree. No corrections or unused hypotheses; the same CNF retains a constant-size certificate.",
-        "record": "[Bucket copy lift](https://kbr.is-a.dev/math-research/#entry-2026-10-15-bucket-copy-lift)",
+        "record": "[Bucket copy lift](https://kbr.dev/noemesis/#entry-2026-10-15-bucket-copy-lift)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "thm:shallow-noncommutative-sequent-simulation",
         "summary": "For a size-S>=2 DAG refutation of depth d in the audited binary Grochow-Pitassi sequent presentation with corrected standard odd-parity translation, the original CNF generators plus Boolean and variable commutator axioms have a placeholder-linear F2 noncommutative IPS formula of tree size O(S^12) and ordered unbounded-fan-in depth at most d+10. Ordered prefix products absorb earlier premises through Booleanity and paid commutators, avoiding DAG unrolling. No binary-fan-in constant-depth, low-PC-degree, all-prime, or new arbitrary-presentation conversion claim.",
         "assessment": "Working resource-preserving extension for the specified binary DAG sequent model, passed by the sole fresh GPT-6.1-Sol medium reviewer after explicitly retaining input-order corrections. No novelty, lower-bound, or arbitrary-presentation conversion claim.",
-        "record": "[Noncommutative depth audit](https://kbr.is-a.dev/math-research/#entry-2026-10-11-noncommutative-depth-audit)",
+        "record": "[Noncommutative depth audit](https://kbr.dev/noemesis/#entry-2026-10-11-noncommutative-depth-audit)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -234,7 +234,7 @@
         "id": "lem:sharper-ns-formula-copy",
         "summary": "Actual product degrees give NS copy ceiling 2(ell'+1)L while PC retains ceiling 2L",
         "assessment": "Working refinement of the existing recurrence",
-        "record": "[Proof](https://kbr-.github.io/math-research/#wide-ns-copy-refinement)",
+        "record": "[Proof](https://kbr-.github.io/noemesis/#wide-ns-copy-refinement)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -256,7 +256,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#wide-ns-copy-refinement"
+            "https://kbr.dev/noemesis/#wide-ns-copy-refinement"
           ],
           "next_action": null
         }
@@ -266,7 +266,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#wide-ns-copy-refinement"
+            "https://kbr.dev/noemesis/#wide-ns-copy-refinement"
           ],
           "next_action": null
         },
@@ -282,7 +282,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#wide-ns-copy-refinement"
+            "https://kbr.dev/noemesis/#wide-ns-copy-refinement"
           ],
           "next_action": null
         },
@@ -290,7 +290,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#wide-ns-copy-refinement"
+            "https://kbr.dev/noemesis/#wide-ns-copy-refinement"
           ],
           "next_action": null
         },
@@ -298,7 +298,7 @@
           "state": "reviewed",
           "note": "Reviewed the actual proof/application passages and the individually scoped roles recorded in this proposal; direct algebraic steps remain in the source, and proof-system/goal/copy hypotheses are retained. Integrated only after pinned core/source validation. Bucket copy lift: new relationship with thm:bucket-copy-lift.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#wide-ns-copy-refinement"
+            "https://kbr.dev/noemesis/#wide-ns-copy-refinement"
           ],
           "next_action": null
         }
@@ -309,7 +309,7 @@
         "id": "thm:affine-component-ranks",
         "summary": "Over any field, for P=sum_a lambda_a product_(j=1)^(q_a)(c_aj+ell_aj) in a free algebra, ell homogeneous linear, every degree-r component and nontrivial contiguous position cut 1<=p<r has coefficient matrix rank at most sum_a q_a. Group by the factor supplying the p-th selected letter; constants skipped, prefix degree p-1 and suffix degree r-p. Empty-sided cuts rank<=1, absent components zero. Therefore for each fixed graph maximum degree Delta the explicit binary complete ternary one-hot Tseitin certificate of binary-word-rank-witness, s=n+m+1, has contiguous component ranks O_Delta(s^3) after every binary affine substitution of its free letters; all original generator labels remain in underlying certificate, transformed object only analysis, no uniform growing-Delta or small fixed-depth binary witness asserted. Binary coefficient matrix rank agrees with F4 rank. In contrast H=degree-2r component of product_(j=1)^(3r)(1+X_j), r>=1, has odd/even position rank>=2^r over every field. Restrict odd letter i to X_(3i-2) or X_(3i-1), even to X_(3i-1) or X_(3i): submatrix is tensor power of [[1,1],[0,1]]. Original binary product has O(r) gate/wire formula size and depth2, so no generic polynomial interleaved component-rank upper bound holds for arbitrary shallow inhomogeneous binary formulas. Written affine substitution of max formula size a into size-S depth-d formula costs O(Sa), depth<=d+1; no free component extraction inferred. Fixed-degree and zero/constant controls retained. Does not refute a property restricted to matched small binary certificates, all-depth certificate hardness or Frege lower bound.",
         "assessment": "Passed the sole fresh-context medium review of factor-position identity with constants/cancellations, exact cut/degree bounds, fixed-Delta complete witness, binary/F4 rank, tensor submatrix, written formula ledger, nonvacuity and degenerate cases. No mathematical correction or unused hypothesis. Same reviewer approved the retained exploratory next whole-correction task and Continuing parent/child. No matched-image impossibility, free homogenization or novelty claim.",
-        "record": "[Affine component ranks](https://kbr.is-a.dev/math-research/#entry-2026-10-15-affine-component-ranks)",
+        "record": "[Affine component ranks](https://kbr.dev/noemesis/#entry-2026-10-15-affine-component-ranks)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

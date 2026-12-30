@@ -1,6 +1,6 @@
 # Signed boundaries, MOD values, and earlier-input pruning
 
-11 September 2026. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-signed-boundary-audit)
+11 September 2026. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-signed-boundary-audit)
 contains the complete arguments and their limitations. This cycle checks four
 small algebraic derivations and proves simultaneous PC removal for blocks with
 strictly earlier input proofs, including negative axiom-leaf proper copies.

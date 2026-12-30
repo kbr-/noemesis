@@ -1,6 +1,6 @@
 # Column-literal selectors and a route reassessment
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-column-literal-selector-profiles)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-column-literal-selector-profiles)
 contains the exact common-zero classification, all coefficient choices and NS
 identities, the arbitrary-partition realization, and the user's requested candid
 assessment of progress toward the lower bound.
@@ -19,9 +19,9 @@ receiving nonzero coefficients. All original companion and field budgets fit.
 No numerical run or historical suite rerun was required.
 
 Dependencies include the
-[selector-only source audit](https://kbr-.github.io/math-research/#source-selector-only-dependency),
-[conditional hybrid transfer](https://kbr-.github.io/math-research/#selector-only-hybrid-transfer),
-and [existing collision-clause map](https://kbr-.github.io/math-research/#virtual-php-affine-map).
+[selector-only source audit](https://kbr-.github.io/noemesis/#source-selector-only-dependency),
+[conditional hybrid transfer](https://kbr-.github.io/noemesis/#selector-only-hybrid-transfer),
+and [existing collision-clause map](https://kbr-.github.io/noemesis/#virtual-php-affine-map).
 
 The user questioned whether the accumulated lemmas were advancing the goal.
 The recorded assessment is that recent work mostly explored conditional tools

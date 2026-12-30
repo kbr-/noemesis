@@ -11,7 +11,7 @@
         "id": "imp:depth-preserving-IPS-simulation",
         "summary": "Imported Grochow-Pitassi Theorem2.3 (April2014 manuscript): their depth-d modular Frege presentation is polynomially simulated over F_p by depth-(d+2) IPS. The read binary sequent/3CNF proof constructs Hilbert-like certificates and includes Boolean axioms. A matching bounded-depth Hilbert-like IPS size lower bound would suffice for that Frege presentation; no low-PC-degree conclusion follows.",
         "assessment": "Established published simulation, attributed to Grochow and Pitassi. Exact statement and Section2.3 proof read; Section1.6 Hilbert-like syzygy-coset framework also read. Presentation conversion, field and hard-input certificate model must be matched. No new simulation, unrestricted IPS lower bound, or solution of the binary goal is asserted.",
-        "record": "[Source construction review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-construction-review)",
+        "record": "[Source construction review](https://kbr.dev/noemesis/#entry-2026-10-09-source-construction-review)",
         "mathematical_status": "established",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "prop:acyclic-support-gluing-failure",
         "summary": "Over any field, the normalized binary-bag tables p_(x,y)=[[1,1],[-1,0]] and q_(y,z)=[[0,0],[1,0]] have matching y-marginals(0,1), but no joint table supported within both local nonzero supports. This holds on the acyclic two-bag hypergraph.",
         "assessment": "Working elementary all-field support control. Every q-supported joint table is zero at y=0, contradicting p(0,0)=1. It does not refute the positive-real marginal theorem or rule out signed extensions that cancel on forbidden local entries. The support requirement models local allowed choices; field-valued zero marginal can conceal nonzero local weights.",
-        "record": "[Source construction review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-construction-review)",
+        "record": "[Source construction review](https://kbr.dev/noemesis/#entry-2026-10-09-source-construction-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,13 +159,13 @@
         "id": "audit:finite-field-IPS-source-scope",
         "summary": "The checked finite-field IPS results do not establish compatibility for the fixed named PHP source, whose generator list consists of polynomial-width ROABP inputs.",
         "assessment": "Bounded audit of ECCC TR25-080 plus three abstract-level screens. Its placeholder lower bounds have hard inputs; the constant-depth multilinear theorem has p>=5 and another instance. The fixed-field functional inverse argument is for a single unsatisfiable polynomial, not arbitrary multi-generator IPS or uncharged Boolean corrections.",
-        "record": "[Full record](https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope)",
+        "record": "[Full record](https://kbr.dev/noemesis/#finite-field-IPS-source-scope)",
         "mathematical_status": "context",
         "formalization": {
           "status": "not_started",
           "scope": "Recorded human argument and source-model audit only; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope"
+            "https://kbr.dev/noemesis/#finite-field-IPS-source-scope"
           ],
           "artifacts": []
         },
@@ -180,7 +180,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope"
+            "https://kbr.dev/noemesis/#finite-field-IPS-source-scope"
           ],
           "next_action": null
         }
@@ -190,7 +190,7 @@
           "state": "reviewed",
           "note": "Bounded audit of ECCC TR25-080 plus three abstract-level screens. Its placeholder lower bounds have hard inputs; the constant-depth multilinear theorem has p>=5 and another instance. The fixed-field functional inverse argument is for a single unsatisfiable polynomial, not arbitrary multi-generator IPS or uncharged Boolean corrections.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -198,7 +198,7 @@
           "state": "reviewed",
           "note": "Recorded human argument and source-model audit only; no Lean verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -206,7 +206,7 @@
           "state": "reviewed",
           "note": "Finite-field algebraic source models and exact binary linear-algebra description of affine-flat indicators.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -214,7 +214,7 @@
           "state": "reviewed",
           "note": "Prevents a specific model mismatch and records the small-input scope of the named presentation; no main-goal compatibility theorem is imported.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -222,7 +222,7 @@
           "state": "reviewed",
           "note": "Reviewed source-format relevance and matrix-program application; the matroid coefficient proof is self-contained and no source compatibility is inferred. Source construction review: new relationship with imp:depth-preserving-IPS-simulation.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         }

@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/binary_legal_design_rows_20261009/claim-request.json",
-      "bytes": 33358,
-      "sha256": "4a348883965b335006be7d70eb76b356bddec431c8f2ba46f4f0fdba5cc98f7d"
+      "bytes": 33138,
+      "sha256": "8a846132a124db509114b2b6ef45f04745171f1fb3dcc83c18cfab22325369a3"
     },
     {
       "path": "research/results/binary_legal_design_rows_20261009/claim-spec.json",
-      "bytes": 5513,
-      "sha256": "a189c799018e6c018027aa8d5c8dd6bc26de277ca4c183ef8c00b2a5b1e499ca"
+      "bytes": 5503,
+      "sha256": "8db226477da58d60b8941365572546bdccf2ba96b998c5c145e65c3aff5eb19d"
     },
     {
       "path": "research/results/binary_legal_design_rows_20261009/count-checks-wrapped.txt",

@@ -1,6 +1,6 @@
 /-
 Claim: lem:semantic-weakening-PC-degree
-Source: https://kbr.is-a.dev/math-research/#lean-semantic-weakening-PC-degree
+Source: https://kbr.dev/noemesis/#lean-semantic-weakening-PC-degree
 Scope: Semantic weakening in the actual fixed affine registry preserves max(K,4h); tautological conclusions are derived through2h+1. General constant-span certificate engines are instantiated using complete affine zero-flat/unit witnesses.
 Declarations: MathResearch.PolynomialCalculus.PCClause.weaken_span MathResearch.PolynomialCalculus.PCClause.tautology_span MathResearch.PolynomialCalculus.registry_semantic_weakening MathResearch.PolynomialCalculus.registry_tautology
 -/

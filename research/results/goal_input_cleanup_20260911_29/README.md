@@ -2,7 +2,7 @@
 
 Research cycle `goal_input_cleanup_20260911_29`, 11 September 2026.
 The complete statements, proofs, failed parameter route, and limitations are in
-the [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-goal-input-cleanup).
+the [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-goal-input-cleanup).
 These files preserve evidence; they are not a second current research summary.
 
 ## Structural cleanup

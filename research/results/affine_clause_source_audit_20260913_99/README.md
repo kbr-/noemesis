@@ -1,6 +1,6 @@
 # Affine-clause source audit and unary-to-bit controls
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-affine-clause-source-audit)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-affine-clause-source-audit)
 contains the source comparison, flat/clause dictionary, proper-point mismatch,
 complete algebraic transfer proof, bit-base filtration obstruction, and updated
 attribution of the earlier near-permutation query idea.

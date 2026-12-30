@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Cluster form bound](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-cluster-form-bound)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-cluster-form-bound"],
+    "record": "[Cluster form bound](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-cluster-form-bound)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-cluster-form-bound"],
     "label": "The whole Gram form on the binomial family: a norm bound for its off-axis part, and positivity behind a real lattice"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

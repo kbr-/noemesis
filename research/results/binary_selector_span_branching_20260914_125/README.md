@@ -1,6 +1,6 @@
 # Degree-adapted source profiles from nonlinear selector rank
 
-The [full notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-selector-span-source-profiles)
+The [full notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-selector-span-source-profiles)
 upgrades the binary source's dependent-position condition to a dependent-span
 rank condition. An adapted basis exposes the old affine intersection; the
 profile prefixes are then pulled back to the original input list with individual

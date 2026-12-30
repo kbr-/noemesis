@@ -7,8 +7,8 @@ but this audit does not refute its final parameter-dependent conclusion.**
 ## Exact source and affected step
 
 The owner is `lem:dense-labels-satisfied`, notebook anchor
-[dense-labels-satisfied](https://kbr.is-a.dev/math-research/#dense-labels-satisfied).
-The preceding [setup](https://kbr.is-a.dev/math-research/#unary-reader-setup)
+[dense-labels-satisfied](https://kbr.dev/noemesis/#dense-labels-satisfied).
+The preceding [setup](https://kbr.dev/noemesis/#unary-reader-setup)
 allows an arbitrary set of unary row/label pairs. Given `(Q,R')`, write
 `m=n-N`. For each outside label `x`, let `S_x` be its allowed matched rows and
 `A_x={mu^{-1}(x) in S_x}`. The marginal `P(A_x)=|S_x|/m` is correct.
@@ -82,7 +82,7 @@ conclusion. Such a replacement has not been established in this bounded audit.
 
 ## An earlier stated lemma is itself false
 
-The [pinned-class reduction](https://kbr.is-a.dev/math-research/#pinned-class-reduction)
+The [pinned-class reduction](https://kbr.dev/noemesis/#pinned-class-reduction)
 claims for every matched pair set P that
 
     P(no pair of P is realized) <= exp(-|P|/(n-N)).
@@ -97,7 +97,7 @@ requires the dense-label thresholds. The counterexample should not be presented
 as violating the later dense-label theorem's stronger assumptions.
 
 The same false generic avoidance estimate is invoked explicitly in
-[alive-unmatched-comparison](https://kbr.is-a.dev/math-research/#alive-unmatched-comparison).
+[alive-unmatched-comparison](https://kbr.dev/noemesis/#alive-unmatched-comparison).
 The separate first/second-moment estimates in that proof are not refuted by this
 counterexample; the use of negative association for its exponential estimate is.
 

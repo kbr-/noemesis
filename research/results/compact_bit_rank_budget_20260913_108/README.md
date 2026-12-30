@@ -1,6 +1,6 @@
 # Packing and learning cover every one-level affine bit rank
 
-The [complete notebook proof](https://kbr-.github.io/math-research/#entry-2026-09-13-bit-hybrid-affine-exclusion)
+The [complete notebook proof](https://kbr-.github.io/noemesis/#entry-2026-09-13-bit-hybrid-affine-exclusion)
 excludes polylogarithmic-degree NS and PC refutations over compact bit PHP
 for every polynomial-size one-level affine-input family, when logarithmic
 accuracy h is at least twice the bit width ell.

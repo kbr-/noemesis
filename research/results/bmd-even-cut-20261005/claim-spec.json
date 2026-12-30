@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[General even cut](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-general-even-cut)",
+    "record": "[General even cut](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-general-even-cut)",
     "label": "General even cut",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-general-even-cut",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-general-even-cut",
       "results/bmd-even-cut-20261005/control-final.txt",
       "results/bmd-even-cut-20261005/review.txt"
     ]

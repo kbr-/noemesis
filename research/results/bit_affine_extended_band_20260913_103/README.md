@@ -1,6 +1,6 @@
 # Coherent moments for affine-bit families
 
-The [full notebook theorem](https://kbr-.github.io/math-research/#entry-2026-09-13-bit-affine-coherent-band)
+The [full notebook theorem](https://kbr-.github.io/noemesis/#entry-2026-09-13-bit-affine-coherent-band)
 extends every Ann(J_D) functional over any one-level affine-bit ENS family when
 D=3h+u, 1<=u<=h, h+u+1<ell, n=2^ell, and n>=2D-1.
 All original nonconstant-affine companions have degree 2h+1.

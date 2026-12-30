@@ -65,15 +65,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, standing reviewer); combines `thm:multirow-mass-switching` and `thm:few-light-rows-switching`: the crowded rows are exposed, a union bound over the at most r_0 residual ones fixes the surviving hosts, which merge into a reduced reader on the uncrowded rows for steps (H1) to (H4); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-setting",
+              "target": "https://kbr.dev/noemesis/#crowded-setting",
               "sha256": "6cb557ade068074d51cd7c26a6f732d1b1f5dbf1ed28b71f2b808e48dfa5de14"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-theorem",
+              "target": "https://kbr.dev/noemesis/#crowded-theorem",
               "sha256": "1086096b40c1cf53f43ca616eaa5c4a1d91f83bad2a0e24727c2a4a25b14069d"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-scope",
+              "target": "https://kbr.dev/noemesis/#crowded-scope",
               "sha256": "e5a59241d66f2a597f2985542dae992158b7b0781ba012acefb03da62d427d68"
             }
           ]
@@ -84,15 +84,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, standing reviewer); no heavy/light distinction and no mass, pattern, or width hypothesis: the light rows are exposed, at most r_0 are residual, a union bound over their answers fixes the consistent hosts, which are matched when their mass is large and otherwise have at most n^(1-eps) labels of large union; contains the crowded single light row named in `thm:pattern-bounded-switching` when the light rows are few; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-setting",
+              "target": "https://kbr.dev/noemesis/#few-rows-setting",
               "sha256": "4181d50191cdd27361295e02d41c2773ccf0906f5fdd9ebe36c59fcf77870993"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-theorem",
+              "target": "https://kbr.dev/noemesis/#few-rows-theorem",
               "sha256": "b718d9c8cbf155112d786ff0d56eddc80ca0d72cca43b314e21b86d5252d1629"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-scope",
+              "target": "https://kbr.dev/noemesis/#few-rows-scope",
               "sha256": "4e2899c4adbe0245e07f150a3c0d0530beb7e59224f65ba8837624ead396b994"
             }
           ]
@@ -125,7 +125,7 @@
           "assessment": "Working generalization of quadratic rigidity, using top matching coefficients and disjoint coordinate cubes",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#transported-bit-low-degree-rigidity",
+              "target": "https://kbr.dev/noemesis/#transported-bit-low-degree-rigidity",
               "sha256": "3d0afd1246d14d25e8aab402bee0c999ed21c800cfc0d00059a528fe7c31995a"
             }
           ]
@@ -136,7 +136,7 @@
           "assessment": "Working full-subring theorem using four-hole rectangles and functional row-state reduction",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#transported-bit-quadratic-rigidity",
+              "target": "https://kbr.dev/noemesis/#transported-bit-quadratic-rigidity",
               "sha256": "9f89eb42cb6dd267468ff473ae1bddfa1c6bd6ab54b2b184b2cc4f0b9efa2a8f"
             }
           ]
@@ -207,15 +207,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, standing reviewer); combines `thm:multirow-mass-switching` and `thm:few-light-rows-switching`: the crowded rows are exposed, a union bound over the at most r_0 residual ones fixes the surviving hosts, which merge into a reduced reader on the uncrowded rows for steps (H1) to (H4); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-setting",
+              "target": "https://kbr.dev/noemesis/#crowded-setting",
               "sha256": "6cb557ade068074d51cd7c26a6f732d1b1f5dbf1ed28b71f2b808e48dfa5de14"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-theorem",
+              "target": "https://kbr.dev/noemesis/#crowded-theorem",
               "sha256": "1086096b40c1cf53f43ca616eaa5c4a1d91f83bad2a0e24727c2a4a25b14069d"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-scope",
+              "target": "https://kbr.dev/noemesis/#crowded-scope",
               "sha256": "e5a59241d66f2a597f2985542dae992158b7b0781ba012acefb03da62d427d68"
             }
           ]
@@ -226,15 +226,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, three-row-tail round trips 2255 rich bad paths 0 failures, fresh-context review with four findings resolved); part (ii) contains `thm:pattern-bounded-switching` with H_max halved up to the probability constant; hosts are tails, heavy hosts block their rows, a greedy row-disjoint family of J_0/t matched light hosts is satisfied by the light bijection; the rank step uses label sets of size n^(1-eps); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clauses restored for role-separated readers under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-host-setting",
+              "target": "https://kbr.dev/noemesis/#multirow-host-setting",
               "sha256": "d61a54acd0b9ef702a833bf2053952c45623998c62472c4edcc636b83d81984c"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
+              "target": "https://kbr.dev/noemesis/#multirow-mass-theorem",
               "sha256": "7d6227f68e0d060206e5eae440e211a766cbe6e3cc56d8eedaca43c535d492bd"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-scope",
+              "target": "https://kbr.dev/noemesis/#multirow-scope",
               "sha256": "823c6de23a25e2829e8560ec7d9a77361a5de8c146749bd87d65f29681a0d8b4"
             }
           ]
@@ -300,15 +300,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, standing reviewer); combines `thm:multirow-mass-switching` and `thm:few-light-rows-switching`: the crowded rows are exposed, a union bound over the at most r_0 residual ones fixes the surviving hosts, which merge into a reduced reader on the uncrowded rows for steps (H1) to (H4); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-setting",
+              "target": "https://kbr.dev/noemesis/#crowded-setting",
               "sha256": "6cb557ade068074d51cd7c26a6f732d1b1f5dbf1ed28b71f2b808e48dfa5de14"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-theorem",
+              "target": "https://kbr.dev/noemesis/#crowded-theorem",
               "sha256": "1086096b40c1cf53f43ca616eaa5c4a1d91f83bad2a0e24727c2a4a25b14069d"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-scope",
+              "target": "https://kbr.dev/noemesis/#crowded-scope",
               "sha256": "e5a59241d66f2a597f2985542dae992158b7b0781ba012acefb03da62d427d68"
             }
           ]
@@ -319,15 +319,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, standing reviewer); the combined theorem's proof with two-role rows in the exposed set treated as dormant mass and two-role rows outside it kept out of the greedy family at the cost of their light mass; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under sparse pinning, column-sparseness and |B| <= (n-2N-2)/2 by `thm:two-role-compact-composition` (2026-09-18); switching clause holds under sparse pinning and |B| <= (n-2N-2)/2 with no column-sparseness (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-many-setting",
+              "target": "https://kbr.dev/noemesis/#two-role-many-setting",
               "sha256": "74dd9f9d6a3cc1a11d6a2c88973973ab7d62986d5a05de250965787280d9b7b6"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
+              "target": "https://kbr.dev/noemesis/#two-role-many-theorem",
               "sha256": "5c209636bfc76a6ea5dbafd3603a7d534b3aa2e142203e2f97d8d754cf230185"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-many-scope",
+              "target": "https://kbr.dev/noemesis/#two-role-many-scope",
               "sha256": "f9a2f128221ddd7dfd292128612cf9588e3976825814777d38053ca90135dccf"
             }
           ]
@@ -388,15 +388,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, standing reviewer); no heavy/light distinction and no mass, pattern, or width hypothesis: the light rows are exposed, at most r_0 are residual, a union bound over their answers fixes the consistent hosts, which are matched when their mass is large and otherwise have at most n^(1-eps) labels of large union; contains the crowded single light row named in `thm:pattern-bounded-switching` when the light rows are few; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-setting",
+              "target": "https://kbr.dev/noemesis/#few-rows-setting",
               "sha256": "4181d50191cdd27361295e02d41c2773ccf0906f5fdd9ebe36c59fcf77870993"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-theorem",
+              "target": "https://kbr.dev/noemesis/#few-rows-theorem",
               "sha256": "b718d9c8cbf155112d786ff0d56eddc80ca0d72cca43b314e21b86d5252d1629"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-scope",
+              "target": "https://kbr.dev/noemesis/#few-rows-scope",
               "sha256": "4e2899c4adbe0245e07f150a3c0d0530beb7e59224f65ba8837624ead396b994"
             }
           ]
@@ -407,11 +407,11 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, tool run, standing reviewer); the first switching statement for two-role readers: rounds at two-role rows and rounds whose host the path falsifies are charged to the fewer than r_0 residual light rows; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under sparse pinning, column-sparseness and |B| <= (n-2N-2)/2 by `thm:two-role-compact-composition` (2026-09-18); switching clause holds under sparse pinning and |B| <= (n-2N-2)/2 with no column-sparseness (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
+              "target": "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
               "sha256": "362512e145c1c217d6bd9756c58401d256dcfa279f5408f184868af5cd822ef6"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#complete-term-scope",
+              "target": "https://kbr.dev/noemesis/#complete-term-scope",
               "sha256": "8af5795d1f46bce49f8fb87f7560d131550d1720e9f3ed846e973addcee7598e"
             }
           ]
@@ -470,22 +470,22 @@
         {
           "id": "thm:bipartite-full-column-switching",
           "summary": "Bipartite full-column readers (pinned rows A, light rows B with at most (n-2N-2)/2 rows, classes A x {x} with a single-row light tail on B) have fewer than N/24 heavy queries on every path of the hole-only tree before a 1-leaf except with probability 8n^(-c-1) for N at least 2^(2c+24)(c+3)^2 ln^2 n, and switch at every polynomial size within the height budget on that tree, whose decoder is verified",
-          "assessment": "Working theorem with full proof: heavy labels dormant or satisfied (negative association over columns and rows), survivor sets small (dormancy or rank), matching or cover, the flat's small light loading, matched and residual light rows; first mixed class with both the heavy and the light bound; holds on the both-endpoints tree with fewer than N/48 rounds ([transfer](https://kbr.is-a.dev/math-research/#both-endpoints-rule)); contained in the two-tier theorem; corrected 2026-09-18: step (F4) gives |X_theta cap Q| < 2^(2c+2), threshold N_0 = 2^(3c+24)(c+4)^2 ln^2 n, statement otherwise unchanged ([correction](https://kbr.is-a.dev/math-research/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
+          "assessment": "Working theorem with full proof: heavy labels dormant or satisfied (negative association over columns and rows), survivor sets small (dormancy or rank), matching or cover, the flat's small light loading, matched and residual light rows; first mixed class with both the heavy and the light bound; holds on the both-endpoints tree with fewer than N/48 rounds ([transfer](https://kbr.dev/noemesis/#both-endpoints-rule)); contained in the two-tier theorem; corrected 2026-09-18: step (F4) gives |X_theta cap Q| < 2^(2c+2), threshold N_0 = 2^(3c+24)(c+4)^2 ln^2 n, statement otherwise unchanged ([correction](https://kbr.dev/noemesis/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
+              "target": "https://kbr.dev/noemesis/#both-endpoints-rule",
               "sha256": "21e7d08a82096e05e4f2124e966cd689fe97da4abcb71c9825ec89f408f59570"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+              "target": "https://kbr.dev/noemesis/#rank-step-correction",
               "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#bipartite-theorem",
+              "target": "https://kbr.dev/noemesis/#bipartite-theorem",
               "sha256": "b18107b61b4463ad5ee4a9508c9179695b95f0518b3f3549e08df3c955f3c5af"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#bipartite-scope",
+              "target": "https://kbr.dev/noemesis/#bipartite-scope",
               "sha256": "ccdf1e2771042fddcd4a9c9d67ff553f37c7ffa039adff476cbe743ad8d05262"
             }
           ]
@@ -493,18 +493,18 @@
         {
           "id": "thm:two-tier-column-switching",
           "summary": "Column readers (pinned rows A, light rows B, classes I x {x} with I in A and a single-row light tail on B) whose classes pin at least n/4 rows or are sparse with the sparse classes at each label pinning fewer than n/(400e(N+1)) rows in total have fewer than N/48 heavy rounds on every path of the both-endpoints tree before a 1-leaf except with probability 8n^(-c-1) for N at least 2^(2c+29)(c+4)^2 ln^2 n, and switch at every polynomial size within the height budget",
-          "assessment": "Working theorem with full proof: sparse rounds by the sparse lemma, dense rounds by the full-column steps with the occupant outside the class's rows in place of dormancy (heavy labels via rows where the dense loading is large, survivor sets, matching or cover, flat loading, matched and residual rows); contains the bipartite full-column theorem; the middle tier (labels whose sparse classes pin many rows) is the open case; corrected 2026-09-18: step (G4) gives 2^(2c+2), threshold N_1 = 2^(3c+28)(c+4)^2 ln^2 n ([correction](https://kbr.is-a.dev/math-research/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
+          "assessment": "Working theorem with full proof: sparse rounds by the sparse lemma, dense rounds by the full-column steps with the occupant outside the class's rows in place of dormancy (heavy labels via rows where the dense loading is large, survivor sets, matching or cover, flat loading, matched and residual rows); contains the bipartite full-column theorem; the middle tier (labels whose sparse classes pin many rows) is the open case; corrected 2026-09-18: step (G4) gives 2^(2c+2), threshold N_1 = 2^(3c+28)(c+4)^2 ln^2 n ([correction](https://kbr.dev/noemesis/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+              "target": "https://kbr.dev/noemesis/#rank-step-correction",
               "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-tier-theorem",
+              "target": "https://kbr.dev/noemesis/#two-tier-theorem",
               "sha256": "fece624ab0ecbd46b1bd6a97cbc4b87e73c89c9110b84680de2535e313e2e300"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-tier-scope",
+              "target": "https://kbr.dev/noemesis/#two-tier-scope",
               "sha256": "363d1b77702c07b2e4d186d82041aced8b861d86eab5553552fa4503707583b3"
             }
           ]
@@ -559,7 +559,7 @@
           "assessment": "Working corollary: the light mass totals at most t times the number of terms, so the crowded rows are at most t n^c/M_eps; raises the unconditional size bound of `cor:multirow-size-switching` from n^(2-eps) to n^(3-2eps); two-role form for few or light two-role rows by `cor:two-role-size-switching` (2026-09-18); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-size-corollary",
+              "target": "https://kbr.dev/noemesis/#crowded-size-corollary",
               "sha256": "a79d7999c5cda160a5cf0c462020f623946d20062eaad381a06cf4b837b1ec2f"
             }
           ]
@@ -570,7 +570,7 @@
           "assessment": "Working corollary of part (i): a reader's light unions have total size at most its number of terms, so the mass step is never needed below size n^(2-eps); the first window statement beyond size n^(4/3) with no hypothesis on pinned pairs, labels, hosts, or tail shape; raised to size n^(3-2eps) for tails on boundedly many rows by `cor:crowded-size-switching` (2026-09-18); two-role form (sparse pinning, arbitrary tails, complete-term tree) by `cor:two-role-size-switching` (2026-09-18); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching for sources of total size below n^(2-eps) by `lem:dichotomy-switches-single-label-pins` (2026-09-18); the per-reader clause at c >= 1 stays conditional; switching clause restored for sparsely pinned readers with tails up to width (2-eps-c) log2 n - O(log N) by `thm:pair-space-composition` (2026-09-18); switching clause restored with no pinning hypothesis for tails 2^w <= n^(2-c)/1024, light range up to n/(2^9 r N^(5/2) s), by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-size-corollary",
+              "target": "https://kbr.dev/noemesis/#multirow-size-corollary",
               "sha256": "8f1b408df428b0dc568805eb2504fbe56ea2a14618dcac2cf2caadf99c3177b2"
             }
           ]
@@ -605,7 +605,7 @@
           "assessment": "Working old degree sqrt(n)*polylog(n), repeated factors and affine operands allowed; full output tuple still required",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion",
+              "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion",
               "sha256": "d763115691f7f281f49bc9bcfe209b88c18fb4c67c5400520f44571dc8cd15c7"
             }
           ]
@@ -616,7 +616,7 @@
           "assessment": "Working old degree sqrt(n)*polylog(n), no private heads; arbitrary quadratic tensors remain open",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion",
+              "target": "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion",
               "sha256": "4cf818256c2dd6f68f0f1ef46663989bc05b957526ccf5314451122e64223938"
             }
           ]
@@ -657,7 +657,7 @@
           "assessment": "Unconditional application of faithful-pair coordination, no family-count charge; old consequences land in J_D, not necessarily compact-base PC",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#bit-affine-first-boundary-exclusion",
+              "target": "https://kbr.dev/noemesis/#bit-affine-first-boundary-exclusion",
               "sha256": "997f26abfea21e5322c795624abb631ceecfb7103ead40a6daf4f4318bf4db04"
             }
           ]
@@ -668,16 +668,16 @@
           "assessment": "Working unconditional NS extension with no family-count or span-separation charge; not augmented PC transfer",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#bit-affine-coherent-band-extension",
+              "target": "https://kbr.dev/noemesis/#bit-affine-coherent-band-extension",
               "sha256": "065150f13bb3d112ed3b1aa90d6190d123aa349a85258da76cc88fe79fc1e5f5"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#coherent-low-singleton-extension",
+              "target": "https://kbr.dev/noemesis/#coherent-low-singleton-extension",
               "sha256": "6bd3758b4dd1a1e99d96eec916ebfa0528ecd39eadad79acd2d51e2c93254143"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#coherent-low-pair-extension",
-              "sha256": "6ee1e4700fa3351a3940581bfa34402cf16e2416c07ff6dea5f535650354e6a8"
+              "target": "https://kbr.dev/noemesis/#coherent-low-pair-extension",
+              "sha256": "99efe88e3ead3c927d5cee610b3fee12137c6ed1bd04bf6c0f213bf18b02d12c"
             }
           ]
         }
@@ -735,7 +735,7 @@
           "assessment": "Working corollary: the light mass totals at most t times the number of terms, so the crowded rows are at most t n^c/M_eps; raises the unconditional size bound of `cor:multirow-size-switching` from n^(2-eps) to n^(3-2eps); two-role form for few or light two-role rows by `cor:two-role-size-switching` (2026-09-18); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-size-corollary",
+              "target": "https://kbr.dev/noemesis/#crowded-size-corollary",
               "sha256": "a79d7999c5cda160a5cf0c462020f623946d20062eaad381a06cf4b837b1ec2f"
             }
           ]
@@ -746,7 +746,7 @@
           "assessment": "Working corollaries: Corollary 1 through the role-independent steps (H1) to (H3) of `thm:multirow-mass-switching` and the transfer lemma `lem:complete-term-rule`, Corollary 2 through `thm:two-role-exposed-switching`; the two-role forms of `cor:multirow-size-switching` and `cor:crowded-size-switching`; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; Corollary 1's switching holds for sources of total size below n^(2-eps) by `lem:dichotomy-switches-single-label-pins` (2026-09-18); both per-reader clauses stay conditional; switching clauses restored (Corollary 1 with no pinning hypothesis beyond sparse pinning for tails 2^w <= n^(2-c)/1024) by `thm:two-role-compact-composition` (2026-09-18); switching clause holds under sparse pinning and |B| <= (n-2N-2)/2 with no column-sparseness (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-many-corollary",
+              "target": "https://kbr.dev/noemesis/#two-role-many-corollary",
               "sha256": "e0dbd62a226dd17b67a6c56a511f9e757b33382fa769d5a77923cddfdd033cf5"
             }
           ]
@@ -820,16 +820,16 @@
           "assessment": "Conditional result: the wide-move bound p_W is proved for no reader, and `obs:shared-wide-cube` shows it fails on the complete-term tree; exhaustive round trips with unplaced moves (batch 8, 14 runs, 0 failures); superseded 2026-09-18 by `thm:wide-round-composition`, which needs no wide-move bound",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#wide-rows-composition",
+              "target": "https://kbr.dev/noemesis/#wide-rows-composition",
               "sha256": "e56f0c1a9caec16a662e8c2fd2b9e36c8b49048f3ec75a117adc96774aec8a3c"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
+              "target": "https://kbr.dev/noemesis/#wide-rows-remaining",
               "sha256": "47cbbb9a02bf33436c53bd6bef252fa22826fd442feff7eb6caed01820938111"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#wide-rows-tool",
-              "sha256": "0470943be1a398f38413a2e161c4bb32f123eafdc2094c7ffea83ebde87a9203"
+              "target": "https://kbr.dev/noemesis/#wide-rows-tool",
+              "sha256": "81bbe6ff26a2ac238ad6e7ce6cb86c0f5a968d3d523d55bb37b4936767cfc19b"
             }
           ]
         },
@@ -839,12 +839,12 @@
           "assessment": "Working proof (conditional on the two bounds for this tree); exhaustive round trips on the wide tree (batch 9, 14 runs, 0 failures, two controls failing as predicted); holds for the reordered tree (`lem:wide-tree-reordered`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
+              "target": "https://kbr.dev/noemesis/#wide-rounds-composition",
               "sha256": "af3280f1d761ec431db42f81faf9e6261ea7e9322824814e44b5d056f77a1244"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#wide-rounds-tool",
-              "sha256": "d748d89907df2a25280fdf0298f083767f7e083322845d056a1c46db3f9a79d7"
+              "target": "https://kbr.dev/noemesis/#wide-rounds-tool",
+              "sha256": "ad53616692636b2eb1171f9ded135bd2571698b32591f8254ac169ddbaa3b2bd"
             }
           ]
         }
@@ -904,15 +904,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, standing reviewer); the combined theorem's proof with two-role rows in the exposed set treated as dormant mass and two-role rows outside it kept out of the greedy family at the cost of their light mass; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under sparse pinning, column-sparseness and |B| <= (n-2N-2)/2 by `thm:two-role-compact-composition` (2026-09-18); switching clause holds under sparse pinning and |B| <= (n-2N-2)/2 with no column-sparseness (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-many-setting",
+              "target": "https://kbr.dev/noemesis/#two-role-many-setting",
               "sha256": "74dd9f9d6a3cc1a11d6a2c88973973ab7d62986d5a05de250965787280d9b7b6"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
+              "target": "https://kbr.dev/noemesis/#two-role-many-theorem",
               "sha256": "5c209636bfc76a6ea5dbafd3603a7d534b3aa2e142203e2f97d8d754cf230185"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-many-scope",
+              "target": "https://kbr.dev/noemesis/#two-role-many-scope",
               "sha256": "f9a2f128221ddd7dfd292128612cf9588e3976825814777d38053ca90135dccf"
             }
           ]
@@ -923,11 +923,11 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, tool run, standing reviewer); the first switching statement for two-role readers: rounds at two-role rows and rounds whose host the path falsifies are charged to the fewer than r_0 residual light rows; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under sparse pinning, column-sparseness and |B| <= (n-2N-2)/2 by `thm:two-role-compact-composition` (2026-09-18); switching clause holds under sparse pinning and |B| <= (n-2N-2)/2 with no column-sparseness (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
+              "target": "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
               "sha256": "362512e145c1c217d6bd9756c58401d256dcfa279f5408f184868af5cd822ef6"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#complete-term-scope",
+              "target": "https://kbr.dev/noemesis/#complete-term-scope",
               "sha256": "8af5795d1f46bce49f8fb87f7560d131550d1720e9f3ed846e973addcee7598e"
             }
           ]
@@ -984,7 +984,7 @@
           "assessment": "Working corollary of part (i): a reader's light unions have total size at most its number of terms, so the mass step is never needed below size n^(2-eps); the first window statement beyond size n^(4/3) with no hypothesis on pinned pairs, labels, hosts, or tail shape; raised to size n^(3-2eps) for tails on boundedly many rows by `cor:crowded-size-switching` (2026-09-18); two-role form (sparse pinning, arbitrary tails, complete-term tree) by `cor:two-role-size-switching` (2026-09-18); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching for sources of total size below n^(2-eps) by `lem:dichotomy-switches-single-label-pins` (2026-09-18); the per-reader clause at c >= 1 stays conditional; switching clause restored for sparsely pinned readers with tails up to width (2-eps-c) log2 n - O(log N) by `thm:pair-space-composition` (2026-09-18); switching clause restored with no pinning hypothesis for tails 2^w <= n^(2-c)/1024, light range up to n/(2^9 r N^(5/2) s), by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-size-corollary",
+              "target": "https://kbr.dev/noemesis/#multirow-size-corollary",
               "sha256": "8f1b408df428b0dc568805eb2504fbe56ea2a14618dcac2cf2caadf99c3177b2"
             }
           ]
@@ -995,15 +995,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, standing reviewer); no heavy/light distinction and no mass, pattern, or width hypothesis: the light rows are exposed, at most r_0 are residual, a union bound over their answers fixes the consistent hosts, which are matched when their mass is large and otherwise have at most n^(1-eps) labels of large union; contains the crowded single light row named in `thm:pattern-bounded-switching` when the light rows are few; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-setting",
+              "target": "https://kbr.dev/noemesis/#few-rows-setting",
               "sha256": "4181d50191cdd27361295e02d41c2773ccf0906f5fdd9ebe36c59fcf77870993"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-theorem",
+              "target": "https://kbr.dev/noemesis/#few-rows-theorem",
               "sha256": "b718d9c8cbf155112d786ff0d56eddc80ca0d72cca43b314e21b86d5252d1629"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-scope",
+              "target": "https://kbr.dev/noemesis/#few-rows-scope",
               "sha256": "4e2899c4adbe0245e07f150a3c0d0530beb7e59224f65ba8837624ead396b994"
             }
           ]
@@ -1043,11 +1043,11 @@
           "assessment": "Conjecture with about twenty exact checks (ranks three and four, coefficient-mixed, overlapping, cyclic inputs); losses so far need a second-level base block; no substitution or degree-exactness proof possible; an instance on the functional PHP base with dense inputs (eight holes, degree four, ranks three and four) is conservative, see `check:augmented-php-degree-small-boards` (2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
+              "target": "https://kbr.dev/noemesis/#level-one-conservativity-checks",
               "sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#raw-coefficient-moment-dual",
+              "target": "https://kbr.dev/noemesis/#raw-coefficient-moment-dual",
               "sha256": "b913a68de5b0808401a2c5ee413cfbd452fd9b15059f7ba8b462353efaec10f5"
             }
           ]
@@ -1058,12 +1058,12 @@
           "assessment": "Rediscovery of the top-level case of `lem:rank-two-bottom-quadratic-transfer` (substitution r=(1,1+g_1)); second proof from the coefficient criterion; rank three fails by `ex:rank-dependent-fresh-block-loss`",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
+              "target": "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
               "sha256": "a41ea2c878bca655352d978159b691bbac29ad6bf856e1c821a0637da2611e42"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls",
-              "sha256": "6f741012844b1f3dd84f2c02c6f87f2c455c3ef1a8073d21510f77126fcce46d"
+              "target": "https://kbr.dev/noemesis/#rank-two-conservativity-controls",
+              "sha256": "8dae87f2711ab322a7ebe19ce9bca6ba8f4d4979e1cc57e8d40ab0a0622bdad9"
             }
           ]
         }
@@ -1103,7 +1103,7 @@
           "assessment": "Working refinement of the residual-rank union bound, uniform in the chosen residual size; coarse source syntax only",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#multiscale-affine-rank-family",
+              "target": "https://kbr.dev/noemesis/#multiscale-affine-rank-family",
               "sha256": "a6948cdb3a4b0a6113b7f6f29d95dd6ad492173b06452bbcfa3505cac162c8dd"
             }
           ]
@@ -1114,7 +1114,7 @@
           "assessment": "Working full-stack refinement of the resistance construction; no essential source-proof occurrence asserted",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#joint-residual-affine-family",
+              "target": "https://kbr.dev/noemesis/#joint-residual-affine-family",
               "sha256": "fa15358d7aa9469b65e488b6fe7ea4f4e80ee3b4e6983f30358d1b44f76b6901"
             }
           ]
@@ -1171,7 +1171,7 @@
           "assessment": "Working corollary of part (i): a reader's light unions have total size at most its number of terms, so the mass step is never needed below size n^(2-eps); the first window statement beyond size n^(4/3) with no hypothesis on pinned pairs, labels, hosts, or tail shape; raised to size n^(3-2eps) for tails on boundedly many rows by `cor:crowded-size-switching` (2026-09-18); two-role form (sparse pinning, arbitrary tails, complete-term tree) by `cor:two-role-size-switching` (2026-09-18); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching for sources of total size below n^(2-eps) by `lem:dichotomy-switches-single-label-pins` (2026-09-18); the per-reader clause at c >= 1 stays conditional; switching clause restored for sparsely pinned readers with tails up to width (2-eps-c) log2 n - O(log N) by `thm:pair-space-composition` (2026-09-18); switching clause restored with no pinning hypothesis for tails 2^w <= n^(2-c)/1024, light range up to n/(2^9 r N^(5/2) s), by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-size-corollary",
+              "target": "https://kbr.dev/noemesis/#multirow-size-corollary",
               "sha256": "8f1b408df428b0dc568805eb2504fbe56ea2a14618dcac2cf2caadf99c3177b2"
             }
           ]
@@ -1182,7 +1182,7 @@
           "assessment": "Working corollaries: Corollary 1 through the role-independent steps (H1) to (H3) of `thm:multirow-mass-switching` and the transfer lemma `lem:complete-term-rule`, Corollary 2 through `thm:two-role-exposed-switching`; the two-role forms of `cor:multirow-size-switching` and `cor:crowded-size-switching`; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; Corollary 1's switching holds for sources of total size below n^(2-eps) by `lem:dichotomy-switches-single-label-pins` (2026-09-18); both per-reader clauses stay conditional; switching clauses restored (Corollary 1 with no pinning hypothesis beyond sparse pinning for tails 2^w <= n^(2-c)/1024) by `thm:two-role-compact-composition` (2026-09-18); switching clause holds under sparse pinning and |B| <= (n-2N-2)/2 with no column-sparseness (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-many-corollary",
+              "target": "https://kbr.dev/noemesis/#two-role-many-corollary",
               "sha256": "e0dbd62a226dd17b67a6c56a511f9e757b33382fa769d5a77923cddfdd033cf5"
             }
           ]
@@ -1237,18 +1237,18 @@
         {
           "id": "thm:row-spread-column-switching",
           "summary": "Column readers whose light rows each host classes of fewer than n^(1/3) distinct labels have fewer than N/48 heavy rounds on every path of the both-endpoints tree before a 1-leaf except with probability 4n^(-c-1), for N >= 2^(c+11)(c+1) log n and 2^w <= n^(1/3)/(2^15 e(N+1)(c+1) ln n), and switch at every polynomial size within the height budget",
-          "assessment": "Working theorem with full proof and no density or loading hypothesis: labels with a large activated union are few (rank) or many (their occupants match many classes on many rows, satisfied by the light bijection); incomparable with the full-column and two-tier theorems; corrected 2026-09-18: the few-middle-labels case needs 2^(3c+4) and N >= 2^(3c+10)(c+1) log n ([correction](https://kbr.is-a.dev/math-research/#rank-step-correction)); contained in the pattern-bounded theorem; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
+          "assessment": "Working theorem with full proof and no density or loading hypothesis: labels with a large activated union are few (rank) or many (their occupants match many classes on many rows, satisfied by the light bijection); incomparable with the full-column and two-tier theorems; corrected 2026-09-18: the few-middle-labels case needs 2^(3c+4) and N >= 2^(3c+10)(c+1) log n ([correction](https://kbr.dev/noemesis/#rank-step-correction)); contained in the pattern-bounded theorem; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+              "target": "https://kbr.dev/noemesis/#rank-step-correction",
               "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#row-spread-theorem",
+              "target": "https://kbr.dev/noemesis/#row-spread-theorem",
               "sha256": "3ee85d838a69f8ce63f0b58c39a7c55404ff805117abaa0c9f05c2389529a7d2"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#row-spread-scope",
+              "target": "https://kbr.dev/noemesis/#row-spread-scope",
               "sha256": "fdb84b49e80341fa134e8f7d73c39e6a5a46478ff607c4b7b42a2457eca01061"
             }
           ]
@@ -1256,18 +1256,18 @@
         {
           "id": "thm:two-tier-column-switching",
           "summary": "Column readers (pinned rows A, light rows B, classes I x {x} with I in A and a single-row light tail on B) whose classes pin at least n/4 rows or are sparse with the sparse classes at each label pinning fewer than n/(400e(N+1)) rows in total have fewer than N/48 heavy rounds on every path of the both-endpoints tree before a 1-leaf except with probability 8n^(-c-1) for N at least 2^(2c+29)(c+4)^2 ln^2 n, and switch at every polynomial size within the height budget",
-          "assessment": "Working theorem with full proof: sparse rounds by the sparse lemma, dense rounds by the full-column steps with the occupant outside the class's rows in place of dormancy (heavy labels via rows where the dense loading is large, survivor sets, matching or cover, flat loading, matched and residual rows); contains the bipartite full-column theorem; the middle tier (labels whose sparse classes pin many rows) is the open case; corrected 2026-09-18: step (G4) gives 2^(2c+2), threshold N_1 = 2^(3c+28)(c+4)^2 ln^2 n ([correction](https://kbr.is-a.dev/math-research/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
+          "assessment": "Working theorem with full proof: sparse rounds by the sparse lemma, dense rounds by the full-column steps with the occupant outside the class's rows in place of dormancy (heavy labels via rows where the dense loading is large, survivor sets, matching or cover, flat loading, matched and residual rows); contains the bipartite full-column theorem; the middle tier (labels whose sparse classes pin many rows) is the open case; corrected 2026-09-18: step (G4) gives 2^(2c+2), threshold N_1 = 2^(3c+28)(c+4)^2 ln^2 n ([correction](https://kbr.dev/noemesis/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+              "target": "https://kbr.dev/noemesis/#rank-step-correction",
               "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-tier-theorem",
+              "target": "https://kbr.dev/noemesis/#two-tier-theorem",
               "sha256": "fece624ab0ecbd46b1bd6a97cbc4b87e73c89c9110b84680de2535e313e2e300"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-tier-scope",
+              "target": "https://kbr.dev/noemesis/#two-tier-scope",
               "sha256": "363d1b77702c07b2e4d186d82041aced8b861d86eab5553552fa4503707583b3"
             }
           ]
@@ -1333,15 +1333,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, standing reviewer); no heavy/light distinction and no mass, pattern, or width hypothesis: the light rows are exposed, at most r_0 are residual, a union bound over their answers fixes the consistent hosts, which are matched when their mass is large and otherwise have at most n^(1-eps) labels of large union; contains the crowded single light row named in `thm:pattern-bounded-switching` when the light rows are few; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-setting",
+              "target": "https://kbr.dev/noemesis/#few-rows-setting",
               "sha256": "4181d50191cdd27361295e02d41c2773ccf0906f5fdd9ebe36c59fcf77870993"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-theorem",
+              "target": "https://kbr.dev/noemesis/#few-rows-theorem",
               "sha256": "b718d9c8cbf155112d786ff0d56eddc80ca0d72cca43b314e21b86d5252d1629"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#few-rows-scope",
+              "target": "https://kbr.dev/noemesis/#few-rows-scope",
               "sha256": "4e2899c4adbe0245e07f150a3c0d0530beb7e59224f65ba8837624ead396b994"
             }
           ]
@@ -1352,15 +1352,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, three-row-tail round trips 2255 rich bad paths 0 failures, fresh-context review with four findings resolved); part (ii) contains `thm:pattern-bounded-switching` with H_max halved up to the probability constant; hosts are tails, heavy hosts block their rows, a greedy row-disjoint family of J_0/t matched light hosts is satisfied by the light bijection; the rank step uses label sets of size n^(1-eps); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clauses restored for role-separated readers under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-host-setting",
+              "target": "https://kbr.dev/noemesis/#multirow-host-setting",
               "sha256": "d61a54acd0b9ef702a833bf2053952c45623998c62472c4edcc636b83d81984c"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
+              "target": "https://kbr.dev/noemesis/#multirow-mass-theorem",
               "sha256": "7d6227f68e0d060206e5eae440e211a766cbe6e3cc56d8eedaca43c535d492bd"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#multirow-scope",
+              "target": "https://kbr.dev/noemesis/#multirow-scope",
               "sha256": "823c6de23a25e2829e8560ec7d9a77361a5de8c146749bd87d65f29681a0d8b4"
             }
           ]
@@ -1412,7 +1412,7 @@
           "assessment": "Working proof; the cover alternative (Konig) bounds the loading in the residual case",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#matching-lemma",
+              "target": "https://kbr.dev/noemesis/#matching-lemma",
               "sha256": "19fb0297d269d0c7aa11b857dc2bc5212b80cbe7ee5e1bb11414efad113cd7d5"
             }
           ]
@@ -1423,7 +1423,7 @@
           "assessment": "Working proof by negative association over disjoint rows and columns; Konig gives the cover otherwise",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-tier-lemma",
+              "target": "https://kbr.dev/noemesis/#two-tier-lemma",
               "sha256": "19cde0f280d6914ad814ee247295f4f80a7a60782a6239d32b0053577b974189"
             }
           ]
@@ -1459,7 +1459,7 @@
           "assessment": "Application of the all-prime affine theorem; arbitrary positive MOD tuples and later nonlinear inputs remain open",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#positive-MOD-shared-probe-exclusion",
+              "target": "https://kbr.dev/noemesis/#positive-MOD-shared-probe-exclusion",
               "sha256": "bd0a39952e864ebb853e823e96206552c41043868f495724ead7fd7c39a00cd0"
             }
           ]
@@ -1470,7 +1470,7 @@
           "assessment": "Working all-prime refinement using separate coefficient degree and Booleanized multiplier; no new target or clamping claim",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion",
+              "target": "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion",
               "sha256": "edd7ac0b568325f28b2c2060e62487ad4ea1296d1e8fe0648449f87420ce68b5"
             }
           ]
@@ -1507,7 +1507,7 @@
           "assessment": "Arbitrary raw coefficient uses and overlapping parents covered; later values and general rank-two tuples remain outside the theorem",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer",
+              "target": "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer",
               "sha256": "7417d34981155f868c7743cd4b1660c7799c8b5fec9257e8fd2ad6e1d73884b1"
             }
           ]
@@ -1518,7 +1518,7 @@
           "assessment": "Complete affine coefficient map and every original-degree axiom image; overlaps and arbitrary raw coefficient uses covered",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer",
+              "target": "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer",
               "sha256": "daaecfdc259655e91c9bb0acdc40d942472177412152d49f37ff00ed3020cfa5"
             }
           ]
@@ -1576,7 +1576,7 @@
           "assessment": "Working corollary: the light mass totals at most t times the number of terms, so the crowded rows are at most t n^c/M_eps; raises the unconditional size bound of `cor:multirow-size-switching` from n^(2-eps) to n^(3-2eps); two-role form for few or light two-role rows by `cor:two-role-size-switching` (2026-09-18); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands; switching clause restored under column-sparseness by `thm:compact-pair-space-composition` (2026-09-18); switching clause holds in the pair-space light range with no further hypothesis (`thm:current-term-composition`, 2026-09-18)",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-size-corollary",
+              "target": "https://kbr.dev/noemesis/#crowded-size-corollary",
               "sha256": "a79d7999c5cda160a5cf0c462020f623946d20062eaad381a06cf4b837b1ec2f"
             }
           ]
@@ -1587,15 +1587,15 @@
           "assessment": "Working theorem with full proof, passed through the verification gate (dependencies re-read, recorded counterexamples checked, standing reviewer); combines `thm:multirow-mass-switching` and `thm:few-light-rows-switching`: the crowded rows are exposed, a union bound over the at most r_0 residual ones fixes the surviving hosts, which merge into a reduced reader on the uncrowded rows for steps (H1) to (H4); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
           "sources": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-setting",
+              "target": "https://kbr.dev/noemesis/#crowded-setting",
               "sha256": "6cb557ade068074d51cd7c26a6f732d1b1f5dbf1ed28b71f2b808e48dfa5de14"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-theorem",
+              "target": "https://kbr.dev/noemesis/#crowded-theorem",
               "sha256": "1086096b40c1cf53f43ca616eaa5c4a1d91f83bad2a0e24727c2a4a25b14069d"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#crowded-scope",
+              "target": "https://kbr.dev/noemesis/#crowded-scope",
               "sha256": "e5a59241d66f2a597f2985542dae992158b7b0781ba012acefb03da62d427d68"
             }
           ]

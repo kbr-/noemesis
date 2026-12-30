@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Ternary bulk normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ternary-bulk)",
+    "record": "[Ternary bulk normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ternary-bulk)",
     "label": "Ternary bulk normality",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ternary-bulk",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ternary-bulk",
       "results/bmd-eight-bulk-templates-20261006/global-matrices.sing",
       "results/bmd-eight-bulk-templates-20261006/determinants.txt",
       "results/bmd-eight-bulk-templates-20261006/actual-powers.txt",
@@ -79,7 +79,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
           "results/bmd-eight-unshifted-source-20261006/control.txt",
           "results/bmd-eight-unshifted-source-20261006/review.txt"
         ],
@@ -93,7 +93,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary",
           "results/bmd-eight-conic-source-20261006/opposite-cut-verified.txt",
           "results/bmd-eight-conic-source-20261006/marked-control.txt",
           "results/bmd-eight-conic-source-20261006/rational-kernel.txt",
@@ -110,7 +110,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ternary-repair",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ternary-repair",
           "results/bmd-eight-elliptic-variation-20261006/order-control-verified.txt",
           "results/bmd-eight-elliptic-variation-20261006/uniform-repair.txt",
           "results/bmd-eight-elliptic-variation-20261006/full-cut-control.txt",
@@ -126,7 +126,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary",
           "results/bmd-eight-conic-source-20261006/opposite-cut-verified.txt",
           "results/bmd-eight-conic-source-20261006/marked-control.txt",
           "results/bmd-eight-conic-source-20261006/rational-kernel.txt",
@@ -143,7 +143,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary",
           "results/bmd-eight-conic-source-20261006/opposite-cut-verified.txt",
           "results/bmd-eight-conic-source-20261006/marked-control.txt",
           "results/bmd-eight-conic-source-20261006/rational-kernel.txt",

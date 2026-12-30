@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_disjoint_features_20261015/claim-spec.json",
-      "bytes": 5199,
-      "sha256": "310b7535939b475c0fcf1b25996938417afa8e60ef265fa545946d091f030e2f"
+      "bytes": 5189,
+      "sha256": "29d9d1152441d7eddd2297178bab5425afb60cd10f641d361bc62f5a9ba255a8"
     },
     {
       "path": "research/results/binary_disjoint_features_20261015/entry.html",

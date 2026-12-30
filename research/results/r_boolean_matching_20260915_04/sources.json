@@ -3,33 +3,33 @@
   "files": [
     {
       "path": "formalization/claims/MatchingFiltration.lean",
-      "bytes": 5657,
-      "sha256": "cf2b144c3cf144a8f0bfab8cdbf403a5e2501487bbc632e5ddc0c4e20004b592"
+      "bytes": 5647,
+      "sha256": "38ff75c73e4c1ecd42d90ff6d373ac6bd7c7fc2938f6bb94bffe48490328f493"
     },
     {
       "path": "formalization/claims/MatchingMomentCompleteness.lean",
-      "bytes": 12418,
-      "sha256": "90f44bab084e27274e7b99ae6cade3c6d8fd4bb389011437fe972ac9cdd82a3a"
+      "bytes": 12408,
+      "sha256": "ee93154260a9b67f6e47a9fdb5a514f1468f76fefa49b8a4c1ce88d19e50bab2"
     },
     {
       "path": "formalization/claims/MatchingMomentCycles.lean",
-      "bytes": 6548,
-      "sha256": "0b1a6c476181fb904f0ec953347cd481c63f641aba775de225d3ce1233f57d00"
+      "bytes": 6538,
+      "sha256": "5158dfd18679ee3958e1fc6c1c5d92f8df5e3f9b420ce62d27fb27ebe2a17dcd"
     },
     {
       "path": "formalization/claims/MatchingMomentExtension.lean",
-      "bytes": 12681,
-      "sha256": "4a2765699408050cfb233a4bb1c8ff95b4a3531f27a7ea299c874bf6d1557b85"
+      "bytes": 12671,
+      "sha256": "18d3ad6cccd3f21836d97f1877b0606a83c1d76a533bca1d97df925b90d540db"
     },
     {
       "path": "formalization/claims/MatchingMomentRelabeling.lean",
-      "bytes": 4841,
-      "sha256": "5928e9d705692e2a1cb8eaf18936c7fe048349fca340f31958cc92821e041948"
+      "bytes": 4831,
+      "sha256": "ec5964fe4dfa62558732ea208cb555a7522b8daeb68a56dc5d2909708d68f1fe"
     },
     {
       "path": "formalization/third-party-claims/ChessboardHomology.lean",
-      "bytes": 4959,
-      "sha256": "8cf486d72f25dc5c75246978a70d86fc2140896c9bfa83d1a92c0aecbcd5051f"
+      "bytes": 4949,
+      "sha256": "4fab7e2ee2c602b30d7ae0b20bb16aeba02c5071754e2aa435ba2f9ce648bd32"
     },
     {
       "path": "publications/drafts/bit-php-resolution-over-parities/sections/03-matching-moments.tex",

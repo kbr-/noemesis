@@ -13,13 +13,13 @@
     },
     {
       "path": "research/results/index_dependency_review_20260919/candidates.json",
-      "bytes": 3977136,
-      "sha256": "819ef7feebdee183362b39721bdb304b800a7361e8cfdfafac3580a0015f3ffa"
+      "bytes": 3949706,
+      "sha256": "00182778eb72068fd79ddd7bb803058406ee7723ce07d60f5c23de4a83de6075"
     },
     {
       "path": "research/results/index_dependency_review_20260919/curate.py",
-      "bytes": 7856,
-      "sha256": "65a8645ad8c6ad291a6fe91a2b558793c1dbee92c4eb3e6fb3fbdc220d886c6b"
+      "bytes": 7841,
+      "sha256": "98e776cfbb13efdde8c9e412700a4067cfbb02b495acb71a869c9ee88b8d3fcf"
     },
     {
       "path": "research/results/index_dependency_review_20260919/curation.json",
@@ -48,8 +48,8 @@
     },
     {
       "path": "tools/tests/test_claim_dependencies.py",
-      "bytes": 8312,
-      "sha256": "caa6702da6ce7c51bcfc0a2cf87fb41a231b4ec70f4daf6bf2d460ce3aaf704f"
+      "bytes": 8292,
+      "sha256": "2e147f37bf7a239733e2c70a7981cd30b71eca8d17edd52ea8d3abaa7482e39b"
     }
   ],
   "session": "index_dependency_review_20260919"

@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/binary_defect_marginals_20261009/claim-request.json",
-      "bytes": 22064,
-      "sha256": "aa7b24999fea7b4cc80e70e896752eb94347f6e8b5035484ba6956c288ad36ba"
+      "bytes": 22014,
+      "sha256": "acf0d147c8a91171764fa0961ca89506383e9cacd18d5786f0deba93beedf6c4"
     },
     {
       "path": "research/results/binary_defect_marginals_20261009/claim-spec.json",
-      "bytes": 2937,
-      "sha256": "c5e23c952d0459811179c58231b1f1d140a37eb7a609711d081c0543968577cf"
+      "bytes": 2927,
+      "sha256": "d775921e697a4c186e4c0697ec101fdda10ceb1cfb25e7bd89f7102a4333ea54"
     },
     {
       "path": "research/results/binary_defect_marginals_20261009/entry.html",

@@ -11,7 +11,7 @@
         "id": "lem:relative-kernel-complex",
         "summary": "For Boolean degree-D pseudoideal J over any field, surviving degree-b weight, errors of degree<=e and 1<=R<=n with b+e+R<=D, the actual weight and error kernels through R give nested ordinary squarefree leading ideals and complexes Delta1 subset Delta0. Relative faces through k<=R count the useful annihilator quotient exactly. Every minimal relative face has size<=R and lifts to an actual surviving annihilator of that degree. Complement reverses it to a relative Alexander-dual face; its induced simplex/boundary pair has one augmented relative class in degree size-1.",
         "assessment": "Faithful relative standard-family representation, credited to the existing intrinsic-shadow kernel construction. Formal completion beyond R is not old pseudoideal multiplication. The lift is membership in J, not automatically ordinary NS cofactors. Global relative homology and linear resolution alone do not yield the missing relative generator degree.",
-        "record": "[Relative kernel complex](https://kbr.is-a.dev/math-research/#entry-2026-10-10-relative-kernel-complex)",
+        "record": "[Relative kernel complex](https://kbr.dev/noemesis/#entry-2026-10-10-relative-kernel-complex)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "cor:intrinsic-shadow-ratio",
         "summary": "For an arbitrary-field Boolean degree-D pseudoideal J_D and a tuple E_i of degree <=e with e+K<=D, let c(k)=rank(f in V_k -> ([E_i f])_i). If old standard-monomial level j has size <=binomial(X,j) for K-delta<j<=K, X>=K and 1<=delta<=K, then for c(K)>0, c(K-delta)/c(K)>=(1+sum_(i=1)^delta rho^i)^(-1), rho=(X-K+delta)/(K-delta+1). A proved bound on the actual error standard family also suffices.",
         "assessment": "Attributed direct extension of the near-half notebook's Kruskal-Katona proof from binary C_D to any Boolean pseudoideal and any coefficient field. Bounded absorption gives a down-closed squarefree standard family; Lovasz shadows give the ratio. The zero-rank case is separate and every weight/prefactor degree is included in e. This does not extend binary rank retention/gain to other fields, and does not assume a source-wide level cap or replace the ratio by the base cumulative Hilbert ratio.",
-        "record": "[Realization goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-realization-goal-review)",
+        "record": "[Realization goal review](https://kbr.dev/noemesis/#entry-2026-10-09-realization-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,7 +160,7 @@
         "id": "prop:inactive-feature-rank-loss",
         "summary": "In the binary local three-state algebra on m>=3 coordinates partitioned into q disjoint blocks of sizes r_i>=r>=1, with K integer, 1<=K<m/2 and rho=K/m, suppose degree-D pseudoideal J contains local equations, deg w<=b, deg g<=delta, wg in J, local g=G(z) in complete-assignment indicators, G(0)=1, and b+K+delta<=D. Then dim[wV_K] is at most B_m(K) minus the cumulative-through-K coefficient count of product_i((1+2v)^r_i-1-v^r_i), and at most (m+1)sum_i((1-rho)^r_i+(rho/2)^r_i) B_m(K). An unsatisfiable base wholly in one such feature algebra cannot retain a positive ambient fraction when this bound is smaller.",
         "assessment": "Working application of the recorded graded block decomposition, with explicit actual-degree local certificates and affine indicator relabeling. Properness and weight survival are unnecessary for the bound. Same-cutoff positive-density premise and paid margins are essential to its route application; no generic coded-method barrier or lower bound claimed.",
-        "record": "[Inactive feature loss](https://kbr.is-a.dev/math-research/#entry-2026-10-10-inactive-feature-loss)",
+        "record": "[Inactive feature loss](https://kbr.dev/noemesis/#entry-2026-10-10-inactive-feature-loss)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

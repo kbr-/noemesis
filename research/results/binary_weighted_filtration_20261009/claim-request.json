@@ -11,7 +11,7 @@
         "id": "lem:weighted-feature-retraction",
         "summary": "Over any field, naming old polynomials z_j as formal features Z_j with cost d_j>=max(1,deg z_j), while retaining all old variables at cost one, maps the full weighted degree-K space onto precisely the old degree-K space. Graph elimination has cofactors of cost at most K-d_j. For a degree-D pseudoideal, degree-b weight and fixed degree-a error factors with b+K+a<=D, the weighted base quotient and induced error kernels/ranks are exactly the original old ones.",
         "assessment": "Elementary filtered graph-substitution identity with explicit bounded certificates, passed by medium review. Actual-degree naming changes presentation; it does not turn weighted-high-degree affine feature inputs into degree-one inputs or prove a new contraction rate.",
-        "record": "[Weighted feature retraction](https://kbr.is-a.dev/math-research/#entry-2026-10-09-weighted-feature-retraction)",
+        "record": "[Weighted feature retraction](https://kbr.dev/noemesis/#entry-2026-10-09-weighted-feature-retraction)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -84,7 +84,7 @@
         "id": "lem:weighted-feature-removal",
         "summary": "For binary Boolean pseudoideal J_D, surviving weight degree b and arbitrary old features degree<=d, pullback I_R={F:w psi(F) in J_D}, R=floor((D-b)/d), is proper Boolean. For M affine tuples on v=n+s old/feature variables,1<=K<=v,K+t+1<=R and M(1-eta)^t<1, eta=N_v(K-1)/(2N_v(K)), affine approximation gives a surviving old W of degree<=b+dK. Grouping t factors into original h rows realizes all weighted companions with coefficient maps degree T=max(1,d(ceil(t/h)-1)). Fields fit at b+dK+2T<=D. A global original-degree-B replay fits b+dK+TB<=D, with earlier maps/identities separately included.",
         "assessment": "Working finite transfer criterion, with no independent-feature or large weight-rank hypothesis. Proper pullback retains all feature relations; the contraction pays all n+s variables. Grouping reuses exact factor telescoping. Multilevel replay must include earlier map degrees; no unrestricted inventory bound.",
-        "record": "[Weighted feature pullback](https://kbr.is-a.dev/math-research/#entry-2026-10-09-weighted-feature-pullback)",
+        "record": "[Weighted feature pullback](https://kbr.dev/noemesis/#entry-2026-10-09-weighted-feature-pullback)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,7 +159,7 @@
         "id": "lem:local-feature-batching",
         "summary": "Binary proper Boolean pseudoideal J_D and surviving w of degree b: actual tuples of degree delta_a admit weighted agreement with affine expressions in q_a local features of degree d_a<=delta_a. On common old V_K, local image H_a(K)<=sum_j binom(q_a,j) H_w(K-j)<=2^q_a H_w(K). If sum_a H_a(K)(1-eta_a)^t_a<H_w(K), eta_a=N_(n+q_a)(K-1)/(2N_(n+q_a)(K)), b+d_a(K+t_a+1)<=D and b+K+(t_a+1)delta_a<=D, one old f of degree K survives and original h_a rows kill all weighted companions with coefficient degree max(1,d_a(ceil(t_a/h_a)-1)). Fields and full original replay retain b+K+2T and b+K+TB costs; earlier maps/identities must be included.",
         "assessment": "Working conditional common-domain criterion, passed by the sole medium reviewer after capping the calibration K by n. Local full-domain affine ranks are restricted to the same old quotient before selecting f; separate local weights are never combined. Intrinsic weighted nonlinear rank supplies dictionaries but no source-derived small-rank bound. No superpolynomial goal progress.",
-        "record": "[Local feature domains](https://kbr.is-a.dev/math-research/#entry-2026-10-09-local-feature-domains)",
+        "record": "[Local feature domains](https://kbr.dev/noemesis/#entry-2026-10-09-local-feature-domains)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -234,7 +234,7 @@
         "id": "prop:dense-monomial-error-profile",
         "summary": "Let proper binary Boolean J_D contain unsatisfiable Gamma of width u>=2 and optional disjoint pair-exclusion equations. Let U have codimension c in the span of all admissible degree-r squarefree monomials, r>=1, with tuple g spanning U. For surviving weight w of degree<=b, K>=0, a=D-b-K-1>=r, D-b-K>=u and c<binom(a,r), the actual tuple multiplication kernel on every V_k,k<=K, equals the weight kernel; c_w(k)=h_w(k). On the growing graph family, the codimension-one tuple x_T+x_T0 on all admissible r=ceil(log n) monomials has actual initial ratio c(K-r)/c(K)<=2*2046^-r at K=floor(m/1024). It is a genuine rank-deficient complete-source parent with polynomial-in-original-encoding inventory, yet a selected surviving input as weight gives one-row cleanup through3r.",
         "assessment": "Working weighted-cube dimension proof, cut-code/local normal-form independence and analytic cumulative ratio bound. Limits the particular uniform shifted-ratio constant-factor certificate, not actual best rank drop or existence of adaptive cleanup. Original degree ceilings retained. Credits earlier orbit saturation and common-input cleanup; no invariant closure imposed.",
-        "record": "[Dense monomial profile](https://kbr.is-a.dev/math-research/#entry-2026-10-09-dense-monomial-profile)",
+        "record": "[Dense monomial profile](https://kbr.dev/noemesis/#entry-2026-10-09-dense-monomial-profile)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

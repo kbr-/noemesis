@@ -3,7 +3,7 @@ from pathlib import Path
 R=Path(__file__).resolve().parents[3];sys.path.insert(0,str(R/'tools'))
 from claim_reviews import Evidence,claim_digest
 D=json.loads((R/'research/claims/index.json').read_text());C=D['claims'];REV=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-WEB='https://kbr.is-a.dev/math-research/#';GH='https://github.com/kbr-/math-research/blob/main/'
+WEB='https://kbr.dev/noemesis/#';GH='https://github.com/kbr-/noemesis/blob/main/'
 rows=[];notes={}
 def add(s,t,k,scope,namespace='current',locator=None):
  source=C[s]['id'];target=C[t]['id'] if isinstance(t,int) else t

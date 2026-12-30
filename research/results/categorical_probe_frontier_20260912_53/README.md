@@ -1,6 +1,6 @@
 # Unequal scalar alphabets and their coordinate cost
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-categorical-probe-frontier)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-categorical-probe-frontier)
 contains the exact heterogeneous frontier, its constructive proof, the native
 coordinate comparison, and the separate vector-profile and full-row scope controls.
 

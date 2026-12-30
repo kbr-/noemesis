@@ -1,6 +1,6 @@
 /-
 Claim: lem:augmented-cone-contraction
-Source: https://kbr.is-a.dev/math-research/#lean-augmented-cone-contraction
+Source: https://kbr.dev/noemesis/#lean-augmented-cone-contraction
 Scope: Finite F₂ augmented cone contraction, exactness in every cell count, and explicit acyclicity convention.
 Declarations: MathResearch.ThirdParty.Augmented.cone_identity MathResearch.ThirdParty.Augmented.cone_supported MathResearch.ThirdParty.Augmented.cone_exact
 -/

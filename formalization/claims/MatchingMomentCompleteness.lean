@@ -1,6 +1,6 @@
 /-
 Claim: audit:matching-moment-completeness
-Source: https://kbr.is-a.dev/math-research/#lean-matching-moment-completeness
+Source: https://kbr.dev/noemesis/#lean-matching-moment-completeness
 Scope: Complete bounded ordinary-NS annihilator correspondence with matching moments and all missing-row marginals over F₂, for N≥1; constant moment unrestricted.
 Declarations: MathResearch.PolynomialCalculus.annihilates_matching_normal MathResearch.PolynomialCalculus.annihilates_implies_marginals MathResearch.PolynomialCalculus.marginals_implies_annihilates MathResearch.PolynomialCalculus.matching_marginal_completeness MathResearch.PolynomialCalculus.momentFunctional_support MathResearch.PolynomialCalculus.momentFunctional_monomial MathResearch.PolynomialCalculus.momentFunctional_one MathResearch.PolynomialCalculus.momentFunctional_annihilates_matching MathResearch.PolynomialCalculus.momentFunctional_annihilates MathResearch.PolynomialCalculus.momentFunctional_of_values MathResearch.PolynomialCalculus.bounded_matching_moment_completeness MathResearch.PolynomialCalculus.bounded_moment_recovery
 -/

@@ -1,6 +1,6 @@
 # Compact bit-PHP base and source bridge
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-compact-bit-base)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-compact-bit-base)
 contains the exact auxiliary system, two-row interpolation proof, affine
 decoder transfer, PC degree lower bound, transported consequence filtration,
 and source connection to the original ordinary-PHP research target.

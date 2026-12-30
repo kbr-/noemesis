@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/binary_width_pruning_20261008/claim-spec.json",
-      "bytes": 3822,
-      "sha256": "78e9f9b71dbd829edea660bf003360c8fbb56928d754a44cb591ff081a2afda4"
+      "bytes": 3812,
+      "sha256": "bd1d67206a5f9970bb06c0ba0116c753774e5776f7bb5a2822fd7e1baa6f7040"
     },
     {
       "path": "research/results/binary_width_pruning_20261008/entry.html",

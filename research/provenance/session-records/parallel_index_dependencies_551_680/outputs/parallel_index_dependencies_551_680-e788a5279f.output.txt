@@ -9,7 +9,7 @@ binary modular compiler -> thm:binary-selector-modular-NS-source
 compatible boundary and row-local pass -> thm:source-outer-linear-factor-normal-form
 earlier degree-\(6h\) design -> obs:source-module-design-nonextension
 earlier singleton-band reduction -> thm:flat-source-singleton-design-reduction
-evidence note -> https://github.com/kbr-/math-research/blob/main/research/results/source_trade_corrections_20260915_155/README.md
+evidence note -> https://github.com/kbr-/noemesis/blob/main/research/results/source_trade_corrections_20260915_155/README.md
 
  650 audit:adaptive-query-fixed-distribution-gap
 recorded Boolean Frobenius certificate -> thm:all-prime-affine-family-exclusion
@@ -17,7 +17,7 @@ source's queries and leaf factors -> lem:source-conflict-query-inventory
 actual averaging bridge -> lem:weighted-ENS-conflict-rate
 shallow-query obstruction -> thm:depth-four-ENS-query-obstruction
 active-window reduction -> cor:full-binary-source-active-window
-attempt note -> https://github.com/kbr-/math-research/blob/main/research/results/active_source_feasibility_20260915_156/README.md
+attempt note -> https://github.com/kbr-/noemesis/blob/main/research/results/active_source_feasibility_20260915_156/README.md
 
  651 thm:finite-polynomial-graph-cover-barrier
 all-field certifier argument -> lem:all-field-approximate-majority-certifier-barrier
@@ -45,6 +45,6 @@ audited source interface -> cor:binary-weighted-old-target-interface
 singleton-value OR template -> thm:binary-selector-modular-NS-source
 
  658 cor:one-boundary-affine-comparison-compression
-compiled checker -> https://github.com/kbr-/math-research/blob/main/research/tools/check_comparison_boundary.cpp
-The full JSONL output -> https://github.com/kbr-/math-research/blob/main/research/results/whole_certificate_support_20260915_159/boundary-compression-checks.jsonl
-reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/whole_certificate_support_20260915_159/README.md
+compiled checker -> https://github.com/kbr-/noemesis/blob/main/research/tools/check_comparison_boundary.cpp
+The full JSONL output -> https://github.com/kbr-/noemesis/blob/main/research/results/whole_certificate_support_20260915_159/boundary-compression-checks.jsonl
+reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/whole_certificate_support_20260915_159/README.md

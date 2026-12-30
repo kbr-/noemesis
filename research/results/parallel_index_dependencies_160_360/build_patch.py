@@ -3,7 +3,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[3]
 x=json.loads((root/'research/claims/index.json').read_text()); claims={c['id']:c for c in x['claims']}
 rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-base='https://kbr.is-a.dev/math-research/#'
+base='https://kbr.dev/noemesis/#'
 rows=[]; edges=[]
 def add(i,anchor,relations,note,state='reviewed'):
  c=x['claims'][i]; evidence=[base+a for a in anchor.split()]
@@ -115,8 +115,8 @@ add(259,'total-exception-deterministic',[('depends_on','lem:total-exception-matc
 def extra(i,typ,target,namespace,locator,scope):
  c=x['claims'][i]; r=next(r for r in rows if r['position']==i)
  edges.append({'id':c['id']+'::'+typ+'::'+target,'source':{'namespace':'current','id':c['id'],'locator':None},'target':{'namespace':namespace,'id':target,'locator':locator},'type':typ,'evidence':r['evidence'],'review_status':'reviewed','scope':scope,'review':{'revision':rev,'date':'2026-09-19','reviewer':'Codex parallel dependency reviewer','note':'Owning argument reviewed; imported endpoint uses existing audited canonical source, not a fresh literature audit.'}})
-raz='https://github.com/kbr-/math-research/blob/main/research/notes/SOURCE_AUDIT.md#razborov-base-and-residual-pc-lower-bound'
-dual='https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-duality'
+raz='https://github.com/kbr-/noemesis/blob/main/research/notes/SOURCE_AUDIT.md#razborov-base-and-residual-pc-lower-bound'
+dual='https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-duality'
 for i in [172,199,221,222,227,229,235,238,241,242,245,248]:extra(i,'depends_on','Razborov-1998-Theorem-3.1','external',raz,'Uses audited weak-PHP PC lower bound at the explicitly stated original or residual board size.')
 for i in [199,222]:extra(i,'depends_on','lem:duality','historical',dual,'Finite-dimensional normalized separation supplies the residual ordinary or PC-annihilating functional; no multiplicativity assumed.')
 extra(178,'cites','thm:source-highest-or-level-unused','current',None,'Earlier signed construction has highest-layer omission under strict theorem-leaf hypotheses; not combined with the new family degree bound.')

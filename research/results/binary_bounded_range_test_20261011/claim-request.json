@@ -11,7 +11,7 @@
         "id": "thm:certified-range-exclusion",
         "summary": "Over fixed F_p, features U_j with supplied small linear-placeholder certificates for U_j^2-U_j give a full Hilbert-like IPS refutation of sum_j U_j-beta whenever beta avoids residues {0,...,r}. Selector interpolation costs polynomial supplied size plus O(r^2 2^r), at constant added depth. Explicit atom-power reduction supplies polynomial-size constant-depth Booleanity certificates for U_i=1-ML(S_i^(p-1)) when S_i is a sum of squarefree products of atoms whose supports are disjoint after duplicate identification, with atoms variables or disjunction polynomials. Aggregate products preserve this certificate class. This recovers the cited p>=5 knapsack family's advertised unrestricted upper bound with all Boolean corrections; it gives no binary lower-bound progress.",
         "assessment": "Working full selector certificate and structured original-variable multilinearization witnesses, passed by one fresh medium reviewer including exact source match and child disposition. All telescoping witnesses and the circuit convention are explicit. Fixed prime is essential to the polynomial size exponent; beta cannot exist in F_p for r>=p-1. No generic multilinearization or hardness of the alternative rank-image family is claimed.",
-        "record": "[Bounded range test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-bounded-range-test)",
+        "record": "[Bounded range test](https://kbr.dev/noemesis/#entry-2026-10-11-bounded-range-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "lem:prime-field-residual-normalization",
         "summary": "For fixed prime p, input circuits F_i over F_p of total size s/depth Delta, and Boolean B_j=x_j^2-x_j, put A=product_i(1-F_i^(p-1)). A general IPS certificate of size S/depth d yields a circuit Q(x,Z), linear in Z, with Q(x,0)=0 and Q(x,B)=A, at polynomial size in S+s+n+m and depth O(d+Delta+1). Conversely Q yields a full certificate with input coefficients F_i^(p-2) product_(l<i)(1-F_l^(p-1)). The forward proof explicitly linearizes general IPS by gate telescoping and constructs small Frobenius Boolean-defect certificates. No PC-degree, multilinearity-in-x or extension-field preservation is claimed.",
         "assessment": "Working complete formal transformation, passed by the sole fresh medium reviewer. This composes the earlier clause-normalization scaling with standard circuit telescoping and prime-field Frobenius certificates. It gives an equivalent residual-certificate task, not a lower bound or a cheap correction circuit. The older all-field literal-CNF theorem keeps its separate field and sharper-depth scope.",
-        "record": "[Algebraic transfer test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-algebraic-transfer-test)",
+        "record": "[Algebraic transfer test](https://kbr.dev/noemesis/#entry-2026-10-11-algebraic-transfer-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,13 +160,13 @@
         "id": "audit:finite-field-IPS-source-scope",
         "summary": "The checked finite-field IPS results do not establish compatibility for the fixed named PHP source, whose generator list consists of polynomial-width ROABP inputs.",
         "assessment": "Bounded audit of ECCC TR25-080 plus three abstract-level screens. Its placeholder lower bounds have hard inputs; the constant-depth multilinear theorem has p>=5 and another instance. The fixed-field functional inverse argument is for a single unsatisfiable polynomial, not arbitrary multi-generator IPS or uncharged Boolean corrections.",
-        "record": "[Full record](https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope)",
+        "record": "[Full record](https://kbr.dev/noemesis/#finite-field-IPS-source-scope)",
         "mathematical_status": "context",
         "formalization": {
           "status": "not_started",
           "scope": "Recorded human argument and source-model audit only; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope"
+            "https://kbr.dev/noemesis/#finite-field-IPS-source-scope"
           ],
           "artifacts": []
         },
@@ -181,7 +181,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope"
+            "https://kbr.dev/noemesis/#finite-field-IPS-source-scope"
           ],
           "next_action": null
         }
@@ -191,7 +191,7 @@
           "state": "reviewed",
           "note": "Bounded audit of ECCC TR25-080 plus three abstract-level screens. Its placeholder lower bounds have hard inputs; the constant-depth multilinear theorem has p>=5 and another instance. The fixed-field functional inverse argument is for a single unsatisfiable polynomial, not arbitrary multi-generator IPS or uncharged Boolean corrections.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -199,7 +199,7 @@
           "state": "reviewed",
           "note": "Recorded human argument and source-model audit only; no Lean verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -207,7 +207,7 @@
           "state": "reviewed",
           "note": "Finite-field algebraic source models and exact binary linear-algebra description of affine-flat indicators.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -215,7 +215,7 @@
           "state": "reviewed",
           "note": "Prevents a specific model mismatch and records the small-input scope of the named presentation; no main-goal compatibility theorem is imported.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -223,7 +223,7 @@
           "state": "reviewed",
           "note": "Reviewed source-format relevance and matrix-program application; the matroid coefficient proof is self-contained and no source compatibility is inferred. Source construction review: new relationship with imp:depth-preserving-IPS-simulation. Realization goal review: new relationship with imp:binary-algebraic-CNF-IPS-transfer. Review now explicitly queues its decisive profile test; mathematical scope unchanged. Algebraic transfer test: new relationship with lem:prime-field-residual-normalization. Bounded range test: new relationship with thm:certified-range-exclusion.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         }
@@ -234,7 +234,7 @@
         "id": "lem:quadratic-rank-CNF",
         "summary": "OverF2, for m>n>=2, Boolean AB=I_m admits a width3 gate CNF with2mn+m^2(2n-1)variables andm^2(8n-3)clauses. Every auxiliary maps to a degree<=2 sum of rank-one products; degree-D PC refutation transfers throughmax(2D,6), so none forD>=3,n>=4D-1. Under existing coherent binary CNF compiler hypotheses,h>=3, complete retained ENS source transfers throughmax(2cL,6), preserving all coefficient fields and at most doubling original charges.",
         "assessment": "Working gate encoding, Boolean certificate and degree-paid substitution proof, with exhaustive local gate controls. Arbitrary row-count hardness uses the existing matching-moment theorem. No unrestricted source exclusion or new matrix-hardness mechanism.",
-        "record": "[Rank principle interface](https://kbr.is-a.dev/math-research/#entry-2026-10-09-rank-principle-interface)",
+        "record": "[Rank principle interface](https://kbr.dev/noemesis/#entry-2026-10-09-rank-principle-interface)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

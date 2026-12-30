@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/near_half_tool_import_20261008/character-transport-source.html",
-      "bytes": 18027,
-      "sha256": "e472f9529d72338c1e26ed5edc183547e3bd660a91cb8415d225b9118a97f65c"
+      "bytes": 18017,
+      "sha256": "be52045ce69012df2fe68640bb7cda4eea868c66346b5202dc84132e328cb5cc"
     },
     {
       "path": "research/results/near_half_tool_import_20261008/fixed-cutoff-source.html",
-      "bytes": 16646,
-      "sha256": "59c5e5f98a747c25ff769ee107e6947eb4fc12ee014834401d31187afe12b36a"
+      "bytes": 16566,
+      "sha256": "6a8d899dcf97a8717c5e9fd6babc8adaf612935b51fc546509bc317c907826a8"
     },
     {
       "path": "research/results/near_half_tool_import_20261008/import.html",

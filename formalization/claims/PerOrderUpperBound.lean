@@ -1,6 +1,6 @@
 /-
 Claim: thm:per-order-all-dimension-upper-bound
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-all-dimension-upper-bound
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-all-dimension-upper-bound
 Scope: For n ≥ 1 (a variable i₁) and ℓ < k, write k − ℓ − 1 = q 2^n + r with 0 ≤ r < 2^n. The polynomial
 y_1^ℓ F^(2q) g_(r+1) over F_2, with y_1 = x_1² + x_1, F the product of the 2^n − 1 affine forms
 1 + u·x (u ≠ 0) and g the truncated product, has Hasse multiplicity ≥ k at every nonzero point,

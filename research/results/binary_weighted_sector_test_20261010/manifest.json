@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_weighted_sector_test_20261010/claim-spec.json",
-      "bytes": 2984,
-      "sha256": "6fe3f43a87559573394ca24e30f9553566f3d8d847a25d6ab4159e57b861c302"
+      "bytes": 2974,
+      "sha256": "f0f61a57cfefd1906c32f0af035570bad6041abb8879f99b928e89deb5cb6e8f"
     },
     {
       "path": "research/results/binary_weighted_sector_test_20261010/entry.html",

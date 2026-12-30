@@ -12,11 +12,11 @@
   {
     "original_path": "logs/r24_bit_PHP_transfer_20260915-ed830d8609.output.txt",
     "canonical_path": "results/r24_bit_PHP_transfer_20260915/lean-verification.txt",
-    "sha256": "2792fec27cb4a2ddd95cf804a17d8aec08c4914ffa38bb37207649d6320cb6a8"
+    "sha256": "974fde63a8f09af709781892cb3490ba67c20136214b3fdc8ac93e0c671c5604"
   },
   {
     "original_path": "logs/r24_bit_PHP_transfer_20260915-1f56976096.output.txt",
     "canonical_path": "results/r24_bit_PHP_transfer_20260915/lean-verification-retry.txt",
-    "sha256": "4cd7dcfc7e8e901b24f5f3576c320403d36bd98610e7362e62d7305be2094a82"
+    "sha256": "440eb9988fab47b8aefd6c50faac18acd7f10292c859484657a197660603f188"
   }
 ]

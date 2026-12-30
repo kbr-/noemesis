@@ -1,7 +1,7 @@
 # Exact one-row predicate trade lifts
 
 These controls accompany the notebook's
-[`row-predicate-trade-lift`](https://kbr.is-a.dev/math-research/#row-predicate-trade-lift)
+[`row-predicate-trade-lift`](https://kbr.dev/noemesis/#row-predicate-trade-lift)
 and local literal-MP fan application. They do not construct a complete ENS source
 design or settle multirow compatibility.
 

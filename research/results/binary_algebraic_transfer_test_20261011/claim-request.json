@@ -11,7 +11,7 @@
         "id": "lem:prime-field-residual-normalization",
         "summary": "For fixed prime p, input circuits F_i over F_p of total size s/depth Delta, and Boolean B_j=x_j^2-x_j, put A=product_i(1-F_i^(p-1)). A general IPS certificate of size S/depth d yields a circuit Q(x,Z), linear in Z, with Q(x,0)=0 and Q(x,B)=A, at polynomial size in S+s+n+m and depth O(d+Delta+1). Conversely Q yields a full certificate with input coefficients F_i^(p-2) product_(l<i)(1-F_l^(p-1)). The forward proof explicitly linearizes general IPS by gate telescoping and constructs small Frobenius Boolean-defect certificates. No PC-degree, multilinearity-in-x or extension-field preservation is claimed.",
         "assessment": "Working complete formal transformation, passed by the sole fresh medium reviewer. This composes the earlier clause-normalization scaling with standard circuit telescoping and prime-field Frobenius certificates. It gives an equivalent residual-certificate task, not a lower bound or a cheap correction circuit. The older all-field literal-CNF theorem keeps its separate field and sharper-depth scope.",
-        "record": "[Algebraic transfer test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-algebraic-transfer-test)",
+        "record": "[Algebraic transfer test](https://kbr.dev/noemesis/#entry-2026-10-11-algebraic-transfer-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "lem:clause-coefficient-normalization",
         "summary": "Over any field, let literal CNF violation products F_i and all Boolean B_j=x_j^2-x_j have Hilbert-like certificate C(x,Y,Z), size S depth d. Put P=product_i(1-F_i), P_i=product_(k!=i)(1-F_k), and literal-telescoping T_i(x,B)=F_i^2-F_i. Then Q=C(x,(-P_i T_i(x,Z))_i,(P Z_j)_j) satisfies Q(x,B)=P, is Hilbert-like and has size O(S+s^3), depth<=d+10, s=m+n+literal length+1, counting gates and wires with unbounded fan-in. Conversely sum_i(product_(k<i)(1-F_k))Y_i+Q gives a certificate with fixed clause coefficients, size O(S+s^3), depth<=max(d,6)+2. Repeated, tautological and empty clauses allowed; polynomial Hilbert-likeness suffices.",
         "assessment": "Working explicit formal transformation, medium reviewed. Extends the earlier selector identity by retaining and constructing Boolean corrections from the supplied certificate. Does not supply a certificate from nothing, preserve exact Frege simulation image or give a PC degree bound.",
-        "record": "[Clause coefficient test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-clause-coefficient-test)",
+        "record": "[Clause coefficient test](https://kbr.dev/noemesis/#entry-2026-10-11-clause-coefficient-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,7 +160,7 @@
         "id": "imp:binary-algebraic-CNF-IPS-transfer",
         "summary": "F2 specialization of Elbaz-Govindasamy-Lu-Tzameret Theorem64/Corollary65: constant-depth arithmetic circuit equations of total description size s, with Boolean axioms, have a polynomial-size CNF encoding whose size-S depth-t general IPS refutation transfers to the equations with size poly(S,s) and depth O(t+Delta). General constant-depth IPS hardness for such fixed input families therefore transfers to CNFs.",
         "assessment": "Attributed established import, exact F2 gate/substitution and field-equation proof scope read and reviewed. This is general degree-unrestricted IPS: no preservation of PC degree, multilinearity or Hilbert-likeness is asserted. Constant input depth, polynomial description and Boolean domains matter. No extension-field interpretation of the unary-bit notation is imported, and the restricted multilinear/ROABP lower bounds do not supply the required premise.",
-        "record": "[Realization goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-realization-goal-review)",
+        "record": "[Realization goal review](https://kbr.dev/noemesis/#entry-2026-10-09-realization-goal-review)",
         "mathematical_status": "established",
         "formalization": {
           "status": "not_started",
@@ -235,13 +235,13 @@
         "id": "audit:finite-field-IPS-source-scope",
         "summary": "The checked finite-field IPS results do not establish compatibility for the fixed named PHP source, whose generator list consists of polynomial-width ROABP inputs.",
         "assessment": "Bounded audit of ECCC TR25-080 plus three abstract-level screens. Its placeholder lower bounds have hard inputs; the constant-depth multilinear theorem has p>=5 and another instance. The fixed-field functional inverse argument is for a single unsatisfiable polynomial, not arbitrary multi-generator IPS or uncharged Boolean corrections.",
-        "record": "[Full record](https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope)",
+        "record": "[Full record](https://kbr.dev/noemesis/#finite-field-IPS-source-scope)",
         "mathematical_status": "context",
         "formalization": {
           "status": "not_started",
           "scope": "Recorded human argument and source-model audit only; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope"
+            "https://kbr.dev/noemesis/#finite-field-IPS-source-scope"
           ],
           "artifacts": []
         },
@@ -256,7 +256,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#finite-field-IPS-source-scope"
+            "https://kbr.dev/noemesis/#finite-field-IPS-source-scope"
           ],
           "next_action": null
         }
@@ -266,7 +266,7 @@
           "state": "reviewed",
           "note": "Bounded audit of ECCC TR25-080 plus three abstract-level screens. Its placeholder lower bounds have hard inputs; the constant-depth multilinear theorem has p>=5 and another instance. The fixed-field functional inverse argument is for a single unsatisfiable polynomial, not arbitrary multi-generator IPS or uncharged Boolean corrections.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -274,7 +274,7 @@
           "state": "reviewed",
           "note": "Recorded human argument and source-model audit only; no Lean verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -282,7 +282,7 @@
           "state": "reviewed",
           "note": "Finite-field algebraic source models and exact binary linear-algebra description of affine-flat indicators.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -290,7 +290,7 @@
           "state": "reviewed",
           "note": "Prevents a specific model mismatch and records the small-input scope of the named presentation; no main-goal compatibility theorem is imported.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         },
@@ -298,7 +298,7 @@
           "state": "reviewed",
           "note": "Reviewed source-format relevance and matrix-program application; the matroid coefficient proof is self-contained and no source compatibility is inferred. Source construction review: new relationship with imp:depth-preserving-IPS-simulation. Realization goal review: new relationship with imp:binary-algebraic-CNF-IPS-transfer. Review now explicitly queues its decisive profile test; mathematical scope unchanged. Algebraic transfer test: new relationship with lem:prime-field-residual-normalization.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-named-source-IPS-screen"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-named-source-IPS-screen"
           ],
           "next_action": null
         }
@@ -309,7 +309,7 @@
         "id": "cor:binary-component-depth-gap",
         "summary": "There is no generic polynomial-size fixed-depth operation extracting arbitrary homogeneous components from all polynomial-size fixed-depth binary arithmetic circuits of polynomial degree. Already G_n=product(1+x_i), q=2^a, n=2q-1 has degree-q component e_q evaluating to majority, since binomial(w,q) mod2 is the a-th bit of w. Such an operation would contradict Smolensky's majority lower bound for AC0[2]. Binary constants and unbounded-fanin gates with wire size are essential.",
         "assessment": "Working attributed elementary consequence of the published majority lower bound, medium reviewed. Does not rule out special component extraction with additional hypotheses or large-field interpolation.",
-        "record": "[Canonical projection test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-canonical-projection-test)",
+        "record": "[Canonical projection test](https://kbr.dev/noemesis/#entry-2026-10-11-canonical-projection-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Dimension-seven ternary repair](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-repair)",
+    "record": "[Dimension-seven ternary repair](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-repair)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-repair",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-repair",
       "tools/bmd_seven_alternative_merge_20261005.gp",
       "tools/bmd_seven_alternative_ternary_20261005.sing",
       "results/bmd-seven-elliptic-repair-20261005/alternative-control.txt",

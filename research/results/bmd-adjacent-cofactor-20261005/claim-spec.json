@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Adjacent factorization obstruction](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-adjacent-factorization-obstruction)",
+    "record": "[Adjacent factorization obstruction](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-adjacent-factorization-obstruction)",
     "label": "Adjacent factorization obstruction",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-adjacent-factorization-obstruction",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-adjacent-factorization-obstruction",
       "tools/bmd_adjacent_cofactor_20261005.gp",
       "results/bmd-adjacent-cofactor-20261005/certificates.txt",
       "results/bmd-adjacent-cofactor-20261005/review.txt"

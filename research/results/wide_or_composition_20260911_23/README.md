@@ -1,6 +1,6 @@
 # Wide products, Boolean generators, and retained ideal cores
 
-11 September 2026. The [full notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-wide-products-and-generators)
+11 September 2026. The [full notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-wide-products-and-generators)
 records the exact-product costs, degree-adapted Boolean input quotient,
 generator-cover and retained-core criteria, sharper NS copy bound, and a
 directional unit identity awaiting its source-specific leaf audit. The cover

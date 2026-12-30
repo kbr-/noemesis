@@ -1,6 +1,6 @@
 # Supplied-source audit
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-20-supplied-source-audit)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-20-supplied-source-audit)
 contains the imported PBI/KPW bounds, the derived common-restriction parameters,
 a degree-one counterexample to the claimed direct functional-PHP image transfer,
 and a comparison of the supplied March 2003 AR manuscript with the recorded

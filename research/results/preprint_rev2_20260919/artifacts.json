@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "publications/bit-php-resolution-over-parities/references.tex",
-      "bytes": 6942,
-      "sha256": "cfa7a1fee14eca48330482f2bbb261ef54895dd41995fcdf977bbf885be353c8"
+      "bytes": 6922,
+      "sha256": "68e992010fdca8174c28a7fe86c7c67eed6148e4dcd448e0b019f8808b64a8b9"
     },
     {
       "path": "publications/bit-php-resolution-over-parities/reviewed-files.json",
       "bytes": 2227,
-      "sha256": "d4bc738bce9788b9829d3faf16ffd7937c6cf16da8d8b46b865d7f259ffc3642"
+      "sha256": "9043d29b7139d65ecba94e1bb441753641fb8a734a0450ea7ac2bdc1d33ee008"
     },
     {
       "path": "publications/bit-php-resolution-over-parities/sections/01-introduction.tex",
-      "bytes": 10517,
-      "sha256": "401d236b8e1e850ec26de55db2b5f21ade90d78b900487aaf84ca9b97b0b6590"
+      "bytes": 10512,
+      "sha256": "f1925509871804533220c297aa4dc7104ff2d434aedd2d03e6d05f28ad963671"
     },
     {
       "path": "publications/bit-php-resolution-over-parities/sections/01b-overview.tex",
@@ -48,8 +48,8 @@
     },
     {
       "path": "publications/bit-php-resolution-over-parities/sections/07-main-proof-framework.tex",
-      "bytes": 21075,
-      "sha256": "dd79644da20a3a4749755a84a321e9ab86c25e8621d55bf77019570846236242"
+      "bytes": 20995,
+      "sha256": "e43c3702d446e3a3d525a768e2b451df33297723b5ce23446d37d2145377640e"
     },
     {
       "path": "publications/bit-php-resolution-over-parities/sections/08-topology.tex",
@@ -58,8 +58,8 @@
     },
     {
       "path": "publications/bit-php-resolution-over-parities/sections/09-verification.tex",
-      "bytes": 7484,
-      "sha256": "d7e4832b7caf495688b45b9eed04ad545ace03746681489798b03c5b44f3734a"
+      "bytes": 7474,
+      "sha256": "bc578c4a35187de91a89d67d60bd634f92fabc3765934e7b0e0f4e1deb395c0d"
     },
     {
       "path": "publications/bit-php-resolution-over-parities/whitepaper.pdf",
@@ -68,8 +68,8 @@
     },
     {
       "path": "publications/bit-php-resolution-over-parities/whitepaper.tex",
-      "bytes": 4304,
-      "sha256": "4e48196b428cdd1edd37549c097f1d40e42310279b2da228eb95c5d57d93d231"
+      "bytes": 4299,
+      "sha256": "644eba4691ee429b96e77c3e744e7db2ec18e60cc9bee58eb8a115fe7f537f4d"
     },
     {
       "path": "research/results/preprint_rev2_20260919/pdf-qa.json",

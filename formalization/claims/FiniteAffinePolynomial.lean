@@ -1,6 +1,6 @@
 /-
 Claim: lem:finite-affine-map-polynomial-bridge
-Source: https://kbr.is-a.dev/math-research/#lean-finite-affine-map-polynomial-bridge
+Source: https://kbr.dev/noemesis/#lean-finite-affine-map-polynomial-bridge
 Scope: Faithful linear conversion of affine maps on an arbitrary finite coordinate type to ordinary degree-at-most-one polynomials, generalizing the existing Fin n affine-form interface without changing it.
 Declarations: MathResearch.finiteAffinePolynomial_fin MathResearch.finiteAffinePolynomial_eval MathResearch.finiteAffinePolynomial_degree MathResearch.finiteAffinePolynomial_injective
 -/

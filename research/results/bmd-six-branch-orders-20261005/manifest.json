@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/bmd-six-branch-orders-20261005/claim-spec.json",
-      "bytes": 5244,
-      "sha256": "3bacc9bf2e3bac31b4702e0657c51ed8deed79a2899d6c4e048f425956d68ad3"
+      "bytes": 5224,
+      "sha256": "0ee75dfa35a4523f1f623f2dc8393ccac7dd9e875d45f807cd86b5b37b9850f5"
     },
     {
       "path": "research/results/bmd-six-branch-orders-20261005/units.txt",

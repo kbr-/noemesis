@@ -15,8 +15,8 @@ row-set extension argument -> audit:matching-extension-arbitrary-row-count
 BLVZ Theorem 1.1 -> https://lovasz.web.elte.hu/morepapers/chess.pdf
 edge-cube residual construction -> lem:cube-residual-dual-separation
 ordinary restriction-kernel argument -> audit:ordinary-restriction-affine-family
-Source versions, locators, and scope notes -> https://github.com/kbr-/math-research/blob/main/research/results/bit_php_literature_encoding_audit_20260914_132/sources.json
-audit record -> https://github.com/kbr-/math-research/blob/main/research/results/bit_php_literature_encoding_audit_20260914_132/README.md
+Source versions, locators, and scope notes -> https://github.com/kbr-/noemesis/blob/main/research/results/bit_php_literature_encoding_audit_20260914_132/sources.json
+audit record -> https://github.com/kbr-/noemesis/blob/main/research/results/bit_php_literature_encoding_audit_20260914_132/README.md
 
  552 obs:unary-to-bit-Frege-encoding
  On the strength of Sherali-Adams and Nullstellensatz as propositional proof systems , Definition 4.11 and the proof of Corollary 4.12, p. 18 -> https://eccc.weizmann.ac.il/report/2021/182/download/
@@ -26,9 +26,9 @@ existing source obstruction -> obs:label-substitution-selector-count-failure
 standard Frege encoding reduction -> obs:unary-to-bit-Frege-encoding
 asymptotic affine-family exclusion -> audit:ordinary-restriction-affine-family
 actual usual-CNF transfer -> thm:bit-PHP-affine-clause-PC-transfer
-BitPHPSuperpolynomial.lean -> https://github.com/kbr-/math-research/blob/main/formalization/claims/BitPHPSuperpolynomial.lean
-final type and transitive axiom report -> https://github.com/kbr-/math-research/blob/main/research/results/r25_publication_20260915/verification-final.txt
-scope map -> https://github.com/kbr-/math-research/blob/main/research/results/r25_publication_20260915/scope.md
+BitPHPSuperpolynomial.lean -> https://github.com/kbr-/noemesis/blob/main/formalization/claims/BitPHPSuperpolynomial.lean
+final type and transitive axiom report -> https://github.com/kbr-/noemesis/blob/main/research/results/r25_publication_20260915/verification-final.txt
+scope map -> https://github.com/kbr-/noemesis/blob/main/research/results/r25_publication_20260915/scope.md
 
  554 audit:additional-Res-parity-regularity-literature
  Exponential Separation Between Powers of Regular and General Resolution over Parities , CCC 2024 -> https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2024.23

@@ -7,7 +7,7 @@ Hasse multiplicity at least k at every nonzero point and exactly ℓ at the orig
 
   δ(n,k,ℓ) = n + 2ℓ + Σ_{j<n} ⌊(k − ℓ − 1)/2^j⌋ = n + 2k − 2 − 2q − s₂(r),  where k − ℓ − 1 = q·2^n + r, 0 ≤ r < 2^n
 
-([Lean](https://github.com/kbr-/math-research/blob/7fc6175b92fd064c488eca76eba2b04522da7815/formalization/claims/PerOrderValue.lean)).
+([Lean](https://github.com/kbr-/noemesis/blob/7fc6175b92fd064c488eca76eba2b04522da7815/formalization/claims/PerOrderValue.lean)).
 Menezes (arXiv:2609.19009) determined δ over every field for n ≥ k − 1, where k − ℓ − 1 < 2^n and
 the value is n + 2k − 2 − s₂(k − ℓ − 1). Over F₂ the theorem extends this to every dimension. When k − ℓ − 1 ≥ 2^n
 the formula changes form: each block of 2^n in k − ℓ − 1 is paid for by the square of
@@ -55,7 +55,7 @@ statement-to-declaration map and commands for a fresh checkout.
 - [Rendered PDF](whitepaper.pdf)
 - [Main TeX source](whitepaper.tex), with the argument in [sections](sections)
 - [Bibliography](references.tex)
-- [Research notebook](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/)
+- [Research notebook](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/)
 
 Author: Kamil Braun, with assistance from Claude Opus 5.5 (mathematics, formalization and drafting,
 in Claude Code) and GPT-6 Astra (the earlier note). The paper has not been externally peer reviewed.

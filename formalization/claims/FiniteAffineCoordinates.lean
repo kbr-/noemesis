@@ -1,6 +1,6 @@
 /-
 Claim: lem:finite-affine-coordinate-completion
-Source: https://kbr.is-a.dev/math-research/#lean-finite-affine-coordinate-completion
+Source: https://kbr.dev/noemesis/#lean-finite-affine-coordinate-completion
 Scope: Complete proper independent affine-map families on any finite coordinate type to an affine equivalence with designated coordinates; generalizes the Fin n coefficient-form interface.
 Declarations: MathResearch.finite_affine_coordinate_completion
 -/

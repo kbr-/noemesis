@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "research/results/binary_cut_support_20261015/claim-report.json",
-      "bytes": 5590,
-      "sha256": "f68ce40a9c9fc4d0dca2a4a03d130828cadd97821f5590cc64da03546af11844"
+      "bytes": 5585,
+      "sha256": "197697e4ba439e7f1a6a97c84ad51c4e6d88893a82e8a0213a851526d8964ce5"
     },
     {
       "path": "research/results/binary_cut_support_20261015/claim-request.json",
-      "bytes": 18727,
-      "sha256": "dcd52d495b355333ce5b203209574baefdd857b6f450a59231794c6a0e02a8a3"
+      "bytes": 18627,
+      "sha256": "f9a578494aba0a40779129db7eea062725bfc3c83fea861afa3b00748be79d74"
     },
     {
       "path": "research/results/binary_cut_support_20261015/claim-spec.json",
-      "bytes": 4137,
-      "sha256": "bd45481d2350d33f38ca2934a41960dc98a87bb223b2514b759d35024b05e84e"
+      "bytes": 4127,
+      "sha256": "3d0891406419729819d9ace2ab39803449e3e6a503b36ac64a8e64ca9f2f9e2c"
     },
     {
       "path": "research/results/binary_cut_support_20261015/dependency-cut-code.html",
@@ -28,8 +28,8 @@
     },
     {
       "path": "research/results/binary_cut_support_20261015/dependency-mixed.html",
-      "bytes": 29456,
-      "sha256": "60f20d7ccf3bc9063548f14113c32de34f28efb0dd8c0bc4883eb210197e7a57"
+      "bytes": 29446,
+      "sha256": "8e3531b23fe13498a22fcae3746652240c2349bee185df18ecb4551972e9bc23"
     },
     {
       "path": "research/results/binary_cut_support_20261015/entry.html",

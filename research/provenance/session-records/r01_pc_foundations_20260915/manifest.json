@@ -12,11 +12,11 @@
   {
     "original_path": "logs/r01_pc_foundations_20260915-87d05f6ddb.output.txt",
     "canonical_path": "results/r01_pc_foundations_20260915/lean-verification.txt",
-    "sha256": "2d65cbf61c3165109a696e3dd2300d6c3c393e0d76ef90eab1ca6c6b2dff8ab1"
+    "sha256": "d7dcdac1b7e03a9c77da6efd7b3de3b9a2bab1e9eab53f5ab7c457e5688f9779"
   },
   {
     "original_path": "logs/r01_pc_foundations_20260915-7b96647de6.output.txt",
     "canonical_path": "results/r01_pc_foundations_20260915/lean-verification-final.txt",
-    "sha256": "8fa22220fc2c61cfb4591c953b01636d1c2d2a50dac5f85a3b5fdff2ae13c222"
+    "sha256": "f05a7747785cfbb67fb40bd03cf8b40d62a51ef8b49afed6aeea5389327e5b0d"
   }
 ]

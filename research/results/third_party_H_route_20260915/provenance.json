@@ -43,8 +43,8 @@
     },
     {
       "path": "research/results/third_party_H_route_20260915/interface-verification.txt",
-      "bytes": 14292,
-      "sha256": "0bf7048eeabe01c1e622da060bd7731a87421540f844e14587595a030705b7cc"
+      "bytes": 14232,
+      "sha256": "cb14b97f0e85c4598f621027dd65a962c7e3bb62838a6550d23bd1e73559c052"
     },
     {
       "path": "research/results/third_party_H_route_20260915/route-check.json",

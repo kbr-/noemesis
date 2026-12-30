@@ -1,6 +1,6 @@
 # Shared multirow MP-fan projection
 
-The [full notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-20-multirow-source-closure)
+The [full notebook entry](https://kbr.dev/noemesis/#entry-2026-09-20-multirow-source-closure)
 contains the exact local projection theorem, its proof from the simultaneous
 predicate-lifting theorem, the original-cost calculation and a symbolic
 large-board obstruction to automatic cross closure.

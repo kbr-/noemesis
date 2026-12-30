@@ -11,7 +11,7 @@ lo,hi=map(int,sys.argv[1:3])
 for i,c in enumerate(d['claims'][lo:hi],lo):
  print('\n',i,c['id'])
  for ref in references(c):
-  if 'math-research/#' not in ref['target']:continue
+  if 'noemesis/#' not in ref['target']:continue
   a=ref['target'].split('#')[-1];ex=m.source_excerpt(book,text,a)[0]
   for target,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',ex,re.S):
    an=target.split('#')[-1];print(m.strip_markup(label),'->',','.join(owners.get(an,[])) or target)

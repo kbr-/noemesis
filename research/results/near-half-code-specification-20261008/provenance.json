@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/near-half-code-specification-20261008/auxiliary-import-scope.json",
-      "bytes": 4275,
-      "sha256": "b4579de840e682e4f7b92b43bf6a3361c271e90fc15cceb9504dbefb27dd2ed1"
+      "bytes": 4270,
+      "sha256": "202bbc69dbe1fbc88fc58f8448b386a637a73bd560c85609244b3525d8d46e4d"
     },
     {
       "path": "research/results/near-half-code-specification-20261008/covering-certificate.g",

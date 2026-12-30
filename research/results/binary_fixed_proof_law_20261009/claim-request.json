@@ -11,7 +11,7 @@
         "id": "lem:paired-affine-law",
         "summary": "For any fixed binary affine tuple on both matrix sides, conditional on a common inner basis and paired live set, PHP row reduction gives c+Z xi+H x with uniform dead-label bits xi. Its affine consistency probability is zero if pi(c) is outside im(pi Z), and otherwise 2^-kappa, kappa=rank[H Z]-rank H. Inconsistency supplies a legal constant ENS row with every companion certified through degree two. A joint inventory with summed consistency probabilities below one admits common-label simultaneous removal without inter-block independence. For fixed distinct-row column inputs, the row-reduced tuple has full live rank with probability 1-(2^(n-n'+1)-1)/(2^n-1) over a uniform inner basis with an independently fixed live set, hence this normalizer fails there regardless of labels.",
         "assessment": "Elementary exact affine baseline and scoped source normalization, preserving the degree-two CNF gate boundary. Consistency is modulo linear PHP row equations, not every functional PHP consequence; raw consistency does not imply actual source hardness. No nonlinear gate/product source coverage or new old-affine lower bound is claimed.",
-        "record": "[Paired affine law](https://kbr.is-a.dev/math-research/#entry-2026-10-09-paired-affine-law)",
+        "record": "[Paired affine law](https://kbr.dev/noemesis/#entry-2026-10-09-paired-affine-law)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "lem:paired-column-restriction",
         "summary": "OverF2, for evenn andm>n, pair inner indices of AB=I_m. Fix any pair to equal arbitrary rank-one summands(a,b); it contributeszero. Withn'>=2 live indices, residual is exactly rank systemm byn', with no PC degreeD>=2 whenn'>=2D-1. Restricting only matrix variables in the gate CNF retains no degreeD>=3 refutation whenn'>=4D-1, via restricted degree2 auxiliary images.",
         "assessment": "Working exact cancellation and substitution proof for every label choice. The restricted CNF need not literally equal the smaller gate CNF. Preserves residual old hardness but gives no source simplification estimate.",
-        "record": "[Rank principle interface](https://kbr.is-a.dev/math-research/#entry-2026-10-09-rank-principle-interface)",
+        "record": "[Rank principle interface](https://kbr.dev/noemesis/#entry-2026-10-09-rank-principle-interface)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,7 +160,7 @@
         "id": "lem:quadratic-rank-CNF",
         "summary": "OverF2, for m>n>=2, Boolean AB=I_m admits a width3 gate CNF with2mn+m^2(2n-1)variables andm^2(8n-3)clauses. Every auxiliary maps to a degree<=2 sum of rank-one products; degree-D PC refutation transfers throughmax(2D,6), so none forD>=3,n>=4D-1. Under existing coherent binary CNF compiler hypotheses,h>=3, complete retained ENS source transfers throughmax(2cL,6), preserving all coefficient fields and at most doubling original charges.",
         "assessment": "Working gate encoding, Boolean certificate and degree-paid substitution proof, with exhaustive local gate controls. Arbitrary row-count hardness uses the existing matching-moment theorem. No unrestricted source exclusion or new matrix-hardness mechanism.",
-        "record": "[Rank principle interface](https://kbr.is-a.dev/math-research/#entry-2026-10-09-rank-principle-interface)",
+        "record": "[Rank principle interface](https://kbr.dev/noemesis/#entry-2026-10-09-rank-principle-interface)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -235,7 +235,7 @@
         "id": "prop:paired-restriction-controls",
         "summary": "A fixed width-two DNF OR_i(x_i XOR y_i), under equal fixed pairs and b live pairs, has exact parity decision-tree depth b. For r distinct-row constraints A_old(i,1)=0, a uniform GL_N(2) basis change and independently fixed N' live columns leave a consistent raw affine system of rank r and conjunction Boolean degree r except with probability (2^(N-N')-1)/(2^N-1).",
         "assessment": "Controls for raw formulas fixed before restriction. Neither supplies actual valid-proof defects or asserts rank after all hard-family equations. The one-row PHP specialization has a legal exact row and degree-two companion certificates, so raw switching failure is not source hardness.",
-        "record": "[Source scope review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-scope-review)",
+        "record": "[Source scope review](https://kbr.dev/noemesis/#entry-2026-10-09-source-scope-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -309,7 +309,7 @@
         "id": "prop:mixed-column-core-cost",
         "summary": "After any binary inner basis change and equal-column-pair restriction withn'>=2 live indices,m>n, projected columns containn' independent coefficient vectors. Their m-dimensional affine input spans have zero pairwise intersections and no nonzero constants; each corresponding OR falsity has exact Boolean degree m. At common accuracyh andD>=2h+1, the historical raw affine core criterion for these selected blocks has optimum min(D+n', max(1,ceil(m/h)-1)D)>n'. Proper matrix-base affine quotients leave this unchanged.",
         "assessment": "Working all-parameter projected-column calculation and application of the historical spread-cost proof. Applies to legitimate affine source tuples, without proof-essentiality or a lower bound on actual elimination. Nonlinear relations, weights and different representations remain possible.",
-        "record": "[Mixed column core test](https://kbr.is-a.dev/math-research/#entry-2026-10-09-mixed-column-core-test)",
+        "record": "[Mixed column core test](https://kbr.dev/noemesis/#entry-2026-10-09-mixed-column-core-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -384,7 +384,7 @@
         "id": "cor:tensor-column-normalization",
         "summary": "After the affine tensor CNF map, any selected fresh package whose current inputs are old-only polynomials in one common PHP column per block is removed simultaneously by the recorded affine column-state normalizers. Arity, input degree, positive accuracy and number of selected blocks are unrestricted. Ordinary PC degree, coefficient domains, original charges and completeness of every retained block are preserved.",
         "assessment": "Working application of existing degree-complete column reduction; local proof permits arbitrary m rows. Explicit full-column choice beta_i=X_ik yields degree3 companion certificates. No assertion that arbitrary mixed later inputs are eligible.",
-        "record": "[Matrix column transfer](https://kbr.is-a.dev/math-research/#entry-2026-10-09-matrix-column-transfer)",
+        "record": "[Matrix column transfer](https://kbr.dev/noemesis/#entry-2026-10-09-matrix-column-transfer)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

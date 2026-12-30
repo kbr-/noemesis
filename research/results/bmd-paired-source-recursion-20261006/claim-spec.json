@@ -1,12 +1,12 @@
 {
   "source": {
-    "record": "[Paired source recursion and goal-level review](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-route-review)",
+    "record": "[Paired source recursion and goal-level review](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-route-review)",
     "label": "Paired source recursion and goal-level review",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-route-review",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-route-review",
       "results/bmd-paired-source-recursion-20261006/controls.txt",
       "results/bmd-paired-source-recursion-20261006/review.txt",
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees"
     ]
   },
   "date": "2026-10-06",
@@ -95,7 +95,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-paired-review",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-paired-review",
           "tools/bmd_seven_paired_criterion_20261005.gp",
           "results/bmd-six-normality-review-20261005/seven-control.txt"
         ],
@@ -109,7 +109,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-general-even-cut",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-general-even-cut",
           "results/bmd-even-cut-20261005/control-final.txt",
           "results/bmd-even-cut-20261005/review.txt"
         ],
@@ -123,7 +123,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
           "results/bmd-eight-unshifted-source-20261006/control.txt",
           "results/bmd-eight-unshifted-source-20261006/review.txt"
         ],
@@ -137,7 +137,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees",
           "results/bmd-eight-low-complement-20261006/inventory.txt",
           "results/bmd-eight-low-complement-20261006/inventory.gp",
           "results/bmd-eight-low-complement-20261006/certificates.txt",
@@ -153,9 +153,9 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#cube-order-determinant",
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#cube-initial-segment-certificates",
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#cube-refined-initial-segment-law",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#cube-order-determinant",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#cube-initial-segment-certificates",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#cube-refined-initial-segment-law",
           "results/bmd-r27-initial-segment/det-n3-d4.txt",
           "results/bmd-r27-initial-segment/refined-law.txt"
         ],

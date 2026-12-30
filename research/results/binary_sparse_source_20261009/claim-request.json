@@ -11,7 +11,7 @@
         "id": "lem:subset-feature-inventory",
         "summary": "For the selected-subset PHP base Gamma_I on mn variables, n+1 distinct r-subsets and2r<=D<=floor((n-2)/2), the span of1 and all features t_(a,j)=product_(u in I_a)x_(u,j) modulo C_D has dimension n². Thus any affine representation of all features at holes j<n using free old affine coordinates and R arbitrary polynomial features, with errors in C_D, requires R>=n²-mn-1. For m=O(log n) this exceeds the fixed subquadratic sparse-extension inventory allowance; every one-bit-per-XOR-pair logical restriction preserves the control.",
         "assessment": "Working all-parameter consequence of the explicitly checked subset projection and recovered functional affine-consequence rigidity. Arbitrary feature polynomials are allowed but their use is affine with constant coefficients. Does not obstruct nonlinear/proof-specific transformations or arbitrary instance-changing restrictions. Tiny checks verify encoding only, not the asymptotic rigidity window.",
-        "record": "[Column source collapse](https://kbr.is-a.dev/math-research/#entry-2026-10-09-column-source-collapse)",
+        "record": "[Column source collapse](https://kbr.dev/noemesis/#entry-2026-10-09-column-source-collapse)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "thm:column-source-collapse",
         "summary": "Over binary selected-subset PHP Gamma_I, a finite complete precursor DAG whose inputs use one assigned column's old variables and earlier coefficients from that column, followed by a terminal level affine in old/precursor variables and whole precursor products, transfers a degree-B PC or ordinary NS refutation (B>=2r) at the same degree to functional unary PHP plus one complete old-affine terminal level. All global coefficient maps are affine and every original companion/field cost is retained. For r and B polylog(n) and polynomial terminal inventory, the stored unary-affine endpoint excludes such refutations; m need not be polylog for this positive conclusion.",
         "assessment": "Working explicit composition of the subset projection, existing degree-complete column-state selectors, terminal input replacement and unary-affine endpoint. Shared overlapping column features and arbitrary positive accuracies are allowed; cross-column polynomial precursor dependence and terminal-to-terminal dependence are not. No sparse monomial-size transfer, new local normalizer, unrestricted compiler coverage or full Frege bound is asserted.",
-        "record": "[Column source collapse](https://kbr.is-a.dev/math-research/#entry-2026-10-09-column-source-collapse)",
+        "record": "[Column source collapse](https://kbr.dev/noemesis/#entry-2026-10-09-column-source-collapse)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "cor:functional-affine-consequence-rigidity",
         "summary": "Functional PHP has exactly the row-equation span as its affine PC consequences through b<=floor((N-2)/2)",
         "assessment": "Working extension of historical Theorem 9.8 using the verified stronger-base and residual degree bounds",
-        "record": "[Full argument](https://kbr-.github.io/math-research/#functional-affine-consequence-rigidity)",
+        "record": "[Full argument](https://kbr-.github.io/noemesis/#functional-affine-consequence-rigidity)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -182,7 +182,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#functional-affine-consequence-rigidity"
+            "https://kbr.dev/noemesis/#functional-affine-consequence-rigidity"
           ],
           "next_action": null
         }
@@ -192,7 +192,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#functional-affine-consequence-rigidity"
+            "https://kbr.dev/noemesis/#functional-affine-consequence-rigidity"
           ],
           "next_action": null
         },
@@ -208,7 +208,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#functional-affine-consequence-rigidity"
+            "https://kbr.dev/noemesis/#functional-affine-consequence-rigidity"
           ],
           "next_action": null
         },
@@ -216,7 +216,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#functional-affine-consequence-rigidity"
+            "https://kbr.dev/noemesis/#functional-affine-consequence-rigidity"
           ],
           "next_action": null
         },
@@ -224,7 +224,7 @@
           "state": "reviewed",
           "note": "Historical rigidity method extends using explicitly functional base/residual bounds; full local coefficient rectangle and column permutation argument inspected. Integrated only after pinned core/source validation. Column source collapse: new relationship with lem:subset-feature-inventory.",
           "targets": [
-            "https://kbr-.github.io/math-research/#functional-affine-consequence-rigidity"
+            "https://kbr-.github.io/noemesis/#functional-affine-consequence-rigidity"
           ],
           "next_action": null
         }
@@ -235,13 +235,13 @@
         "id": "thm:fractional-row-splitting",
         "summary": "Assigning a<r fractional rows of generalized PHP, with m-a>=r, yields the union of pattern-indexed generalized PHP systems with parameters (m-a,r-|s|,n_s), with PC transfer max(D,2r); when all n_s>0 and 2r<min(n_s)/2+1, that is a degree lower bound for the entire restricted system.",
         "assessment": "Working all-field generator equivalence and application of the imported ordinary-PHP bound through one simultaneous linear substitution. Hardness preservation does not imply arbitrary source simplification.",
-        "record": "[Fractional row splitting](https://kbr.is-a.dev/math-research/#entry-2026-10-08-fractional-row-splitting)",
+        "record": "[Fractional row splitting](https://kbr.dev/noemesis/#entry-2026-10-08-fractional-row-splitting)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-fractional-row-splitting"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-fractional-row-splitting"
           ],
           "artifacts": []
         },
@@ -256,7 +256,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-fractional-row-splitting"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-fractional-row-splitting"
           ],
           "next_action": "Test a complete source simplification compatible with this restriction family or a faithful column-feature representation."
         }
@@ -266,7 +266,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-fractional-row-splitting"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-fractional-row-splitting"
           ],
           "next_action": null
         },
@@ -274,7 +274,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-fractional-row-splitting"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-fractional-row-splitting"
           ],
           "next_action": null
         },
@@ -282,7 +282,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-fractional-row-splitting"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-fractional-row-splitting"
           ],
           "next_action": null
         },
@@ -290,7 +290,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-fractional-row-splitting"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-fractional-row-splitting"
           ],
           "next_action": null
         },
@@ -298,7 +298,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Column response transfer: new relationship with thm:column-response-transfer. Column source collapse: new relationship with lem:subset-feature-inventory.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-fractional-row-splitting"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-fractional-row-splitting"
           ],
           "next_action": null
         }
@@ -309,13 +309,13 @@
         "id": "lem:logical-XOR-restriction",
         "summary": "Restricting each Boolean XOR pair to one free bit maps every logical polynomial pullback to an affine coordinate complement, preserving multilinear degree, total degree with formal coefficients, and logical arity.",
         "assessment": "All fields and every gadget-respecting restriction. Calibrates factored logical source values, not arbitrary physical-variable polynomials or adaptive coefficient optimization; no sparse-extension lower-bound transfer follows.",
-        "record": "[XOR source restriction](https://kbr.is-a.dev/math-research/#entry-2026-10-08-xor-source-restriction)",
+        "record": "[XOR source restriction](https://kbr.dev/noemesis/#entry-2026-10-08-xor-source-restriction)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-xor-source-restriction"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-xor-source-restriction"
           ],
           "artifacts": []
         },
@@ -330,7 +330,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-xor-source-restriction"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-xor-source-restriction"
           ],
           "next_action": "Test the source-aware affected-component cost of low-weight restriction and cleanup."
         }
@@ -340,7 +340,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-xor-source-restriction"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-xor-source-restriction"
           ],
           "next_action": null
         },
@@ -348,7 +348,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-xor-source-restriction"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-xor-source-restriction"
           ],
           "next_action": null
         },
@@ -356,7 +356,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-xor-source-restriction"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-xor-source-restriction"
           ],
           "next_action": null
         },
@@ -364,7 +364,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-xor-source-restriction"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-xor-source-restriction"
           ],
           "next_action": null
         },
@@ -372,7 +372,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Fractional row splitting: new relationship with thm:fractional-row-splitting. Column source collapse: new relationship with lem:subset-feature-inventory.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-xor-source-restriction"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-xor-source-restriction"
           ],
           "next_action": null
         }
@@ -383,7 +383,7 @@
         "id": "thm:affine-column-state-normalizer",
         "summary": "Arbitrary polynomial inputs in one PHP column admit affine coefficient images preserving every original companion and field degree at any accuracy",
         "assessment": "Working construction within direct-companion substitution; no input Booleanity or rank bound",
-        "record": "[Column reduction](https://kbr-.github.io/math-research/#column-state-reduction), [normalizer and transfer](https://kbr-.github.io/math-research/#column-state-normalizer)",
+        "record": "[Column reduction](https://kbr-.github.io/noemesis/#column-state-reduction), [normalizer and transfer](https://kbr-.github.io/noemesis/#column-state-normalizer)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -404,8 +404,8 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#column-state-reduction",
-            "https://kbr.is-a.dev/math-research/#column-state-normalizer"
+            "https://kbr.dev/noemesis/#column-state-reduction",
+            "https://kbr.dev/noemesis/#column-state-normalizer"
           ],
           "next_action": null
         }
@@ -415,8 +415,8 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#column-state-reduction",
-            "https://kbr.is-a.dev/math-research/#column-state-normalizer"
+            "https://kbr.dev/noemesis/#column-state-reduction",
+            "https://kbr.dev/noemesis/#column-state-normalizer"
           ],
           "next_action": null
         },
@@ -432,8 +432,8 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#column-state-reduction",
-            "https://kbr.is-a.dev/math-research/#column-state-normalizer"
+            "https://kbr.dev/noemesis/#column-state-reduction",
+            "https://kbr.dev/noemesis/#column-state-normalizer"
           ],
           "next_action": null
         },
@@ -441,8 +441,8 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#column-state-reduction",
-            "https://kbr.is-a.dev/math-research/#column-state-normalizer"
+            "https://kbr.dev/noemesis/#column-state-reduction",
+            "https://kbr.dev/noemesis/#column-state-normalizer"
           ],
           "next_action": null
         },
@@ -450,9 +450,9 @@
           "state": "reviewed",
           "note": "Column ideal reduction, state interpolation, companion and field images and affine proof replay are established directly in this two-part source; no cross-claim proof prerequisite identified. Integrated only after pinned core/source validation. Weak-base occupancy application: Uses the degree-complete single-column ideal reduction, applied separately to each transformed input, not a common-column assumption for the whole block. Matrix column transfer: new relationship with cor:tensor-column-normalization. Column source collapse: new relationship with thm:column-source-collapse.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#column-state-reduction",
-            "https://kbr.is-a.dev/math-research/#column-state-normalizer",
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-21-weak-base-occupancy"
+            "https://kbr.dev/noemesis/#column-state-reduction",
+            "https://kbr.dev/noemesis/#column-state-normalizer",
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-21-weak-base-occupancy"
           ],
           "next_action": null
         }
@@ -463,13 +463,13 @@
         "id": "thm:power-budget-unary-affine-source-exclusion",
         "summary": "For fixed p and 2 alpha+beta<1, unary PHP plus any complete old-affine ENS family excludes D<=N^alpha polylog N when log(M+1)<=N^beta polylog N, at arbitrary positive accuracies.",
         "assessment": "Working quantitative extension. Choose fixed graph degree d>=16 with d-7>2/(1-beta); row survival after deleting 2k holes fails with probability at most (N+1) choose(d,d-7)(2k/N)^(d-7). The separated-space proof extends to k=o(N^(1-1/(d-7))). With s=(d-1)(N+1), k=ceil(sqrt(N ln(16(M+1)))), cutoff (20(d-1)+1)k and coefficient ceiling T=(p-1)(20(d-1)+1)k, TD+k=o(N). Weak/functional unary bases, complete fields, original degrees and fixed-prime scope are retained. No efficient enumeration or retained-source iteration is inferred.",
-        "record": "[Graph power budget and retained low case](https://kbr.is-a.dev/math-research/#power-budget-unary-affine-source-exclusion)",
+        "record": "[Graph power budget and retained low case](https://kbr.dev/noemesis/#power-budget-unary-affine-source-exclusion)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal quantitative extension or application of recorded maps; no new Lean verification or numerical enumeration. The old compiler verification does not verify the new full lower bound.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-graph-power-budget"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-graph-power-budget"
           ],
           "artifacts": []
         },
@@ -485,7 +485,7 @@
           "novelty": "unknown",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-graph-power-budget"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-graph-power-budget"
           ],
           "next_action": "Audit the generalized graph survival exponent and complete degree ledger; use the range only when the actual target inventory and source degree satisfy 2 alpha+beta<1."
         }
@@ -495,7 +495,7 @@
           "state": "reviewed",
           "note": "Working quantitative extension. Choose fixed graph degree d>=16 with d-7>2/(1-beta); row survival after deleting 2k holes fails with probability at most (N+1) choose(d,d-7)(2k/N)^(d-7). The separated-space proof extends to k=o(N^(1-1/(d-7))). With s=(d-1)(N+1), k=ceil(sqrt(N ln(16(M+1)))), cutoff (20(d-1)+1)k and coefficient ceiling T=(p-1)(20(d-1)+1)k, TD+k=o(N). Weak/functional unary bases, complete fields, original degrees and fixed-prime scope are retained. No efficient enumeration or retained-source iteration is inferred.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-graph-power-budget"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-graph-power-budget"
           ],
           "next_action": null
         },
@@ -503,7 +503,7 @@
           "state": "reviewed",
           "note": "No formalization assigned; the symbolic asymptotics and reused complete maps are recorded with scope.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-graph-power-budget"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-graph-power-budget"
           ],
           "next_action": null
         },
@@ -511,7 +511,7 @@
           "state": "reviewed",
           "note": "Unary affine source parameters, graph separators, a retained low-polar application and the limits of absolute nonlinear image counts.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-graph-power-budget"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-graph-power-budget"
           ],
           "next_action": null
         },
@@ -519,7 +519,7 @@
           "state": "reviewed",
           "note": "Provides the quantitative inventory/degree region needed to compose an actual retained-source map, and extends the ordinary-PHP parity candidate. Independent review of the graph proof remains outstanding.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-graph-power-budget"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-graph-power-budget"
           ],
           "next_action": null
         },
@@ -527,11 +527,11 @@
           "state": "reviewed",
           "note": "Degree and inventory compose through the exact prior map; the stronger parity candidate retains its audit boundary. Failure of a sufficient bound is distinguished from impossibility. The feature/density review improves the low-polar power range via additive interpolation and preserves the separate scopes of local density feasibility and old matching stability. Column source collapse: new relationship with thm:column-source-collapse.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-graph-power-budget",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-feature-budget-and-local-density-review",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-full-old-affine-conditioning",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-internal-charge-compiler-review",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-empty-aware-bipartite-switching"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-graph-power-budget",
+            "https://kbr.dev/noemesis/#entry-2026-09-21-feature-budget-and-local-density-review",
+            "https://kbr.dev/noemesis/#entry-2026-09-21-full-old-affine-conditioning",
+            "https://kbr.dev/noemesis/#entry-2026-09-21-internal-charge-compiler-review",
+            "https://kbr.dev/noemesis/#entry-2026-09-21-empty-aware-bipartite-switching"
           ],
           "next_action": null
         }
@@ -542,7 +542,7 @@
         "id": "cor:tensor-column-normalization",
         "summary": "After the affine tensor CNF map, any selected fresh package whose current inputs are old-only polynomials in one common PHP column per block is removed simultaneously by the recorded affine column-state normalizers. Arity, input degree, positive accuracy and number of selected blocks are unrestricted. Ordinary PC degree, coefficient domains, original charges and completeness of every retained block are preserved.",
         "assessment": "Working application of existing degree-complete column reduction; local proof permits arbitrary m rows. Explicit full-column choice beta_i=X_ik yields degree3 companion certificates. No assertion that arbitrary mixed later inputs are eligible.",
-        "record": "[Matrix column transfer](https://kbr.is-a.dev/math-research/#entry-2026-10-09-matrix-column-transfer)",
+        "record": "[Matrix column transfer](https://kbr.dev/noemesis/#entry-2026-10-09-matrix-column-transfer)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

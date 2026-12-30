@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "research/results/binary_implicit_root_20261015/claim-check.json",
-      "bytes": 6154,
-      "sha256": "1a9fb132d51ba75055008329b698e42d29f017dbe6fa417a92955704c3d828ce"
+      "bytes": 6149,
+      "sha256": "2ccf624560a26894203525c606183d20b1874df7b88d3fe56329cd25cd8d98e4"
     },
     {
       "path": "research/results/binary_implicit_root_20261015/claim-request.json",
-      "bytes": 19893,
-      "sha256": "27c26cc821972005342947a153a49a636c3f627fbf4b39b40416d3a23f310c07"
+      "bytes": 19853,
+      "sha256": "db557ccd5e22352e00d02352df8222cd07b1ff94c0d2fe045d2a03cbbd97f695"
     },
     {
       "path": "research/results/binary_implicit_root_20261015/claim-spec.json",
-      "bytes": 2991,
-      "sha256": "8b2964a3e3d15269030473cbeb5f7759cb1813f0a0ccb86741dfd046418116d9"
+      "bytes": 2981,
+      "sha256": "7f655cb1ffa0da2af4c027ac62ebf8efba59564e4af5787423766990c01f8bc0"
     },
     {
       "path": "research/results/binary_implicit_root_20261015/entry.html",

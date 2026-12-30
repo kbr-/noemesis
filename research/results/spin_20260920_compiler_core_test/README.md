@@ -1,6 +1,6 @@
 # Coherent spreads and shared-bit sum normalization
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-20-coherent-spread-and-shared-bit-sums)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-20-coherent-spread-and-shared-bit-sums)
 realizes the historical spread in actual upper whole-value input spaces and
 computes the exact bound of the specified raw nested-core criterion. It also
 gives a complete affine substitution handling the same two-level family without

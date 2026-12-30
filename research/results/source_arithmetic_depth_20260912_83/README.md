@@ -1,6 +1,6 @@
 # A shallow degree-mixture generator closes the generic query route
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-shallow-query-obstruction)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-shallow-query-obstruction)
 contains the full source-depth refinement, generator proof, exact degree and
 probability accounting, and research decision.
 

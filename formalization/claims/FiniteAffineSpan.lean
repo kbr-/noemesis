@@ -1,6 +1,6 @@
 /-
 Claim: lem:finite-affine-map-span-witnesses
-Source: https://kbr.is-a.dev/math-research/#lean-finite-affine-map-span-witnesses
+Source: https://kbr.dev/noemesis/#lean-finite-affine-map-span-witnesses
 Scope: Constant affine-map coefficient witnesses for zero-flat vanishing and inconsistency on arbitrary finite coordinate types, obtained from the verified Fin n affine-system theorem by reindexing.
 Declarations: MathResearch.finite_affine_vanishing_coefficients MathResearch.finite_affine_unit_coefficients
 -/

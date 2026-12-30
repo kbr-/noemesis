@@ -1,6 +1,6 @@
 # Retained-source scope audit
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-retained-source-scope-audit)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-retained-source-scope-audit)
 contains the full proof and dated correction of the recent MP source
 application. This cycle needed no numerical computation.
 

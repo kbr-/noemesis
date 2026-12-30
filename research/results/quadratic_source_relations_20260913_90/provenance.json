@@ -9,12 +9,12 @@
     {
       "path": "research/results/nested_pair_compatibility_20260913_89/provenance.json",
       "bytes": 2482,
-      "sha256": "8b3406893836c881d57d92c7d9b64dc72c3267bc8b515bb6020117ede635e1c7"
+      "sha256": "e8b17ca0b8b9ba137f66d5d8bda518afbc149b3f77fe0ea656e6645db08f2cbd"
     },
     {
       "path": "research/results/quadratic_source_relations_20260913_90/README.md",
-      "bytes": 6983,
-      "sha256": "8b2623fc00bddf5600a609677d2047e901af1972b8447629bf289c3acb1d0506"
+      "bytes": 6978,
+      "sha256": "f3dd7f03c2aeba233dd81b67f97f764e265200a29022c2ad9d92f07d4b307d63"
     },
     {
       "path": "research/results/quadratic_source_relations_20260913_90/ambient-inputs.txt",

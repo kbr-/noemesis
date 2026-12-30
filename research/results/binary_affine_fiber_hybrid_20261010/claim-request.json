@@ -11,7 +11,7 @@
         "id": "cor:growing-affine-residual-exclusion",
         "summary": "On the fixed growing charged graph family with D=floor(n Delta/64), K=floor(m/1024), Delta=ceil(log(n)^2), consider M complete old-only binary ENS blocks of accuracy h and input degree<=delta. For actual full-cube input-function spans V_a, let q_a=dim(V_a/(V_a intersect Aff)), Q=max q_a, R=ceil(4096 log(8M))<=min(h,m), T=max(1,delta*(ceil((R-1+Q)/h)-1)_+). If B covers old degrees and h(delta+1)+delta and K+TB<=D, a common degree-K weight and degree-T map exclude degree-B PC/NS refutations. For M<=N^A, delta,h,B polylog n, h>=R and Q<=n^eta polylog n with eta<1, the window holds eventually. Applies to complete two-layer old-affine bottoms of ranks<=h and parents affine old terms plus constant mixtures of genuine products, without raw coefficient readers or parent-parent inputs, retaining original ceiling 2h²+3h.",
         "assessment": "Working composition of existing growing affine-flat erasure and historical exact factor packing, with credit to the older affine-core semantic map. High affine cores are removed simultaneously; low-core tuples have rank<=R-1+Q. One medium reviewer passed with explicit two-layer grammar and original-degree clarifications. No automatic bound on arbitrary compiler nonlinear rank or deeper recurrence.",
-        "record": "[Growing affine residuals](https://kbr.is-a.dev/math-research/#entry-2026-10-10-growing-affine-residuals)",
+        "record": "[Growing affine residuals](https://kbr.dev/noemesis/#entry-2026-10-10-growing-affine-residuals)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "cor:growing-expansion-flat-removal",
         "summary": "In the canonical binary charged graph quotient, 1<=K<=m/3, beta=2 sqrt(K/m)<1, eta=(1+2 beta^epsilon)^n-1<1. A surviving binary degree-b weight with s character coordinates and M proper binary affine-flat indicators of ranks r0..d, 1<=r0<=m, b+K+d<=D, admit a surviving degree-K multiplier annihilating all indicators if (2Ms/(1-eta)) exp(-r0 K/(2m))<1. Each unweighted image has relative rank <=2 exp(-min(r,m)K/(2m))/(1-eta). For graphs of degree parameter Delta=ceil(log n)^2, expansion>=Delta/4, maximum degree<=2Delta, D=floor(n Delta/64), K=floor(m/1024), eta tends to zero and r0=ceil(4096 log(8Ms)) leaves at least half the weighted domain in the common kernel eventually.",
         "assessment": "Recovered explicit composition of flat-image, occupancy and sparse-weight theorems. Binary descent and original degree reserve retained. Graph family has log encoding length Theta(Delta), independently of inventory exponent. Does not bound support of a selected later weight or nonlinear parent errors.",
-        "record": "[Growing expansion flats](https://kbr.is-a.dev/math-research/#entry-2026-10-09-growing-expansion-flats)",
+        "record": "[Growing expansion flats](https://kbr.dev/noemesis/#entry-2026-10-09-growing-expansion-flats)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,13 +161,13 @@
         "id": "thm:two-level-affine-core-semantic-map",
         "summary": "A complete two-level affine-bottom source has a direct semantic coefficient map costing the maximum of bottom packing and one affine-core cost plus a nonlinear prefix cost.",
         "assessment": "Working fixed-prime criterion on a fixed robust graph, after global old-row projection. Parent inputs are old-affine plus constant combinations of whole bottom products, with no raw bottom coefficients, products of products or parent dependencies. Normalize used bottoms exactly; let delta bound their old-function degree and tau their packed coefficient degree. For parent full-Boolean input span V, quotient by its affine intersection has rank c; with ell=ceil((p-1)c/h), one common affine-core weight gives coefficient ceiling max(tau,T_A+1+delta max(ell-1)_+). Original source degree D maps to TD+k, without multiplying bottom and affine-core factors. Requires the fixed-graph common-weight and separation inequalities. Independent audit (22 September 2026, audit:fixed-graph-two-level-map-audit): sound, no mathematical gap; clarifications recorded in the audit entry.",
-        "record": "[Additive two-level semantic map](https://kbr.is-a.dev/math-research/#two-level-affine-core-semantic-map)",
+        "record": "[Additive two-level semantic map](https://kbr.dev/noemesis/#two-level-affine-core-semantic-map)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal complete coefficient map and original-degree proof; no Lean formalization or new finite computation.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-low-internal-semantic-map"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-low-internal-semantic-map"
           ],
           "artifacts": []
         },
@@ -184,7 +184,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-low-internal-semantic-map"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-low-internal-semantic-map"
           ],
           "next_action": null
         }
@@ -194,8 +194,8 @@
           "state": "reviewed",
           "note": "Working fixed-prime criterion on a fixed robust graph, after global old-row projection. Parent inputs are old-affine plus constant combinations of whole bottom products, with no raw bottom coefficients, products of products or parent dependencies. Normalize used bottoms exactly; let delta bound their old-function degree and tau their packed coefficient degree. For parent full-Boolean input span V, quotient by its affine intersection has rank c; with ell=ceil((p-1)c/h), one common affine-core weight gives coefficient ceiling max(tau,T_A+1+delta max(ell-1)_+). Original source degree D maps to TD+k, without multiplying bottom and affine-core factors. Requires the fixed-graph common-weight and separation inequalities. Independent audit (22 September 2026, audit:fixed-graph-two-level-map-audit): sound, no mathematical gap; clarifications recorded in the audit entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-low-internal-semantic-map",
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-22-graph-map-audit"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-low-internal-semantic-map",
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-22-graph-map-audit"
           ],
           "next_action": null
         },
@@ -203,7 +203,7 @@
           "state": "reviewed",
           "note": "No formalization assigned; exact source grammar, common-support compatibility and complete original-degree costs are specified.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-low-internal-semantic-map"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-low-internal-semantic-map"
           ],
           "next_action": null
         },
@@ -211,7 +211,7 @@
           "state": "reviewed",
           "note": "Simultaneous ENS coefficient substitution, affine core and nonlinear rank, and graph PHP separation.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-low-internal-semantic-map"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-low-internal-semantic-map"
           ],
           "next_action": null
         },
@@ -219,7 +219,7 @@
           "state": "reviewed",
           "note": "A sufficient simultaneous map combines a large affine parent part with low internal profiles. It adapts historical factor packing and semantic lifting; neither a universal rank bound nor independent novelty is claimed.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-low-internal-semantic-map"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-low-internal-semantic-map"
           ],
           "next_action": null
         },
@@ -227,11 +227,11 @@
           "state": "reviewed",
           "note": "The proof reuses historical row packing and the common-weight affine graph construction; comparisons preserve the stronger hypotheses of the source-specific and low-polar alternatives. Corollary ND: Reruns its step-4 weighted replay with additional old-ideal axiom images. Corollary ND: Uses its packed product and step-4 pointwise certification for the low-nonlocal part, multiplied by the remainder part product. Related by the nonlocal exceptional-lines theorem (22 September 2026): Step 4 replays a degree-D proof as a derivation of the weight through TD+k; other base axioms may be kept. Related by the independent audit (22 September 2026): Independent audit: sound; the displayed prefix identity of section 3 does not render (raw less-than sign). Growing affine residuals: new relationship with cor:growing-affine-residual-exclusion.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-low-internal-semantic-map",
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-22-mixed-remainder-nonlocal-endpoint",
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-22-within-line-mixed-endpoint",
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-22-nonlocal-exceptional-lines",
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-22-graph-map-audit"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-low-internal-semantic-map",
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-22-mixed-remainder-nonlocal-endpoint",
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-22-within-line-mixed-endpoint",
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-22-nonlocal-exceptional-lines",
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-22-graph-map-audit"
           ],
           "next_action": null
         }
@@ -242,7 +242,7 @@
         "id": "thm:growing-rank-gap-exclusion",
         "summary": "On the fixed growing-expansion graph/CNF family with Delta=ceil(log n)^2, D=floor(n Delta/64), K=floor(m/1024), log N=Theta(Delta), set q=floor(log n/(100 log16384)), R=ceil(4096 log(8M)), h=floor(n^(1/20)), B=floor(n^(1/4)). For every fixed A and 1<=M<=N^A, complete product-only two-level binary ENS with at most M old-affine bottoms and M parents old-affine plus binary linear combinations of genuine bottom products has no degree-B PC/NS refutation eventually, if each proper bottom rank is <=q or >=R. All accuracies h. A coherent constant assignment and surviving weight degree<=2K suffice; no raw earlier coefficient readers or parent-to-parent inputs.",
         "assessment": "Reviewed complete composition of growing-expansion flat erasure and the finite surviving-branch theorem with logarithmic reference degree. Rate >=one half n^(-1/100), t=ceil(4 n^(1/100) log(2M))=o(h); original companions O(h^2)<B. Optional rank-retaining first weight has h_w(K)>=h_1(K)/4 at 3K<=D, but survival alone suffices. Intermediate bottom ranks and deeper sources remain open.",
-        "record": "[Growing rank gap](https://kbr.is-a.dev/math-research/#entry-2026-10-09-growing-rank-gap)",
+        "record": "[Growing rank gap](https://kbr.dev/noemesis/#entry-2026-10-09-growing-rank-gap)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -317,7 +317,7 @@
         "id": "thm:fiber-diversity-source-exclusion",
         "summary": "For proper binary Boolean J_D, surviving degree-b weight w, free-coordinate candidate set S and V_K(S), let d_w(S,K)=dim[w V_K(S)]. A complete acyclic product-only source with t_a active constant rows per block admits a surviving wf and coherent constant map if sum_alpha,a R_a(alpha)2^(-t_a)<d_w(S,K), where R_a(alpha) uniformly bounds attainable nonzero input vectors over outside assignments conditional on every earlier row choice. All companions times f vanish on the full cube, and original degree-B replay fits b+K+B<=D. On a weighted free cube, q conditional outside Boolean features per ancestor cone suffice with t=ceil(log2(4M))+q and K=floor(|S|/2), giving an active fixed-depth polylog-degree regime on the growing family.",
         "assessment": "Working elementary extension of support-density exclusion. The whole-source conditional union bound, bad-fiber dimension argument and original-degree replay passed one medium reviewer. No full outside-variable module or generic small-diversity claim. An independent outside affine tuple refutes automatic small fibers while admitting a different outside-dependent repair.",
-        "record": "[Outside fiber diversity](https://kbr.is-a.dev/math-research/#entry-2026-10-10-outside-fiber-diversity)",
+        "record": "[Outside fiber diversity](https://kbr.dev/noemesis/#entry-2026-10-10-outside-fiber-diversity)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

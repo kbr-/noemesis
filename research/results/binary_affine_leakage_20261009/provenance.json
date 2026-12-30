@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_affine_leakage_20261009/claim-spec.json",
-      "bytes": 4124,
-      "sha256": "0e0fe60229250b95485e7d1c2abdff93295bd01629777ef5839c8cb4e0dc0017"
+      "bytes": 4114,
+      "sha256": "5f183cf73217dce3bb6dff3ff18a192b82c70ca29a2c31d3c243251d7848ffa2"
     },
     {
       "path": "research/results/binary_affine_leakage_20261009/entry.html",

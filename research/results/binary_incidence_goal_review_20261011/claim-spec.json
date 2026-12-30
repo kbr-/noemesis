@@ -1,5 +1,5 @@
 {
-  "source": {"record": "[Incidence goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-incidence-goal-review)", "label": "Incidence goal review", "targets": ["../notebook.html#entry-2026-10-11-incidence-goal-review"]},
+  "source": {"record": "[Incidence goal review](https://kbr.dev/noemesis/#entry-2026-10-11-incidence-goal-review)", "label": "Incidence goal review", "targets": ["../notebook.html#entry-2026-10-11-incidence-goal-review"]},
   "date": "2026-10-11",
   "reviewer": "Codex with one fresh GPT-6.1-Sol medium reviewer in staged architecture and correctness review",
   "topics": ["frege-simulation", "method-obstructions"],

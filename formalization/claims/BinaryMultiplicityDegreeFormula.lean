@@ -1,6 +1,6 @@
 /-
 Claim: thm:binary-multiplicity-degree-formula
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#binary-multiplicity-degree-formula-theorem
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#binary-multiplicity-degree-formula-theorem
 Scope: For every k ≥ 1: (i) for n ≥ ⌊log₂ k⌋ + 2, every P ∈ F_2[x_1,…,x_n] with Hasse multiplicity ≥ k at
 every nonzero point and < k at the origin has total degree ≥ 2k + n − 2 − ⌊log₂ k⌋; (ii) for every n ≥ 1
 some such P has total degree ≤ 2k + n − 2 − ⌊log₂ k⌋. Hence for n ≥ ⌊log₂ k⌋ + 2 (equivalently

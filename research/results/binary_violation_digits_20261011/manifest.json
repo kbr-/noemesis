@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_violation_digits_20261011/claim-spec.json",
-      "bytes": 4134,
-      "sha256": "41077250f365186f36d18e5c63a13f8ff1ed33d3804d171a8b2fe864bc15ba8b"
+      "bytes": 4124,
+      "sha256": "e90841401e7ac9fdd99d2cf86ac36fd9d95254cc01fdf9bf25ba5578fb43f9a2"
     },
     {
       "path": "research/results/binary_violation_digits_20261011/entry.html",

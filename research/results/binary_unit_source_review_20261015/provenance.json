@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/binary_unit_source_review_20261015/blind-results.txt",
-      "bytes": 9879,
-      "sha256": "078a1fd8cbfeec2688a8844b0ce69ebd0ae82cfaec689381003bbfe7967b63ef"
+      "bytes": 9829,
+      "sha256": "65db2d20b35f3871afe3d679ec1773fafe41980f829433ecf4b59ca4131ec0ac"
     },
     {
       "path": "research/results/binary_unit_source_review_20261015/blind-verdict.txt",
@@ -33,8 +33,8 @@
     },
     {
       "path": "research/results/binary_unit_source_review_20261015/dependency-separated.html",
-      "bytes": 23896,
-      "sha256": "feaf4a3b0501fbb714e1c483f7a879ace307aadbacb81c402518448e85e04ca2"
+      "bytes": 23886,
+      "sha256": "271ec259627fb88e77bef0b2fe0ed850333702c598f88b0f4735d36c35fc4e7b"
     },
     {
       "path": "research/results/binary_unit_source_review_20261015/dependency-unit-cone.html",

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_weighted_agreement_20261009/claim-spec.json",
-      "bytes": 3202,
-      "sha256": "e701c93ad79b69ae7c81a515ed5535cf9d269324caaedfb9ab3e65c10e2e935c"
+      "bytes": 3192,
+      "sha256": "fa44a403818adad9d7faa6280d36ab8e6b962879929d82bb8ffa2c25402b2fb9"
     },
     {
       "path": "research/results/binary_weighted_agreement_20261009/entry.html",

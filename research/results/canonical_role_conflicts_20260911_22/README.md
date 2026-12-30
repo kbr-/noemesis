@@ -1,6 +1,6 @@
 # Mixed Booleanity modes and canonical roles
 
-11 September 2026. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-mixed-booleanity)
+11 September 2026. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-mixed-booleanity)
 proves sharp Booleanity rebuilding for retained, unit-product, packed, and
 base-zero modes, and the same-degree outer NS/PC transfer under its explicit
 access conditions. It also records the ordinary-PHP-compatible choices and a

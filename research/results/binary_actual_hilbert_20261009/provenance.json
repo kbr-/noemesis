@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_actual_hilbert_20261009/claim-spec.json",
-      "bytes": 3273,
-      "sha256": "c68595613c0f3fced9f56e6a93e327e70d7b00e8f80aaa2a35055bcd5ad2f403"
+      "bytes": 3263,
+      "sha256": "62d4d1eb7baf55834e5a3a89b42d7e239d90f229083c7f1fcd9b5fccc3fbabf9"
     },
     {
       "path": "research/results/binary_actual_hilbert_20261009/entry.html",

@@ -1,6 +1,6 @@
 # A wide family of collected proper comparisons
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-proper-comparison-family)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-proper-comparison-family)
 contains the source-compatible construction, collected-coefficient proof,
 exact separator bound, and fixed-target block-necessity theorem. The target
 is a selector-valued theorem approximation, not the old PHP target one.

@@ -11,7 +11,7 @@
         "id": "thm:retained-core-reader-exclusion",
         "summary": "Over a binary Boolean old base, retain one complete old-polynomial core of input degree delta and product degree v. Terminal readers have inputs L_i+(alpha_i+beta_i H)P with affine L_i and deg H<=e. If all four affine references per reader have one old common-support weight f of degree k and coefficient maps of degree T0>=1, a degree-B NS/PC refutation yields an old PC proof of f through k+(T0+e+v)B+delta. A u-first Boolean certificate uses only f-weighted core fields, enabling target-weighted elimination. On the recorded fixed robust graph, one joint affine inventory supplies f and maps, excluding polynomial-in-n terminal inventory with polylogarithmic B,e,v,delta. Many independent cores, unrestricted nested readers and larger growing-family inventories are not covered.",
         "assessment": "Working composition of direct interpolation and target-weighted elimination, with a complete relative-field certificate and simultaneous affine application. Passed by one fresh medium reviewer and its follow-up on the strengthened fixed-graph corollary. No new calculus rule, NS=PC assertion, or general source-coverage theorem is claimed.",
-        "record": "[Retained reader test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-retained-reader-test)",
+        "record": "[Retained reader test](https://kbr.dev/noemesis/#entry-2026-10-11-retained-reader-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

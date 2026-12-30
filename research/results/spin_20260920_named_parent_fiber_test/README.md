@@ -1,6 +1,6 @@
 # One complete parent over affine bottom blocks
 
-The [full notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-20-single-parent-input-stability)
+The [full notebook proof](https://kbr.dev/noemesis/#entry-2026-09-20-single-parent-input-stability)
 records an all-prime sufficient input-window test and its two-level application.
 Every original companion and coefficient field equation is retained. This is
 ordinary NS nonrefutability for one upper parent; it neither preserves arbitrary

@@ -23,28 +23,28 @@
     },
     {
       "path": "research/results/binary_boolean_stabilizer_20261010/claim-report-final.json",
-      "bytes": 6013,
-      "sha256": "df32d10a715220af5ebe25569cf9838f95be19583e40184f2c94047f39f989b6"
+      "bytes": 6008,
+      "sha256": "1fd4a2d4af6b28cdd3410c7d03c8cdf140b57557eb9fe726c234960636e22aa9"
     },
     {
       "path": "research/results/binary_boolean_stabilizer_20261010/claim-report.json",
-      "bytes": 6013,
-      "sha256": "df32d10a715220af5ebe25569cf9838f95be19583e40184f2c94047f39f989b6"
+      "bytes": 6008,
+      "sha256": "1fd4a2d4af6b28cdd3410c7d03c8cdf140b57557eb9fe726c234960636e22aa9"
     },
     {
       "path": "research/results/binary_boolean_stabilizer_20261010/claim-request.json",
-      "bytes": 24698,
-      "sha256": "71b5887d270b2efb54a291bf34c65b9028b2926e22432f70f87b92c25d0f6f85"
+      "bytes": 24638,
+      "sha256": "93b30a4fcf943b5f63971dc376d24224ef10f38cec30c85a2f9456c7be785e0e"
     },
     {
       "path": "research/results/binary_boolean_stabilizer_20261010/claim-spec.json",
-      "bytes": 4616,
-      "sha256": "e6f03014a9f9d6454d1514b28752859b6c6f6b793fbfbbd63fd7d534afe3c4fa"
+      "bytes": 4606,
+      "sha256": "59bea7e838bbf0a243e040708cec69f0fce2e2eacbea329d4e13584beee14ede"
     },
     {
       "path": "research/results/binary_boolean_stabilizer_20261010/entry.html",
-      "bytes": 17932,
-      "sha256": "cdf9291d5e1367b5e0bf1d1bc436442dc3e63113e4368a1d65cb641e53430acf"
+      "bytes": 17927,
+      "sha256": "40d3c8993afc035c65cd5aab770639f926157c1b0abf99640303559347f92d73"
     },
     {
       "path": "research/results/binary_boolean_stabilizer_20261010/growth-excerpt.html",

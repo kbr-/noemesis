@@ -1,6 +1,6 @@
 /-
 Claim: third-party:linear-annihilator-extension
-Source: https://kbr.is-a.dev/math-research/#lean-linear-annihilator-extension
+Source: https://kbr.dev/noemesis/#lean-linear-annihilator-extension
 Scope: Standard algebraic linear separation and extension of a functional on U annihilating U∩S to an ambient functional annihilating S, over any field. Uses Mathlib's algebraic basis-extension results; no finite-dimensional assumption is needed.
 Declarations: MathResearch.LinearSeparation.normalized_annihilator_iff MathResearch.LinearSeparation.annihilator_extension
 -/

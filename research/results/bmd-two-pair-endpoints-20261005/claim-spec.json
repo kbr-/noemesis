@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Two-pair section algebra](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-two-pair-section-algebra)",
+    "record": "[Two-pair section algebra](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-two-pair-section-algebra)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-two-pair-section-algebra",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-two-pair-section-algebra",
       "results/bmd-two-pair-endpoints-20261005/initial-saturation.txt",
       "results/bmd-two-pair-endpoints-20261005/extended-saturation.txt",
       "results/bmd-two-pair-endpoints-20261005/groebner-certificate.txt"

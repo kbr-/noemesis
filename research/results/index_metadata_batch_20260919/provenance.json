@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/index_metadata_batch_20260919/curate.py",
-      "bytes": 13110,
-      "sha256": "28b1b64bb03ec88b57a17810ffab9912e2032ccc5655696187a70401bad9795c"
+      "bytes": 13095,
+      "sha256": "e482a4ef0819bfd6b980c966038c5cc7dc546197bec4e2a4a17b0d0f622785da"
     },
     {
       "path": "research/results/index_metadata_batch_20260919/curation.json",
@@ -33,8 +33,8 @@
     },
     {
       "path": "research/results/index_metadata_batch_20260919/next-claim-packet.json",
-      "bytes": 2215,
-      "sha256": "05cf9fd4364d41d805a89a7df7b045a44853409b1931f13ead901347fb5f5b72"
+      "bytes": 2200,
+      "sha256": "a68df1f51179de91d63d7362f4e1c0eb3a433bdc6d858bc2059ee202752fbeed"
     },
     {
       "path": "research/results/index_metadata_batch_20260919/validation.json",

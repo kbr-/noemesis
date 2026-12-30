@@ -1,7 +1,7 @@
 # Balanced minimum source: exact certificate controls
 
 The complete proof is in
-[`ordering-affine-source-refutation`](https://kbr.is-a.dev/math-research/#ordering-affine-source-refutation).
+[`ordering-affine-source-refutation`](https://kbr.dev/noemesis/#ordering-affine-source-refutation).
 These finite cases verify its ordinary polynomial identities and original-degree
 budgets. They do not test the asymptotic graph-ordering PC lower bound.
 

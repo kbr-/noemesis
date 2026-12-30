@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_charge_annotation_test_20261010/claim-spec.json",
-      "bytes": 2511,
-      "sha256": "a6063727deaa0c6e9aafb631fee6d18a797b68c248b305f3347d6328b614a694"
+      "bytes": 2501,
+      "sha256": "6a9c3a24ef1c751b762aaa74886418490f61d74814e43a30752bd147f1dd3b97"
     },
     {
       "path": "research/results/binary_charge_annotation_test_20261010/entry.html",

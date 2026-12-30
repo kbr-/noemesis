@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "formalization/claims/FreshENSBlock.lean",
-      "bytes": 8394,
-      "sha256": "c2c2cbf78d973b34c9d98ff212134116f505c034c68fbca543dd6610c5720fab"
+      "bytes": 8384,
+      "sha256": "987e5f718b0917674b37c0c6606774563ef139eac09ef3c76815451e4a34aab3"
     },
     {
       "path": "research/results/r07_fresh_ens_20260915_03/lean-verification.txt",
-      "bytes": 4977,
-      "sha256": "5b3730145f877f3595d7dff914ee9c19e5599d95a716ff5d11607715cefee0bb"
+      "bytes": 4967,
+      "sha256": "80739766b41c0e32f52ab9c331bf6bf3d87300bc7a6e76e19cecd322d5eb5c99"
     },
     {
       "path": "research/results/r07_fresh_ens_20260915_03/scope.md",

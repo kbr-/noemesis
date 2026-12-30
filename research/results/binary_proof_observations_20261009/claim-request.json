@@ -11,7 +11,7 @@
         "id": "cor:proof-observation-rank",
         "summary": "For any-field degree-D pseudoideal, weight<=b and F-linear U<=V_K, a finite MP proof DAG with fixed occurrence falsity values<=L and final value1 has leaf/copy/MP observation kernel exactly ker(f->wf) if b+K+2L<=D; its rank is dim[wU], with no Booleanity needed. A complete PC source refuted through C after degree-T coefficient-preserving substitution has the same kernel at b+K+TC<=D when old weighted images lie in J_D and all included fresh generators fit C. Binary coefficient fields can be omitted only with their paid Boolean-image certificates. Thus both complete maps have equal full weighted rank in the common window, without precluding size-dependent upper-bound contradictions or partial savings.",
         "assessment": "Working exact kernel formulation of existing weighted replay, checked by the sole medium reviewer. Explicitly retains every actual leaf, copy discrepancies, one coherent interpretation, original substitution/replay degrees, and the F-linear domain. No source-size lower bound or new replay principle; the proposed unconditional full-map rank comparison ends in equality.",
-        "record": "[Complete proof observation rank](https://kbr.is-a.dev/math-research/#entry-2026-10-09-proof-observation-rank)",
+        "record": "[Complete proof observation rank](https://kbr.dev/noemesis/#entry-2026-10-09-proof-observation-rank)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "lem:weighted-replay",
         "summary": "Replay a full premise using supplied input–weight products",
         "assessment": "Working proof",
-        "record": "[Statement and proof](https://kbr-.github.io/math-research/#boundary-weighted-replay)",
+        "record": "[Statement and proof](https://kbr-.github.io/noemesis/#boundary-weighted-replay)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -107,7 +107,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#boundary-weighted-replay"
+            "https://kbr.dev/noemesis/#boundary-weighted-replay"
           ],
           "next_action": null
         }
@@ -117,7 +117,7 @@
           "state": "reviewed",
           "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#boundary-weighted-replay"
+            "https://kbr.dev/noemesis/#boundary-weighted-replay"
           ],
           "next_action": null
         },
@@ -133,7 +133,7 @@
           "state": "reviewed",
           "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#boundary-weighted-replay"
+            "https://kbr.dev/noemesis/#boundary-weighted-replay"
           ],
           "next_action": null
         },
@@ -141,7 +141,7 @@
           "state": "reviewed",
           "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#boundary-weighted-replay"
+            "https://kbr.dev/noemesis/#boundary-weighted-replay"
           ],
           "next_action": null
         },
@@ -149,7 +149,7 @@
           "state": "reviewed",
           "note": "Reviewed direct named claim-level uses and scoped obstructions in the source. Self-contained algebra and elementary PC/domain rules are not artificial claim nodes; historical links remain citations. Incoming edges also included in fingerprint. Complete proof observation rank: new relationship with cor:proof-observation-rank.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#boundary-weighted-replay"
+            "https://kbr.dev/noemesis/#boundary-weighted-replay"
           ],
           "next_action": null
         }
@@ -160,7 +160,7 @@
         "id": "cor:interface-MP-common-ceiling",
         "summary": "Copy agreement and the implication gate relation compose MP through max(Da,Dc,R), with no added height cost while the common retained interfaces remain supplied",
         "assessment": "Working extension of the earlier augmented-PC reuse observation",
-        "record": "[Identity and conditional proof composition](https://kbr-.github.io/math-research/#virtual-frame-MP)",
+        "record": "[Identity and conditional proof composition](https://kbr-.github.io/noemesis/#virtual-frame-MP)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -181,7 +181,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+            "https://kbr.dev/noemesis/#virtual-frame-MP"
           ],
           "next_action": null
         }
@@ -191,7 +191,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+            "https://kbr.dev/noemesis/#virtual-frame-MP"
           ],
           "next_action": null
         },
@@ -207,7 +207,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+            "https://kbr.dev/noemesis/#virtual-frame-MP"
           ],
           "next_action": null
         },
@@ -215,7 +215,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+            "https://kbr.dev/noemesis/#virtual-frame-MP"
           ],
           "next_action": null
         },
@@ -223,7 +223,7 @@
           "state": "reviewed",
           "note": "Single MP identity and degree bound are explicit; frame compiler is relevant to the subsequent full-proof consequence, not required for this MP step. Integrated only after pinned core/source validation. Complete proof observation rank: new relationship with cor:proof-observation-rank.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+            "https://kbr.dev/noemesis/#virtual-frame-MP"
           ],
           "next_action": null
         }
@@ -234,7 +234,7 @@
         "id": "cor:costed-profile-unbalanced-PC-compiler",
         "summary": "Costed NS profiles give A*<=2L and U*<=L, so the existing PC value compiler handles an unbalanced proof DAG through max(M_fr,10)*L",
         "assessment": "Application of earlier common-system interfaces; no same-degree PC-to-NS conversion claimed",
-        "record": "[Proof and scope](https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler)",
+        "record": "[Proof and scope](https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -255,7 +255,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+            "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
           ],
           "next_action": null
         }
@@ -265,7 +265,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Existing logical PC compilation uses complete costed profiles without proof-height dependence. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+            "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
           ],
           "next_action": null
         },
@@ -281,7 +281,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Existing logical PC compilation uses complete costed profiles without proof-height dependence. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+            "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
           ],
           "next_action": null
         },
@@ -289,7 +289,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Existing logical PC compilation uses complete costed profiles without proof-height dependence. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+            "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
           ],
           "next_action": null
         },
@@ -297,7 +297,7 @@
           "state": "reviewed",
           "note": "Costed data feeds established Boolean-frame, aligned MOD and copy compilers; PC line reuse is the existing mechanism. Integrated only after pinned core/source validation. Actual-error goal review: new relationship with cor:binary-unbalanced-CNF-source. Complete proof observation rank: new relationship with cor:proof-observation-rank.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+            "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
           ],
           "next_action": null
         }
@@ -308,7 +308,7 @@
         "id": "lem:conditional-defect-transport",
         "summary": "For semantic defects R1=b-(1-a)u and R2=c-(1-u)v, let T=(1-a)R2+vR1. If Pa lies in a degree-D pseudoideal and degP+K+3L<=D for value degrees<=L, the stacked maps (PR1,PR2) and (PR1,PT) on any U subset V_K have equal kernels and ranks.",
         "assessment": "Working all-field bounded-absorption proof passed by the sole medium reviewer. Correct implication/conclusion orientation, a fixed common domain and the antecedent condition are essential to the stated semantic use. No rank saving or source normalization is claimed.",
-        "record": "[Proof-incidence review](https://kbr.is-a.dev/math-research/#entry-2026-10-08-proof-incidence-review)",
+        "record": "[Proof-incidence review](https://kbr.dev/noemesis/#entry-2026-10-08-proof-incidence-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

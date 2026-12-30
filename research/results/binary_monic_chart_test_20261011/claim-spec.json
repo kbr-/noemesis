@@ -1,5 +1,5 @@
 {
-  "source": {"record": "[Monic chart test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-monic-chart-test)", "label": "Monic chart test", "targets": ["../notebook.html#entry-2026-10-11-monic-chart-test"]},
+  "source": {"record": "[Monic chart test](https://kbr.dev/noemesis/#entry-2026-10-11-monic-chart-test)", "label": "Monic chart test", "targets": ["../notebook.html#entry-2026-10-11-monic-chart-test"]},
   "date": "2026-10-11",
   "reviewer": "Codex with one fresh GPT-6.1-Sol medium reviewer; passed consolidated review and bounded follow-up",
   "topics": ["frege-simulation", "method-obstructions"],

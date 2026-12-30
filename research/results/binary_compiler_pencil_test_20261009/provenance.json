@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_compiler_pencil_test_20261009/claim-spec.json",
-      "bytes": 3360,
-      "sha256": "f349901ae2303c1d07f55043f6ad367deb03e495809cfa6c8d42e65ceac73dcf"
+      "bytes": 3350,
+      "sha256": "2bbf9515b127aedb64c80257a4cc0644b6f0dcb7fbd01f3698fddc3f484de971"
     },
     {
       "path": "research/results/binary_compiler_pencil_test_20261009/cube-dependency.txt",

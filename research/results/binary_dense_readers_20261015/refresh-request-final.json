@@ -11,7 +11,7 @@
         "id": "prop:separated-reader-source",
         "summary": "Over F2 let W=F2^L with fixed coordinates, M>=2 disjoint p-dimensional coordinate blocks, Mp<=L, phi:W->E linear, S<=E, q=rank phi,s=dim(im phi intersect S),t=ceil(log2 M). If p+t+1<=L/16 and q-s>=2p+2t+3, an invertible T gives literal direct-sum G_a=T U_a, every nonzero vector of each G_a has coordinate weight>L/4, and (G_a+G_b) intersects phi^-1(S) trivially for every a!=b. Thus individual images inject and their images modulo S are pairwise disjoint, without joint quotient independence. On the fixed power-growing charged family with ell>=2, 0<alpha<min(1/17,1/ell), Delta=ceil(n^alpha), nDelta/8<=m<=nDelta, D=floor(nDelta/64),K=floor(D/8),h=ceil(Delta log n),B=ceil(h^ell log n), original 3m one-hot variables and log N=Theta(Delta), use the degree-r admissible monomial layer r=ceil(log n), L=the coefficient of z^r in (1+2z)^m(1+z)^m, p=h+1,M=floor(L/p). With phi the actual quotient map and S=[V1], the preceding hypotheses hold eventually. Complete literal bottoms P_T=x_T and M parents reading bases of G_a use N^{o(1)} additional written gates/slots, retain original bottom/parent companion ceilings 2h+1 and 2h^2+3h, and K+RB<=D for R<=2Delta. Aggregated initial map f in V_K ->([g_ai f])_ai has rank H=dim[V_K]>0 by codimension c=L-Mp<p<binom(D-K-1,r). No completed-prefix injectivity, common-weight obstruction, sampler refutation or Frege advance follows. The same source construction, costs, pairwise quotient separation and aggregate initial rank also hold with p=ceil(n^2). Historical exact packing gives simultaneous cleanup for p=h+1 with coefficient degree<=r and weight1 through rB=o(D); it is not shown supported by the scalar/star law. For p=ceil(n^2), the recorded safe packing bound r(ceil(p/h)-1)B exceeds D, which is not an optimized-map lower bound.",
         "assessment": "The sole fresh-context medium reviewer passed the complete simultaneous-basis, charged-quotient and source proof for both arities, all original budgets, historical packing control, nonvacuity and degenerate cases, without mathematical correction or unused substantive hypothesis. No generic hardness or efficient basis-search claim.",
-        "record": "[Separated reader source](https://kbr.is-a.dev/math-research/#entry-2026-10-15-separated-readers)",
+        "record": "[Separated reader source](https://kbr.dev/noemesis/#entry-2026-10-15-separated-readers)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "cor:weighted-restriction-cube",
         "summary": "Over any field, for a degree-D Boolean pseudoideal containing an unsatisfiable multilinear old family Gamma, surviving degree-b weight w and R=D-b>=u=max(2,max degree Gamma), some R-1 old coordinates have all their monomials linearly independent after multiplication by w. Hence h_w(k)>=sum_{j<=k} binom(R-1,j) through k<=R-1. Every pin on t selected coordinates survives as w times its indicator; if t<=R-u, the restricted family has no ordinary PC refutation through R-t. Unreduced product ceilings and original width are paid.",
         "assessment": "Reviewed weighted application of the near-half source-owned truncated-kernel theorem at caf21f9d4, with full source excerpt preserved and ownership not duplicated. The selected coordinate set depends on w and J_D. All pins survive at the charged cutoff, but no random-coordinate distribution, source simplification or unrestricted full Boolean module is supplied. Ordinary NS exclusion follows by same-degree PC simulation.",
-        "record": "[Source-choice review and weighted restriction cube](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-choice-review)",
+        "record": "[Source-choice review and weighted restriction cube](https://kbr.dev/noemesis/#entry-2026-10-09-source-choice-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -166,7 +166,7 @@
         "id": "prop:dense-monomial-error-profile",
         "summary": "Let proper binary Boolean J_D contain unsatisfiable Gamma of width u>=2 and optional disjoint pair-exclusion equations. Let U have codimension c in the span of all admissible degree-r squarefree monomials, r>=1, with tuple g spanning U. For surviving weight w of degree<=b, K>=0, a=D-b-K-1>=r, D-b-K>=u and c<binom(a,r), the actual tuple multiplication kernel on every V_k,k<=K, equals the weight kernel; c_w(k)=h_w(k). On the growing graph family, the codimension-one tuple x_T+x_T0 on all admissible r=ceil(log n) monomials has actual initial ratio c(K-r)/c(K)<=2*2046^-r at K=floor(m/1024). It is a genuine rank-deficient complete-source parent with polynomial-in-original-encoding inventory, yet a selected surviving input as weight gives one-row cleanup through3r.",
         "assessment": "Working weighted-cube dimension proof, cut-code/local normal-form independence and analytic cumulative ratio bound. Limits the particular uniform shifted-ratio constant-factor certificate, not actual best rank drop or existence of adaptive cleanup. Original degree ceilings retained. Credits earlier orbit saturation and common-input cleanup; no invariant closure imposed.",
-        "record": "[Dense monomial profile](https://kbr.is-a.dev/math-research/#entry-2026-10-09-dense-monomial-profile)",
+        "record": "[Dense monomial profile](https://kbr.dev/noemesis/#entry-2026-10-09-dense-monomial-profile)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -241,7 +241,7 @@
         "id": "cor:dense-reader-factor-gap",
         "summary": "Binary codes of dimension floor(M/16) and nonzero weight>M/4 give reader spans of dense sums of M disjoint degree-d monomials, d even, whose every nonzero direction over any characteristic-two extension needs >M/(4 binom(d,d/2)) balanced degree-d/2 product terms. Thus direct coupled packing cannot fit accuracy h below that threshold. Complete two-level charged sources realize these readers with original B=h(2d+1)+2d, yet W=product_i(1-x_{i,1}) and constant maps remove the same source whenever M+B<=D. Taking d~loglog M even and h=(Md)^eta, 0<eta<1, yields a polynomial-size, growing-degree nonvacuous window with M+B and (d/2)B=o(Md).",
         "assessment": "Working criterion separation passed by one medium reviewer. The elementary random-code proof, extension-invariant distance, original bottom/parent charges, and selected-edge weight survival are included. Positive cleanup is an application of existing circulation attainability. The obstruction applies to the advertised unweighted balanced-coordinate criterion under exact bottom values, not all normalizers, additional charged relations, weighted decompositions, or further row compression. The goal remains unchanged.",
-        "record": "[Balanced coordinate gap](https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-coordinate-gap)",
+        "record": "[Balanced coordinate gap](https://kbr.dev/noemesis/#entry-2026-10-08-balanced-coordinate-gap)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -316,13 +316,13 @@
         "id": "cor:direct-sum-safe-reader-endpoint",
         "summary": "Direct-sum bit-affine bottom spaces of rank at least ell, in a family of at most cN types with c<1/4, have a safe source map with arbitrary affine parent parts and positive accuracies.",
         "assessment": "Working deterministic binary corollary. The stronger condition dim sum_(d in C) U_d>=ell |C| implies the exact row-transversal criterion, since deleting |S| pigeon-row blocks loses at most ell |S| dimensions. Direct-sum spaces of rank >=ell satisfy it under every invertible binary change of the full bit coordinates. The safe affine source theorem then gives its power-degree exclusion with arbitrary permitted terminal inventory. This covers the logarithmic coded control with mixed affine parent terms when it is in the specified old bit-affine space and within the type budget. Direct sums only after a separate graph projection, arbitrary inventories and all-prime iteration are not asserted.",
-        "record": "[Intersection-span source map and controls](https://kbr.is-a.dev/math-research/#direct-sum-safe-reader-endpoint)",
+        "record": "[Intersection-span source map and controls](https://kbr.dev/noemesis/#direct-sum-safe-reader-endpoint)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal algebraic proofs only; no Lean verification, finite computation or membership algorithm is asserted.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-safe-probes-affine-augmentation"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-safe-probes-affine-augmentation"
           ],
           "artifacts": []
         },
@@ -339,7 +339,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-safe-probes-affine-augmentation"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-safe-probes-affine-augmentation"
           ],
           "next_action": null
         }
@@ -349,7 +349,7 @@
           "state": "reviewed",
           "note": "Working deterministic binary corollary. The stronger condition dim sum_(d in C) U_d>=ell |C| implies the exact row-transversal criterion, since deleting |S| pigeon-row blocks loses at most ell |S| dimensions. Direct-sum spaces of rank >=ell satisfy it under every invertible binary change of the full bit coordinates. The safe affine source theorem then gives its power-degree exclusion with arbitrary permitted terminal inventory. This covers the logarithmic coded control with mixed affine parent terms when it is in the specified old bit-affine space and within the type budget. Direct sums only after a separate graph projection, arbitrary inventories and all-prime iteration are not asserted.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-safe-probes-affine-augmentation"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-safe-probes-affine-augmentation"
           ],
           "next_action": null
         },
@@ -357,7 +357,7 @@
           "state": "reviewed",
           "note": "Informal algebraic proofs only; no Lean verification, finite computation or membership algorithm is asserted.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-safe-probes-affine-augmentation"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-safe-probes-affine-augmentation"
           ],
           "next_action": null
         },
@@ -365,7 +365,7 @@
           "state": "reviewed",
           "note": "Old functional PHP stability, affine flat choices and complete ENS degree-preserving substitution.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-safe-probes-affine-augmentation"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-safe-probes-affine-augmentation"
           ],
           "next_action": null
         },
@@ -373,7 +373,7 @@
           "state": "reviewed",
           "note": "Covers a deterministic dense logarithmic-rank class that defeats the earlier sufficient cutoff and weight ledgers, without calling those method failures source hardness.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-safe-probes-affine-augmentation"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-safe-probes-affine-augmentation"
           ],
           "next_action": null
         },
@@ -381,7 +381,7 @@
           "state": "reviewed",
           "note": "The source theorem includes its direct and consistent-profile versions; the criterion includes the classical linear Hall proof and finite-field descent. The probability and direct-sum applications are separately indexed; these cover the complete new article. Exposed reader cleanup: new relationship with thm:exposed-reader-cleanup. Separated reader source: new relationship with prop:separated-reader-source. Refresh evidence after finalized admissibility title and explicit next-item record-search paragraph; reviewed mathematical scope, relationships and dispositions unchanged. Refresh evidence after finalized admissibility title and explicit next-item record-search paragraph; reviewed mathematical scope, relationships and dispositions unchanged.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-safe-probes-affine-augmentation"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-safe-probes-affine-augmentation"
           ],
           "next_action": null
         }
@@ -392,7 +392,7 @@
         "id": "cor:retained-scalar-bound",
         "summary": "Over F2 let Boolean degree-D PC pseudoideal J, weight degree<=b, M,h>=1 fixed tuples degree<=delta>=1, K>=0,R>=1, and b+K+max((h+2)delta,(h+1)delta+hR,2R)<=D. Each parent has h fair independent scalar/auxiliary row coins; conditional on locations its scalar rows are independent uniform binary input combinations, auxiliary coefficients have degree<=R, and across-parent correlations are allowed. Full P_a is scalar-only P_a^sc times auxiliary factors. On the SAME V_K, ker E_sc is contained in ker E_full, by paid absorption. With H=dim[wV_K] and m_a(L)=rank(f in V_L ->([w g_ai f])_i), E rank E_full <=min(H,2^-h sum_a sum_j=0^h binom(h,j)2^-j m_a(K+j delta)) <=min(H,(3/4)^h sum_a m_a(K+h delta)). Includes the half-scalar/half-star law but does not reset original source costs or pay for auxiliary rows in the scalar numerator. Composition of scalar prefix enlargement and deterministic factor multiplication. In recorded charged cut-code range r>=m/3,delta>=12,K+h delta<=min(D,m/16), weight1, replacing m_a by h0 yields normalized expression >=M(1/2+(17/16)^delta/4)^h>1. The old actual-tuple control similarly makes the true binomial tuple expression >=(M/3^delta)(1/2+(17/16)^delta/4)^h>1 for M>=3^delta and its full source margins. Yet when K>=delta the same control's supported common-input clamp has surviving f=z0 and deficient completed mixed rank. Thus failure of this sufficient bound is not failure of the mixed law or a rank lower bound. General actual-source coverage and the Frege goal remain open.",
         "assessment": "Elementary costed composition and all-parameter calibration passed by the sole fresh-context medium reviewer, including original-domain kernel direction, every degree reserve, binomial averaging, source witness and sharp one-bit case. No numerical cases, generic sampler refutation or literature novelty claimed.",
-        "record": "[Retained scalar bound](https://kbr.is-a.dev/math-research/#entry-2026-10-15-retained-scalar-bound)",
+        "record": "[Retained scalar bound](https://kbr.dev/noemesis/#entry-2026-10-15-retained-scalar-bound)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

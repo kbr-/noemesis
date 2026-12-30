@@ -1,6 +1,6 @@
 /-
 Claim: lem:binary-degree-controlled-Boolean-reduction
-Source: https://kbr.is-a.dev/math-research/#lean-binary-degree-controlled-Boolean-reduction
+Source: https://kbr.dev/noemesis/#lean-binary-degree-controlled-Boolean-reduction
 Scope: Binary squarefree reduction and original-total-degree ordinary NS witnesses; extracted binary scope of historical field reduction.
 Declarations: MathResearch.PolynomialCalculus.supportMonomial_degree MathResearch.PolynomialCalculus.supportMonomial_restricted MathResearch.PolynomialCalculus.squarefreePart_degree MathResearch.PolynomialCalculus.squarefreePart_restricted MathResearch.PolynomialCalculus.squarefreePart_eval MathResearch.PolynomialCalculus.squarefreePart_eq_zero_of_eval_zero MathResearch.PolynomialCalculus.squarefreePart_ns MathResearch.PolynomialCalculus.boolean_vanishing_ns MathResearch.PolynomialCalculus.boolean_vanishing_ns_bound MathResearch.PolynomialCalculus.polynomial_boolean_ns MathResearch.PolynomialCalculus.squarefreePart_ns_bound MathResearch.PolynomialCalculus.polynomial_boolean_ns_bound
 -/

@@ -1,19 +1,19 @@
 # Selector-only profiles and the constructor source family
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-selector-only-source-profiles)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-selector-only-source-profiles)
 contains the two-class normalizer profile, complete conditional degree transfer,
 structural source-dependency proof, sharper grouped-bit residual, and the
 same-inventory/different-block-grouping control.
 
 Exact source-construction passages checked:
 
-- [OR value interface](https://kbr-.github.io/math-research/#virtual-OR-interface).
-- [Level-ordered construction](https://kbr-.github.io/math-research/#virtual-axiom-level-construction).
-- [Protected PHP subtree and global endpoint map](https://kbr-.github.io/math-research/#virtual-php-protection).
-- [Source endpoint](https://kbr-.github.io/math-research/#virtual-php-transfer)
+- [OR value interface](https://kbr-.github.io/noemesis/#virtual-OR-interface).
+- [Level-ordered construction](https://kbr-.github.io/noemesis/#virtual-axiom-level-construction).
+- [Protected PHP subtree and global endpoint map](https://kbr-.github.io/noemesis/#virtual-php-protection).
+- [Source endpoint](https://kbr-.github.io/noemesis/#virtual-php-transfer)
   and its explicitly separate optional normal-form/packing stage.
-- [Full-input proper-normal-form replacement](https://kbr-.github.io/math-research/#input-reduction-transfer).
-- [Previous normalizer-output hybrid](https://kbr-.github.io/math-research/#normalizer-output-hybrid).
+- [Full-input proper-normal-form replacement](https://kbr-.github.io/noemesis/#input-reduction-transfer).
+- [Previous normalizer-output hybrid](https://kbr-.github.io/noemesis/#normalizer-output-hybrid).
 
 The dependency claim concerns actual input tuple polynomials, after the stated
 endpoint map and before optional packing/sharing. Proof lines and cofactors may

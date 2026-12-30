@@ -1,6 +1,6 @@
 # Second audit of the bit-PHP lower-bound chain
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-bit-PHP-lower-bound-audit)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-bit-PHP-lower-bound-audit)
 rederives complete moment constraints, arbitrary-row-count extension, old PC
 closure, a cube-times-residual separating functional, and a separate
 ordinary-restriction proof of the needed one-level exclusion at h=3*ell.

@@ -17,16 +17,16 @@
   {
     "original_path": "logs/r11_two_row_interpolation_20260915-a51517a53c.output.txt",
     "canonical_path": "results/r11_two_row_interpolation_20260915/lean-verification.txt",
-    "sha256": "c18b7ff39c108d7a61ebcee25f690f65ae8a3ce4bed3d2e158f3603fc8884f52"
+    "sha256": "cdf0a0a3eafc81d7fc1b493a948dfd7872e9739aea71f99f673e43b988909362"
   },
   {
     "original_path": "logs/r11_two_row_interpolation_20260915-8aff60c7f9.output.txt",
     "canonical_path": "results/r11_two_row_interpolation_20260915/lean-verification-final.txt",
-    "sha256": "8985917d63e5718ac0f30e33931a0f8d6d19e1f912b724c931a36b73d5f14960"
+    "sha256": "cc8f7f80bbc2d7aa3ef8ef415e5417c3fe3d240d33922e1d0519669983cfe395"
   },
   {
     "original_path": "logs/r11_two_row_interpolation_20260915-0e913fee4c.output.txt",
     "canonical_path": "results/r11_two_row_interpolation_20260915/lean-verification-passed.txt",
-    "sha256": "9be724a83083629d1e087bba06470bb5cd8221ac0fb8d9c912cf47247e5246d2"
+    "sha256": "3f275a2036f6ba7c0cbd13890e7633b5edb1a124eb03510ac4bc4273a03437cf"
   }
 ]

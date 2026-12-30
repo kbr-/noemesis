@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Dense order-profile obstruction](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-order-filter-no-primes)",
+    "record": "[Dense order-profile obstruction](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-order-filter-no-primes)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-order-filter-no-primes",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-order-filter-no-primes",
       "tools/bmd_dense_order_profiles_20261005.gp",
       "results/bmd-six-order-criterion-20261005/profiles.txt"
     ],

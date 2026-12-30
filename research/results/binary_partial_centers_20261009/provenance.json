@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_partial_centers_20261009/claim-spec.json",
-      "bytes": 5551,
-      "sha256": "083ef98dacd8e1f3c7363439d27de785d7f0ac101b75e54ca0d559eedef221b6"
+      "bytes": 5541,
+      "sha256": "88f43dafa3b29b5a5407842d389ec0defcfd89d73581d66bd7c5fc22509e01ee"
     },
     {
       "path": "research/results/binary_partial_centers_20261009/entry.html",

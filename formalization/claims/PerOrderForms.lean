@@ -1,6 +1,6 @@
 /-
 Claim: lem:per-order-repeated-argument-forms
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-value-all-dimensions
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-value-all-dimensions
 Scope: Over F_2[y] (any finite variable type), for w and k the forms
 E^(t)_j(u) = Σ_τ ∏_a u_a^(2^τ_a) · w_{k−1−t−Σ_a 2^τ_a} (τ_a < k, and w_d the degree-d component of w,
 zero when the index is negative): symmetry, expansion in the first argument, the repeated-argument

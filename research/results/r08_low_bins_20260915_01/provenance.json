@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "formalization/claims/LowRankENS.lean",
-      "bytes": 9738,
-      "sha256": "e3a5e56e2ccef4290a20e209f89466889ffe63f20e95d1a0f3d5243f79e849e3"
+      "bytes": 9728,
+      "sha256": "0184e45ada304d85ec569cf21603b6e3c76af23c2048574a9871c2803f5ad5be"
     },
     {
       "path": "research/results/r08_low_bins_20260915_01/lean-verification.txt",
-      "bytes": 3046,
-      "sha256": "c2f7fbf0a26fb0678e8d114d27a2205eafc13d62ddfbb9f025fc4dd31c6d33b5"
+      "bytes": 3036,
+      "sha256": "fc3a1d9c0b36a1ab413245b58e7273362ae05e0d3b743f1b23e9c7c8d6239284"
     },
     {
       "path": "research/results/r08_low_bins_20260915_01/scope.md",

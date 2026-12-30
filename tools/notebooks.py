@@ -12,9 +12,8 @@ from urllib.parse import urlparse, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = 'https://kbr.dev/noemesis/'
-# Saved evidence and the claim registry cite the notebook at these hosts and paths too.
-PUBLIC_HOSTS = ('kbr.dev', 'kbr.is-a.dev', 'kbr-.github.io')
-PUBLIC_PATH = re.compile(r'/(?:noemesis|math-research)(/.*)?\Z')
+PUBLIC_HOSTS = ('kbr.dev', 'kbr-.github.io')
+PUBLIC_PATH = re.compile(r'/noemesis(/.*)?\Z')
 NAME = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*\Z')
 
 

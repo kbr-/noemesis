@@ -1,6 +1,6 @@
 /-
 Claim: lem:matching-moment-row-relabeling
-Source: https://kbr.is-a.dev/math-research/#lean-matching-moment-row-relabeling
+Source: https://kbr.dev/noemesis/#lean-matching-moment-row-relabeling
 Scope: Injective row relabeling preserves matching faces, unused columns and row marginals; row-set embeddings exhaust precisely their retained rows.
 Declarations: MathResearch.PolynomialCalculus.rowEmbedding_matching MathResearch.PolynomialCalculus.rowEmbedding_rowUnused MathResearch.PolynomialCalculus.rowEmbedding_colUnused MathResearch.PolynomialCalculus.matching_marginals_row_pullback MathResearch.PolynomialCalculus.rowSetEmbedding_mem MathResearch.PolynomialCalculus.rowSetEmbedding_range MathResearch.PolynomialCalculus.rowSetEmbedding_inRange
 -/

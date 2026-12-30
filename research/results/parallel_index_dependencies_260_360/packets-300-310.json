@@ -13,13 +13,13 @@
       "references": [
         {
           "label": "Parameters, proof, and scope",
-          "target": "https://kbr-.github.io/math-research/#universal-ENS-pseudosolution-rate-obstruction",
+          "target": "https://kbr-.github.io/noemesis/#universal-ENS-pseudosolution-rate-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#universal-ENS-pseudosolution-rate-obstruction",
+          "target": "https://kbr.dev/noemesis/#universal-ENS-pseudosolution-rate-obstruction",
           "source_sha256": "b3d57a75e55dbdc587cda7103c6b614e8acc7f6c66d53315d6e44ff0fc5d88af",
           "widened": false,
           "excerpts": [
@@ -63,13 +63,13 @@
           "lem:boolean-quadratic-moment-rank-growth"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#universal-ENS-pseudosolution-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#universal-ENS-pseudosolution-rate-obstruction",
         "token": "RANK-covariance",
-        "id": "6b74db642ee47887402bc442",
+        "id": "bf849650f21f5e00a9531ab0",
         "source_sha256": "b3d57a75e55dbdc587cda7103c6b614e8acc7f6c66d53315d6e44ff0fc5d88af",
-        "source_claim_sha256": "57687f29b8fac23fc8223ee0bb0037309829775e05e51143485db1c3f49bcb25",
+        "source_claim_sha256": "1fa48048887bc5aac0da392e0b8547631e6117ef0b4ccff50cb58e6640cbb5e1",
         "target_claim_sha256": {
-          "lem:boolean-quadratic-moment-rank-growth": "914e7cd4609a180e0b60018ecdf7fa7bc4edd8f47252dc7cdbdd1810ebf6d407"
+          "lem:boolean-quadratic-moment-rank-growth": "b3bef0de09a0a955a1c077670c0b5cb5cb68f5c2605cbad0812d1f8884c32178"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -86,12 +86,12 @@
             "claims": [
               "lem:boolean-quadratic-moment-rank-growth"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#all-polynomial-covariance-rank",
+            "locator": "https://kbr.dev/noemesis/#all-polynomial-covariance-rank",
             "sha256": "e3632473fb7c33880f32aed409298389fe0d718fa4e4f6f2604f57cb3466288b",
             "widened": false
           }
         ],
-        "candidate_sha256": "260c341feeda9d12c065b849067811f78f75c2cf8e57af444a3fb8e8551e9ff5"
+        "candidate_sha256": "184fa931abc501080b3880e159c730f92cd4fb35d690ccf24dec9d6751a72560"
       },
       {
         "source": "thm:universal-ENS-pseudosolution-rate-obstruction",
@@ -99,13 +99,13 @@
           "lem:boolean-quadratic-moment-rank-growth"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#universal-ENS-pseudosolution-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#universal-ENS-pseudosolution-rate-obstruction",
         "token": "RANK-binary",
-        "id": "e3e163161b8386e91712a95c",
+        "id": "669c25a06a07ea55cc9055c8",
         "source_sha256": "b3d57a75e55dbdc587cda7103c6b614e8acc7f6c66d53315d6e44ff0fc5d88af",
-        "source_claim_sha256": "57687f29b8fac23fc8223ee0bb0037309829775e05e51143485db1c3f49bcb25",
+        "source_claim_sha256": "1fa48048887bc5aac0da392e0b8547631e6117ef0b4ccff50cb58e6640cbb5e1",
         "target_claim_sha256": {
-          "lem:boolean-quadratic-moment-rank-growth": "914e7cd4609a180e0b60018ecdf7fa7bc4edd8f47252dc7cdbdd1810ebf6d407"
+          "lem:boolean-quadratic-moment-rank-growth": "b3bef0de09a0a955a1c077670c0b5cb5cb68f5c2605cbad0812d1f8884c32178"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -122,12 +122,12 @@
             "claims": [
               "lem:boolean-quadratic-moment-rank-growth"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#all-polynomial-covariance-rank",
+            "locator": "https://kbr.dev/noemesis/#all-polynomial-covariance-rank",
             "sha256": "e3632473fb7c33880f32aed409298389fe0d718fa4e4f6f2604f57cb3466288b",
             "widened": false
           }
         ],
-        "candidate_sha256": "f82408050c444a6e80f4280aa8d3de1831faed00a1d64e6a8d35468b7c7078b8"
+        "candidate_sha256": "299d54b70c2ca427d9e7721fb601f19171a3f7d74153fd3d78dcb35b8d2160e8"
       },
       {
         "source": "thm:universal-ENS-pseudosolution-rate-obstruction",
@@ -135,13 +135,13 @@
           "lem:full-polynomial-covariance-probe"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#universal-ENS-pseudosolution-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#universal-ENS-pseudosolution-rate-obstruction",
         "token": "RANK-probe",
-        "id": "dbd27d08a272e0abd9eb4c00",
+        "id": "d1870a1543c3bb3238560bec",
         "source_sha256": "b3d57a75e55dbdc587cda7103c6b614e8acc7f6c66d53315d6e44ff0fc5d88af",
-        "source_claim_sha256": "57687f29b8fac23fc8223ee0bb0037309829775e05e51143485db1c3f49bcb25",
+        "source_claim_sha256": "1fa48048887bc5aac0da392e0b8547631e6117ef0b4ccff50cb58e6640cbb5e1",
         "target_claim_sha256": {
-          "lem:full-polynomial-covariance-probe": "92d83371f550998a4c3bf19a4ce82f4a1e5bdc5c56b8a2d2e6eab5a244973883"
+          "lem:full-polynomial-covariance-probe": "5fcd7b727b46e7ae6e3b556dde422fc96bf6354051877ace0bc36391f597863b"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -158,12 +158,12 @@
             "claims": [
               "lem:full-polynomial-covariance-probe"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#full-space-covariance-query-probe",
+            "locator": "https://kbr.dev/noemesis/#full-space-covariance-query-probe",
             "sha256": "5d8f9f1e3e508752126194f117bd76e3f58efd29cada0a859219e2632362b0dd",
             "widened": false
           }
         ],
-        "candidate_sha256": "d9444baa36acc970c60e89ea69cf33cb5c02ca9436586185a681ba24f7f9a78b"
+        "candidate_sha256": "480ec99c10822c07f57949d55037954d557b9c0d6978e7801fdfc31c5b4217aa"
       },
       {
         "source": "thm:universal-ENS-pseudosolution-rate-obstruction",
@@ -171,13 +171,13 @@
           "lem:weighted-ENS-conflict-rate"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#universal-ENS-pseudosolution-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#universal-ENS-pseudosolution-rate-obstruction",
         "token": "#pseudo-ENS-rate-bridge",
-        "id": "82b20d8d39ff711d49c54897",
+        "id": "fec66651cc38a5a2504638b8",
         "source_sha256": "b3d57a75e55dbdc587cda7103c6b614e8acc7f6c66d53315d6e44ff0fc5d88af",
-        "source_claim_sha256": "57687f29b8fac23fc8223ee0bb0037309829775e05e51143485db1c3f49bcb25",
+        "source_claim_sha256": "1fa48048887bc5aac0da392e0b8547631e6117ef0b4ccff50cb58e6640cbb5e1",
         "target_claim_sha256": {
-          "lem:weighted-ENS-conflict-rate": "2f75caf40524042ec499bd6c6ebc61b7851086ea50d27ea20af7a2eb45af56e2"
+          "lem:weighted-ENS-conflict-rate": "6cb4666504616696c9ca76c341ba73456e76ddee411c47c202ac3b69f6b93a58"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -189,7 +189,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "8caa3d87f305f02ba14077d833081d83598dc70a1aab17c537dbd62795d592c8"
+        "candidate_sha256": "a8a43b4fdb7187492968cbf63a4faef22b648f2b0bce7654eea3a8a3196ec6d8"
       },
       {
         "source": "thm:universal-ENS-pseudosolution-rate-obstruction",
@@ -197,13 +197,13 @@
           "obs:diagonal-pseudosolution-rate-gap"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#universal-ENS-pseudosolution-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#universal-ENS-pseudosolution-rate-obstruction",
         "token": "#pseudo-diagonal-rate-gap",
-        "id": "7dbbe2585616f5146e68d5d1",
+        "id": "0c54d5ebc29d2289535ca874",
         "source_sha256": "b3d57a75e55dbdc587cda7103c6b614e8acc7f6c66d53315d6e44ff0fc5d88af",
-        "source_claim_sha256": "57687f29b8fac23fc8223ee0bb0037309829775e05e51143485db1c3f49bcb25",
+        "source_claim_sha256": "1fa48048887bc5aac0da392e0b8547631e6117ef0b4ccff50cb58e6640cbb5e1",
         "target_claim_sha256": {
-          "obs:diagonal-pseudosolution-rate-gap": "bd6ac62ff7215b6ac78cd35cee9208302d041ab40ff911555d2e46ac55de82d8"
+          "obs:diagonal-pseudosolution-rate-gap": "4a1dadff9eefe028fcf5ae4e2d2369faef56817ed528c09ae566157c1bea369f"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -215,7 +215,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "545b303687522abfd2b9e36802f894d45779488235ee1e9f228e884e01b3eb10"
+        "candidate_sha256": "30117f2eb414f48f8c3188091c471b35df694e888b3461f2eb9c59aa3246606d"
       }
     ]
   },
@@ -233,14 +233,14 @@
       "references": [
         {
           "label": "Construction, control arguments, and evidence",
-          "target": "https://kbr-.github.io/math-research/#moment-rank-finite-evidence",
+          "target": "https://kbr-.github.io/noemesis/#moment-rank-finite-evidence",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#moment-rank-finite-evidence",
-          "source_sha256": "920b290a3e02577208a5f2c542ed94e0b4b64c0c0c6c83481d022b423014ce25",
+          "target": "https://kbr.dev/noemesis/#moment-rank-finite-evidence",
+          "source_sha256": "22035d2bb678c6e49cdeb1290537285aae5abd91636d0309a94da4b3712aa67a",
           "widened": false,
           "excerpts": [
             {
@@ -287,13 +287,13 @@
       "references": [
         {
           "label": "Queries, degree, and leaves",
-          "target": "https://kbr-.github.io/math-research/#source-conflict-query-inventory",
+          "target": "https://kbr-.github.io/noemesis/#source-conflict-query-inventory",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-conflict-query-inventory",
+          "target": "https://kbr.dev/noemesis/#source-conflict-query-inventory",
           "source_sha256": "fdeee66d8d94b3ca5c5a640dfdac39cf2aed72a4931ea36115f0a427b9c6645e",
           "widened": false,
           "excerpts": [
@@ -332,13 +332,13 @@
           "lem:weighted-ENS-conflict-rate"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#source-conflict-query-inventory",
+        "locator": "https://kbr.dev/noemesis/#source-conflict-query-inventory",
         "token": "#pseudo-ENS-rate-bridge",
-        "id": "cb3e635b700538f2ab43e572",
+        "id": "75b0fe338bd68662c8c9daad",
         "source_sha256": "fdeee66d8d94b3ca5c5a640dfdac39cf2aed72a4931ea36115f0a427b9c6645e",
-        "source_claim_sha256": "1568ece62103afb7b1dd757a679eae1422393def9fb3d60b68320f8b49983603",
+        "source_claim_sha256": "62a6e0b50ee0e1d98822a88b25221b74d489c9c527fda456fc89c6272ae781b0",
         "target_claim_sha256": {
-          "lem:weighted-ENS-conflict-rate": "2f75caf40524042ec499bd6c6ebc61b7851086ea50d27ea20af7a2eb45af56e2"
+          "lem:weighted-ENS-conflict-rate": "6cb4666504616696c9ca76c341ba73456e76ddee411c47c202ac3b69f6b93a58"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -350,7 +350,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "bd7550caa08577c1e97c616d554ec3a0555a0b839f29170b78bcc1eec9cc972f"
+        "candidate_sha256": "106ec2334c026755acfc23f27fb7912e06a5796126e5d0d8fe0a42a8588df4b0"
       }
     ]
   },
@@ -368,14 +368,14 @@
       "references": [
         {
           "label": "Complete circuit and degree accounting",
-          "target": "https://kbr-.github.io/math-research/#compact-source-NS-circuits",
+          "target": "https://kbr-.github.io/noemesis/#compact-source-NS-circuits",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-source-NS-circuits",
-          "source_sha256": "8ea13cbcfb22c7f5945c6b635c54e1667b0335c8cf2955149da22a66275a5694",
+          "target": "https://kbr.dev/noemesis/#compact-source-NS-circuits",
+          "source_sha256": "893d49a9f4a863fc972cb35511c40cecdc0b54e52e3228819d67339c3d0a697f",
           "widened": false,
           "excerpts": [
             {
@@ -433,13 +433,13 @@
           "lem:theorem-approximation-simulation"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#compact-source-NS-circuits",
+        "locator": "https://kbr.dev/noemesis/#compact-source-NS-circuits",
         "token": "#direct-theorem-approximation",
-        "id": "7ee71a6d6f5021684c2db5ba",
-        "source_sha256": "8ea13cbcfb22c7f5945c6b635c54e1667b0335c8cf2955149da22a66275a5694",
-        "source_claim_sha256": "c2d6bdcca95ec7f0b885e1dbddf7ea5541716dbbe688eb2bbbc2e957604ed694",
+        "id": "bdeaa653d242c76b9cb7a72f",
+        "source_sha256": "893d49a9f4a863fc972cb35511c40cecdc0b54e52e3228819d67339c3d0a697f",
+        "source_claim_sha256": "56330b4d670b6a9abcb7df915834be778118bee001c49d0a34edccc8cb620c3a",
         "target_claim_sha256": {
-          "lem:theorem-approximation-simulation": "ea60948cf211c055bc7f3d174c0ec73ccb3d46cbc44dff09a772f1fdb8b6af3d"
+          "lem:theorem-approximation-simulation": "835f755cc2cfe2b5dafd57e842151c4847634b1f41b5fa08b7061dd6c3c237b8"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -451,7 +451,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "10e8bb7d4fbfc653934731ad58c4db372fbc69e0db36fd1f11c0f64026505903"
+        "candidate_sha256": "889046ccff9f93f958ae70c9ff03a00149f4464a4939d7be7b83c9d7db82c3b6"
       },
       {
         "source": "thm:compact-direct-NS-source-circuits",
@@ -459,13 +459,13 @@
           "prop:php-final-boundary-pruning"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#compact-source-NS-circuits",
+        "locator": "https://kbr.dev/noemesis/#compact-source-NS-circuits",
         "token": "#direct-php-boundary",
-        "id": "003b939fe9075686e8be27de",
-        "source_sha256": "8ea13cbcfb22c7f5945c6b635c54e1667b0335c8cf2955149da22a66275a5694",
-        "source_claim_sha256": "c2d6bdcca95ec7f0b885e1dbddf7ea5541716dbbe688eb2bbbc2e957604ed694",
+        "id": "573d622fea5d6954c38991b8",
+        "source_sha256": "893d49a9f4a863fc972cb35511c40cecdc0b54e52e3228819d67339c3d0a697f",
+        "source_claim_sha256": "56330b4d670b6a9abcb7df915834be778118bee001c49d0a34edccc8cb620c3a",
         "target_claim_sha256": {
-          "prop:php-final-boundary-pruning": "78bd90b8a9b707595dd039c8df69be74f9584d4875c51d7c0adcfb6f9de088d5"
+          "prop:php-final-boundary-pruning": "617f853c6a91f1578be2185ed555efdabf5b0ef2dd6501b322eef6ec3569424a"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -477,7 +477,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "5eab106b9de5fd6f6d854a72e892031ebd8977241000a7d1fab9825637dddcb4"
+        "candidate_sha256": "43a432d1203d3e91832283e98dc1ea0c62bc537d0f313dc18aee8d215902580f"
       },
       {
         "source": "thm:compact-direct-NS-source-circuits",
@@ -485,13 +485,13 @@
           "lem:mp-composition"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#compact-source-NS-circuits",
+        "locator": "https://kbr.dev/noemesis/#compact-source-NS-circuits",
         "token": "#mp-certificates",
-        "id": "9cb279aaf9e06ee771fbfd40",
-        "source_sha256": "8ea13cbcfb22c7f5945c6b635c54e1667b0335c8cf2955149da22a66275a5694",
-        "source_claim_sha256": "c2d6bdcca95ec7f0b885e1dbddf7ea5541716dbbe688eb2bbbc2e957604ed694",
+        "id": "5c8935b0f01ada4de4274312",
+        "source_sha256": "893d49a9f4a863fc972cb35511c40cecdc0b54e52e3228819d67339c3d0a697f",
+        "source_claim_sha256": "56330b4d670b6a9abcb7df915834be778118bee001c49d0a34edccc8cb620c3a",
         "target_claim_sha256": {
-          "lem:mp-composition": "84e4156b932ccf140ed8f32ae63469494f4b08b11c38f5d16b00c1670a1a2eda"
+          "lem:mp-composition": "23b9f9f1ef28cdcfabee631d67851fd0eff9a4ee3b8b68d23d263ca74500f28d"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -503,7 +503,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "4063dbeb99b41960688a9b19b0b1eab7eb305bd5360a09faed7ee253604d6179"
+        "candidate_sha256": "c8f9921844ff32f6e1eed5c8997bb48fb041b057cfcae61150959e115824a3a4"
       }
     ]
   },
@@ -521,18 +521,18 @@
       "references": [
         {
           "label": "Implication",
-          "target": "https://kbr-.github.io/math-research/#circuit-restricted-source-query-criterion",
+          "target": "https://kbr-.github.io/noemesis/#circuit-restricted-source-query-criterion",
           "field": "record"
         },
         {
           "label": "later obstruction",
-          "target": "https://kbr-.github.io/math-research/#succinct-ENS-rate-obstruction",
+          "target": "https://kbr-.github.io/noemesis/#succinct-ENS-rate-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#circuit-restricted-source-query-criterion",
+          "target": "https://kbr.dev/noemesis/#circuit-restricted-source-query-criterion",
           "source_sha256": "a3649ac56fe124ae302cf3e6fb7866c5ff3b86b48a2c0a0c166378a3b6d06d5f",
           "widened": false,
           "excerpts": [
@@ -567,7 +567,7 @@
           "included_blocks": 5
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#succinct-ENS-rate-obstruction",
+          "target": "https://kbr.dev/noemesis/#succinct-ENS-rate-obstruction",
           "source_sha256": "0135d432e08b7d2a49c583d5f1f3b4af48d3260a484631bd1234756e1607cec4",
           "widened": false,
           "excerpts": [
@@ -606,13 +606,13 @@
           "lem:weighted-ENS-conflict-rate"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#circuit-restricted-source-query-criterion",
+        "locator": "https://kbr.dev/noemesis/#circuit-restricted-source-query-criterion",
         "token": "#pseudo-ENS-rate-bridge",
-        "id": "019fa6c0f6bab13b9950ff9f",
+        "id": "101d6f79f07b335615f68a82",
         "source_sha256": "a3649ac56fe124ae302cf3e6fb7866c5ff3b86b48a2c0a0c166378a3b6d06d5f",
-        "source_claim_sha256": "9d937974ee2804ecb99f87e8c5141a7f42c5f028537a040ddfda7f7aa5b91cbe",
+        "source_claim_sha256": "89324ecec82489d0b69fe67038f431d54d08d27ee6ab5776cf59cf60919a833f",
         "target_claim_sha256": {
-          "lem:weighted-ENS-conflict-rate": "2f75caf40524042ec499bd6c6ebc61b7851086ea50d27ea20af7a2eb45af56e2"
+          "lem:weighted-ENS-conflict-rate": "6cb4666504616696c9ca76c341ba73456e76ddee411c47c202ac3b69f6b93a58"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -624,7 +624,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "ae34b61df111e3b338ad940a47be8dce966a465fb3d4ffad0a905b982331323c"
+        "candidate_sha256": "c44446ee7d2b611e2061e3cee0db9cc946560d1e909c43825fa69a3c0c096f0d"
       },
       {
         "source": "cor:circuit-restricted-source-query-criterion",
@@ -632,13 +632,13 @@
           "lem:small-bias-covariance-probe"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#succinct-ENS-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#succinct-ENS-rate-obstruction",
         "token": "SUCCINCT-probe",
-        "id": "17379602eebc11f99530286c",
+        "id": "1e262ba1568ec5e0e4546a6b",
         "source_sha256": "0135d432e08b7d2a49c583d5f1f3b4af48d3260a484631bd1234756e1607cec4",
-        "source_claim_sha256": "9d937974ee2804ecb99f87e8c5141a7f42c5f028537a040ddfda7f7aa5b91cbe",
+        "source_claim_sha256": "89324ecec82489d0b69fe67038f431d54d08d27ee6ab5776cf59cf60919a833f",
         "target_claim_sha256": {
-          "lem:small-bias-covariance-probe": "e81602e15bd8e86816d95e11a09470b3e67720482ce4519f880bf989d5959cb9"
+          "lem:small-bias-covariance-probe": "52cfea31c076b5e301d9457658ee631db4c1a3a9b896094dc9f58bc664d9b105"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": true,
@@ -655,12 +655,12 @@
             "claims": [
               "lem:small-bias-covariance-probe"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#small-bias-covariance-probe",
+            "locator": "https://kbr.dev/noemesis/#small-bias-covariance-probe",
             "sha256": "ad2a697f3d3503d0ddce2e36860c963eeceea8d677f7d4214a7fa764222c759a",
             "widened": false
           }
         ],
-        "candidate_sha256": "b2dc4344e2fd0a526845c21a115d0b9ad69483fd07b9941aace8a6f62d0662df"
+        "candidate_sha256": "a7b2bd9d9a66ff471e40a4449a1fdef97a0d7cb484c53af8cf338ed69a88723a"
       },
       {
         "source": "cor:circuit-restricted-source-query-criterion",
@@ -668,13 +668,13 @@
           "lem:boolean-quadratic-moment-rank-growth"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#succinct-ENS-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#succinct-ENS-rate-obstruction",
         "token": "#boolean-quadratic-no-flat-moments",
-        "id": "3db332f040f7593921fdaa9a",
+        "id": "dd17a563dc8e2beaca723352",
         "source_sha256": "0135d432e08b7d2a49c583d5f1f3b4af48d3260a484631bd1234756e1607cec4",
-        "source_claim_sha256": "9d937974ee2804ecb99f87e8c5141a7f42c5f028537a040ddfda7f7aa5b91cbe",
+        "source_claim_sha256": "89324ecec82489d0b69fe67038f431d54d08d27ee6ab5776cf59cf60919a833f",
         "target_claim_sha256": {
-          "lem:boolean-quadratic-moment-rank-growth": "914e7cd4609a180e0b60018ecdf7fa7bc4edd8f47252dc7cdbdd1810ebf6d407"
+          "lem:boolean-quadratic-moment-rank-growth": "b3bef0de09a0a955a1c077670c0b5cb5cb68f5c2605cbad0812d1f8884c32178"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": true,
@@ -686,7 +686,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "9945b38623fb554eebe892f6b1874f7591eef1afc869d7a85c979cfcf0cfba37"
+        "candidate_sha256": "e21f9a2cadc10e942f1b13a15ed68c20e388d3493ab32df7c65b8703af784660"
       },
       {
         "source": "cor:circuit-restricted-source-query-criterion",
@@ -694,13 +694,13 @@
           "thm:compact-direct-NS-source-circuits"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#succinct-ENS-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#succinct-ENS-rate-obstruction",
         "token": "#compact-source-NS-circuits",
-        "id": "0d035e6182318f30b10cb8d5",
+        "id": "9fd9ac5f9357c3fa8a4aeddd",
         "source_sha256": "0135d432e08b7d2a49c583d5f1f3b4af48d3260a484631bd1234756e1607cec4",
-        "source_claim_sha256": "9d937974ee2804ecb99f87e8c5141a7f42c5f028537a040ddfda7f7aa5b91cbe",
+        "source_claim_sha256": "89324ecec82489d0b69fe67038f431d54d08d27ee6ab5776cf59cf60919a833f",
         "target_claim_sha256": {
-          "thm:compact-direct-NS-source-circuits": "c2d6bdcca95ec7f0b885e1dbddf7ea5541716dbbe688eb2bbbc2e957604ed694"
+          "thm:compact-direct-NS-source-circuits": "56330b4d670b6a9abcb7df915834be778118bee001c49d0a34edccc8cb620c3a"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": true,
@@ -712,7 +712,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "838237b0be291ff9cfc486122f1ef62d13f26383e83afc671c977d00b2861780"
+        "candidate_sha256": "a05b045ce24f23c3c394090887bea3a7cb308aeffc2c463db9a2ed310a0521ec"
       }
     ]
   },
@@ -730,13 +730,13 @@
       "references": [
         {
           "label": "Generator, bias proof, and circuit",
-          "target": "https://kbr-.github.io/math-research/#finite-field-small-bias-polynomial-generator",
+          "target": "https://kbr-.github.io/noemesis/#finite-field-small-bias-polynomial-generator",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#finite-field-small-bias-polynomial-generator",
+          "target": "https://kbr.dev/noemesis/#finite-field-small-bias-polynomial-generator",
           "source_sha256": "a46ac9098163c2d7e39309d8e8ec5517e7e4d8f4951abdd23bb439e6187a60aa",
           "widened": false,
           "excerpts": [
@@ -784,13 +784,13 @@
       "references": [
         {
           "label": "Orthogonality and probe proof",
-          "target": "https://kbr-.github.io/math-research/#small-bias-covariance-probe",
+          "target": "https://kbr-.github.io/noemesis/#small-bias-covariance-probe",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#small-bias-covariance-probe",
+          "target": "https://kbr.dev/noemesis/#small-bias-covariance-probe",
           "source_sha256": "ad2a697f3d3503d0ddce2e36860c963eeceea8d677f7d4214a7fa764222c759a",
           "widened": false,
           "excerpts": [
@@ -814,13 +814,13 @@
           "lem:finite-field-small-bias-polynomial-generator"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#small-bias-covariance-probe",
+        "locator": "https://kbr.dev/noemesis/#small-bias-covariance-probe",
         "token": "SUCCINCT-generator",
-        "id": "aa78af998a3cbd07e4c85a7f",
+        "id": "c07e60ab4ff9cc5bb26f85b4",
         "source_sha256": "ad2a697f3d3503d0ddce2e36860c963eeceea8d677f7d4214a7fa764222c759a",
-        "source_claim_sha256": "e81602e15bd8e86816d95e11a09470b3e67720482ce4519f880bf989d5959cb9",
+        "source_claim_sha256": "52cfea31c076b5e301d9457658ee631db4c1a3a9b896094dc9f58bc664d9b105",
         "target_claim_sha256": {
-          "lem:finite-field-small-bias-polynomial-generator": "edb6b5a771dee473d25c4d2fc531aff7076e9cfff40f4472d6f6007cd0bf755f"
+          "lem:finite-field-small-bias-polynomial-generator": "1898c97f192d15976753b463e7a42830e29026926a6482e7af6d8428ad82dca1"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -837,12 +837,12 @@
             "claims": [
               "lem:finite-field-small-bias-polynomial-generator"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#finite-field-small-bias-polynomial-generator",
+            "locator": "https://kbr.dev/noemesis/#finite-field-small-bias-polynomial-generator",
             "sha256": "a46ac9098163c2d7e39309d8e8ec5517e7e4d8f4951abdd23bb439e6187a60aa",
             "widened": false
           }
         ],
-        "candidate_sha256": "5298029c0236e19c5554d762bc01cdc77ad2cc97ad12b8648a92485569d24e84"
+        "candidate_sha256": "fd79acc579662e6be8b40ceaefe683a19080eadd5e5ce833871c95d0bdccc1a0"
       },
       {
         "source": "lem:small-bias-covariance-probe",
@@ -850,13 +850,13 @@
           "lem:boolean-quadratic-moment-rank-growth"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#small-bias-covariance-probe",
+        "locator": "https://kbr.dev/noemesis/#small-bias-covariance-probe",
         "token": "#all-polynomial-covariance-rank",
-        "id": "f59525c7b8025db39a03a6ec",
+        "id": "58b7edd5c124a435f5f4c92e",
         "source_sha256": "ad2a697f3d3503d0ddce2e36860c963eeceea8d677f7d4214a7fa764222c759a",
-        "source_claim_sha256": "e81602e15bd8e86816d95e11a09470b3e67720482ce4519f880bf989d5959cb9",
+        "source_claim_sha256": "52cfea31c076b5e301d9457658ee631db4c1a3a9b896094dc9f58bc664d9b105",
         "target_claim_sha256": {
-          "lem:boolean-quadratic-moment-rank-growth": "914e7cd4609a180e0b60018ecdf7fa7bc4edd8f47252dc7cdbdd1810ebf6d407"
+          "lem:boolean-quadratic-moment-rank-growth": "b3bef0de09a0a955a1c077670c0b5cb5cb68f5c2605cbad0812d1f8884c32178"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -868,7 +868,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "b743270137667e7541459e62712995896698cb0abbcfc9f3dc213870bee14563"
+        "candidate_sha256": "7d306c87f1fb86a3f7614d673e13307bd9a8f9f1b53b278387014723c0c4f9d6"
       },
       {
         "source": "lem:small-bias-covariance-probe",
@@ -876,13 +876,13 @@
           "lem:full-polynomial-covariance-probe"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#small-bias-covariance-probe",
+        "locator": "https://kbr.dev/noemesis/#small-bias-covariance-probe",
         "token": "#full-space-covariance-query-probe",
-        "id": "4f18e2353cca62b45e5a48da",
+        "id": "356161c2f2345332887b3c65",
         "source_sha256": "ad2a697f3d3503d0ddce2e36860c963eeceea8d677f7d4214a7fa764222c759a",
-        "source_claim_sha256": "e81602e15bd8e86816d95e11a09470b3e67720482ce4519f880bf989d5959cb9",
+        "source_claim_sha256": "52cfea31c076b5e301d9457658ee631db4c1a3a9b896094dc9f58bc664d9b105",
         "target_claim_sha256": {
-          "lem:full-polynomial-covariance-probe": "92d83371f550998a4c3bf19a4ce82f4a1e5bdc5c56b8a2d2e6eab5a244973883"
+          "lem:full-polynomial-covariance-probe": "5fcd7b727b46e7ae6e3b556dde422fc96bf6354051877ace0bc36391f597863b"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -894,7 +894,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "dfb04eb18cb74559f16e3d59d30c66362025eb302559cb8f4c67a909b532e6e4"
+        "candidate_sha256": "dc7ca42933e13a7d0739b6019d1fdb6532e1a430b482e1825e9724c6b1fa54b9"
       }
     ]
   },
@@ -912,13 +912,13 @@
       "references": [
         {
           "label": "Parameters, source comparison, and limits",
-          "target": "https://kbr-.github.io/math-research/#succinct-ENS-rate-obstruction",
+          "target": "https://kbr-.github.io/noemesis/#succinct-ENS-rate-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#succinct-ENS-rate-obstruction",
+          "target": "https://kbr.dev/noemesis/#succinct-ENS-rate-obstruction",
           "source_sha256": "0135d432e08b7d2a49c583d5f1f3b4af48d3260a484631bd1234756e1607cec4",
           "widened": false,
           "excerpts": [
@@ -957,13 +957,13 @@
           "lem:small-bias-covariance-probe"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#succinct-ENS-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#succinct-ENS-rate-obstruction",
         "token": "SUCCINCT-probe",
-        "id": "a7559181c337e93d5b9dc935",
+        "id": "b456f1a24ebd45d8cbde2399",
         "source_sha256": "0135d432e08b7d2a49c583d5f1f3b4af48d3260a484631bd1234756e1607cec4",
-        "source_claim_sha256": "13e3a07e364ecca587310fe9e3bb475ad8ebae4ac068da189a1f73cb806e2072",
+        "source_claim_sha256": "5b01fbed1b3175ebd7fa31731577df84bfdcd740182d61cb25a75f9e17fa643d",
         "target_claim_sha256": {
-          "lem:small-bias-covariance-probe": "e81602e15bd8e86816d95e11a09470b3e67720482ce4519f880bf989d5959cb9"
+          "lem:small-bias-covariance-probe": "52cfea31c076b5e301d9457658ee631db4c1a3a9b896094dc9f58bc664d9b105"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": true,
@@ -980,12 +980,12 @@
             "claims": [
               "lem:small-bias-covariance-probe"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#small-bias-covariance-probe",
+            "locator": "https://kbr.dev/noemesis/#small-bias-covariance-probe",
             "sha256": "ad2a697f3d3503d0ddce2e36860c963eeceea8d677f7d4214a7fa764222c759a",
             "widened": false
           }
         ],
-        "candidate_sha256": "7f1081a0d176bd7194ee96d5dabac0d9167681b3944ef6e1f30b2b7b06272364"
+        "candidate_sha256": "f65216bad7986e5a5313d7c07292dfc271264ca40c799fd4e712d69adc839337"
       },
       {
         "source": "thm:succinct-ENS-rate-obstruction",
@@ -993,13 +993,13 @@
           "lem:boolean-quadratic-moment-rank-growth"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#succinct-ENS-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#succinct-ENS-rate-obstruction",
         "token": "#boolean-quadratic-no-flat-moments",
-        "id": "e7c1d52087953fc85732b33d",
+        "id": "81b102d02c1ffb0fb0641701",
         "source_sha256": "0135d432e08b7d2a49c583d5f1f3b4af48d3260a484631bd1234756e1607cec4",
-        "source_claim_sha256": "13e3a07e364ecca587310fe9e3bb475ad8ebae4ac068da189a1f73cb806e2072",
+        "source_claim_sha256": "5b01fbed1b3175ebd7fa31731577df84bfdcd740182d61cb25a75f9e17fa643d",
         "target_claim_sha256": {
-          "lem:boolean-quadratic-moment-rank-growth": "914e7cd4609a180e0b60018ecdf7fa7bc4edd8f47252dc7cdbdd1810ebf6d407"
+          "lem:boolean-quadratic-moment-rank-growth": "b3bef0de09a0a955a1c077670c0b5cb5cb68f5c2605cbad0812d1f8884c32178"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": true,
@@ -1011,7 +1011,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "797090bcd57984c53ed0af90a91848dc77d08dbd5f724dac22b2ce1fe13cafba"
+        "candidate_sha256": "ab6852927a9c26e80f577889164a697f5f86cde884feb5995a54280a242383ea"
       },
       {
         "source": "thm:succinct-ENS-rate-obstruction",
@@ -1019,13 +1019,13 @@
           "thm:compact-direct-NS-source-circuits"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#succinct-ENS-rate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#succinct-ENS-rate-obstruction",
         "token": "#compact-source-NS-circuits",
-        "id": "8d01a36b7e06081ac5963d7c",
+        "id": "0a050dae61d650786c7dd448",
         "source_sha256": "0135d432e08b7d2a49c583d5f1f3b4af48d3260a484631bd1234756e1607cec4",
-        "source_claim_sha256": "13e3a07e364ecca587310fe9e3bb475ad8ebae4ac068da189a1f73cb806e2072",
+        "source_claim_sha256": "5b01fbed1b3175ebd7fa31731577df84bfdcd740182d61cb25a75f9e17fa643d",
         "target_claim_sha256": {
-          "thm:compact-direct-NS-source-circuits": "c2d6bdcca95ec7f0b885e1dbddf7ea5541716dbbe688eb2bbbc2e957604ed694"
+          "thm:compact-direct-NS-source-circuits": "56330b4d670b6a9abcb7df915834be778118bee001c49d0a34edccc8cb620c3a"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": true,
@@ -1037,7 +1037,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "2d6b7975848ed067adb6e0c25248414c1d8744231444333eb74f82e9c9de6284"
+        "candidate_sha256": "5e0914926c4711aa4028ee9fde33f141dc522651b4c2b2d9b00bd25068b16b75"
       }
     ]
   },
@@ -1055,14 +1055,14 @@
       "references": [
         {
           "label": "Checks and evidence",
-          "target": "https://kbr-.github.io/math-research/#trace-generator-finite-checks",
+          "target": "https://kbr-.github.io/noemesis/#trace-generator-finite-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#trace-generator-finite-checks",
-          "source_sha256": "91a15c1063afb7326f001d0af502f0ad2ca6ba01ce03eb5809193426ec9c3a8b",
+          "target": "https://kbr.dev/noemesis/#trace-generator-finite-checks",
+          "source_sha256": "ce45ec938393471042005581e58c18f52a05cccf0041e8a1db8249209d04eba9",
           "widened": false,
           "excerpts": [
             {
@@ -1109,18 +1109,18 @@
       "references": [
         {
           "label": "Polynomial-accuracy identity",
-          "target": "https://kbr-.github.io/math-research/#polynomial-accuracy-OR-comparison",
+          "target": "https://kbr-.github.io/noemesis/#polynomial-accuracy-OR-comparison",
           "field": "record"
         },
         {
           "label": "source size/depth proof",
-          "target": "https://kbr-.github.io/math-research/#shallow-source-cofactor-representation",
+          "target": "https://kbr-.github.io/noemesis/#shallow-source-cofactor-representation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#polynomial-accuracy-OR-comparison",
+          "target": "https://kbr.dev/noemesis/#polynomial-accuracy-OR-comparison",
           "source_sha256": "979e15fe54e411e95caa10ad4808cc57ddb8639b56f87449c6d4a629434f3c15",
           "widened": false,
           "excerpts": [
@@ -1145,7 +1145,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#shallow-source-cofactor-representation",
+          "target": "https://kbr.dev/noemesis/#shallow-source-cofactor-representation",
           "source_sha256": "8cf86316642607f06408359a169bb8c9a9eced8cd9f7e5c47f1bab48e8ae7139",
           "widened": false,
           "excerpts": [
@@ -1204,13 +1204,13 @@
           "lem:mp-telescoping"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#polynomial-accuracy-OR-comparison",
+        "locator": "https://kbr.dev/noemesis/#polynomial-accuracy-OR-comparison",
         "token": "#mp-telescoping",
-        "id": "7487c1211b99d62e3db01318",
+        "id": "ecbb51a6cf7dea799551e333",
         "source_sha256": "979e15fe54e411e95caa10ad4808cc57ddb8639b56f87449c6d4a629434f3c15",
-        "source_claim_sha256": "7d58a5254e61657d989c62d1a5cd455e9a9aba027ecb99536af825d8a2b4d468",
+        "source_claim_sha256": "99eca3f311b9b67a1d365d860281d961e69efbce22daae78e8b22b524f7c9a6c",
         "target_claim_sha256": {
-          "lem:mp-telescoping": "dfa22bc6cb758554edd308641829d417f6f4974f626b0a3bf13635722e48c96d"
+          "lem:mp-telescoping": "940e376e9f4dd07c760c90f5eea4d3f46bd09ff048a937223879e71beaac3cce"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1222,7 +1222,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "ed6c9202665a018f07aeb72503bc0e0cc905e9351c46bc2ee10d92dfbe9cd03b"
+        "candidate_sha256": "41fafc10e77eb4b7e22d08891f52a0f4d5495a350d0f924b134918cf0b88537e"
       },
       {
         "source": "thm:shallow-source-cofactor-formulas",
@@ -1230,13 +1230,13 @@
           "thm:compact-direct-NS-source-circuits"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#shallow-source-cofactor-representation",
+        "locator": "https://kbr.dev/noemesis/#shallow-source-cofactor-representation",
         "token": "#compact-source-NS-circuits",
-        "id": "5096d075db00b89e7fed412e",
+        "id": "0b9adc47f8cdcdf6a31b8d9c",
         "source_sha256": "8cf86316642607f06408359a169bb8c9a9eced8cd9f7e5c47f1bab48e8ae7139",
-        "source_claim_sha256": "7d58a5254e61657d989c62d1a5cd455e9a9aba027ecb99536af825d8a2b4d468",
+        "source_claim_sha256": "99eca3f311b9b67a1d365d860281d961e69efbce22daae78e8b22b524f7c9a6c",
         "target_claim_sha256": {
-          "thm:compact-direct-NS-source-circuits": "c2d6bdcca95ec7f0b885e1dbddf7ea5541716dbbe688eb2bbbc2e957604ed694"
+          "thm:compact-direct-NS-source-circuits": "56330b4d670b6a9abcb7df915834be778118bee001c49d0a34edccc8cb620c3a"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1248,7 +1248,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "29d59dfe72c82f84a7d51fecfe91547a43f4693043167f689342842f7282b2e6"
+        "candidate_sha256": "a0b3cc55669cb55ffc16406168086e8fc09ed064e67f612e7e2b94252ac938f3"
       },
       {
         "source": "thm:shallow-source-cofactor-formulas",
@@ -1256,13 +1256,13 @@
           "lem:mp-composition"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#shallow-source-cofactor-representation",
+        "locator": "https://kbr.dev/noemesis/#shallow-source-cofactor-representation",
         "token": "#mp-certificates",
-        "id": "d1ee91f715396b0277fd7106",
+        "id": "7826c26007fe6293bfc84a4a",
         "source_sha256": "8cf86316642607f06408359a169bb8c9a9eced8cd9f7e5c47f1bab48e8ae7139",
-        "source_claim_sha256": "7d58a5254e61657d989c62d1a5cd455e9a9aba027ecb99536af825d8a2b4d468",
+        "source_claim_sha256": "99eca3f311b9b67a1d365d860281d961e69efbce22daae78e8b22b524f7c9a6c",
         "target_claim_sha256": {
-          "lem:mp-composition": "84e4156b932ccf140ed8f32ae63469494f4b08b11c38f5d16b00c1670a1a2eda"
+          "lem:mp-composition": "23b9f9f1ef28cdcfabee631d67851fd0eff9a4ee3b8b68d23d263ca74500f28d"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1274,7 +1274,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "0454a8b47b01f1ee7faca0251816975c86639df0b2d807f87d53024b065bcfeb"
+        "candidate_sha256": "fc891288df7db67bcdb999064f551ed07cfdc5217abe8bf4087eedfe44b373b2"
       },
       {
         "source": "thm:shallow-source-cofactor-formulas",
@@ -1282,13 +1282,13 @@
           "prop:php-final-boundary-pruning"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#shallow-source-cofactor-representation",
+        "locator": "https://kbr.dev/noemesis/#shallow-source-cofactor-representation",
         "token": "#direct-php-boundary",
-        "id": "78f7d9965fee2526242f2db1",
+        "id": "655d18443399e5f4de89977c",
         "source_sha256": "8cf86316642607f06408359a169bb8c9a9eced8cd9f7e5c47f1bab48e8ae7139",
-        "source_claim_sha256": "7d58a5254e61657d989c62d1a5cd455e9a9aba027ecb99536af825d8a2b4d468",
+        "source_claim_sha256": "99eca3f311b9b67a1d365d860281d961e69efbce22daae78e8b22b524f7c9a6c",
         "target_claim_sha256": {
-          "prop:php-final-boundary-pruning": "78bd90b8a9b707595dd039c8df69be74f9584d4875c51d7c0adcfb6f9de088d5"
+          "prop:php-final-boundary-pruning": "617f853c6a91f1578be2185ed555efdabf5b0ef2dd6501b322eef6ec3569424a"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1300,7 +1300,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "052f8fe4879d6c3daf4c95ea7a9a0612523f0e8ad5cff3f762d7185ca607d383"
+        "candidate_sha256": "91f8bc8c1d1ef5a01fbb46fe3b2cdc1f9237ca01e05220e77bd2998c89c79e7b"
       }
     ]
   }

@@ -1,6 +1,6 @@
 /-
 Claim: lem:compact-bit-decoder-coordinates
-Source: https://kbr.is-a.dev/math-research/#lean-compact-bit-decoder-coordinates
+Source: https://kbr.dev/noemesis/#lean-compact-bit-decoder-coordinates
 Scope: Explicit ordinary affine bit-to-unary decoder on arbitrary m rows and 2^ℓ labels, with a linear polynomial left inverse, injectivity, and exact ordinary total-degree preservation.
 Declarations: MathResearch.PolynomialCalculus.decoderInput_degree MathResearch.PolynomialCalculus.compactDecoder_left_inverse MathResearch.PolynomialCalculus.compactDecoder_injective MathResearch.PolynomialCalculus.compactDecoder_degree
 -/

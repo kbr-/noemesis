@@ -19,12 +19,12 @@
     {
       "path": "research/results/column_literal_selector_profiles_20260912_71/provenance.json",
       "bytes": 842,
-      "sha256": "b155f2eac441975656d71dc6a15eadf54e4aa909a8cee6ed761e813c6b9ef441"
+      "sha256": "140c47e41751324d6cfca476876e302bfd667ef061619c050c1584616aee7a44"
     },
     {
       "path": "research/results/functional_auxiliary_restrictions_20260912_74/README.md",
-      "bytes": 3440,
-      "sha256": "1534c72ae3c09e180edfc3feb8607e153a9d70ae4f8a167c40fb56de248d6c4f"
+      "bytes": 3435,
+      "sha256": "943f47ce39e4d0f20613e6c953a51c6f9e686bedbd94207ba2bd9bbc492badeb"
     },
     {
       "path": "research/results/functional_auxiliary_restrictions_20260912_74/counting-checks.jsonl",

@@ -1,6 +1,6 @@
 /-
 Claim: third-party:chessboard-star-nerve
-Source: https://kbr.is-a.dev/math-research/#lean-chessboard-star-nerve
+Source: https://kbr.dev/noemesis/#lean-chessboard-star-nerve
 Scope: On boards with at least two rows and columns, first-row star nerve is the simplex boundary; full intersection has only the empty face; exactness below top degree and cone exactness use checked H04/H05.
 Declarations: MathResearch.ThirdParty.Augmented.proper_star_intersection_vertex MathResearch.ThirdParty.Augmented.full_star_intersection_empty MathResearch.ThirdParty.Augmented.firstRowStar_nerve_faces MathResearch.ThirdParty.Augmented.firstRowStar_nerve_eq MathResearch.ThirdParty.Augmented.firstRowStar_nerve_exact MathResearch.ThirdParty.Augmented.firstRowStar_nerve_acyclic MathResearch.ThirdParty.Augmented.firstRowStar_exact
 -/

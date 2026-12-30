@@ -1,6 +1,6 @@
 # Flattened projection and isolated Booleanity proofs
 
-11 September 2026. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-booleanity-ports)
+11 September 2026. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-booleanity-ports)
 contains the full syntax clarification, projection identities, and conditional
 degree-preserving PC/NS removal theorem. Coverage of all direct companion uses
 in a PHP simulation remains open.

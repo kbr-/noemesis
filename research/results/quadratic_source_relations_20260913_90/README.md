@@ -1,6 +1,6 @@
 # Quadratic source relations in affine coefficient coordinates
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-quadratic-source-relations)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-quadratic-source-relations)
 contains the complete working statements and proofs. The new results give
 sufficient tests for a quadratic input space to embed in the bounded
 functional-PHP NS quotient. They do not compute an actual Frege proof or

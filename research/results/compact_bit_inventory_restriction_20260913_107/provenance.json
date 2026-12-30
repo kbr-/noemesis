@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/compact_bit_inventory_restriction_20260913_107/README.md",
-      "bytes": 5377,
-      "sha256": "77d25d99b0bf755caadf8c6e8103a0bfb566025a28d86e1499a4eac0af6149a6"
+      "bytes": 5372,
+      "sha256": "1f42a8b9961c55080445f81512c0bf78fcf88d57ccee0d8c2e942a49990c7357"
     },
     {
       "path": "research/results/compact_bit_inventory_restriction_20260913_107/exact-bounds.json",

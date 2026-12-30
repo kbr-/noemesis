@@ -1,6 +1,6 @@
 # Bounded affine probes and actual sums of indicators
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-bounded-probe-sum-source)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-bounded-probe-sum-source)
 contains the working theorem and its source application. Every input has a
 fixed degree bound s and depends on at most r independent affine probes.
 High independent-probe groups give a degree-preserving monomial reduction;

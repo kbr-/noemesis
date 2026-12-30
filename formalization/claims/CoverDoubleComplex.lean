@@ -1,6 +1,6 @@
 /-
 Claim: lem:finite-cover-double-complex
-Source: https://kbr.is-a.dev/math-research/#lean-finite-cover-double-complex
+Source: https://kbr.dev/noemesis/#lean-finite-cover-double-complex
 Scope: Finite F₂ cover double coefficients, commuting square-zero insertion differentials, and positive-vertex-degree horizontal augmented-row exactness.
 Declarations: MathResearch.ThirdParty.Augmented.bi_nonzero MathResearch.ThirdParty.Augmented.bi_add MathResearch.ThirdParty.Augmented.horizontal_add MathResearch.ThirdParty.Augmented.vertical_add MathResearch.ThirdParty.Augmented.horizontal_zero MathResearch.ThirdParty.Augmented.vertical_zero MathResearch.ThirdParty.Augmented.horizontal_squared MathResearch.ThirdParty.Augmented.vertical_squared MathResearch.ThirdParty.Augmented.horizontal_vertical MathResearch.ThirdParty.Augmented.admissible_hdown MathResearch.ThirdParty.Augmented.admissible_vdown MathResearch.ThirdParty.Augmented.horizontal_supported MathResearch.ThirdParty.Augmented.vertical_supported MathResearch.ThirdParty.Augmented.horizontal_exact MathResearch.ThirdParty.Augmented.horizontal_at_zero MathResearch.ThirdParty.Augmented.vertical_at_zero MathResearch.ThirdParty.Augmented.totalBoundary_squared
 -/

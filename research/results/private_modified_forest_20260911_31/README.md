@@ -2,7 +2,7 @@
 
 Research cycle `private_modified_forest_20260911_31`, 11 September 2026.
 The complete invariant, proof, endpoint qualification, and finite-check scope are
-in the [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-private-modified-forest).
+in the [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-private-modified-forest).
 
 ## Saved structural evidence
 

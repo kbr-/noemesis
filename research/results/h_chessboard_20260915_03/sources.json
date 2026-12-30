@@ -8,13 +8,13 @@
     },
     {
       "path": "formalization/third-party-claims/ChessboardStarNerve.lean",
-      "bytes": 4176,
-      "sha256": "04cee8de16f869567516d6c8018d663e21f0e0e843f316ba490312834166ef6f"
+      "bytes": 4166,
+      "sha256": "42866e9784e85fcfe72f6a79da5a0610ba6d0bb579597ded44107419b7c13a9a"
     },
     {
       "path": "formalization/third-party-claims/SimplexBoundary.lean",
-      "bytes": 2174,
-      "sha256": "ea2877b0be765f9538333f0e6807c7284fee5de4342e2198d9753900a4da743f"
+      "bytes": 2164,
+      "sha256": "5bfbb9c098a27433d9159b772daebf200264fab4258a73564d22d61696e37831"
     },
     {
       "path": "publications/drafts/bit-php-resolution-over-parities/sections/08-topology.tex",

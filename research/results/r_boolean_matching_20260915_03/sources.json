@@ -3,28 +3,28 @@
   "files": [
     {
       "path": "formalization/claims/BooleanReduction.lean",
-      "bytes": 9382,
-      "sha256": "4e5d93eb2510b5ae15056910087019da701f0250b59ac78421094e7ec885438f"
+      "bytes": 9372,
+      "sha256": "ab4f5e72e4f59d1cdb1cf1e49b23ecc42af22a69f8bd6a9224b608277d36d936"
     },
     {
       "path": "formalization/claims/MatchingMomentCompleteness.lean",
-      "bytes": 12418,
-      "sha256": "90f44bab084e27274e7b99ae6cade3c6d8fd4bb389011437fe972ac9cdd82a3a"
+      "bytes": 12408,
+      "sha256": "ee93154260a9b67f6e47a9fdb5a514f1468f76fefa49b8a4c1ce88d19e50bab2"
     },
     {
       "path": "formalization/claims/MatchingNormalForm.lean",
-      "bytes": 16200,
-      "sha256": "b74bf64432d178d218e70cd78055dfbe2d35cdd206c46afd614ceaf50ade47a7"
+      "bytes": 16190,
+      "sha256": "0fa48c1ec13acc63d65cf5cc6c9a279377c39d84b16775bed6b7c584023a4e7f"
     },
     {
       "path": "formalization/claims/SquarefreePairDivisibility.lean",
-      "bytes": 1703,
-      "sha256": "2525648a3fb29a575c32eea4dd0fd0a27dad14c645c1094ccc7036265252c78c"
+      "bytes": 1693,
+      "sha256": "c4f149a9ce1fb54169b3e14bc0ccf6af411fb1d3b407bb20391dafa0d2b8cb5c"
     },
     {
       "path": "formalization/third-party-claims/LinearSeparation.lean",
-      "bytes": 2375,
-      "sha256": "fe09d4cfd11aa6e675b4243762805ee9026b87208d55ab2c6a5c73ec284479db"
+      "bytes": 2365,
+      "sha256": "58a6edca0398b53d1686bac65ce8d5c810f1a0f050fe2b6ffe5d3d612121ff58"
     },
     {
       "path": "publications/drafts/bit-php-resolution-over-parities/sections/03-matching-moments.tex",

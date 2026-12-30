@@ -1,6 +1,6 @@
 # Complete binary rank-two-bottom source exclusion
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-combined-rank-two-source-exclusion)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-combined-rank-two-source-exclusion)
 contains the full working argument. A common homogeneous kernel treats
 independent quadratic pairs and all needed affine branches simultaneously.
 The final coefficient images use only old variables, so selector and

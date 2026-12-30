@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Single-shift Schur-Hankel formula](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-single-shift-schur-hankel)",
+    "record": "[Single-shift Schur-Hankel formula](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-single-shift-schur-hankel)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-single-shift-schur-hankel",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20261009-ket/single-shift.txt"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-single-shift-schur-hankel",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20261009-ket/single-shift.txt"
     ],
     "label": "Single-shift Schur-Hankel formula"
   },

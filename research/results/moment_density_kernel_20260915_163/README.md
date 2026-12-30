@@ -1,6 +1,6 @@
 # Common moment densities and a failed projection recipe
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-moment-density-projection-audit)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-moment-density-projection-audit)
 contains the full characteristic-two determinant argument, density-representation
 statement, exact projection counterexample, and remaining source-feasibility gap.
 

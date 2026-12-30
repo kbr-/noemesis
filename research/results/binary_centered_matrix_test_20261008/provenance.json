@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_centered_matrix_test_20261008/claim-spec.json",
-      "bytes": 3363,
-      "sha256": "a5c538711ea75380082b48daf878436c16842f0123f9cac4e76e2d7989f3ed57"
+      "bytes": 3353,
+      "sha256": "c29b2e1442cc49e330d63f9017f871bd99fc64d0f8e0685f9090006683ee1e7e"
     },
     {
       "path": "research/results/binary_centered_matrix_test_20261008/entry.html",

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_profile_rank_test_20261008/claim-spec.json",
-      "bytes": 3429,
-      "sha256": "05f59fe097485a25a5cb52ca63a6f78a17fc0ac446f4262abbad061005973fa2"
+      "bytes": 3419,
+      "sha256": "8df25ef7b2f4e1dbd8f969bb9d1f1b99d0b3062cf2a10db4b0bdfa7d112cfe42"
     },
     {
       "path": "research/results/binary_profile_rank_test_20261008/entry.html",

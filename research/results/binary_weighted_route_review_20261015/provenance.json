@@ -13,13 +13,13 @@
     },
     {
       "path": "research/results/binary_weighted_route_review_20261015/additional-statements.txt",
-      "bytes": 2664,
-      "sha256": "6be7350a62853520618fd2451bf5615ef3a7606d74d6dd843d2e8c1fb0e95bf1"
+      "bytes": 2604,
+      "sha256": "1a3da1c3571420042bc3175633a26067cd5c55e4791604ebc2b47d2b33e89029"
     },
     {
       "path": "research/results/binary_weighted_route_review_20261015/available-statements.txt",
-      "bytes": 11831,
-      "sha256": "4f7cf1673f76f3f762ea54526747049bec813b92e762d3b7518b3c1a9c7b48e7"
+      "bytes": 11701,
+      "sha256": "01f4466c8e47ccb06dadec86a4cb07a751420a3fb0211484ec374d5a2f850981"
     },
     {
       "path": "research/results/binary_weighted_route_review_20261015/blind-brief.txt",
@@ -33,8 +33,8 @@
     },
     {
       "path": "research/results/binary_weighted_route_review_20261015/claim-spec.json",
-      "bytes": 3109,
-      "sha256": "f74a5073c5acb2a42dddf49bcde59702a4789d886feceb682f9d83aecdb20429"
+      "bytes": 3099,
+      "sha256": "037fcb8e977ca91c8f7b54860e86644a0fbcf850f2349f65a1102a9451193099"
     },
     {
       "path": "research/results/binary_weighted_route_review_20261015/entry.html",

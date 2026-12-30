@@ -1,6 +1,6 @@
 # Proper source OR comparison beyond the first band
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-proper-OR-source-interface)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-proper-OR-source-interface)
 contains the complete source-support reduction, cofactor extraction, and
 computer-assisted local NS degree theorem. This is not a PHP lower bound.
 

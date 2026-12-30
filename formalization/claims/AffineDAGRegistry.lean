@@ -1,6 +1,6 @@
 /-
 Claim: lem:finite-affine-DAG-registry
-Source: https://kbr.is-a.dev/math-research/#lean-finite-affine-DAG-registry
+Source: https://kbr.dev/noemesis/#lean-finite-affine-DAG-registry
 Scope: A finite topologically indexed DAG with semantic weakening, complementary resolution, or binary semantic rules admits one compressed fixed registry with at most three slots per source node plus supplied initial clauses, bounded literal inventory, and height-independent primitive PC replay from actual initial-value proofs.
 Declarations: MathResearch.PolynomialCalculus.registry_inventory_bound MathResearch.PolynomialCalculus.affine_dag_registry MathResearch.PolynomialCalculus.registry_variable_count
 -/

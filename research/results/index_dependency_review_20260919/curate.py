@@ -8,7 +8,7 @@ from claim_reviews import make_review,Evidence
 spec=importlib.util.spec_from_file_location('deps',ROOT/'tools/claim-dependencies.py');deps=importlib.util.module_from_spec(spec);spec.loader.exec_module(deps)
 p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);args=p.parse_args()
 data=load();claims={c['id']:c for c in data['claims']};REV=subprocess.check_output(['git','rev-parse','54f2079'],cwd=ROOT,text=True).strip()
-WEB='https://kbr.is-a.dev/math-research/#';GH='https://github.com/kbr-/math-research/blob/main/'
+WEB='https://kbr.dev/noemesis/#';GH='https://github.com/kbr-/noemesis/blob/main/'
 HIST=GH+'php_codex_handoff/manuscript/chapters/09_decomposition.md#'
 RAZ=GH+'research/notes/SOURCE_AUDIT.md#razborov-base-and-residual-pc-lower-bound'
 # namespace, label and locator keep imported mathematics separate from project claims.

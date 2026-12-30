@@ -1,6 +1,6 @@
 # Higher-dimensional cube witnesses for full old target freedom
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-higher-row-cube-target-extension)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-higher-row-cube-target-extension)
 combines existing target-cube packing with a signed residual matching design.
 Packing the multiplier edges afterward preserves all Boolean-consistent old
 moments through min(D, ell-2), for polynomial one-level affine inventory and

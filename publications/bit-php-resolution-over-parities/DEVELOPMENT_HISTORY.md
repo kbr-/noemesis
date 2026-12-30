@@ -4,7 +4,7 @@ This is the author's first-person account that appeared as Section 8.3 ("Contrib
 development history") of version 1 of the preprint (15 September 2026). Revision 1 condensed that
 section to one paragraph and moved the account here, unchanged except for conversion from LaTeX.
 The version-1 LaTeX source is fixed at commit
-[`b47e9b1`](https://github.com/kbr-/math-research/blob/b47e9b1ef1f5b273822001983e83d35d7acbe117/publications/bit-php-resolution-over-parities/sections/07-main-proof-framework.tex).
+[`b47e9b1`](https://github.com/kbr-/noemesis/blob/b47e9b1ef1f5b273822001983e83d35d7acbe117/publications/bit-php-resolution-over-parities/sections/07-main-proof-framework.tex).
 It describes version 1 only; the AI assistance in revision 1 is disclosed in the paper itself.
 
 The principal models used were Claude Sonnet 5, Claude Fable 5.1,
@@ -49,14 +49,14 @@ the research framework described above. Using Codex CLI with
 GPT-6 Astra at Max thinking effort, I refined the framework through
 several rounds of interaction. Its first version was preserved in
 the initial commit of the public *math-research* repository,
-[`2f9568f`](https://github.com/kbr-/math-research/commit/2f9568f).
+[`2f9568f`](https://github.com/kbr-/noemesis/commit/2f9568f).
 
 Initially, I manually requested individual research turns,
 each followed by a request to identify friction in the framework and
 implement improvements. After several such turns, the need to automate
 this cycle became clear, particularly when I needed to step away
 from the laptop. The resulting *Spin* prompt, introduced in commit
-[`5570c3e`](https://github.com/kbr-/math-research/commit/5570c3e), instructs the agent to repeat research, record its
+[`5570c3e`](https://github.com/kbr-/noemesis/commit/5570c3e), instructs the agent to repeat research, record its
 results, assess the process, and improve the framework when warranted.
 I assigned this continuing task through Codex's */goal*
 feature. At the time this manuscript version was prepared, the agent
@@ -72,11 +72,11 @@ in the process. For example, I questioned whether successive lemmas
 were approaching the main goal or merely orbiting it. This concern is
 recorded in the notebook entry
 ["Classify column-literal selectors and realize arbitrary joint profiles
-within literal OR syntax."](https://kbr.is-a.dev/math-research/#entry-2026-09-12-column-literal-selector-profiles)
+within literal OR syntax."](https://kbr.dev/noemesis/#entry-2026-09-12-column-literal-selector-profiles)
 The resulting reassessment and route audit appear in commits
-[`432269f`](https://github.com/kbr-/math-research/commit/432269f)
-and [`603a99d`](https://github.com/kbr-/math-research/commit/603a99d).
-Commit [`e25983e`](https://github.com/kbr-/math-research/commit/e25983e) revised the workflow to require each research cycle
+[`432269f`](https://github.com/kbr-/noemesis/commit/432269f)
+and [`603a99d`](https://github.com/kbr-/noemesis/commit/603a99d).
+Commit [`e25983e`](https://github.com/kbr-/noemesis/commit/e25983e) revised the workflow to require each research cycle
 to address a named missing implication, explain how its task could
 test or discharge that obligation, and state a concrete stopping point.
 The Git history and notebook research record preserve these framework
@@ -86,7 +86,7 @@ After the first draft of this whitepaper, I decided that formal
 verification was required, as I did not have enough expertise to check the
 mathematics myself. I began by extending the framework with a Lean project,
 introduced in commit
-[`afa42b4`](https://github.com/kbr-/math-research/commit/afa42b493549efec332378d1eb40ef55eb335bac). Working with GPT-6 Astra in Codex, I first requested
+[`afa42b4`](https://github.com/kbr-/noemesis/commit/afa42b493549efec332378d1eb40ef55eb335bac). Working with GPT-6 Astra in Codex, I first requested
 three small formalizations individually, asking after each what the experience
 suggested improving in the framework. This repeated the earlier pattern of
 research followed by process refinement. The telescoping formalization exposed
@@ -110,7 +110,7 @@ actual proof DAG, and the final asymptotic argument. Some statements became
 more general, and some proofs changed; the notebook recorded these arguments
 as the formalization proceeded. The final theorem and its complete dependency
 chain were verified in commit
-[`54f0937`](https://github.com/kbr-/math-research/commit/54f09378e97465522b7f1caf115f90ad1faa7a57). I then requested that this manuscript be revised
+[`54f0937`](https://github.com/kbr-/noemesis/commit/54f09378e97465522b7f1caf115f90ad1faa7a57). I then requested that this manuscript be revised
 to present those statements and proofs, with permanent links to their Lean
 sources.
 

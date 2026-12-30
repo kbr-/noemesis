@@ -1,7 +1,7 @@
 # Level-ordered virtual axiom boundaries
 
 The complete construction is in the
-[12 September notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-virtual-axiom-boundaries).
+[12 September notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-virtual-axiom-boundaries).
 This is an analytic source-interpretation theorem, not a coefficient substitution
 applied to a completed ENS proof. No new mathematical suite was needed.
 

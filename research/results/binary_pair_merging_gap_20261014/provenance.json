@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_pair_merging_gap_20261014/claim-spec.json",
-      "bytes": 3785,
-      "sha256": "83c33cd48131f09af515f06526a50c36aea89f1e5b88c668c78265ceb42b02fd"
+      "bytes": 3775,
+      "sha256": "9d3dfbb4df29f026c0f6832fb2241d693ac6195dd5b1c22d0459c10f717cda7a"
     },
     {
       "path": "research/results/binary_pair_merging_gap_20261014/entry.html",
@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/binary_pair_merging_gap_20261014/registry-report.json",
-      "bytes": 7206,
-      "sha256": "a4f1eab11fb374ba229df2f7bc705da3cd748776bd8c5f9a682acad2203937a9"
+      "bytes": 7201,
+      "sha256": "b8b6479429b38b1c47a8a549f52b017dfed3443268f9bd08652503b88c8e4e51"
     },
     {
       "path": "research/results/binary_pair_merging_gap_20261014/review.txt",

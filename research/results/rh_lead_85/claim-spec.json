@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Tilted inequality reach](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-tilted-inequality-reach)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-tilted-inequality-reach"],
+    "record": "[Tilted inequality reach](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-tilted-inequality-reach)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-tilted-inequality-reach"],
     "label": "The one-sided triangle's transform, the reach of the classical three-four-one argument with a tilted weight, and the sign test on the cut grid"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

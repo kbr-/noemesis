@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_weighted_restriction_20261015/claim-spec.json",
-      "bytes": 8008,
-      "sha256": "da174ca2758fc93817881b617cc0a3b7eb4d341d6550aaadf3c5f835a720911f"
+      "bytes": 7998,
+      "sha256": "38c7f6b0267be32b1c0a102e126ac08b383d8bb304fb736a500887460dae750b"
     },
     {
       "path": "research/results/binary_weighted_restriction_20261015/dependency-charge-restriction.html",
@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/binary_weighted_restriction_20261015/dependency-incidence.html",
-      "bytes": 34101,
-      "sha256": "c739aee458790e3b30ad17df9b9df0543e0991b5cf90c6202b72bde5238727cb"
+      "bytes": 34081,
+      "sha256": "3c65121010ba70cf25fcebd18fe72607fdc5bdda932516d2530b8d515d4bd139"
     },
     {
       "path": "research/results/binary_weighted_restriction_20261015/dependency-kernel.html",
@@ -28,8 +28,8 @@
     },
     {
       "path": "research/results/binary_weighted_restriction_20261015/dependency-splicing.html",
-      "bytes": 17476,
-      "sha256": "b2510eec342da71c8b27519f93fa2900b757e06dca50c6070e62a1597e846d4f"
+      "bytes": 17471,
+      "sha256": "5cb10b21f798768ce04e3eeaef4025a79380ba926cfeabbb5fdd8448ecc2be85"
     },
     {
       "path": "research/results/binary_weighted_restriction_20261015/entry.html",

@@ -1,6 +1,6 @@
 # Route viability and framework audit
 
-The [notebook audit](https://kbr-.github.io/math-research/#entry-2026-09-12-route-viability-audit)
+The [notebook audit](https://kbr-.github.io/noemesis/#entry-2026-09-12-route-viability-audit)
 states the exact sufficient bridge, compares available budgets with the source
 parameters, delimits the counterexamples, and records the research decision.
 It assumes the recorded working proofs when checking their end-to-end coverage;

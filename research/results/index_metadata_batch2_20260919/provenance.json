@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/index_metadata_batch2_20260919/curate.py",
-      "bytes": 15460,
-      "sha256": "7bf1ec8064e152f6bad9550967dc607cf051bf6f184832c3665fd1b35603e362"
+      "bytes": 15450,
+      "sha256": "39c33241f2f7cbdc9fc96a7958fbbb01a9d141e16067bd1437759177b6fc1ca9"
     },
     {
       "path": "research/results/index_metadata_batch2_20260919/curation.json",
@@ -38,18 +38,18 @@
     },
     {
       "path": "research/results/index_metadata_batch2_20260919/packets-final.json",
-      "bytes": 128552,
-      "sha256": "d4e145d20a5fa4c2d23272f5dbd486f463d8333796ec877f71c67f1287b97be0"
+      "bytes": 127792,
+      "sha256": "35db5e380e43d201089f5bf5aafc5b56b981e68b6ab1437c59f5bdfda0f29bfa"
     },
     {
       "path": "research/results/index_metadata_batch2_20260919/packets-reviewed.json",
-      "bytes": 128552,
-      "sha256": "d4e145d20a5fa4c2d23272f5dbd486f463d8333796ec877f71c67f1287b97be0"
+      "bytes": 127792,
+      "sha256": "35db5e380e43d201089f5bf5aafc5b56b981e68b6ab1437c59f5bdfda0f29bfa"
     },
     {
       "path": "research/results/index_metadata_batch2_20260919/packets.json",
-      "bytes": 127217,
-      "sha256": "9dddcdc68489f306cfede89f027bef65dc62b66042237c25084ce223919a5318"
+      "bytes": 126457,
+      "sha256": "cf961b55a58b850c6e7ddb98df8b5c462f2cfe217972663bee0547b741ecdf47"
     },
     {
       "path": "research/results/index_metadata_batch2_20260919/validation.json",

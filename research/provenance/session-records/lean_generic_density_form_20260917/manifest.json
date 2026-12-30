@@ -27,11 +27,11 @@
   {
     "original_path": "logs/lean_generic_density_form_20260917-a768c40e93.output.txt",
     "canonical_path": "results/lean_generic_density_form_20260917/lean-verification-GenericCNFDensityBound.txt",
-    "sha256": "2aecad92699ec609cdedf42feaa5547b67132db3a0f7578b0a4920e32c9c8ede"
+    "sha256": "25678930696149538dfeafb55a6aaa393054bd97694703d0aac0418ec9d20f54"
   },
   {
     "original_path": "logs/lean_generic_density_form_20260917-d0fefd0d80.output.txt",
     "canonical_path": "results/lean_generic_density_form_20260917/lean-verification-ShortProofControl.txt",
-    "sha256": "ee4b5d1c7cac16c5164de31c7c9ba4370c352ecb1bc29e32b944b2d2450e8943"
+    "sha256": "9e889a8afd1af38ce700438d7420470c5f03f8e1636236350b21404004b4296d"
   }
 ]

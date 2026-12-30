@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/index_packet_evaluation_20260919/evaluation.json",
-      "bytes": 30240,
-      "sha256": "82b89ad865182cbc32a572bc340d2a6651186a6822ecd1502764167af1d76b31"
+      "bytes": 30030,
+      "sha256": "f7c1b27bd9eabb7f8c06dd027c8b57a1d0fc03552551d0f081cc7ef3968fc5f0"
     },
     {
       "path": "tools/claim-dependencies.py",

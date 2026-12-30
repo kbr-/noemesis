@@ -1,7 +1,7 @@
 # Reduced-product Booleanity over the full weak PHP base
 
 This is the evidence/dependency record for the analytic notebook result
-[The reduced-product Booleanity gap survives the full weak PHP base](https://kbr-.github.io/math-research/#entry-2026-09-12-PHP-reduced-Booleanity).
+[The reduced-product Booleanity gap survives the full weak PHP base](https://kbr-.github.io/noemesis/#entry-2026-09-12-PHP-reduced-Booleanity).
 The full statement and proof are in the notebook; no new numerical suite was run.
 
 ## Parameters and scope

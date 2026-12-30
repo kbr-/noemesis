@@ -1,6 +1,6 @@
 # Limits of affine partition-statistic freezing
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-partition-freezing-limits)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-partition-freezing-limits)
 contains the full necessary bound. This is an analytic cycle; no new numerical
 run was performed.
 

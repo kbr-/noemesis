@@ -2,7 +2,7 @@
 
 11 September 2026. Session: `proof_core_boundaries_20260911_11`.
 Full statements, proofs, and remaining obligations are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-copy-aware-cores).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-copy-aware-cores).
 
 ## Mathematical outcome
 

@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Cluster form lower bound](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-cluster-form-lower-bound)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-cluster-form-lower-bound"],
+    "record": "[Cluster form lower bound](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-cluster-form-lower-bound)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-cluster-form-lower-bound"],
     "label": "A lower bound for the Gram form's negative part on the binomial family, and the family's visibility behind a lattice of bounded constant"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

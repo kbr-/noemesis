@@ -1,6 +1,6 @@
 # Finite retained-interface extension test
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-retained-interface-extension-test)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-retained-interface-extension-test)
 contains the complete finite statement, degree accounting, rank/duality argument,
 and limitations. This checkpoint ends the current Spin run at the user's request.
 

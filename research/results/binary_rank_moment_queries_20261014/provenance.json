@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_rank_moment_queries_20261014/claim-spec.json",
-      "bytes": 6361,
-      "sha256": "acac7d8cd353d86c0af4426ced4e317bdf7f871348d722675d473ba11503f1f8"
+      "bytes": 6351,
+      "sha256": "4fbc5a68a48590910e3949245f7c9ceea990b958ec6b452dce18ab7d5fe894a3"
     },
     {
       "path": "research/results/binary_rank_moment_queries_20261014/entry.html",
@@ -23,8 +23,8 @@
     },
     {
       "path": "research/results/binary_rank_moment_queries_20261014/registry-report.json",
-      "bytes": 7417,
-      "sha256": "29c35c7b37eabe6898f763e45ad1771563ad45032ddc7c3b7fa0d9739fe5a654"
+      "bytes": 7412,
+      "sha256": "4c7a8f9e8225ddad8fbc8f10556d2d2f384ec076a942e8589c2ba2fe70b06ff7"
     },
     {
       "path": "research/results/binary_rank_moment_queries_20261014/review.txt",

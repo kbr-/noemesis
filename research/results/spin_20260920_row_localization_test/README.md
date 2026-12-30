@@ -1,6 +1,6 @@
 # Hierarchical parity span: row puncturing versus a hole subcube
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-20-row-localization-test)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-20-row-localization-test)
 proves the structural obstruction and the canonical joint restriction, then
 gives a symbolic original-cost whole-block zero witness for this input family.
 It does not assert a general or simultaneous source restriction theorem.

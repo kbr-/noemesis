@@ -14,12 +14,12 @@
     {
       "path": "research/results/affine_MOD_restrictions_20260912_75/provenance.json",
       "bytes": 1288,
-      "sha256": "9024facf2fb4fb15d91568f02c118c40f236c526fc2bfd8d058b7fa674c2f8f3"
+      "sha256": "48a58efaf01d77a39225f32d4bbc01cc8bf6793900845bcf5201bc42ef068921"
     },
     {
       "path": "research/results/affine_NS_PC_bridge_20260913_84/README.md",
-      "bytes": 5598,
-      "sha256": "1cbee591ef58e9fec33d22f80cb693658f0bd160d74c968cfbcb7a37852e684e"
+      "bytes": 5593,
+      "sha256": "966c3e7083bd58ca4adbb38989ba4c4c8edd12553d2337e054753d7878fc103c"
     },
     {
       "path": "research/results/affine_NS_PC_bridge_20260913_84/dimension-checks.jsonl",
@@ -29,7 +29,7 @@
     {
       "path": "research/results/chessboard_marginal_extension_20260912_78/provenance.json",
       "bytes": 1236,
-      "sha256": "fddd3b4fcd7a6425e4066557b6ac1a80d1dac2b6b7896d297af068d79906e4b3"
+      "sha256": "061892b8e294c49549daef75c2fad6e95eba773127582e1f9d3ebc878bc58967"
     },
     {
       "path": "research/tools/check_affine_vanishing_dimensions.cpp",

@@ -1,6 +1,6 @@
 /-
 Claim: lem:row-linear-polynomial-space
-Source: https://kbr.is-a.dev/math-research/#lean-row-linear-polynomial-space
+Source: https://kbr.dev/noemesis/#lean-row-linear-polynomial-space
 Scope: Ordinary row-linear polynomial space, exact dimension, total-degree bound and maximal nonzero coefficient. No quotient injection or PC separation assertion.
 Declarations: MathResearch.rowMonomialCells_rows MathResearch.rowMonomialCells_card MathResearch.rowMonomialExponent_degree MathResearch.rowMonomialExponent_injective MathResearch.rowMonomialIndex_card MathResearch.rowLinearSpace_finrank MathResearch.rowLinearSpace_totalDegree_le MathResearch.rowLinearSpace_top_coefficient
 -/

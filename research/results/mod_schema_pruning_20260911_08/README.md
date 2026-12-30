@@ -2,7 +2,7 @@
 
 11 September 2026. Timing session: `mod_schema_pruning_20260911_08`.
 The full proofs and limitations are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-mod-schema-pruning).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-mod-schema-pruning).
 
 ## Accepted findings
 

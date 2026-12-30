@@ -1,6 +1,6 @@
 # Random flats and the skip rule: encoding round-trip tests
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-random-flat-switching)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-random-flat-switching)
 records the results. `roundtrip.jsonl` holds ten exact runs of
 `research/tools/check_subcube_switching_encoding.py` (same enumeration and encoding as in
 `../subcube_switching_20260918_178/`, fields as there plus `flat`, `Q`, `skip_dead`):

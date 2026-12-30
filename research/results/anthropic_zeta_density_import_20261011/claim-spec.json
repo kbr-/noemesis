@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Density proof import](https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"],
+    "record": "[Density proof import](https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import)",
+    "targets": ["https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-anthropic-density-import"],
     "label": "Attributed density theorem and elementary proof reconstruction"
   },
   "reviewer": "Codex source and proof assessment; fresh medium reviewer",

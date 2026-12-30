@@ -26,7 +26,7 @@ was subsequently authorized and the exact source archive compiled successfully. 
   mathematical gap. Finite computations support the argument without being
   presented as a proof of its asymptotic conclusion.
 - [x] Refresh the
-  [publication audit](https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict)
+  [publication audit](https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict)
   against relevant primary literature before release. Explain the distinction
   from regularity-restricted and depth-restricted results, and keep novelty
   claims within what the search supports.

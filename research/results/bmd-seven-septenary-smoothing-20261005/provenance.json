@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/bmd-seven-septenary-smoothing-20261005/claim-spec.json",
-      "bytes": 7048,
-      "sha256": "f791334ff61fa1ed955f94f4b9dbc46db3c593ddcac64c816044228ec32786c4"
+      "bytes": 7028,
+      "sha256": "45024ff5b112859b9e4d80b6e009c3f9cf59a18e75145b5a168ed508d6eeb9a7"
     },
     {
       "path": "research/results/bmd-seven-septenary-smoothing-20261005/elliptic-control.txt",

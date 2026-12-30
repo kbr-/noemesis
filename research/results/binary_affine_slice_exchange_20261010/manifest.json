@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/binary_affine_slice_exchange_20261010/auxiliary-source.html",
-      "bytes": 23003,
-      "sha256": "5f68a3797bed642b434da79a1d92073153cabe35a77d8655bb1cbbf638db7132"
+      "bytes": 22988,
+      "sha256": "ef85f9e69590f13c13f08443cee0d222c5fe0a264b20a82b551c19cce10e1bf6"
     },
     {
       "path": "research/results/binary_affine_slice_exchange_20261010/claim-spec.json",
-      "bytes": 2515,
-      "sha256": "a7ab8bfaaf24d96580dc8d60d3182ddc239d21e2f58c4b897d594709dadeae26"
+      "bytes": 2505,
+      "sha256": "51f18a9ecd0b32d5f1863af9b624c20b845f3f065cfb80c6b0834444aafaac29"
     },
     {
       "path": "research/results/binary_affine_slice_exchange_20261010/entry.html",
@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/binary_affine_slice_exchange_20261010/free-dimension-source.html",
-      "bytes": 16407,
-      "sha256": "60c495c767c2de0c834faf69f85601a0e77aed4ac7da2aed6f84212feffd0067"
+      "bytes": 16382,
+      "sha256": "610d5cd0b1487aa61dc34b4d3ac0d31c85f74ca34e7f0495798b832fe42554c2"
     },
     {
       "path": "research/results/binary_affine_slice_exchange_20261010/next.html",
@@ -33,8 +33,8 @@
     },
     {
       "path": "research/results/binary_affine_slice_exchange_20261010/rank-source.html",
-      "bytes": 17747,
-      "sha256": "d441d384883f4327f03fcea07372caba0482120d95d75d492e2daf23a17c12ac"
+      "bytes": 17742,
+      "sha256": "4580473e8f063d1b601db527fe7ef46de527b10315ee352a83c86672598f3f9d"
     },
     {
       "path": "research/results/binary_affine_slice_exchange_20261010/review.txt",

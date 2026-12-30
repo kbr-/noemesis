@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/affine_clause_source_audit_20260913_99/README.md",
-      "bytes": 5378,
-      "sha256": "00f2081ecb8189b5c368737ad77587ba744f5085a1f2b305cb9d9288ce6ec434"
+      "bytes": 5373,
+      "sha256": "18bc7f720f036416a42c7542627bb078662e12cc43e2397ecc2e388dbcf098d0"
     },
     {
       "path": "research/results/affine_clause_source_audit_20260913_99/bit-equality-filtration.jsonl",

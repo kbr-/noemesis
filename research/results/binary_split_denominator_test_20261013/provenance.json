@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_split_denominator_test_20261013/claim-spec.json",
-      "bytes": 4155,
-      "sha256": "cf434fec7ad9d7be1a69a0d21b1169c4685d532dda21181a9fd12217e444cad7"
+      "bytes": 4145,
+      "sha256": "182466d435dea8e740e0ec95031091ae92e40da7ca77f803e68c2a0dcc4f0835"
     },
     {
       "path": "research/results/binary_split_denominator_test_20261013/entry.html",

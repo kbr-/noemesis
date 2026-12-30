@@ -12,7 +12,7 @@ Publication or novelty candidates, independent and negative results, and items a
 
 ### Binary multiplicity cover question
 
-**Claim:** [audit:binary-multiplicity-cover-question](<https://kbr.is-a.dev/math-research/#binary-multiplicity-cover-question>)
+**Claim:** [audit:binary-multiplicity-cover-question](<https://kbr.dev/noemesis/#binary-multiplicity-cover-question>)
 
 The degree bound printed in BBDM 2023 Question 4.3 follows from multiplicity Schwartz–Zippel for all positive n,k, without the stated k threshold.
 
@@ -28,7 +28,7 @@ The degree bound printed in BBDM 2023 Question 4.3 follows from multiplicity Sch
 
 ### Matching extension arbitrary row count
 
-**Claim:** [audit:matching-extension-arbitrary-row-count](<https://kbr.is-a.dev/math-research/#matching-extension-arbitrary-row-count>)
+**Claim:** [audit:matching-extension-arbitrary-row-count](<https://kbr.dev/noemesis/#matching-extension-arbitrary-row-count>)
 
 Prescribed lower moments extend across every row set, yielding old PC=NS and stable filtration
 
@@ -42,7 +42,7 @@ Prescribed lower moments extend across every row set, yielding old PC=NS and sta
 
 ### Roabp PHP field scope
 
-**Claim:** [audit:roabp-PHP-field-scope](<https://kbr.is-a.dev/math-research/#roabp-PHP-field-scope-audit>)
+**Claim:** [audit:roabp-PHP-field-scope](<https://kbr.dev/noemesis/#roabp-PHP-field-scope-audit>)
 
 The subset-sum step in HLT2026v1 Proposition 21 is satisfiable in characteristic p<=n+1
 
@@ -56,7 +56,7 @@ The subset-sum step in HLT2026v1 Proposition 21 is satisfiable in characteristic
 
 ### Binary multiplicity degree formula
 
-**Claim:** [conj:binary-multiplicity-degree-formula](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-exact-small-table>)
+**Claim:** [conj:binary-multiplicity-degree-formula](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-exact-small-table>)
 
 For 1<=k<2^(n-1), the minimum degree of an F_2 polynomial with Hasse multiplicity >= k at every nonzero point of F_2^n and < k at the origin is 2k+n-2-floor(log2 k).
 
@@ -72,7 +72,7 @@ For 1<=k<2^(n-1), the minimum degree of an F_2 polynomial with Hasse multiplicit
 
 ### Binary multiplicity degree extended range
 
-**Claim:** [cor:binary-multiplicity-degree-extended-range](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-extended-range>)
+**Claim:** [cor:binary-multiplicity-degree-extended-range](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-extended-range>)
 
 For n >= 1 and 1 <= k < 3*2^(n-1), the minimum degree of an F_2 polynomial with Hasse multiplicity >= k off the origin and < k at the origin is 2k+n-2-floor(log2 k). (An earlier summary also claimed the note's bound is attained only for k < 3*2^(n-1); that is false, see the complete-degree correction.)
 
@@ -86,7 +86,7 @@ For n >= 1 and 1 <= k < 3*2^(n-1), the minimum degree of an F_2 polynomial with 
 
 ### Binary multiplicity degree small k
 
-**Claim:** [cor:binary-multiplicity-degree-small-k](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-one-dimension-step>)
+**Claim:** [cor:binary-multiplicity-degree-small-k](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-one-dimension-step>)
 
 For 1 <= k <= 15 and n >= floor(log2 k)+2, the minimum degree of an F_2 polynomial with Hasse multiplicity >= k off the origin and < k at the origin is exactly 2k+n-2-floor(log2 k).
 
@@ -102,7 +102,7 @@ For 1 <= k <= 15 and n >= floor(log2 k)+2, the minimum degree of an F_2 polynomi
 
 ### Binary multiplicity degree through 31
 
-**Claim:** [cor:binary-multiplicity-degree-through-31](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-route-review>)
+**Claim:** [cor:binary-multiplicity-degree-through-31](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-route-review>)
 
 For 1 <= k <= 31 and n >= floor(log2 k)+2, the minimum degree of an F_2 polynomial with Hasse multiplicity >= k off the origin and < k at the origin is exactly 2k+n-2-floor(log2 k).
 
@@ -118,7 +118,7 @@ For 1 <= k <= 31 and n >= floor(log2 k)+2, the minimum degree of an F_2 polynomi
 
 ### Cube computable exceptions
 
-**Claim:** [cor:cube-computable-exceptions](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-computable-exceptions>)
+**Claim:** [cor:cube-computable-exceptions](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-computable-exceptions>)
 
 There is a terminating algorithm which, given n>=1 and odd prime p, returns exactly the finite set E_(n,p) of degrees d>=2 for which the original generic initial determinant Delta_(n,d) is identically zero mod p. Choose the explicit totally degenerate root curve with branch values 0,t^(2(n-2)),...,t²,1,infinity; construct its Jacobian and translated theta locus; find a separable coset cutoff B; then generic determinant tests below max(2,n-2,B+1) give the exact set. Thus all-degree generic normality at fixed (n,p) is decidable in principle. No algorithm implementation, evaluated new cutoff, practical runtime, empty exception set for an uncovered input, or universal all-(n,p) normality theorem is asserted.
 
@@ -134,7 +134,7 @@ There is a terminating algorithm which, given n>=1 and odd prime p, returns exac
 
 ### Cube count prime bound
 
-**Claim:** [cor:cube-count-prime-bound](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-explicit-prime-bounds>)
+**Claim:** [cor:cube-count-prime-bound](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-explicit-prime-bounds>)
 
 For every n,d>=1, generic original cube root-curve orders are0..N_(2,n)(d)-1 in every odd characteristic p>2N_(2,n-1)(d)-2 when n>=2; dimension1 is unconditional and degree0 is constant. The new bound is at most2^(n-1)d, is polynomial of degree d in n for fixed d, equals n(n-1)+2 at d2, and4n+2binom(n,3)-2 at d3.
 
@@ -150,7 +150,7 @@ For every n,d>=1, generic original cube root-curve orders are0..N_(2,n)(d)-1 in 
 
 ### Cube cubic first step bound
 
-**Claim:** [cor:cube-cubic-first-step-bound](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-28-cube-internal-threshold-recursion>)
+**Claim:** [cor:cube-cubic-first-step-bound](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-28-cube-internal-threshold-recursion>)
 
 For every characteristic-zero field and N>=7, alpha_N=ell0(3,binom(N,2)+3) is at least (2N^3+3N^2-26N-99)/24 for oddN and (2N^3+3N^2-26N+312)/24 for evenN. These are integer bounds on their parities, with leading termN^3/12. They follow from the uniform two-step recurrence and the already certified alpha5=12,alpha6=43; the cap branch is checked by explicit nonnegative factorizations. The exact threshold and proposed quartic plateau remain open.
 
@@ -182,7 +182,7 @@ For every n>=5 and every odd prime p>(n-2)*2^(n-2)-2, the original root-curve se
 
 ### Cube eventual normality
 
-**Claim:** [cor:cube-eventual-normality](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eventual-normality>)
+**Claim:** [cor:cube-eventual-normality](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eventual-normality>)
 
 For every fixed n>=1 and odd prime p, the set E_(n,p)={d>=2: Delta_(n,d) is identically zero mod p} is finite. Thus original generic orders are 0..N_(2,n)(d)-1 for all d>=d0(n,p), for some unspecified cutoff. Uses one existing totally degenerate root curve, its trace-zero Jacobian, complete-source identification and moving-mark transport. The finite exception set is existentially p-automatic, but neither an automaton nor an effective cutoff is constructed. No all-degree claim, prime-uniform bound or pre-stable threshold follows.
 
@@ -198,7 +198,7 @@ For every fixed n>=1 and odd prime p, the set E_(n,p)={d>=2: Delta_(n,d) is iden
 
 ### Generic PC log inventory transfer refuted
 
-**Claim:** [cor:generic-PC-log-inventory-transfer-refuted](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-ordering-source-test>)
+**Claim:** [cor:generic-PC-log-inventory-transfer-refuted](<https://kbr.dev/noemesis/#entry-2026-09-20-ordering-source-test>)
 
 No universal transfer from one-level affine ENS ordinary NS refutations to old PC has degree bounded by a fixed polynomial in D, h and log M, even with polynomial source inventory and complete coefficient domains.
 
@@ -214,7 +214,7 @@ No universal transfer from one-level affine ENS ordinary NS refutations to old P
 
 ### Low nonlocal dimension ResLinp hardness
 
-**Claim:** [cor:low-nonlocal-dimension-ResLinp-hardness](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#low-nonlocal-dimension-ResLinp-hardness>)
+**Claim:** [cor:low-nonlocal-dimension-ResLinp-hardness](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#low-nonlocal-dimension-ResLinp-hardness>)
 
 For every odd prime p, fixed 0<eps<=1/(p-1) and K>0, ordinary unary PHP and its functional variant have no standard Res(lin_Fp) refutation with at most n^K lines in which every line has nonlocal dimension at most n^(1/(p-1)-eps).
 
@@ -230,7 +230,7 @@ For every odd prime p, fixed 0<eps<=1/(p-1) and K>0, ordinary unary PHP and its 
 
 ### Neighborhood homology ceiling
 
-**Claim:** [cor:neighborhood-homology-ceiling](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review>)
+**Claim:** [cor:neighborhood-homology-ceiling](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review>)
 
 For a finite simple graph with an edge and c>=2, vanishing reduced binary homology of its neighborhood complex in degrees 0 through c-2 implies ordinary characteristic-two NS degree at most ceil(log2(c))(c+1) for compact c-colouring; fixed-c proofs have polynomial size.
 
@@ -246,7 +246,7 @@ For a finite simple graph with an edge and c>=2, vanishing reduced binary homolo
 
 ### Ordinary unary PHP parity near exponential
 
-**Claim:** [cor:ordinary-unary-PHP-parity-near-exponential](<https://kbr.is-a.dev/math-research/#ordinary-unary-PHP-parity-near-exponential>)
+**Claim:** [cor:ordinary-unary-PHP-parity-near-exponential](<https://kbr.dev/noemesis/#ordinary-unary-PHP-parity-near-exponential>)
 
 For every fixed 0<epsilon<1, sufficiently large unary PHP and its functional variant require more than exp(N^(1-epsilon)) nodes in unrestricted DAG-like Res(parity), under both recorded rule conventions.
 
@@ -262,7 +262,7 @@ For every fixed 0<epsilon<1, sufficiently large unary PHP and its functional var
 
 ### Presentation polynomial size bound
 
-**Claim:** [cor:presentation-polynomial-size-bound](<https://kbr.is-a.dev/math-research/#entry-2026-10-09-pullback-iteration>)
+**Claim:** [cor:presentation-polynomial-size-bound](<https://kbr.dev/noemesis/#entry-2026-10-09-pullback-iteration>)
 
 For the fixed bounded-degree charged-mod3 Tseitin CNF family over F2, fix formula depth in the recorded binary Frege presentation and a constant ell>=2 bounding coherent source dependency levels. For every 0<rho<1/(2^(ell-1)-1), proofs of the flat CNF-negation tautology require more than n^(1+rho) total formula-node occurrences for large n. In old bit-encoding length this is exponent1+rho-o(1). Choose fixed h>=clause width, use constant compiled PC ceiling, linear block inventory and fixed-level exclusion with a slightly larger rho and a small positive beta.
 
@@ -278,7 +278,7 @@ For the fixed bounded-degree charged-mod3 Tseitin CNF family over F2, fix formul
 
 ### Random triple degree ceiling
 
-**Claim:** [cor:random-triple-degree-ceiling](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-08-triple-colouring-ceiling>)
+**Claim:** [cor:random-triple-degree-ceiling](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-08-triple-colouring-ceiling>)
 
 For 3n iid uniform distinct-vertex triples on an ambient n-set, with repetitions allowed and v actual occurring variables, with probability tending to one the not-all-equal CNF is unsatisfiable and has ordinary PC degree at most (95/196)v+4 over every field. The conclusion persists conditioned on unsatisfiability and v>n/2. Exceptional selections and normalized critical-core variants are not excluded.
 
@@ -294,7 +294,7 @@ For 3n iid uniform distinct-vertex triples on an ambient n-set, with repetitions
 
 ### Finite field punctured first jet degree
 
-**Claim:** [lem:finite-field-punctured-first-jet-degree](<https://kbr.is-a.dev/math-research/branches/odd-field-double-covering/#finite-field-punctured-first-jet-degree>)
+**Claim:** [lem:finite-field-punctured-first-jet-degree](<https://kbr.dev/noemesis/branches/odd-field-double-covering/#finite-field-punctured-first-jet-degree>)
 
 Over F_q, a polynomial double-vanishing at all nonzero grid points has degree at least n(q-1)+q-1 if nonzero at the origin, and at least n(q-1)+q if the origin is a simple zero; every prime power q and n>=1.
 
@@ -310,7 +310,7 @@ Over F_q, a polynomial double-vanishing at all nonzero grid points has degree at
 
 ### Matching avoidance with slack
 
-**Claim:** [lem:matching-avoidance-with-slack](<https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack>)
+**Claim:** [lem:matching-avoidance-with-slack](<https://kbr.dev/noemesis/#matching-avoidance-with-slack>)
 
 A uniform bijection of m>=1 rows avoids any fixed forbidden pair set P with probability at most 2^(-|P|/m); log(2) is the sharp uniform exponential constant.
 
@@ -324,7 +324,7 @@ A uniform bijection of m>=1 rows avoids any fixed forbidden pair set P with prob
 
 ### Punctured higher jet polynomial obstruction
 
-**Claim:** [obs:punctured-higher-jet-polynomial-obstruction](<https://kbr.is-a.dev/math-research/branches/odd-field-double-covering/#punctured-higher-jet-polynomial-obstruction>)
+**Claim:** [obs:punctured-higher-jet-polynomial-obstruction](<https://kbr.dev/noemesis/branches/odd-field-double-covering/#punctured-higher-jet-polynomial-obstruction>)
 
 For 3<=k<=q and every n>=1, a truncated Hasse-Taylor lift of the zero selector is nonzero at zero, k-fold vanishing elsewhere, and has degree at most n(q-1)+(q-1)(k-1), below the proposed covering bound.
 
@@ -340,7 +340,7 @@ For 3<=k<=q and every n>=1, a truncated Hasse-Taylor lift of the zero selector i
 
 ### Ternary local lift no infinite iteration
 
-**Claim:** [obs:ternary-local-lift-no-infinite-iteration](<https://kbr.is-a.dev/math-research/branches/odd-field-double-covering/#ternary-local-lift-no-infinite-iteration>)
+**Claim:** [obs:ternary-local-lift-no-infinite-iteration](<https://kbr.dev/noemesis/branches/odd-field-double-covering/#ternary-local-lift-no-infinite-iteration>)
 
 Every coverage-dominating replacement of two ternary scalar pairs by six forms in their span plus one new coordinate decreases Phi=B+2E; hence this local scheme cannot iterate indefinitely.
 
@@ -356,7 +356,7 @@ Every coverage-dominating replacement of two ternary scalar pairs by six forms i
 
 ### Ternary unpaired triple covers
 
-**Claim:** [obs:ternary-unpaired-triple-covers](<https://kbr.is-a.dev/math-research/branches/odd-field-double-covering/#ternary-unpaired-triple-covers>)
+**Claim:** [obs:ternary-unpaired-triple-covers](<https://kbr.dev/noemesis/branches/odd-field-double-covering/#ternary-unpaired-triple-covers>)
 
 Explicit zero-avoiding ternary triple covers have 10 planes in dimension 3 and 12 in dimension 4, and are not complete scalar bundles.
 
@@ -372,7 +372,7 @@ Explicit zero-avoiding ternary triple covers have 10 planes in dimension 3 and 1
 
 ### Cube monotonicity char five refutation
 
-**Claim:** [prop:cube-monotonicity-char-five-refutation](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-26-cube-transport-monotonicity>)
+**Claim:** [prop:cube-monotonicity-char-five-refutation](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-26-cube-transport-monotonicity>)
 
 For every field of characteristic 5, n>=4 and l>=0, delta_F(n,l+5,l)=n+2l+6 and delta_F(n,l+6,l)=n+2l+9. The savings drop from 2 to 1 at m=4 to 5, refuting conj:cube-threshold-monotone over all odd characteristics. Equivalently I_(d=1,m=4)=R, I_(d=2,m=4)=0, I_(d=1,m=5)=0, and I_(d=0,m=5)=R.
 
@@ -388,7 +388,7 @@ For every field of characteristic 5, n>=4 and l>=0, delta_F(n,l+5,l)=n+2l+6 and 
 
 ### Cubic multiplicity count failure
 
-**Claim:** [prop:cubic-multiplicity-count-failure](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-prime-pair-powers>)
+**Claim:** [prop:cubic-multiplicity-count-failure](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-prime-pair-powers>)
 
 Over F(a,b,c) for every fieldF, the four cubics (x-a)^3,(x-b)^3,(x-c)^3,(x-a)(x-b)(x-c) are dependent although vectors(3,0,0),(0,3,0),(0,0,3),(1,1,1) satisfy all multiplicity intersection inequalities V(4). Rescale the three linear factors to A+B+C=0 and use A^3+B^3+C^3=3ABC. This refutes the unrestricted root-multiplicity formulation displayed in the cited2018 versions, not the proved one-distinguished-coordinate theorem or the equal-multiplicity pair subfamily.
 
@@ -404,7 +404,7 @@ Over F(a,b,c) for every fieldF, the four cubics (x-a)^3,(x-b)^3,(x-c)^3,(x-a)(x-
 
 ### Triangular concentration gap
 
-**Claim:** [prop:triangular-concentration-gap](<https://kbr.is-a.dev/math-research/#entry-2026-10-15-triangular-concentration-gap>)
+**Claim:** [prop:triangular-concentration-gap](<https://kbr.dev/noemesis/#entry-2026-10-15-triangular-concentration-gap>)
 
 For any field F, commutative F-algebra R, n>=1 and upper triangular (n+1)-matrices A,B, psi_n:x->A*x,y->B*(x+y) sends H_d^d, H_d=[x,y]x^(d-2), to a matrix polynomial with every y-degree j<n word coefficient zero when d>=max(2,2n). Each coefficient lies in J^(d-j) for j<=d, J strictly upper triangular. H_d^d is nonzero homogeneous degree d² and has size O(d²), ordered unbounded-fanin depth<=5. H_d^d+K_d^d,K_d=[x,y]y^(d-2), has same properties for d>=max(3,2n). Invertible a=x+y,b=x+lambda*y with lambda not0,1 gives dense nonzero leaf coefficients, e.g. overF4. One-channel source form w1=2,w2=1 gives ell2=2 and d>=4; two-channel w1=4,w2=2,c=(1,1),c1 with rows(1,-1,0,0),(0,0,1,-1) gives ell2=6,d>=12, refuting Lakhani-Saxena ECCC TR26-173 Lemma4.10's printed backward implication. The final tensor-upper-triangular detector also vanishes for d>=2n+1 since (J tensor T+T tensor J)^(2n+1)=0. For even d>=4, binary X=I+E12,Y=E21 gives the two-channel polynomial value I2, so no refutation of the main abstract matrix-witness theorem, IPS bound or hard-formula family is claimed.
 
@@ -420,7 +420,7 @@ For any field F, commutative F-algebra R, n>=1 and upper triangular (n+1)-matric
 
 ### BLVZ chessboard filling
 
-**Claim:** [third-party:BLVZ-chessboard-filling](<https://kbr.is-a.dev/math-research/#lean-chessboard-filling>)
+**Claim:** [third-party:BLVZ-chessboard-filling](<https://kbr.dev/noemesis/#lean-chessboard-filling>)
 
 For s≥2 and N≥2s-1, every F₂ reduced (s-2)-cycle of the chessboard complex has a filling
 
@@ -434,7 +434,7 @@ For s≥2 and N≥2s-1, every F₂ reduced (s-2)-cycle of the chessboard complex
 
 ### Binary multiplicity degree all k conditional
 
-**Claim:** [thm:binary-multiplicity-degree-all-k-conditional](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-prior-art-menezes>)
+**Claim:** [thm:binary-multiplicity-degree-all-k-conditional](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-prior-art-menezes>)
 
 Assuming Menezes' characteristic-2 upper bound at n = k-1: for every k >= 1 and n >= floor(log2 k)+2, D(n,k) = 2k+n-2-floor(log2 k).
 
@@ -450,7 +450,7 @@ Assuming Menezes' characteristic-2 upper bound at n = k-1: for every k >= 1 and 
 
 ### Binary multiplicity degree formula
 
-**Claim:** [thm:binary-multiplicity-degree-formula](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-catalan-construction>)
+**Claim:** [thm:binary-multiplicity-degree-formula](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-catalan-construction>)
 
 For every k >= 1 and n >= floor(log2 k)+2, the minimum degree of an F_2 polynomial with Hasse multiplicity >= k at nonzero points of F_2^n and < k at the origin is 2k+n-2-floor(log2 k); the upper bound holds for every n >= 1.
 
@@ -466,7 +466,7 @@ For every k >= 1 and n >= floor(log2 k)+2, the minimum degree of an F_2 polynomi
 
 ### Binary multiplicity lower bound
 
-**Claim:** [thm:binary-multiplicity-lower-bound](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-one-dimension-step>)
+**Claim:** [thm:binary-multiplicity-lower-bound](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-one-dimension-step>)
 
 For every k >= 1 and n >= floor(log2 k)+2, an F_2 polynomial with Hasse multiplicity >= k at every nonzero point and < k at the origin has degree >= 2k+n-2-floor(log2 k).
 
@@ -482,7 +482,7 @@ For every k >= 1 and n >= floor(log2 k)+2, an F_2 polynomial with Hasse multipli
 
 ### Binomial domain rigidity
 
-**Claim:** [thm:binomial-domain-rigidity](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binomial-domain-rigidity>)
+**Claim:** [thm:binomial-domain-rigidity](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binomial-domain-rigidity>)
 
 Over any field, let coordinate domains be {u_i,v_i} with distinct values and nonzero sum. A proper binomially spanned degree-D pseudoideal, D>=2, containing all domain quadratics has a domain point annihilating its <=D-1 part. If both values of every coordinate are nonzero, the whole space is exactly the degree-D evaluation kernel at one point. Thus all affine Boolean recodings in characteristic two exclude this witness class for UNSAT inputs of degree <D.
 
@@ -498,7 +498,7 @@ Over any field, let coordinate domains be {u_i,v_i} with distinct values and non
 
 ### Catalan truncation per order construction
 
-**Claim:** [thm:catalan-truncation-per-order-construction](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-catalan-construction>)
+**Claim:** [thm:catalan-truncation-per-order-construction](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-catalan-construction>)
 
 For all n,k >= 1 and 0 <= l <= k-1, y_1^l g_(k-l) over F_2 has multiplicity >= k at nonzero cube points, origin order exactly l and degree <= n+2k-2-s_2(k-l-1); so delta(n,k,l) <= n+2k-2-s_2(k-l-1) in every dimension.
 
@@ -514,7 +514,7 @@ For all n,k >= 1 and 0 <= l <= k-1, y_1^l g_(k-l) over F_2 has multiplicity >= k
 
 ### Cell support exclusion with exceptional lines
 
-**Claim:** [thm:cell-support-exclusion-with-exceptional-lines](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#cell-support-exclusion-with-exceptional-lines>)
+**Claim:** [thm:cell-support-exclusion-with-exceptional-lines](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#cell-support-exclusion-with-exceptional-lines>)
 
 For fixed p, 0<eps<=1, A, c and 0<beta<eps/2, every standard syntactic Res(lin_Fp) refutation of ordinary or functional unary PHP^{n+1}_n with at most n^c lines has more than K_n=Theta(n^beta) lines whose clause has union of cell supports above n^{2-eps}(log n)^A, for large n; K_n=floor((floor((N+1)/2)/T-(4p-1))/(p-1)^2) with N=ceil(n^beta) and T=max(1,2(k-1)), k least with k(eps-2beta)>c+1.
 
@@ -530,7 +530,7 @@ For fixed p, 0<eps<=1, A, c and 0<beta<eps/2, every standard syntactic Res(lin_F
 
 ### Compact colouring degree ceiling
 
-**Claim:** [thm:compact-colouring-degree-ceiling](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-08-compact-colouring-ceiling>)
+**Claim:** [thm:compact-colouring-degree-ceiling](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-08-compact-colouring-ceiling>)
 
 Every compact two-bit non-three-colourability CNF on N vertices has an ordinary PC refutation over every field through h-ceil((h-1)/3)+1 <= 2N/3+4/3 = v/3+4/3, where h>=4 is any vertex-minimal induced non-three-colourable core. More generally an independent set I in a non-three-colourable subgraph H gives degree max(4,|V(H)\I|+1).
 
@@ -546,7 +546,7 @@ Every compact two-bit non-three-colourability CNF on N vertices has an ordinary 
 
 ### Coset character degree ceiling
 
-**Claim:** [thm:coset-character-degree-ceiling](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-08-coset-character-ceiling>)
+**Claim:** [thm:coset-character-degree-ceiling](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-08-coset-character-ceiling>)
 
 For prime q>=3, proof characteristic not q, and a rank-r>=1 modular system Ax=b on v Boolean coordinates, row width <=w>=1, consistent over F_q but Boolean-unsatisfiable, put k=v-r and C=min(v,ceil((1-1/q)v+(k+1)/q+w sqrt(2r log(4r+2)))). The forbidden-tuple Boolean encoding has PC degree <=max(ceil(C/2)+w+1,k+3). At fixed q,w this is max(v-r,v/2-r/(2q))+O_w(sqrt(r log(r+1))+1). In particular q3,r=2v/3,w bounded gives 7v/18+o(v).
 
@@ -562,7 +562,7 @@ For prime q>=3, proof characteristic not q, and a rank-r>=1 modular system Ax=b 
 
 ### Cube boundary eight all fields
 
-**Claim:** [thm:cube-boundary-eight-all-fields](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-boundary-through-eight>)
+**Claim:** [thm:cube-boundary-eight-all-fields](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-boundary-through-eight>)
 
 For every field F of characteristic different from2 and every1<=n<=8, the original degree-two boundary threshold ell0(3,binom(n+1,2)+2)=3binom(n+1,4). The new all-odd ranges in n4..8 follow from the uniform boundary prime theorem plus the exact99-case finite complement and earlier certificates. Values in n4..8 are15,45,105,210,378 at orders12,17,23,30,38. Other orders, higher savings and the all-dimensional small-prime boundary remain open.
 
@@ -578,7 +578,7 @@ For every field F of characteristic different from2 and every1<=n<=8, the origin
 
 ### Cube boundary prime bound
 
-**Claim:** [thm:cube-boundary-prime-bound](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-explicit-prime-bounds>)
+**Claim:** [thm:cube-boundary-prime-bound](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-explicit-prime-bounds>)
 
 For every n>=1, N=n+1, and every field of odd characteristic p>Q_N=max(N(N-1)+1,3binom(N,4)), the reduced degree-two boundary maximal cofactors have gcd1 and the original threshold ell0(3,binom(N,2)+2)=3binom(N,4). The proof uses whole-cofactor leading monicity, the positive-characteristic binary-face unit audit, Abel divisibility and an axis contradiction; it does not assert squarefreeness of the entire determinant.
 
@@ -594,7 +594,7 @@ For every n>=1, N=n+1, and every field of odd characteristic p>Q_N=max(N(N-1)+1,
 
 ### Cube degree two boundary all dimensions
 
-**Claim:** [thm:cube-degree-two-boundary-all-dimensions](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-28-cube-binary-face-factorization>)
+**Claim:** [thm:cube-degree-two-boundary-all-dimensions](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-28-cube-binary-face-factorization>)
 
 Over every characteristic-zero field and every n>=1, with N=n+1 and m_N=binom(N,2)+2, the original degree-two boundary threshold is ell0(3,m_N)=3 binom(N,4). For N>=4 the noncollision determinant FN is squarefree and the boundary minors have no extra noncollision gcd factor; for N2,3 the normalized determinant is constant and the threshold is zero. The proof supplies every binary-face simplicity premise of the two-root induction, then uses the doubled-factor criterion and exact collision accounting. This is one specified boundary order in all dimensions, not the full later-order row, higher savings or positive-characteristic formula.
 
@@ -610,7 +610,7 @@ Over every characteristic-zero field and every n>=1, with N=n+1 and m_N=binom(N,
 
 ### Cube limit simple ramification
 
-**Claim:** [thm:cube-limit-simple-ramification](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-26-cube-annular-boundary>)
+**Claim:** [thm:cube-limit-simple-ramification](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-26-cube-annular-boundary>)
 
 For each d>=2, m=2d-1,N=4m, the collision series U_d in L(2d*E[2]) on a generic complex elliptic curve has weight exactly six at the twelve points of E[4] outside E[2], weight zero at E[2], and 16m^2+16m-72 other zeros, all simple. Genericity is a nonempty Zariski-open set separately for each degree. The noncollision part of the parameter determinant Delta_U is consequently squarefree in every characteristic-zero field for all d>=1, with d=1 given by the explicit Vandermonde determinant.
 
@@ -626,7 +626,7 @@ For each d>=2, m=2d-1,N=4m, the collision series U_d in L(2d*E[2]) on a generic 
 
 ### Cube transport monotonicity
 
-**Claim:** [thm:cube-transport-monotonicity](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-26-cube-transport-monotonicity>)
+**Claim:** [thm:cube-transport-monotonicity](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-26-cube-transport-monotonicity>)
 
 For every field of characteristic !=2, n>=1 and d,m>=0, D=sum a_i^2 partial_ai defines an F-linear order-raising operator (L_m W)_c=D W_c-c W_(c-1) from the cube kernel at m to that at m+1, preserving excess and sending its top coordinate to -(m+1)W_m. Hence I_m^(d+1) is contained in I_(m+1)^(d+1) whenever m+1 is nonzero in F. In characteristic zero, all thresholds are nonincreasing in m in every dimension, and delta_F(n,k+1,l)<=delta_F(n,k,l)+2. The operator is not R-linear.
 
@@ -642,7 +642,7 @@ For every field of characteristic !=2, n>=1 and d,m>=0, D=sum a_i^2 partial_ai d
 
 ### Deficit circuit removal
 
-**Claim:** [thm:deficit-circuit-removal](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-deficit-circuit-removal>)
+**Claim:** [thm:deficit-circuit-removal](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-deficit-circuit-removal>)
 
 For every F_q code C=ker H with redundancy-radius deficit t, some set Z of at most (2q-1)t actual coordinates leaves every circuit of H/Z of size at most q.
 
@@ -658,7 +658,7 @@ For every F_q code C=ker H with redundancy-radius deficit t, some set Z of at mo
 
 ### Depth four ENS query obstruction
 
-**Claim:** [thm:depth-four-ENS-query-obstruction](<https://kbr-.github.io/math-research/#shallow-ENS-query-obstruction>)
+**Claim:** [thm:depth-four-ENS-query-obstruction](<https://kbr-.github.io/noemesis/#shallow-ENS-query-obstruction>)
 
 Depth-four query formulas of size O(n^2 log^3 n) defeat the sufficient ENS probability rate at the stated degree and height, including the refined generic source budgets
 
@@ -674,7 +674,7 @@ Depth-four query formulas of size O(n^2 log^3 n) defeat the sufficient ENS proba
 
 ### Generic CNF affine DAG subspace criterion
 
-**Claim:** [thm:generic-CNF-affine-DAG-subspace-criterion](<https://kbr.is-a.dev/math-research/#lean-generic-CNF-affine-DAG-subspace-criterion>)
+**Claim:** [thm:generic-CNF-affine-DAG-subspace-criterion](<https://kbr.dev/noemesis/#lean-generic-CNF-affine-DAG-subspace-criterion>)
 
 An S-node affine refutation DAG whose initial clauses are covered by t width-w clauses gives 3S+t registry slots and PC degree max(2h+w,4h+1); a separated degree-k subspace U then forces dim U <= (3S+t) C(v-(h(k+1)+1)+k,k)
 
@@ -688,7 +688,7 @@ An S-node affine refutation DAG whose initial clauses are covered by t width-w c
 
 ### Heterogeneous scalar profile frontier
 
-**Claim:** [thm:heterogeneous-scalar-profile-frontier](<https://kbr-.github.io/math-research/#categorical-heterogeneous-frontier>)
+**Claim:** [thm:heterogeneous-scalar-profile-frontier](<https://kbr-.github.io/noemesis/#categorical-heterogeneous-frontier>)
 
 For N independent encoded scalar profiles and coefficient degree T, h rows suffice exactly when the max(0,N-hT) smallest nonzero alphabet sizes sum to at most h
 
@@ -704,7 +704,7 @@ For N independent encoded scalar profiles and coefficient degree T, h rows suffi
 
 ### Independent colour degree ceiling
 
-**Claim:** [thm:independent-colour-degree-ceiling](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-independent-colour-ceiling>)
+**Claim:** [thm:independent-colour-degree-ceiling](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-independent-colour-ceiling>)
 
 For a non-four-colourable finite simple graph on N nonisolated vertices and any independent set I, compact two-bit canonical four-colouring has ordinary characteristic-two PC degree at most floor(3(N-|I|)/2)+2.
 
@@ -720,7 +720,7 @@ For a non-four-colourable finite simple graph on N nonisolated vertices and any 
 
 ### Modular collision linear search hardness
 
-**Claim:** [thm:modular-collision-linear-search-hardness](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-22-modular-collision-hardness>)
+**Claim:** [thm:modular-collision-linear-search-hardness](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-22-modular-collision-hardness>)
 
 The modular-collision theorem: for every odd prime p there are C_p, n_p such that for n >= n_p every linear decision tree over F_p (arbitrary affine queries in the variables x_{ih} of unary PHP with n+1 pigeons and n holes) of depth d that outputs two pigeons outputs two pigeons of one hole under the modular-collision near-bijection mu_E (n+1 pigeons onto the holes outside a fixed set E of p-1 holes, one hole receiving p+1) with probability at most C_p d sqrt((d + ln n)/n); so depth Omega_p(n^{1/3}) is needed for success probability 1/2. Proof: swap simulation in dense graphs; combinations of queries close to additive are made additive by revealing the pigeons on their exceptional cells, the others are localized on fresh random pairs whose orientations are hidden uniform bits (Fourier bound for systems), with a transfer from the prior along fixed paths to the adaptive tree.
 
@@ -736,7 +736,7 @@ The modular-collision theorem: for every odd prime p there are C_p, n_p such tha
 
 ### Modular pairing interpolation
 
-**Claim:** [thm:modular-pairing-interpolation](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-central-pairing-interpolation>)
+**Claim:** [thm:modular-pairing-interpolation](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-central-pairing-interpolation>)
 
 For a nonzero-coefficient even central row of width 2h>=4 over an odd prime modulus, characteristic-two interpolation degree equals h exactly when the coefficient multiset pairs up to sign; unpaired rows interpolate through h-1, including empty relations. For an odd noncentral row of width 2s+1>=3, augmentation by c=2b-sum a_i gives the same pairing criterion: paired implies nonempty and degree s, otherwise interpolation through s-1.
 
@@ -752,7 +752,7 @@ For a nonzero-coefficient even central row of width 2h>=4 over an odd prime modu
 
 ### Nonlocal dimension exclusion linear exceptional lines
 
-**Claim:** [thm:nonlocal-dimension-exclusion-linear-exceptional-lines](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#nonlocal-dimension-exclusion-linear-exceptional-lines>)
+**Claim:** [thm:nonlocal-dimension-exclusion-linear-exceptional-lines](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#nonlocal-dimension-exclusion-linear-exceptional-lines>)
 
 For every odd prime p, fixed eps>0 and c>0 there is C=C(p)>0 such that, for large n, every standard syntactic Res(lin_Fp) refutation of ordinary or functional unary PHP^{n+1}_n with at most n^c lines has more than Cn lines of nonlocal dimension above n^{1/(p-1)-eps}.
 
@@ -768,7 +768,7 @@ For every odd prime p, fixed eps>0 and c>0 there is C=C(p)>0 such that, for larg
 
 ### Odd field double cover exact
 
-**Claim:** [thm:odd-field-double-cover-exact](<https://kbr.is-a.dev/math-research/branches/odd-field-double-covering/#odd-field-double-cover-exact>)
+**Claim:** [thm:odd-field-double-cover-exact](<https://kbr.dev/noemesis/branches/odd-field-double-covering/#odd-field-double-cover-exact>)
 
 For every prime power q>=2 and every n>=1, f_q(n,2,1)=(q-1)(n+1): nonzero vectors covered at least twice, origin at most once, with hyperplane repetitions allowed.
 
@@ -784,7 +784,7 @@ For every prime power q>=2 and every n>=1, f_q(n,2,1)=(q-1)(n+1): nonzero vector
 
 ### Ordinary cyclic intersections
 
-**Claim:** [thm:ordinary-cyclic-intersections](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-08-cube-ordinary-cyclic-extraction>)
+**Claim:** [thm:ordinary-cyclic-intersections](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-08-cube-ordinary-cyclic-extraction>)
 
 For any ordinary positive-dimensional abelian variety J over a finite field, any algebraically closed extension Omega, any A in J(Omega) whose cyclic subgroup is Zariski dense, and any proper closed X in J_Omega, X(Omega) intersect Z*A is finite. X need not descend to a finite field. The proof is not an effective enumeration theorem.
 
@@ -800,7 +800,7 @@ For any ordinary positive-dimensional abelian variety J over a finite field, any
 
 ### Ordinary unary PHP Res parity superpolynomial
 
-**Claim:** [thm:ordinary-unary-PHP-Res-parity-superpolynomial](<https://kbr.is-a.dev/math-research/#ordinary-unary-PHP-Res-parity-superpolynomial>)
+**Claim:** [thm:ordinary-unary-PHP-Res-parity-superpolynomial](<https://kbr.dev/noemesis/#ordinary-unary-PHP-Res-parity-superpolynomial>)
 
 For every real K>0, sufficiently large ordinary unary PHP and its functional variant require more than N^K nodes in unrestricted DAG-like Res(parity), under both recorded rule conventions.
 
@@ -816,7 +816,7 @@ For every real K>0, sufficiently large ordinary unary PHP and its functional var
 
 ### Parity chain degree ceiling
 
-**Claim:** [thm:parity-chain-degree-ceiling](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review>)
+**Claim:** [thm:parity-chain-degree-ceiling](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review>)
 
 For a finite involutive simplicial complex with binary chains aug(c0)=1 and boundary(cj)=(1+tau)c(j-1) through m>=1, antipodal labels in +/-[m] reading at most b bits and locally certifying complementary edges by original canonical clauses give ordinary characteristic-two NS degree at most b(m+1).
 
@@ -832,7 +832,7 @@ For a finite involutive simplicial complex with binary chains aug(c0)=1 and boun
 
 ### Prime disequality bit PHP size bound
 
-**Claim:** [thm:prime-disequality-bit-PHP-size-bound](<https://kbr.is-a.dev/math-research/#prime-disequality-bit-PHP-size-bound>)
+**Claim:** [thm:prime-disequality-bit-PHP-size-bound](<https://kbr.dev/noemesis/#prime-disequality-bit-PHP-size-bound>)
 
 The defined DAG-like affine-disequality calculus has no polynomial-size bit-PHP refutations for any fixed prime
 
@@ -848,7 +848,7 @@ The defined DAG-like affine-disequality calculus has no polynomial-size bit-PHP 
 
 ### Unary reader hole query switching
 
-**Claim:** [thm:unary-reader-hole-query-switching](<https://kbr.is-a.dev/math-research/#unary-switching-theorem>)
+**Claim:** [thm:unary-reader-hole-query-switching](<https://kbr.dev/noemesis/#unary-switching-theorem>)
 
 In the random-flat family a unary reader has, with probability >= 1 - 1/(8S) - Delta_0^{k_2}(N/n)^{ceil(log2 k_2)+1} - 2^{-k_1}, a pigeon-and-hole-query tree of height <= k_1 + k_2 whose 1-leaves contain a satisfied term and whose 0-leaves falsify or annihilate every term; for S = n^c readers, k_1 = ceil(log2(16S)), k_2 = 2^{c+2}, one restriction serves all unary readers with height O(log S + 2^c); readers with separate light and unary terms are covered with the light encoding
 
@@ -862,7 +862,7 @@ In the random-flat family a unary reader has, with probability >= 1 - 1/(8S) - D
 
 ### Uniform parity degree two
 
-**Claim:** [thm:uniform-parity-degree-two](<https://kbr.is-a.dev/math-research/#parity-two-uniform>)
+**Claim:** [thm:uniform-parity-degree-two](<https://kbr.dev/noemesis/#parity-two-uniform>)
 
 Theorem U: for M independent uniform affine forms and d = N^2-1-M with C(d,2) >= dim Kbar + (log2 d)^2/6 + s and d >= 12N + 8 log2 N + 2s, with probability at least 1 - 2^(-d) - 7*2^(-s) the base with the parity constraints has no degree fall at levels one and two and no PC refutation of degree two; asymptotically M <= N^2 - sqrt2 N^(3/2) (1+o(1)), matching the forced count
 
@@ -876,7 +876,7 @@ Theorem U: for M independent uniform affine forms and d = N^2-1-M with C(d,2) >=
 
 ### Universal ENS pseudosolution rate obstruction
 
-**Claim:** [thm:universal-ENS-pseudosolution-rate-obstruction](<https://kbr-.github.io/math-research/#universal-ENS-pseudosolution-rate-obstruction>)
+**Claim:** [thm:universal-ENS-pseudosolution-rate-obstruction](<https://kbr-.github.io/noemesis/#universal-ENS-pseudosolution-rate-obstruction>)
 
 No degree-D design distribution for an unsatisfiable Boolean quadratic system meets gamma>S*(1-1/p)^h at height h+ceil(log2 S), for S>=2 and D>=2h; F2 needs only D>=h+1
 
@@ -894,7 +894,7 @@ Queued automatically because their novelty is unknown, mostly reusable tools; lo
 
 ### Deficit puncture separation
 
-**Claim:** [cor:deficit-puncture-separation](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-deficit-circuit-removal>)
+**Claim:** [cor:deficit-puncture-separation](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-deficit-circuit-removal>)
 
 For every finite-field linear code on v>=1 coordinates, kappa(C)<=min(v,(2q-1)t+sqrt(2q(q+1)v)+1). With h contractions and n=v-h remaining, kappa<=min(v,h+b+q(q+1)floor(n/(b+1))/2) for each integer b>=1.
 
@@ -910,7 +910,7 @@ For every finite-field linear code on v>=1 coordinates, kappa(C)<=min(v,(2q-1)t+
 
 ### Rank free flat value choice
 
-**Claim:** [cor:rank-free-flat-value-choice](<https://kbr.is-a.dev/math-research/#rank-free-flat-value-choice>)
+**Claim:** [cor:rank-free-flat-value-choice](<https://kbr.dev/noemesis/#rank-free-flat-value-choice>)
 
 For a distinct proper affine flat types over full functional PHP, one can choose their zero/one values with a nonzero old multiplier of charged degree at most (p-1)a, independent of the flat ranks.
 
@@ -926,7 +926,7 @@ For a distinct proper affine flat types over full functional PHP, one can choose
 
 ### Retained affine conditioning gap
 
-**Claim:** [cor:retained-affine-conditioning-gap](<https://kbr.is-a.dev/math-research/#retained-affine-conditioning-gap>)
+**Claim:** [cor:retained-affine-conditioning-gap](<https://kbr.dev/noemesis/#retained-affine-conditioning-gap>)
 
 Old affine constraints added to a complete unary affine ENS layer either refute through their selector degree tau or preserve PC hardness through D under the full old-window bounds at D+tau.
 
@@ -942,7 +942,7 @@ Old affine constraints added to a complete unary affine ENS layer either refute 
 
 ### Binary polar common feature lift
 
-**Claim:** [lem:binary-polar-common-feature-lift](<https://kbr.is-a.dev/math-research/#binary-polar-common-feature-lift>)
+**Claim:** [lem:binary-polar-common-feature-lift](<https://kbr.dev/noemesis/#binary-polar-common-feature-lift>)
 
 A binary cubic function space whose whole-space polar tensor has partition rank <=P has input codimension <=P and common features consisting of <=P+8P^2 linears and <=2P quadratics, with every surviving input equal to sum lambda_j Q_j + sum L_t H_t + a quadratic.
 
@@ -974,7 +974,7 @@ For hyperelliptic character quotients over F27 with squarefree polynomial of deg
 
 ### Buffered mixed affine annihilator codimension
 
-**Claim:** [lem:buffered-mixed-affine-annihilator-codimension](<https://kbr.is-a.dev/math-research/#buffered-mixed-affine-annihilator-codimension>)
+**Claim:** [lem:buffered-mixed-affine-annihilator-codimension](<https://kbr.dev/noemesis/#buffered-mixed-affine-annihilator-codimension>)
 
 For any mixed class f outside C_B over binary PHP, its old bit-affine annihilator leaves more than B-deg f-ell free bit dimensions.
 
@@ -990,7 +990,7 @@ For any mixed class f outside C_B over binary PHP, its old bit-affine annihilato
 
 ### Dimension free symmetric certificates
 
-**Claim:** [lem:dimension-free-symmetric-certificates](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-power-of-two-reduction>)
+**Claim:** [lem:dimension-free-symmetric-certificates](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-power-of-two-reduction>)
 
 For a sum Q of monomial symmetric functions, the Taylor coefficients of Q(a+z) at a weight-w point are parities of placement counts independent of n, so finitely many parity conditions certify mult_a Q >= K-|a| for all 1 <= |a| < K in every dimension.
 
@@ -1006,7 +1006,7 @@ For a sum Q of monomial symmetric functions, the Taylor coefficients of Q(a+z) a
 
 ### Epd finite jet galois separation
 
-**Claim:** [lem:epd-finite-jet-galois-separation](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-27-cube-galois-harmonic-jets>)
+**Claim:** [lem:epd-finite-jet-galois-separation](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-27-cube-galois-harmonic-jets>)
 
 Over every characteristic-zero field, for L=partial_s²+s partial_s partial_v+v partial_v²+(5/2)partial_v and H_j the coefficients of (1+s*t+v*t²)^(-3/2), a finite-support distribution psi on k[s,v] annihilates all H_j iff psi=L^t phi for a unique finite-support distribution phi. Support is preserved and every nonzero local order drops by2; orders0,1 force zero. At one point, jet order<=m gives all2m+1 numerator polynomials of degree<=2m over Q^(m+3/2), leaving kernel dimensionbinom(m,2), exactly the transposed image. Distinct cross-pair points separate by multiquadratic Galois characters, diagonal points by proper poles and the sole polynomial block at0. This is ordinary local jet order,not weighted parameter degree.
 
@@ -1022,7 +1022,7 @@ Over every characteristic-zero field, for L=partial_s²+s partial_s partial_v+v 
 
 ### First active quadratic parent lift
 
-**Claim:** [lem:first-active-quadratic-parent-lift](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#first-active-quadratic-parent-lift>)
+**Claim:** [lem:first-active-quadratic-parent-lift](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#first-active-quadratic-parent-lift>)
 
 For odd p, any F_p-valued retained NS annihilator through max(5,2p) extends jointly through degree five over arbitrarily many private accuracy-one parents whose inputs all have actual degree two; old cutoff five alone fails at p=3.
 
@@ -1038,7 +1038,7 @@ For odd p, any F_p-valued retained NS annihilator through max(5,2p) extends join
 
 ### Frobenius PC companion compression
 
-**Claim:** [lem:frobenius-PC-companion-compression](<https://kbr.is-a.dev/math-research/#frobenius-PC-companion-compression>)
+**Claim:** [lem:frobenius-PC-companion-compression](<https://kbr.dev/noemesis/#frobenius-PC-companion-compression>)
 
 Frobenius recovers an entire F_p-valued input tuple from one extension-field multiplier equation through deg f+p delta, and compresses companion lists globally in PC while retaining every original product and domain.
 
@@ -1070,7 +1070,7 @@ Over every field, let H be a nonempty h-element subset of {0,...,L-1} and u>=0 w
 
 ### Low factor rank exterior kernel criterion
 
-**Claim:** [lem:low-factor-rank-exterior-kernel-criterion](<https://kbr.is-a.dev/math-research/#low-factor-rank-exterior-kernel-criterion>)
+**Claim:** [lem:low-factor-rank-exterior-kernel-criterion](<https://kbr.dev/noemesis/#low-factor-rank-exterior-kernel-criterion>)
 
 For any field, rank-threshold preservation and injectivity on supports of all low-rank R-tuples force every vanishing cubic of K-factor rank <=R into ker(pi) wedge K.
 
@@ -1086,7 +1086,7 @@ For any field, rank-threshold preservation and injectivity on supports of all lo
 
 ### Old bit multiplication annihilator
 
-**Claim:** [lem:old-bit-multiplication-annihilator](<https://kbr.is-a.dev/math-research/#old-bit-multiplication-annihilator>)
+**Claim:** [lem:old-bit-multiplication-annihilator](<https://kbr.dev/noemesis/#old-bit-multiplication-annihilator>)
 
 Over any field, a nonzero old functional-PHP class of degree at most t has at most t ell annihilating bit-affine directions at cutoff t+1, for N=2^ell>4t and m>=t+1.
 
@@ -1102,7 +1102,7 @@ Over any field, a nonzero old functional-PHP class of degree at most t has at mo
 
 ### One dimension degree step
 
-**Claim:** [lem:one-dimension-degree-step](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-one-dimension-step>)
+**Claim:** [lem:one-dimension-degree-step](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-one-dimension-step>)
 
 For n >= 2 and 1 <= k < 2^n, D(n-1,k) <= D(n,k)-1: after a linear change of coordinates making x_n not divide the lowest component at the origin, S = P(x',0)+P(x',1) is admissible in dimension n-1 with degree one lower.
 
@@ -1134,7 +1134,7 @@ For every pair count m>=2 in characteristic different from two, the full paired 
 
 ### Per order dimension step
 
-**Claim:** [lem:per-order-dimension-step](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-prior-art-menezes>)
+**Claim:** [lem:per-order-dimension-step](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-prior-art-menezes>)
 
 For n >= 2, k < 2^n and 0 <= l <= k-1, if delta(n,k,l) is finite then delta(n-1,k,l) <= delta(n,k,l)-1 (binary Hasse multiplicity, exact origin order l).
 
@@ -1150,7 +1150,7 @@ For n >= 2, k < 2^n and 0 <= l <= k-1, if delta(n,k,l) is finite then delta(n-1,
 
 ### Power of two factor reduction
 
-**Claim:** [lem:power-of-two-factor-reduction](<https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-power-of-two-reduction>)
+**Claim:** [lem:power-of-two-factor-reduction](<https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-power-of-two-reduction>)
 
 If Q in F_2[x_1..x_n] has degree <= 2^(j+1)-j-2, origin order < 2^j and Hasse multiplicity >= 2^j-|a| at points of weight 1..2^j-1, then prod(1+x_i) Q (x_1^2+x_1)^r witnesses D(n,2^j+r) <= n+2k-2-floor(log2 k) for every 0 <= r < 2^j.
 
@@ -1166,7 +1166,7 @@ If Q in F_2[x_1..x_n] has degree <= 2^(j+1)-j-2, origin order < 2^j and Hasse mu
 
 ### Prime retained rectangular pairing
 
-**Claim:** [lem:prime-retained-rectangular-pairing](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#prime-retained-rectangular-pairing>)
+**Claim:** [lem:prime-retained-rectangular-pairing](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#prime-retained-rectangular-pairing>)
 
 For every prime p and retained PC ceiling B>=pt, a normalized finite-extension annihilator gives a left-nondegenerate pairing Q_t x Q_((p-1)t); every functional on Q_t has a density through (p-1)t, simultaneously at finitely many cutoffs.
 
@@ -1182,7 +1182,7 @@ For every prime p and retained PC ceiling B>=pt, a normalized finite-extension a
 
 ### Random graph unary separated space
 
-**Claim:** [lem:random-graph-unary-separated-space](<https://kbr.is-a.dev/math-research/#random-graph-unary-separated-space>)
+**Claim:** [lem:random-graph-unary-separated-space](<https://kbr.dev/noemesis/#random-graph-unary-separated-space>)
 
 A sixteen-neighbor graph with one distinguished edge per row admits a homogeneous degree-k space in 15(N+1) coordinates of dimension at least one half exp(-5k^2/N) choose(15(N+1),k), separated from old graph PC through N/10^6 for k=O(sqrt(N log N)).
 
@@ -1198,7 +1198,7 @@ A sixteen-neighbor graph with one distinguished edge per row admits a homogeneou
 
 ### Rank retaining multiplier
 
-**Claim:** [lem:rank-retaining-multiplier](<https://kbr.is-a.dev/math-research/#entry-2026-10-07-rank-retaining-weights>)
+**Claim:** [lem:rank-retaining-multiplier](<https://kbr.dev/noemesis/#entry-2026-10-07-rank-retaining-weights>)
 
 Over F_q, a subspace X of the degree-K weighted image contains a multiplier f of degree at most K with h_wf(K)>=(1-1/q)dimX, under b+(q+1)K<=D and bounded field identities.
 
@@ -1214,7 +1214,7 @@ Over F_q, a subspace X of the degree-K weighted image contains a multiplier f of
 
 ### Relative matching head count
 
-**Claim:** [lem:relative-matching-head-count](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#relative-matching-head-count>)
+**Claim:** [lem:relative-matching-head-count](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#relative-matching-head-count>)
 
 Adding R disjoint nonedges to a graph of maximum degree Delta reduces its independent k-set count by at least the factor exp(-R k(k-1)/(2s^2)) when 2<=k<=s/[8(Delta+2)]; this gives a degree-filtered quadratic reduction bound relative to genuine old collision monomials.
 
@@ -1230,7 +1230,7 @@ Adding R disjoint nonedges to a graph of maximum degree Delta reduces its indepe
 
 ### Weighted middle inverse
 
-**Claim:** [lem:weighted-middle-inverse](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-central-pairing-interpolation>)
+**Claim:** [lem:weighted-middle-inverse](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-central-pairing-interpolation>)
 
 Over any characteristic-two field, for n=2s+1,s>=1, nonzero w_i and the disjointness matrix A on s-subsets, A+alpha diag(prod_(i in S)w_i) is invertible if alpha!=0 and alpha^2 prod_i w_i != sum_i w_i.
 
@@ -1246,7 +1246,7 @@ Over any characteristic-two field, for n=2s+1,s>=1, nonzero w_i and the disjoint
 
 ### PHP quotient rank selector exclusion
 
-**Claim:** [thm:PHP-quotient-rank-selector-exclusion](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#PHP-quotient-rank-selector-exclusion>)
+**Claim:** [thm:PHP-quotient-rank-selector-exclusion](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#PHP-quotient-rank-selector-exclusion>)
 
 Complete accuracy-one ternary selector families over full functional PHP have no polylog-degree PC refutation at polynomial inventory when every input span has nonlinear rank at most N^sigma polylog N modulo I_2 and affine classes, for fixed sigma<1.
 
@@ -1262,7 +1262,7 @@ Complete accuracy-one ternary selector families over full functional PHP have no
 
 ### PHP reduced product Booleanity gap
 
-**Claim:** [thm:PHP-reduced-product-Booleanity-gap](<https://kbr-.github.io/math-research/#PHP-reduced-Booleanity-theorem>)
+**Claim:** [thm:PHP-reduced-product-Booleanity-gap](<https://kbr-.github.io/noemesis/#PHP-reduced-Booleanity-theorem>)
 
 A single matching-monomial ENS block over full weak PHP has exact NS Booleanity degree e+h and PC degree max(e,2(h+t)) when n-t>=2(e+h)-3
 
@@ -1278,7 +1278,7 @@ A single matching-monomial ENS block over full weak PHP has exact NS Booleanity 
 
 ### Affine layer graph old target window
 
-**Claim:** [thm:affine-layer-graph-old-target-window](<https://kbr.is-a.dev/math-research/#affine-layer-graph-old-target-window>)
+**Claim:** [thm:affine-layer-graph-old-target-window](<https://kbr.dev/noemesis/#affine-layer-graph-old-target-window>)
 
 On the specified strong graph family, a large old admissible-monomial space remains separated through an arbitrary complete affine ENS layer when k<=B, k<=N^eta polylog N, B<=N^theta polylog N and 0<=eta<=theta with 2 theta+eta<1.
 
@@ -1294,7 +1294,7 @@ On the specified strong graph family, a large old admissible-monomial space rema
 
 ### All prime unary affine source exclusion
 
-**Claim:** [thm:all-prime-unary-affine-source-exclusion](<https://kbr.is-a.dev/math-research/#all-prime-unary-affine-source-exclusion>)
+**Claim:** [thm:all-prime-unary-affine-source-exclusion](<https://kbr.dev/noemesis/#all-prime-unary-affine-source-exclusion>)
 
 For every fixed prime p, unary weak or functional PHP plus any polynomial-inventory complete one-level old-affine ENS family excludes polylogarithmic-degree ordinary NS and PC refutations.
 
@@ -1310,7 +1310,7 @@ For every fixed prime p, unary weak or functional PHP plus any polynomial-invent
 
 ### Circuit puncture separation
 
-**Claim:** [thm:circuit-puncture-separation](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-radius-circuit-separator>)
+**Claim:** [thm:circuit-puncture-separation](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-radius-circuit-separator>)
 
 For a linear code on v coordinates over any field with maximum parity-check circuit size c, kappa(C)<=min(v,b+c(c+1)floor(v/(b+1))/2) for every integer b>=1; hence kappa(C)<=min(v,sqrt(2c(c+1)v)+1). For a finite-field code, c<=q(t+1).
 
@@ -1326,7 +1326,7 @@ For a linear code on v coordinates over any field with maximum parity-check circ
 
 ### Coded disjoint trade spanning
 
-**Claim:** [thm:coded-disjoint-trade-spanning](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-coded-trade-spanning>)
+**Claim:** [thm:coded-disjoint-trade-spanning](<https://kbr.dev/noemesis/#entry-2026-09-20-coded-trade-spanning>)
 
 Injection arrays annihilated by row evaluation matrices of ranks q_i are spanned by disjoint codeword tensors of row support at most q_i+1, if every matrix retains rank after sum(q_i+1)-1 label deletions.
 
@@ -1342,7 +1342,7 @@ Injection arrays annihilated by row evaluation matrices of ranks q_i are spanned
 
 ### Collective parity trade lift
 
-**Claim:** [thm:collective-parity-trade-lift](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-collective-parity-lift>)
+**Claim:** [thm:collective-parity-trade-lift](<https://kbr.dev/noemesis/#entry-2026-09-20-collective-parity-lift>)
 
 For s binary affine parities, if every nonzero combination touches more than d+s-1 pigeon rows and N>6(d+s-1), the joint map K_(d+1) to K_d^s is onto the tuples satisfying self-annihilation and cross-contraction equations.
 
@@ -1358,7 +1358,7 @@ For s binary affine parities, if every nonzero combination touches more than d+s
 
 ### Compact PHP quotient cut rank
 
-**Claim:** [thm:compact-PHP-quotient-cut-rank](<https://kbr.is-a.dev/math-research/#compact-PHP-quotient-cut-rank>)
+**Claim:** [thm:compact-PHP-quotient-cut-rank](<https://kbr.dev/noemesis/#compact-PHP-quotient-cut-rank>)
 
 Under the explicit QC-room inequalities, every compact-bit variable cut admits a rank-nonincreasing linear projection fixing selected code-bit polynomials and killing degree-B NS consequences of prime-field PHP plus the stated literal guards.
 
@@ -1374,7 +1374,7 @@ Under the explicit QC-room inequalities, every compact-bit variable cut admits a
 
 ### Empty aware bipartite switching
 
-**Claim:** [thm:empty-aware-bipartite-switching](<https://kbr.is-a.dev/math-research/#empty-aware-bipartite-switching>)
+**Claim:** [thm:empty-aware-bipartite-switching](<https://kbr.dev/noemesis/#empty-aware-bipartite-switching>)
 
 Positive width-r matching DNFs admit valid empty-aware functional-PHP trees under uniform restrictions, with bad-depth-s probability at most (N+2)^s sum_j A^j, A=8rN(N+1)/(n-N+1).
 
@@ -1390,7 +1390,7 @@ Positive width-r matching DNFs admit valid empty-aware functional-PHP trees unde
 
 ### Finite field high origin cover
 
-**Claim:** [thm:finite-field-high-origin-cover](<https://kbr.is-a.dev/math-research/branches/odd-field-double-covering/#finite-field-high-origin-cover>)
+**Claim:** [thm:finite-field-high-origin-cover](<https://kbr.dev/noemesis/branches/odd-field-double-covering/#finite-field-high-origin-cover>)
 
 For every prime power q, n>=1 and k>=2, punctured k-fold vanishing with origin order k-1 forces degree >=n(q-1)+q(k-1), and origin order k-2 forces >=n(q-1)+q(k-1)-1; affine covering products attain both.
 
@@ -1406,7 +1406,7 @@ For every prime power q, n>=1 and k>=2, punctured k-fold vanishing with origin o
 
 ### Fixed expander affine source endpoint
 
-**Claim:** [thm:fixed-expander-affine-source-endpoint](<https://kbr.is-a.dev/math-research/#fixed-expander-affine-source-endpoint>)
+**Claim:** [thm:fixed-expander-affine-source-endpoint](<https://kbr.dev/noemesis/#fixed-expander-affine-source-endpoint>)
 
 Every graph in the stated robust class supports an all-prime affine ENS endpoint; uniformly it handles 2 alpha+beta<1 and delta(1-beta)>8 at polynomial right degree in log N.
 
@@ -1422,7 +1422,7 @@ Every graph in the stated robust class supports an all-prime affine ENS endpoint
 
 ### Full board unary selector transfer
 
-**Claim:** [thm:full-board-unary-selector-transfer](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#full-board-unary-selector-transfer>)
+**Claim:** [thm:full-board-unary-selector-transfer](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#full-board-unary-selector-transfer>)
 
 Every S-line standard unary PHP Res(lin_Fp) refutation compiles directly over full functional linear-row PHP to at most S complete accuracy-one selector blocks and a PC refutation through 4p-1, without a graph restriction or row-width degree cost.
 
@@ -1438,7 +1438,7 @@ Every S-line standard unary PHP Res(lin_Fp) refutation compiles directly over fu
 
 ### Full unary affine old preservation
 
-**Claim:** [thm:full-unary-affine-old-preservation](<https://kbr.is-a.dev/math-research/#full-unary-affine-old-preservation>)
+**Claim:** [thm:full-unary-affine-old-preservation](<https://kbr.dev/noemesis/#full-unary-affine-old-preservation>)
 
 A polynomial-inventory affine ENS layer on complete functional unary PHP preserves the full old degree-t matching quotient through degree D when 0<=eta<=alpha and 2alpha+eta<1.
 
@@ -1454,7 +1454,7 @@ A polynomial-inventory affine ENS layer on complete functional unary PHP preserv
 
 ### General binary cubic source exclusion
 
-**Claim:** [thm:general-binary-cubic-source-exclusion](<https://kbr.is-a.dev/math-research/#general-binary-cubic-source-exclusion>)
+**Claim:** [thm:general-binary-cubic-source-exclusion](<https://kbr.dev/noemesis/#general-binary-cubic-source-exclusion>)
 
 For every fixed polynomial inventory exponent and polylogarithmic degree bound, complete binary ENS families on arbitrary old-bit inputs of ordinary degree at most three have no such NS/PC refutations over compact PHP for sufficiently large n.
 
@@ -1470,7 +1470,7 @@ For every fixed polynomial inventory exponent and polylogarithmic degree bound, 
 
 ### General binary quadratic source exclusion
 
-**Claim:** [thm:general-binary-quadratic-source-exclusion](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-general-quadratic-source>)
+**Claim:** [thm:general-binary-quadratic-source-exclusion](<https://kbr.dev/noemesis/#entry-2026-09-20-general-quadratic-source>)
 
 Every polynomial-block-inventory complete binary ENS family on arbitrary quadratic old-bit inputs excludes polylog-degree ordinary NS/PC refutations over compact PHP, for sufficiently large n.
 
@@ -1486,7 +1486,7 @@ Every polynomial-block-inventory complete binary ENS family on arbitrary quadrat
 
 ### General binary unary affine source exclusion
 
-**Claim:** [thm:general-binary-unary-affine-source-exclusion](<https://kbr.is-a.dev/math-research/#general-binary-unary-affine-source-exclusion>)
+**Claim:** [thm:general-binary-unary-affine-source-exclusion](<https://kbr.dev/noemesis/#general-binary-unary-affine-source-exclusion>)
 
 Over F2, ordinary functional or weak unary PHP with any polynomial-inventory complete one-level old-affine ENS family has no polylogarithmic-degree NS or PC refutation for sufficiently large N.
 
@@ -1502,7 +1502,7 @@ Over F2, ordinary functional or weak unary PHP with any polynomial-inventory com
 
 ### Greedy internal affine reference transfer
 
-**Claim:** [thm:greedy-internal-affine-reference-transfer](<https://kbr.is-a.dev/math-research/#greedy-internal-affine-reference-transfer>)
+**Claim:** [thm:greedy-internal-affine-reference-transfer](<https://kbr.dev/noemesis/#greedy-internal-affine-reference-transfer>)
 
 Adaptive greedy choices clamp internal products while retaining terminal affine blocks; a degree-D complete-source refutation yields an old target f through TD+t, with f outside old I_t and t<=(p-1)a.
 
@@ -1518,7 +1518,7 @@ Adaptive greedy choices clamp internal products while retaining terminal affine 
 
 ### Intersection span stratum source map
 
-**Claim:** [thm:intersection-span-stratum-source-map](<https://kbr.is-a.dev/math-research/#intersection-span-stratum-source-map>)
+**Claim:** [thm:intersection-span-stratum-source-map](<https://kbr.dev/noemesis/#intersection-span-stratum-source-map>)
 
 A common affine graph weight and low-rank span-poset inversion give a complete two-level parent map under an explicit bound on the number of generated spans below a rank cutoff.
 
@@ -1534,7 +1534,7 @@ A common affine graph weight and low-rank span-poset inversion give a complete t
 
 ### Log probe row local selector exclusion
 
-**Claim:** [thm:log-probe-row-local-selector-exclusion](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#log-probe-row-local-selector-exclusion>)
+**Claim:** [thm:log-probe-row-local-selector-exclusion](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#log-probe-row-local-selector-exclusion>)
 
 For fixed p and alpha<1/5, polynomial complete selector families exclude polylog PC degree when each block admits O(log n) shared global affine probes plus per-input n^alpha polylog n row-local remainders modulo row equations.
 
@@ -1550,7 +1550,7 @@ For fixed p and alpha<1/5, polynomial complete selector families exclude polylog
 
 ### Multirow predicate trade lift
 
-**Claim:** [thm:multirow-predicate-trade-lift](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-coded-trade-spanning>)
+**Claim:** [thm:multirow-predicate-trade-lift](<https://kbr.dev/noemesis/#entry-2026-09-20-coded-trade-spanning>)
 
 For k designated rows with at most s predicates each, targets in K_d avoiding their own row lift jointly to K_(d+1) exactly when cross-contractions agree, if constant-plus-predicate ranks survive 2d+s min(d,k-1) label deletions.
 
@@ -1566,7 +1566,7 @@ For k designated rows with at most s predicates each, targets in K_d avoiding th
 
 ### Odd affine Booleanity classification
 
-**Claim:** [thm:odd-affine-Booleanity-classification](<https://kbr-.github.io/math-research/#affine-Booleanity-classification>)
+**Claim:** [thm:odd-affine-Booleanity-classification](<https://kbr-.github.io/noemesis/#affine-Booleanity-classification>)
 
 For odd p and n>=4, degree-two affine Booleanity is equivalent modulo rows to a partial-column indicator or complement
 
@@ -1582,7 +1582,7 @@ For odd p and n>=4, degree-two affine Booleanity is equivalent modulo rows to a 
 
 ### Ordering affine source refutation
 
-**Claim:** [thm:ordering-affine-source-refutation](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-ordering-source-test>)
+**Claim:** [thm:ordering-affine-source-refutation](<https://kbr.dev/noemesis/#entry-2026-09-20-ordering-source-test>)
 
 Graph ordering on n vertices has a complete one-level old-affine ENS source with at most n*ceil(log2 n) blocks and 2n(n-1) companions, and NS degree at most max((2ceil(log2 n)+4)h+2,2h+Delta).
 
@@ -1630,7 +1630,7 @@ For all m>=2 and c>=2^(m-1)-1, the full paired source Y_m(c) is generically Hass
 
 ### Power budget unary affine source exclusion
 
-**Claim:** [thm:power-budget-unary-affine-source-exclusion](<https://kbr.is-a.dev/math-research/#power-budget-unary-affine-source-exclusion>)
+**Claim:** [thm:power-budget-unary-affine-source-exclusion](<https://kbr.dev/noemesis/#power-budget-unary-affine-source-exclusion>)
 
 For fixed p and 2 alpha+beta<1, unary PHP plus any complete old-affine ENS family excludes D<=N^alpha polylog N when log(M+1)<=N^beta polylog N, at arbitrary positive accuracies.
 
@@ -1646,7 +1646,7 @@ For fixed p and 2 alpha+beta<1, unary PHP plus any complete old-affine ENS famil
 
 ### Prime equation clause selector transfer
 
-**Claim:** [thm:prime-equation-clause-selector-transfer](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#prime-equation-clause-selector-transfer>)
+**Claim:** [thm:prime-equation-clause-selector-transfer](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#prime-equation-clause-selector-transfer>)
 
 An S-line standard F_p equation-clause refutation with initial width w compiles to at most S complete accuracy-one ENS blocks on selectors 1-L^(p-1), with polynomial input inventory and PC degree max(4p-1,p+(p-1)max(w,2)).
 
@@ -1662,7 +1662,7 @@ An S-line standard F_p equation-clause refutation with initial width w compiles 
 
 ### Pure reader bottom count lift
 
-**Claim:** [thm:pure-reader-bottom-count-lift](<https://kbr.is-a.dev/math-research/#pure-reader-bottom-count-lift>)
+**Claim:** [thm:pure-reader-bottom-count-lift](<https://kbr.dev/noemesis/#pure-reader-bottom-count-lift>)
 
 Complete arbitrary-depth pure polynomial readers over affine bottoms have no degree-D PC/NS refutation of unary PHP when N>=2[TD+(p-1)a]-1, with a the number of distinct proper bottom input spans and T constant in p.
 
@@ -1678,7 +1678,7 @@ Complete arbitrary-depth pure polynomial readers over affine bottoms have no deg
 
 ### Quadratic space structural dichotomy
 
-**Claim:** [thm:quadratic-space-structural-dichotomy](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-quadratic-space-dichotomy>)
+**Claim:** [thm:quadratic-space-structural-dichotomy](<https://kbr.dev/noemesis/#entry-2026-09-20-quadratic-space-dichotomy>)
 
 Every binary quadratic input space has either a disjoint leading-pair a-tuple or an input subspace of codimension O(a^4) made affine by at most 16a^2 ceil(log2(v+1))^2 binary probes.
 
@@ -1694,7 +1694,7 @@ Every binary quadratic input space has either a disjoint leading-pair a-tuple or
 
 ### Reduced product Booleanity PC NS gap
 
-**Claim:** [thm:reduced-product-Booleanity-PC-NS-gap](<https://kbr-.github.io/math-research/#input-reduction-Booleanity-gap>)
+**Claim:** [thm:reduced-product-Booleanity-PC-NS-gap](<https://kbr-.github.io/noemesis/#input-reduction-Booleanity-gap>)
 
 For one monomial-input block over a consistent odd-field domain base, the reduced product has NS Booleanity degree e+h and PC degree max(e,2(h+t))
 
@@ -1710,7 +1710,7 @@ For one monomial-input block over a consistent odd-field domain base, the reduce
 
 ### Relative coded parity lift
 
-**Claim:** [thm:relative-coded-parity-lift](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-parity-span-decomposition>)
+**Claim:** [thm:relative-coded-parity-lift](<https://kbr.dev/noemesis/#entry-2026-09-20-parity-span-decomposition>)
 
 For row-local bit spaces of dimension at most u, global parity targets in their common top kernel lift jointly within that kernel if quotient row distance exceeds q=d+s-1 and N>2q(u+3), subject to self/cross closure.
 
@@ -1726,7 +1726,7 @@ For row-local bit spaces of dimension at most u, global parity targets in their 
 
 ### Row predicate trade lift
 
-**Claim:** [thm:row-predicate-trade-lift](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-trade-correction-layer>)
+**Claim:** [thm:row-predicate-trade-lift](<https://kbr.dev/noemesis/#entry-2026-09-20-trade-correction-layer>)
 
 If 1 and s row-label predicates remain independent after any 2d label deletions, their joint conditioning map from K_(d+1) onto s copies of K_d avoiding that row has a linear right inverse; all row bits qualify when N=2^ell>4d.
 
@@ -1742,7 +1742,7 @@ If 1 and s row-label predicates remain independent after any 2d label deletions,
 
 ### Safe probe affine augmentation
 
-**Claim:** [thm:safe-probe-affine-augmentation](<https://kbr.is-a.dev/math-research/#safe-probe-affine-augmentation>)
+**Claim:** [thm:safe-probe-affine-augmentation](<https://kbr.dev/noemesis/#safe-probe-affine-augmentation>)
 
 A binary safe bit-affine system of rank a<=cN, c<1/4, gives a degree-preserving restriction of flat avoidance plus any complete affine ENS family to a near-balanced affine PHP source.
 
@@ -1758,7 +1758,7 @@ A binary safe bit-affine system of rank a<=cN, c<1/4, gives a degree-preserving 
 
 ### Small internal inventory binary source exclusion
 
-**Claim:** [thm:small-internal-inventory-binary-source-exclusion](<https://kbr.is-a.dev/math-research/#small-internal-inventory-binary-source-exclusion>)
+**Claim:** [thm:small-internal-inventory-binary-source-exclusion](<https://kbr.dev/noemesis/#small-internal-inventory-binary-source-exclusion>)
 
 Binary affine-after-constants sources with at most cN internal blocks, c<1/4, and arbitrary permitted terminal affine inventory have a degree-preserving reduction to a near-balanced affine source.
 
@@ -1774,7 +1774,7 @@ Binary affine-after-constants sources with at most cN internal blocks, c<1/4, an
 
 ### Subfifth row selector source exclusion
 
-**Claim:** [thm:subfifth-row-selector-source-exclusion](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#subfifth-row-selector-source-exclusion>)
+**Claim:** [thm:subfifth-row-selector-source-exclusion](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#subfifth-row-selector-source-exclusion>)
 
 For fixed p and alpha<1/5, polynomial inventories of complete accuracy-one selectors, each on at most n^alpha polylog n rows modulo row equations, have no polylog-degree PC refutation over full functional unary PHP; corresponding ordinary unary Res(Lin) query-restricted proofs need superpolynomially many lines.
 
@@ -1790,7 +1790,7 @@ For fixed p and alpha<1/5, polynomial inventories of complete accuracy-one selec
 
 ### Sublinear row remainder selector exclusion
 
-**Claim:** [thm:sublinear-row-remainder-selector-exclusion](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#sublinear-row-remainder-selector-exclusion>)
+**Claim:** [thm:sublinear-row-remainder-selector-exclusion](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#sublinear-row-remainder-selector-exclusion>)
 
 For every fixed p and alpha<1, polynomial complete selector families with clausewise O(log n) affine probes plus per-input n^alpha polylog n row remainders exclude polylog PC degree, hence corresponding ordinary unary-PHP query-restricted Res(Lin) proofs have superpolynomially many lines.
 
@@ -1806,7 +1806,7 @@ For every fixed p and alpha<1, polynomial complete selector families with clause
 
 ### Subquadratic cell support source exclusion
 
-**Claim:** [thm:subquadratic-cell-support-source-exclusion](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#subquadratic-cell-support-source-exclusion>)
+**Claim:** [thm:subquadratic-cell-support-source-exclusion](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#subquadratic-cell-support-source-exclusion>)
 
 Polynomially many complete one-level old-input ENS blocks with a common n^(2-epsilon) polylog(n) cell support per block admit simultaneous constant-degree coefficient profiles after one polynomial-size matching restriction; polylog-degree PC refutations over balanced weak or functional unary PHP are excluded.
 
@@ -1822,7 +1822,7 @@ Polynomially many complete one-level old-input ENS blocks with a common n^(2-eps
 
 ### Ternary coefficient degree frontier
 
-**Claim:** [thm:ternary-coefficient-degree-frontier](<https://kbr-.github.io/math-research/#ternary-degree-accuracy-frontier>)
+**Claim:** [thm:ternary-coefficient-degree-frontier](<https://kbr-.github.io/noemesis/#ternary-degree-accuracy-frontier>)
 
 For coefficient degree T over the proper column ideal, the exact row count is ceil(2n/(2T+1)) in odd characteristic and ceil(n/(T+1)) in characteristic two
 
@@ -1838,7 +1838,7 @@ For coefficient degree T over the proper column ideal, the exact row count is ce
 
 ### Ternary low or dense graph rank exclusion
 
-**Claim:** [thm:ternary-low-or-dense-graph-rank-exclusion](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#ternary-low-or-dense-graph-rank-exclusion>)
+**Claim:** [thm:ternary-low-or-dense-graph-rank-exclusion](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#ternary-low-or-dense-graph-rank-exclusion>)
 
 Complete accuracy-one quadratic sources over a separated functional PHP graph in F3 have no degree-D PC refutation when every projected nonlinear rank is at most R or at least Q_* and TD+k fits the separator window.
 
@@ -1854,7 +1854,7 @@ Complete accuracy-one quadratic sources over a separated functional PHP graph in
 
 ### Ternary two selector endpoint lift
 
-**Claim:** [thm:ternary-two-selector-endpoint-lift](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#ternary-two-selector-endpoint-lift>)
+**Claim:** [thm:ternary-two-selector-endpoint-lift](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#ternary-two-selector-endpoint-lift>)
 
 In characteristic three, polarized lifting at adjacent degrees makes endpoint self/cross conditions D_i z_i=0 and D_1^2 z_2=D_2^2 z_1 sufficient for a common square-contraction lift; on matching spaces collective width 2d+5 and deletion robustness 3d+8 suffice.
 
@@ -1870,7 +1870,7 @@ In characteristic three, polarized lifting at adjacent degrees makes endpoint se
 
 ### Three state coded removal
 
-**Claim:** [thm:three-state-coded-removal](<https://kbr.is-a.dev/math-research/#entry-2026-10-09-three-state-coded-batches>)
+**Claim:** [thm:three-state-coded-removal](<https://kbr.dev/noemesis/#entry-2026-10-09-three-state-coded-batches>)
 
 In the local three-state edge algebra, partition m edges into q disjoint label-conjunction blocks of sizes at least r. For any tuple of arbitrary functions of these binary block indicators, including nonzero constants, t=s ceil(log2(q+1))+1 legal binary input-combination rows make degree-K companion rank at most B_m(K)(m+1)Pr[Bin(q,alpha)>s], alpha=(1-K/m)^r+(K/(2m))^r, 1<=K<m/2. Weighted transfer to any containing Boolean pseudoideal uses b+K+(t+1)delta<=D and the stated true H_w denominator; no block projector descends through charged relations by assumption.
 
@@ -1886,7 +1886,7 @@ In the local three-state edge algebra, partition m edges into q disjoint label-c
 
 ### Triple colouring degree ceiling
 
-**Claim:** [thm:triple-colouring-degree-ceiling](<https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-08-triple-colouring-ceiling>)
+**Claim:** [thm:triple-colouring-degree-ceiling](<https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-08-triple-colouring-ceiling>)
 
 For every non-two-colourable 3-uniform hypergraph H with h vertices and independent set I, its two-clause-per-edge Boolean CNF has ordinary PC degree at most h-|I|+3 over every field. A vertex-minimal induced non-two-colourable core gives degree at most ceil(h/2)+3 for the original formula. Proof: every restriction outside I is an unsatisfiable 2-CNF, with degree-three refutation and literal branch lifting.
 
@@ -1902,7 +1902,7 @@ For every non-two-colourable 3-uniform hypergraph H with h vertices and independ
 
 ### Wide field predicate conditioned filtration
 
-**Claim:** [thm:wide-field-predicate-conditioned-filtration](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#wide-field-predicate-conditioned-filtration>)
+**Claim:** [thm:wide-field-predicate-conditioned-filtration](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#wide-field-predicate-conditioned-filtration>)
 
 For one allowed-value equation q_A(L)=0 of degree a over Fp, every functional-PHP NS functional extends through B if t>=2B-a active rows have constant/predicate rank robustness through 3B-a label deletions; the conditioned original NS filtration is stable and PC=NS through B.
 
@@ -1918,7 +1918,7 @@ For one allowed-value equation q_A(L)=0 of degree a over Fp, every functional-PH
 
 ### Wide row p complex amplitude exactness
 
-**Claim:** [thm:wide-row-p-complex-amplitude-exactness](<https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#wide-row-p-complex-amplitude-exactness>)
+**Claim:** [thm:wide-row-p-complex-amplitude-exactness](<https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#wide-row-p-complex-amplitude-exactness>)
 
 Over characteristic p, weighted matching contractions satisfy ker D^a = im D^(p-a) at degree d if t>=2d+p-a active rows have constant/predicate evaluation rank two after any 3d+2(p-a) label deletions.
 
@@ -1934,7 +1934,7 @@ Over characteristic p, weighted matching contractions satisfy ker D^a = im D^(p-
 
 ### Wide row predicate complex exactness
 
-**Claim:** [thm:wide-row-predicate-complex-exactness](<https://kbr.is-a.dev/math-research/#entry-2026-09-20-wide-parity-exactness>)
+**Claim:** [thm:wide-row-predicate-complex-exactness](<https://kbr.dev/noemesis/#entry-2026-09-20-wide-parity-exactness>)
 
 In characteristic two, conditioning by a sum of row predicates on t>d active rows has ker(K_d to K_(d-1)) equal to im(K_(d+1) to K_d), if every constant/predicate evaluation pair survives 3d label deletions; full bit labels suffice when N>6d.
 
@@ -1950,7 +1950,7 @@ In characteristic two, conditioning by a sum of row predicates on t>d active row
 
 ### Bit PHP preprint revision 2
 
-**Claim:** [audit:bit-PHP-preprint-revision-2](<https://kbr.is-a.dev/math-research/#entry-2026-09-19-preprint-revision-2>)
+**Claim:** [audit:bit-PHP-preprint-revision-2](<https://kbr.dev/noemesis/#entry-2026-09-19-preprint-revision-2>)
 
 Revision-2 attribution, exposition, parameter tables, and self-contained verification map/recipe
 
@@ -1964,7 +1964,7 @@ Revision-2 attribution, exposition, parameter tables, and self-contained verific
 
 ### Generic affine flat avoidance hardness
 
-**Claim:** [cor:generic-affine-flat-avoidance-hardness](<https://kbr.is-a.dev/math-research/#generic-affine-flat-avoidance-hardness>)
+**Claim:** [cor:generic-affine-flat-avoidance-hardness](<https://kbr.dev/noemesis/#generic-affine-flat-avoidance-hardness>)
 
 For binary uniform codimension-log N affine flats at M<=N/8 inventory, their raw avoidance equations preserve old PHP PC/NS hardness through floor((N+1)/2)-M outside a 2^(-Omega(N log^2 N)) exceptional event.
 
@@ -1978,7 +1978,7 @@ For binary uniform codimension-log N affine flats at M<=N/8 inventory, their raw
 
 ### Working Res parity bit PHP size lower bound
 
-**Claim:** [thm:working-Res-parity-bit-PHP-size-lower-bound](<https://kbr.is-a.dev/math-research/#working-Res-parity-bit-PHP-size-lower-bound>)
+**Claim:** [thm:working-Res-parity-bit-PHP-size-lower-bound](<https://kbr.dev/noemesis/#working-Res-parity-bit-PHP-size-lower-bound>)
 
 Bit PHP with n+1 pigeons and n=2^ell holes has no polynomial-size DAG-like Res(parity) refutation under either audited rule convention
 
@@ -1994,7 +1994,7 @@ Bit PHP with n+1 pigeons and n=2^ell holes has no polynomial-size DAG-like Res(p
 
 ### Bit PHP exponential parameter bound
 
-**Claim:** [cor:bit-PHP-exponential-parameter-bound](<https://kbr.is-a.dev/math-research/#bit-PHP-exponential-parameter-corollary>)
+**Claim:** [cor:bit-PHP-exponential-parameter-bound](<https://kbr.dev/noemesis/#bit-PHP-exponential-parameter-corollary>)
 
 Usual-CNF bit PHP with n=2^ell holes requires more than exp(n/(32768 ell^2)) DAG nodes under the two recorded rule conventions, for every ell>=32
 
@@ -2010,7 +2010,7 @@ Usual-CNF bit PHP with n=2^ell holes requires more than exp(n/(32768 ell^2)) DAG
 
 ### Publication Res parity bit PHP
 
-**Claim:** [thm:publication-Res-parity-bit-PHP](<https://kbr.is-a.dev/math-research/#publication-Res-parity-bit-PHP-theorem>)
+**Claim:** [thm:publication-Res-parity-bit-PHP](<https://kbr.dev/noemesis/#publication-Res-parity-bit-PHP-theorem>)
 
 Every real K>0 eventually bounds below the node count of every usual-CNF bit-PHP affine DAG refutation with n=2^ℓ holes and n+1 pigeons
 

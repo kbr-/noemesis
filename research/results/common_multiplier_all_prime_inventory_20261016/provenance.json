@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/common_multiplier_all_prime_inventory_20261016/claim-spec.json",
-      "bytes": 2879,
-      "sha256": "78bb300efefae8e47f0d4d558ba480eefd98c5e2563bb0ade2fdcc37118e5d67"
+      "bytes": 2869,
+      "sha256": "3f09f6e9d41d0028524285406680b5ec9452588bf55439ccec29b96be8f9373d"
     },
     {
       "path": "research/results/common_multiplier_all_prime_inventory_20261016/entry.html",
-      "bytes": 14560,
-      "sha256": "850c45205d156d07c28c172b7098a96746192091776e60ca9f5905025552a9ff"
+      "bytes": 14550,
+      "sha256": "5740235555750c193a08caa3ce54fac32c15ad6c2f2700daef089f7e6220ec24"
     },
     {
       "path": "research/results/common_multiplier_all_prime_inventory_20261016/reviewer.txt",

@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/binary_certificate_goal_review_20261012/claim-spec.json",
-      "bytes": 5268,
-      "sha256": "69c1868b36f561a4071684f919ef4e64db00e913e39e818b360004b3d111d610"
+      "bytes": 5258,
+      "sha256": "6c174afe11c61ab13c1b254407d929d68eea261554b7cfb60a18c85e45554b37"
     },
     {
       "path": "research/results/binary_certificate_goal_review_20261012/entry.html",
-      "bytes": 28961,
-      "sha256": "942f17a1213b4f58513b2b01683bbfcffbe4708ddeabcd2307e6d899db2db20d"
+      "bytes": 28931,
+      "sha256": "12965adb2b7fceef8fe3b89949389134f101a962942d82e8eb3bb2ab3abc8c9b"
     },
     {
       "path": "research/results/binary_certificate_goal_review_20261012/gaps.txt",
@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/binary_certificate_goal_review_20261012/registry-check.json",
-      "bytes": 8231,
-      "sha256": "6422a67be8a376404371fa7873ed9f3b86312ccf7d2e7a6de40fc1a9efecf692"
+      "bytes": 8226,
+      "sha256": "7364b51adb13286fd089f381e775a1193f5e16a1ca732ada4305339798bb44aa"
     },
     {
       "path": "research/results/binary_certificate_goal_review_20261012/review-assistance.md",

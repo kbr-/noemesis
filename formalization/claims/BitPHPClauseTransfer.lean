@@ -1,6 +1,6 @@
 /-
 Claim: thm:bit-PHP-affine-clause-PC-transfer
-Source: https://kbr.is-a.dev/math-research/#lean-bit-PHP-affine-clause-PC-transfer
+Source: https://kbr.dev/noemesis/#lean-bit-PHP-affine-clause-PC-transfer
 Scope: Full finite-DAG transfer for compact pair clauses and the actual usual bit-PHP CNF, covering weakening, complementary resolution, and binary semantic rules. Produces one fixed complete old-affine ENS registry with at most3S+binom(m,2) slots, explicit literal/coefficient inventory, and ordinary PC refutation degree max(2h+ℓ,4h+1), without a height restriction. The registry is identified with the family-removal interface.
 Declarations: MathResearch.PolynomialCalculus.pigeonPair_card MathResearch.PolynomialCalculus.compact_bitPHP_PC_transfer MathResearch.PolynomialCalculus.usual_bitPHP_PC_transfer MathResearch.PolynomialCalculus.registry_system_eq_ensFamily
 -/

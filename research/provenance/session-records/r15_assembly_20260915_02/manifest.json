@@ -32,21 +32,21 @@
   {
     "original_path": "logs/r15_assembly_20260915_02-96132d25fe.output.txt",
     "canonical_path": "results/r15_assembly_20260915_02/block-restriction-verification.txt",
-    "sha256": "d1ecaef11cfc06d86050719a54d5b40126f3ec1e858e77eb835a57d37cb138a8"
+    "sha256": "676e413b8477ca18048d7894a6cc70ee6e7218dc57db8b46b7efa9ae155ec6e9"
   },
   {
     "original_path": "logs/r15_assembly_20260915_02-b50aaecc2a.output.txt",
     "canonical_path": "results/r15_assembly_20260915_02/kernel-verification.txt",
-    "sha256": "34c603dc5a07af0afb6a3813675b1a6dff0e1ee0f96a20dd695efb3b56133454"
+    "sha256": "51ace03e45a04803c2f31da80468e8333dcb8883951672efd033bcae6adcd1ec"
   },
   {
     "original_path": "logs/r15_assembly_20260915_02-6a641b9345.output.txt",
     "canonical_path": "results/r15_assembly_20260915_02/kernel-verification-final.txt",
-    "sha256": "5af53cbb10d3126ad432d5c6a0dbe0a58d11f0c94d190d5a96ee09af3b8c5782"
+    "sha256": "aab150e13e78b83b57a64ba47c74badc9e6a8b9548211da601a1847cf1215fa2"
   },
   {
     "original_path": "logs/r15_assembly_20260915_02-250795b65d.output.txt",
     "canonical_path": "results/r15_assembly_20260915_02/kernel-verification-complete.txt",
-    "sha256": "2bbc42d7af4089bab7f3acaaf9d6ed39b7a02519a25eeb94e6df7a4bfbb7c970"
+    "sha256": "7a42afccebe557abe214c308d888a387e3d47b4f541123afc443b8c6a2b547f9"
   }
 ]

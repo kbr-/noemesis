@@ -1,6 +1,6 @@
 # All-prime affine exclusion and actual MOD source inputs
 
-The [full notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-odd-prime-affine-source)
+The [full notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-odd-prime-affine-source)
 extends old matching stability and signed bit separation to every field, then
 proves the one-level affine-bit exclusion over each fixed prime. The compact
 collision encoding is explicitly changed to its correct prime-field version.

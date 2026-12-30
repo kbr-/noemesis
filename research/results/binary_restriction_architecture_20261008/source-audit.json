@@ -18,7 +18,7 @@
       "scope": "Cycle-free exactness and SectionV warning inspected during exploration; not used in the final proofs."
     },
     {
-      "url": "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-27-one-row-bounded-block-spanning",
+      "url": "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-27-one-row-bounded-block-spanning",
       "scope": "Full local notebook proof read; only its Lucas mechanism reused, not Wilson/James imported anew."
     }
   ]

@@ -1,6 +1,6 @@
 /-
 Claim: thm:publication-Res-parity-bit-PHP
-Source: https://kbr.is-a.dev/math-research/#lean-publication-bit-PHP-superpolynomial
+Source: https://kbr.dev/noemesis/#lean-publication-bit-PHP-superpolynomial
 Scope: Full usual-CNF bit-PHP superpolynomial node lower bound for the finite affine DAG calculus containing both recorded rule conventions. For every real K>0 and sufficiently large bit length, every refutation has more than (2^ℓ)^K nodes.
 Declarations: MathResearch.bitPHP_superpolynomial
 -/

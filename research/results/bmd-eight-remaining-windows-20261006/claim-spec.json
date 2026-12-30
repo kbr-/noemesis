@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Complete ternary moving window](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-moving)",
+    "record": "[Complete ternary moving window](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-moving)",
     "label": "Complete ternary moving window",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-moving",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-moving",
       "results/bmd-eight-remaining-windows-20261006/matrices.txt",
       "results/bmd-eight-remaining-windows-20261006/source-control.txt",
       "results/bmd-eight-remaining-windows-20261006/flint-audit.txt",
@@ -109,7 +109,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ordinary-moving",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ordinary-moving",
           "results/bmd-eight-window-profiles-20261006/profiles.txt",
           "results/bmd-eight-window-profiles-20261006/ordinary-matrices.txt",
           "results/bmd-eight-window-profiles-20261006/ordinary-precision.json",
@@ -126,7 +126,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-matching",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-matching",
           "results/bmd-eight-moving-source-20261006/control-initial.txt",
           "results/bmd-eight-moving-source-20261006/conic-control.txt",
           "results/bmd-eight-moving-source-20261006/matching-control.txt",
@@ -142,7 +142,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-matching",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-matching",
           "results/bmd-eight-moving-source-20261006/control-initial.txt",
           "results/bmd-eight-moving-source-20261006/conic-control.txt",
           "results/bmd-eight-moving-source-20261006/matching-control.txt",
@@ -158,7 +158,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-frobenius-family",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-frobenius-family",
           "results/bmd-eight-moving-uniform-20261006/precision192.txt",
           "results/bmd-eight-moving-uniform-20261006/precision-audit-direct.json",
           "results/bmd-eight-moving-uniform-20261006/global-tail-control.txt",
@@ -174,7 +174,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ordinary-moving",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-ordinary-moving",
           "results/bmd-eight-window-profiles-20261006/profiles.txt",
           "results/bmd-eight-window-profiles-20261006/ordinary-matrices.txt",
           "results/bmd-eight-window-profiles-20261006/ordinary-precision.json",
@@ -191,7 +191,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-upper-outliers",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-upper-outliers",
           "results/bmd-eight-upper-outliers-20261006/pilot-matrices.txt",
           "results/bmd-eight-upper-outliers-20261006/precision.json",
           "results/bmd-eight-upper-outliers-20261006/source-control.txt",

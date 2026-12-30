@@ -11,13 +11,13 @@
         "id": "imp:bregman-permanent-bound",
         "summary": "A zero-one square matrix with positive row sums r_i has permanent at most product (r_i!)^(1/r_i).",
         "assessment": "Established classical theorem; entropy proof reconstructed in full, with Radhakrishnan attribution and explicit source-access limits.",
-        "record": "[Statement and proof](https://kbr.is-a.dev/math-research/#bregman-permanent-bound)",
+        "record": "[Statement and proof](https://kbr.dev/noemesis/#bregman-permanent-bound)",
         "mathematical_status": "established",
         "formalization": {
           "status": "not_started",
           "scope": "No Lean formalization attempted in this cycle.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#bregman-permanent-bound"
+            "https://kbr.dev/noemesis/#bregman-permanent-bound"
           ],
           "artifacts": []
         },
@@ -31,7 +31,7 @@
           "novelty": "known",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#bregman-permanent-bound"
+            "https://kbr.dev/noemesis/#bregman-permanent-bound"
           ],
           "next_action": null
         }
@@ -41,7 +41,7 @@
           "state": "reviewed",
           "note": "Established classical theorem; entropy proof reconstructed in full, with Radhakrishnan attribution and explicit source-access limits.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#bregman-permanent-bound"
+            "https://kbr.dev/noemesis/#bregman-permanent-bound"
           ],
           "next_action": null
         },
@@ -49,7 +49,7 @@
           "state": "reviewed",
           "note": "No new formal verification claimed; the proof is informal and the finite test is distinct.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#bregman-permanent-bound"
+            "https://kbr.dev/noemesis/#bregman-permanent-bound"
           ],
           "next_action": null
         },
@@ -57,7 +57,7 @@
           "state": "reviewed",
           "note": "The result concerns uniform matchings and the reader probability input.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#bregman-permanent-bound"
+            "https://kbr.dev/noemesis/#bregman-permanent-bound"
           ],
           "next_action": null
         },
@@ -65,7 +65,7 @@
           "state": "reviewed",
           "note": "Classical permanent estimate; the entropy argument supplies a valid alternative to the false permutation negative-association premise.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#bregman-permanent-bound"
+            "https://kbr.dev/noemesis/#bregman-permanent-bound"
           ],
           "next_action": null
         },
@@ -73,7 +73,7 @@
           "state": "reviewed",
           "note": "Reviewed the complete proof: permanent theorem, its avoidance consequence and dense-label application are separated; correction links retain the original qualifications.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#bregman-permanent-bound"
+            "https://kbr.dev/noemesis/#bregman-permanent-bound"
           ],
           "next_action": null
         }
@@ -84,13 +84,13 @@
         "id": "lem:matching-avoidance-with-slack",
         "summary": "A uniform bijection of m>=1 rows avoids any fixed forbidden pair set P with probability at most 2^(-|P|/m); log(2) is the sharp uniform exponential constant.",
         "assessment": "Working proof from Bregman and AM-GM; applies under conditioning that preserves a uniform bijection. The old constant-one bound remains retracted.",
-        "record": "[Statement and proof](https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack)",
+        "record": "[Statement and proof](https://kbr.dev/noemesis/#matching-avoidance-with-slack)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "No Lean formalization attempted in this cycle.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "artifacts": []
         },
@@ -104,7 +104,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         }
@@ -114,7 +114,7 @@
           "state": "reviewed",
           "note": "Working proof from Bregman and AM-GM; applies under conditioning that preserves a uniform bijection. The old constant-one bound remains retracted.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         },
@@ -122,7 +122,7 @@
           "state": "reviewed",
           "note": "No new formal verification claimed; the proof is informal and the finite test is distinct.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         },
@@ -130,7 +130,7 @@
           "state": "reviewed",
           "note": "The result concerns uniform matchings and the reader probability input.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         },
@@ -138,7 +138,7 @@
           "state": "reviewed",
           "note": "Elementary standard-theorem corollary repairing a shared probability input; no independent novelty claim.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         },
@@ -146,7 +146,7 @@
           "state": "reviewed",
           "note": "Reviewed the complete proof: permanent theorem, its avoidance consequence and dense-label application are separated; correction links retain the original qualifications.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         }
@@ -157,13 +157,13 @@
         "id": "lem:dense-labels-satisfied-with-slack",
         "summary": "For a unary reader and fixed Q,R prime, at least N+2(n-N)log(8S)/(log(2)D*) labels of degree D*>=2(N+1) imply satisfaction with probability at least 1-1/(8S).",
         "assessment": "Working corrected threshold with complete conditional proof; original smaller threshold and full downstream switching claims are not automatically restored.",
-        "record": "[Statement and proof](https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack)",
+        "record": "[Statement and proof](https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "No Lean formalization attempted in this cycle.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "artifacts": []
         },
@@ -177,7 +177,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         }
@@ -187,7 +187,7 @@
           "state": "reviewed",
           "note": "Working corrected threshold with complete conditional proof; original smaller threshold and full downstream switching claims are not automatically restored.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         },
@@ -195,7 +195,7 @@
           "state": "reviewed",
           "note": "No new formal verification claimed; the proof is informal and the finite test is distinct.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         },
@@ -203,7 +203,7 @@
           "state": "reviewed",
           "note": "The result concerns uniform matchings and the reader probability input.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         },
@@ -211,7 +211,7 @@
           "state": "reviewed",
           "note": "Repairs dense-label satisfaction with an explicit constant loss; further reader applications need separate audits.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         },
@@ -219,7 +219,7 @@
           "state": "reviewed",
           "note": "Reviewed the complete proof: permanent theorem, its avoidance consequence and dense-label application are separated; correction links retain the original qualifications.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         }
@@ -230,13 +230,13 @@
         "id": "lem:matched-pair-exponential-avoidance",
         "summary": "Historical generic bound: conditional on fixed Q,R', every matched pair set P has avoidance probability at most exp(-|P|/(n-N)).",
         "assessment": "Retracted: a reference perfect matching has derangement probability greater than exp(-1) at every positive even matched size, including valid random-flat parameters.",
-        "record": "[Source 1](https://kbr.is-a.dev/math-research/#pinned-class-reduction); [Source 2](https://kbr.is-a.dev/math-research/#matched-pair-avoidance-refutation)",
+        "record": "[Source 1](https://kbr.dev/noemesis/#pinned-class-reduction); [Source 2](https://kbr.dev/noemesis/#matched-pair-avoidance-refutation)",
         "mathematical_status": "retracted",
         "formalization": {
           "status": "not_started",
           "scope": "No formalization was attempted or claimed in this source-audit cycle.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#permutation-audit-scope"
+            "https://kbr.dev/noemesis/#permutation-audit-scope"
           ],
           "artifacts": []
         },
@@ -251,8 +251,8 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#pinned-class-reduction",
-            "https://kbr.is-a.dev/math-research/#matched-pair-avoidance-refutation"
+            "https://kbr.dev/noemesis/#pinned-class-reduction",
+            "https://kbr.dev/noemesis/#matched-pair-avoidance-refutation"
           ],
           "next_action": null
         }
@@ -262,9 +262,9 @@
           "state": "reviewed",
           "note": "Retraction unchanged: the constant-one estimate is false. The new bound uses log(2), does not reinstate the original, and is useful as a separate replacement.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#pinned-class-reduction",
-            "https://kbr.is-a.dev/math-research/#matched-pair-avoidance-refutation",
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#pinned-class-reduction",
+            "https://kbr.dev/noemesis/#matched-pair-avoidance-refutation",
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         },
@@ -272,9 +272,9 @@
           "state": "reviewed",
           "note": "Existing formalization disposition retained; this probability repair adds no formalization or change of subject. Exact dated audit and historical statement reviewed; no imported source theorem or formal verification inferred.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#pinned-class-reduction",
-            "https://kbr.is-a.dev/math-research/#matched-pair-avoidance-refutation",
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#pinned-class-reduction",
+            "https://kbr.dev/noemesis/#matched-pair-avoidance-refutation",
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         },
@@ -282,9 +282,9 @@
           "state": "reviewed",
           "note": "Existing topics disposition retained; this probability repair adds no formalization or change of subject. Exact dated audit and historical statement reviewed; no imported source theorem or formal verification inferred.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#pinned-class-reduction",
-            "https://kbr.is-a.dev/math-research/#matched-pair-avoidance-refutation",
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#pinned-class-reduction",
+            "https://kbr.dev/noemesis/#matched-pair-avoidance-refutation",
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         },
@@ -292,9 +292,9 @@
           "state": "reviewed",
           "note": "Retraction unchanged: the constant-one estimate is false. The new bound uses log(2), does not reinstate the original, and is useful as a separate replacement.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#pinned-class-reduction",
-            "https://kbr.is-a.dev/math-research/#matched-pair-avoidance-refutation",
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#pinned-class-reduction",
+            "https://kbr.dev/noemesis/#matched-pair-avoidance-refutation",
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         },
@@ -302,10 +302,10 @@
           "state": "reviewed",
           "note": "Retraction unchanged: the constant-one estimate is false. The new bound uses log(2), does not reinstate the original, and is useful as a separate replacement.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#permutation-NA-counterexample",
-            "https://kbr.is-a.dev/math-research/#matched-pair-avoidance-refutation",
-            "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-            "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+            "https://kbr.dev/noemesis/#permutation-NA-counterexample",
+            "https://kbr.dev/noemesis/#matched-pair-avoidance-refutation",
+            "https://kbr.dev/noemesis/#permutation-audit-scope",
+            "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
           ],
           "next_action": null
         }
@@ -316,7 +316,7 @@
         "id": "lem:dense-labels-satisfied",
         "summary": "Given (Q, R'), if at least Delta_0 = N + 2(n-N) ln(8S)/D* labels have degree >= D* >= 2(N+1) in a unary reader, some term is satisfied by the uniform bijection mu' with probability >= 1 - 1/(8S)",
         "assessment": "Conditional at the original threshold: the cited permutation negative-association step is false; a separately indexed larger threshold now has a valid permanent-based proof.",
-        "record": "[Lemma](https://kbr.is-a.dev/math-research/#dense-labels-satisfied)",
+        "record": "[Lemma](https://kbr.dev/noemesis/#dense-labels-satisfied)",
         "mathematical_status": "conditional",
         "formalization": {
           "status": "no_record",
@@ -337,7 +337,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied"
           ],
           "next_action": null
         }
@@ -347,9 +347,9 @@
           "state": "reviewed",
           "note": "Original smaller threshold remains conditional: its probability proof used a false premise. A larger threshold is now proved separately; no claim of falsity of the original final inequality.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied",
-            "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied",
+            "https://kbr.dev/noemesis/#permutation-audit-scope",
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         },
@@ -358,7 +358,7 @@
           "note": "Existing formalization disposition retained; this probability repair adds no formalization or change of subject. Mechanical explicit-mapping census only; no inference from mathematical implication or proof nonexistence.",
           "targets": [
             "results/index_formalization_metadata_20260919/inventory.json",
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         },
@@ -366,8 +366,8 @@
           "state": "reviewed",
           "note": "Existing topics disposition retained; this probability repair adds no formalization or change of subject. Topic classification follows the object and method: Dense label classes force satisfaction under the explicit degree threshold. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied",
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied",
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         },
@@ -375,8 +375,8 @@
           "state": "reviewed",
           "note": "Original smaller threshold remains conditional: its probability proof used a false premise. A larger threshold is now proved separately; no claim of falsity of the original final inequality.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied",
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied",
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         },
@@ -384,9 +384,9 @@
           "state": "reviewed",
           "note": "Original smaller threshold remains conditional: its probability proof used a false premise. A larger threshold is now proved separately; no claim of falsity of the original final inequality.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied",
-            "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-            "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+            "https://kbr.dev/noemesis/#dense-labels-satisfied",
+            "https://kbr.dev/noemesis/#permutation-audit-scope",
+            "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
           ],
           "next_action": null
         }
@@ -409,7 +409,7 @@
       },
       "scope": "Classical Bregman inequality; entropy method attributed to Radhakrishnan, proof reconstructed here.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bregman-permanent-bound"
+        "https://kbr.dev/noemesis/#bregman-permanent-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -434,7 +434,7 @@
       },
       "scope": "Apply the permanent inequality to the allowed matrix, then use AM-GM on factorial means.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+        "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
       ],
       "review_status": "reviewed",
       "review": {
@@ -459,7 +459,7 @@
       },
       "scope": "Replaces the false constant-one inequality by log(2); original remains retracted.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matching-avoidance-with-slack"
+        "https://kbr.dev/noemesis/#matching-avoidance-with-slack"
       ],
       "review_status": "reviewed",
       "review": {
@@ -484,7 +484,7 @@
       },
       "scope": "Conditional uniform residual bijection; count forbidden dense-label pairs and apply the log(2) bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+        "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
       ],
       "review_status": "reviewed",
       "review": {
@@ -509,7 +509,7 @@
       },
       "scope": "Proves satisfaction after multiplying only the logarithmic threshold term by 1/log(2); original threshold remains conditional.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-labels-satisfied-with-slack"
+        "https://kbr.dev/noemesis/#dense-labels-satisfied-with-slack"
       ],
       "review_status": "reviewed",
       "review": {

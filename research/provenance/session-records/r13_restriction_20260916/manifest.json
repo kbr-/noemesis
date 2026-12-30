@@ -42,11 +42,11 @@
   {
     "original_path": "logs/r13_restriction_20260916-fe9889c4f8.output.txt",
     "canonical_path": "results/r13_restriction_20260916/row-linear-verification.txt",
-    "sha256": "31fc58e5e91cea80b25f39a23335caa0a3df3000826b8882530874363ba02b67"
+    "sha256": "c4734b3e03575d100321e3734b1ceb4d3473567a7deeb1fba1e96fd6dd89a0a7"
   },
   {
     "original_path": "logs/r13_restriction_20260916-40ea7e3ba5.output.txt",
     "canonical_path": "results/r13_restriction_20260916/restriction-verification.txt",
-    "sha256": "2f825081d2fe6db354dc940fde0f1cd38ce266a552c297a22ba489ecdb70e603"
+    "sha256": "095a86023917ec22773a5c1801263e4adcae996e040d425a66c86830fe0c728d"
   }
 ]

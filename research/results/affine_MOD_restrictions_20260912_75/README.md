@@ -1,6 +1,6 @@
 # Affine rank resistance on every square-root residual
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-affine-residual-rank-obstruction)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-affine-residual-rank-obstruction)
 contains the full proof and scope. It refines the earlier resistant-family
 template to restrictions leaving a square-root board, using uniform rank of
 linear parts on retained vertex sets. The matching-dependent constants need

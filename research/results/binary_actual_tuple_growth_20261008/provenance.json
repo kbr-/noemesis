@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_actual_tuple_growth_20261008/claim-spec.json",
-      "bytes": 4001,
-      "sha256": "e0808c86ac76877e29b25dd77888b831003a5f21880edaaf7c1a36c2f8356669"
+      "bytes": 3991,
+      "sha256": "123a2553cd7982e7393c22d2f569744225fc03689b9111f56d790a38f6f615cc"
     },
     {
       "path": "research/results/binary_actual_tuple_growth_20261008/review-brief.txt",

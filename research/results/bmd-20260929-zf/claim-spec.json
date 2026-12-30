@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Pair Taylor Vandermonde](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-pair-taylor-vandermonde)",
+    "record": "[Pair Taylor Vandermonde](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-pair-taylor-vandermonde)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-pair-taylor-vandermonde",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20260929-zf/provenance.json"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-pair-taylor-vandermonde",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20260929-zf/provenance.json"
     ],
     "label": "Pair Taylor Vandermonde"
   },

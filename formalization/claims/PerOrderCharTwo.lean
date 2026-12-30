@@ -1,6 +1,6 @@
 /-
 Claim: thm:per-order-value-char-two
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-value-char-two
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-value-char-two
 Scope: Descent from a commutative ring R of characteristic two (for example any field of characteristic
 two) to 𝔽₂. For an additive map φ : R → 𝔽₂ applied to every coefficient, the Hasse coefficients of
 the image at a point a ∈ 𝔽₂^σ are the images of those of P at a, and the support can only shrink.

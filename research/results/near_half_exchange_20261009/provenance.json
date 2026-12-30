@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/near_half_exchange_20261009/cover-source.html",
-      "bytes": 14011,
-      "sha256": "edd1bb2bbc26419310ba6fbabf5e7d16ad59c7565ba884171c1bad864870e351"
+      "bytes": 14001,
+      "sha256": "53af6a4ff348d96d2b658772e6c5b95c11427209208a0599738171a33d0dda99"
     },
     {
       "path": "research/results/near_half_exchange_20261009/entry.html",
@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/near_half_exchange_20261009/separator-source.html",
-      "bytes": 20341,
-      "sha256": "fc47b88f3ebb701c51be9a2fa5c11e2e1f5faa0729abfb0af239948d309a82cc"
+      "bytes": 20301,
+      "sha256": "bb2f791f700f4d549efd070496723ba45edae0d76de360661d6d17a1d20f5153"
     },
     {
       "path": "research/results/near_half_exchange_20261009/source.json",

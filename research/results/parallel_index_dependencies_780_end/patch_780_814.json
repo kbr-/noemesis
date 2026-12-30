@@ -12,20 +12,20 @@
       "note": "Separates total source size from per-reader union convention; proposed pair-space encoding in following analysis is not an established ingredient.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
+          "target": "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
           "sha256": "25d09b02f2946696dbf7be7ca479461e8ea70aa6d9cad64787ae4a08a824d920"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition",
+          "target": "https://kbr.dev/noemesis/#dichotomy-restores-composition",
           "sha256": "eaa0b798b4296e99654822e625b02e5710f4b63a6367bca7bc79e9e8ea1470d8"
         }
       ],
-      "source_fields_sha256": "bd21913a8d45ec9b7659c2d8d3e7d90de17ddbc9d37f42f5fe9e7c5239355dfc"
+      "source_fields_sha256": "4bd8e3aee1d5c5a0ef8c0391bb3d2b963df347ea6117fbca9113a8461d86aff8"
     },
     {
       "position": 781,
@@ -34,15 +34,15 @@
       "note": "Pair-space bijection and A0 averaging bound proved directly; role separation fixes filling rows outside tails.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-setting"
+        "https://kbr.dev/noemesis/#pair-space-setting"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-setting",
+          "target": "https://kbr.dev/noemesis/#pair-space-setting",
           "sha256": "280fe5805478c1a0302007affa2e0af596f01bc03b1963d659c8bebd5a5db28f"
         }
       ],
-      "source_fields_sha256": "01354cdf28af043704d39b3894abceb6a01773836c16d5947b894c4cc96241f5"
+      "source_fields_sha256": "216221867b3a8381ac39992db7d85a741bd6fef466ab56703c26d0a39c59f5f8"
     },
     {
       "position": 782,
@@ -51,20 +51,20 @@
       "note": "Decoder and enumerated family ratio distinguish compact residual rows from slack rows; sparse pinning essential.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#pair-space-tool"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#pair-space-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-encoding",
+          "target": "https://kbr.dev/noemesis/#pair-space-encoding",
           "sha256": "1496e95978e33e6ed442b9f7d0dbbbb1166903e85c640387fd87602e7787901f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-tool",
-          "sha256": "37a97aad1dda65c7b2c1ba58e97c3096e87500d4bbe9ba02c5cad6ca25b2248e"
+          "target": "https://kbr.dev/noemesis/#pair-space-tool",
+          "sha256": "91a4403dc85fbc9c79b258501fc22599cdde1c58a00207db33f97025ed411cfa"
         }
       ],
-      "source_fields_sha256": "3f6c056a5214e6a68cab3a25492d1c634d16b91d856e9cc75157da7b10374830"
+      "source_fields_sha256": "bf4204a52cbe9c5e1fdd28ff03b09c9882a0897a92ca3e85e8d9f235f7eb8fba"
     },
     {
       "position": 783,
@@ -73,15 +73,15 @@
       "note": "Dependency roles established, but H1 exponential avoidance premise is explicitly flagged for coordinator mathematical audit; review does not certify its validity.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-round-bound",
+          "target": "https://kbr.dev/noemesis/#pair-space-round-bound",
           "sha256": "6127a1f418e2b4920c14bfb393c5887d1cee20c094f15b00bbd1745114f97b32"
         }
       ],
-      "source_fields_sha256": "251ba2e06d81fdc5598b4a5fbdf9862df8bc8c06ff1be8c7d4ee050d75bb0c7a"
+      "source_fields_sha256": "5ef8b1dfb4455bdb2260813daa25db37d834c1b9c0afee0a3428a52c5ebd00d1"
     },
     {
       "position": 784,
@@ -90,15 +90,15 @@
       "note": "Shared source owns both conditional composition D and instantiated switching F; flagged H1 affects F via round premise, not automatically D.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-round-bound",
+          "target": "https://kbr.dev/noemesis/#pair-space-round-bound",
           "sha256": "6127a1f418e2b4920c14bfb393c5887d1cee20c094f15b00bbd1745114f97b32"
         }
       ],
-      "source_fields_sha256": "6079a664111a83a4cbdfcd7f018f501f3d6c155a78ba5bbe42a0c9c4c104f9af"
+      "source_fields_sha256": "926d2f4dcf0c1e980ecd43e578446e608843b4f80b7da17c1b3b293cacab1452"
     },
     {
       "position": 785,
@@ -107,15 +107,15 @@
       "note": "Explicit decoder ambiguity/cost analysis identifies missing dense-pinning and two-role coverage; it does not refute conditional sparse theorem.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-obstruction"
+        "https://kbr.dev/noemesis/#pair-space-obstruction"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-obstruction",
+          "target": "https://kbr.dev/noemesis/#pair-space-obstruction",
           "sha256": "8463bae1c72316f01ae50d9cd5dd72b5ad74df9b3785eee1b25bbac432aa047e"
         }
       ],
-      "source_fields_sha256": "c0b57de10c2d69a70e0fb4d887f3eafad435c869eff3cd8f32eb44d088549d88"
+      "source_fields_sha256": "7f565959adcdcf46451c3eccbb54482cf3399391af7f7694eae3b5cf1b7079ca"
     },
     {
       "position": 786,
@@ -124,20 +124,20 @@
       "note": "Own-filling-row pin exclusion preserves matched-pin preference in compact decoder; previous decoder proof is replaced, count retained.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-code",
-        "https://kbr.is-a.dev/math-research/#compact-composition-tool"
+        "https://kbr.dev/noemesis/#compact-composition-code",
+        "https://kbr.dev/noemesis/#compact-composition-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-code",
+          "target": "https://kbr.dev/noemesis/#compact-composition-code",
           "sha256": "b51ed72e0ac381868a2b0c88c33b5b156e148cfb533ada13c28db8fad8dcd5ed"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-tool",
-          "sha256": "494f77e8e57ccf61bff4779f575ca18491fb712ebf8117a427d6667f25aa7358"
+          "target": "https://kbr.dev/noemesis/#compact-composition-tool",
+          "sha256": "54323f2474eebca0e6a7c9e93b30c9873ff381d87181ce7a5be39988abf3eb63"
         }
       ],
-      "source_fields_sha256": "441d4c90a14e38f9032cb177f7f285a72ec5302a3553169905d6a8818ce40cef"
+      "source_fields_sha256": "ad6222e803ba74a9449175b3fc08f976655b1db4e5ab186722f1e638568ddef0"
     },
     {
       "position": 787,
@@ -146,15 +146,15 @@
       "note": "Hypergeometric bounds plus sequential filling exposure with conditional probability at most1/8 prove richness; no blanket permutation-indicator negative-association assertion used.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-richness"
+        "https://kbr.dev/noemesis/#compact-composition-richness"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-richness",
+          "target": "https://kbr.dev/noemesis/#compact-composition-richness",
           "sha256": "6efc9dbc3d2c84592983aab1fc1ad97fc0bf54fe45896a017ab47867087f9e03"
         }
       ],
-      "source_fields_sha256": "51ac794500226e71520d41111f2259b0aee91c611b405aa2f41e2dacd69ec4c9"
+      "source_fields_sha256": "4fbbcb2011a5707d7bfbad9429185654a9fa259549642896dcb10079199930b6"
     },
     {
       "position": 788,
@@ -163,20 +163,20 @@
       "note": "Main theorem is conditional on p_R; restoration clauses import specific recorded bounds and inherit any unresolved premise in those bounds.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
+          "target": "https://kbr.dev/noemesis/#compact-composition-theorem",
           "sha256": "67eff10ecd701b18142d5ebfeef4d5e8fb74c48bf841a882729730a116239757"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-remaining",
+          "target": "https://kbr.dev/noemesis/#compact-composition-remaining",
           "sha256": "aae7c5b00199a1e35eb95f9c4631b131db1482ea0a3b0c52d2d100cc65868ded"
         }
       ],
-      "source_fields_sha256": "744c4941c7e8d7c815a31b84d231b586a367dc861728ab48b8b6a8dd411fef0f"
+      "source_fields_sha256": "e0e2f88aa43e1b32d6933c708d498d0f62e8c1e8feefda84823903159bfa43dc"
     },
     {
       "position": 789,
@@ -185,15 +185,15 @@
       "note": "Analytic dense-cube and two-role code-status obstructions delimit own-row rule, without disproving alternative trees.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-remaining",
+          "target": "https://kbr.dev/noemesis/#compact-composition-remaining",
           "sha256": "aae7c5b00199a1e35eb95f9c4631b131db1482ea0a3b0c52d2d100cc65868ded"
         }
       ],
-      "source_fields_sha256": "9473c948783f5f90b34616a49e7313bd0968ea0b8420c69c33a4e08c8de155a3"
+      "source_fields_sha256": "79a100af5121bc363d5a6c7558d703f817a2aad8eaf134880fd6c10588b40057"
     },
     {
       "position": 790,
@@ -202,25 +202,25 @@
       "note": "Conditional composition and imported round-bound instantiations are distinct; inherited audit concern is not silently repaired.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-theorem"
+        "https://kbr.dev/noemesis/#two-role-compact-decoder",
+        "https://kbr.dev/noemesis/#two-role-compact-richness",
+        "https://kbr.dev/noemesis/#two-role-compact-theorem"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
+          "target": "https://kbr.dev/noemesis/#two-role-compact-decoder",
           "sha256": "c8be1286549e609899491f7a2da5d1f89eb6aecd92f5b92aecda99643aa4de28"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
+          "target": "https://kbr.dev/noemesis/#two-role-compact-richness",
           "sha256": "bea4ea7b5edd381e196136e6b6c052014e1c837e908baff4bce419ed16df0296"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-compact-theorem",
+          "target": "https://kbr.dev/noemesis/#two-role-compact-theorem",
           "sha256": "9606b14c0267048ef5c82784e4e3cc631b7ba5e6ac78ae766d470d4a99e9bd2d"
         }
       ],
-      "source_fields_sha256": "52e7634dafccca913af4e1f456f9a1db15247edc77200267955d6d9ab7a77385"
+      "source_fields_sha256": "503240e1cc455677fee8d1435d3bcd8433f3219c5f0dc1b3c39b6b3fcb2c0be1"
     },
     {
       "position": 791,
@@ -229,20 +229,20 @@
       "note": "Proof excludes only current and earlier term pin labels rather than all cube pins; removes unknown filling-row pin-status ambiguity.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-decoder",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-tool"
+        "https://kbr.dev/noemesis/#current-term-rule-decoder",
+        "https://kbr.dev/noemesis/#current-term-rule-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-decoder",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-decoder",
           "sha256": "b87cb596b8bf20d839467b7ecb4c719fbc58bc5c67ec8eea90e1d554d156587d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-tool",
-          "sha256": "84e94914e9f84faa6c72f597fe00390efe85bcec3367c9325f4e1982d6f40275"
+          "target": "https://kbr.dev/noemesis/#current-term-rule-tool",
+          "sha256": "ea6f113c8207ab2c81d1789a33d7282299b4dd0c6f8588525c92ec6925f59a27"
         }
       ],
-      "source_fields_sha256": "a48db346496fd6d11778cb85f65c8063a6dbcc819d31276e9bbbd71b72052e24"
+      "source_fields_sha256": "0f2a4c9e1d01f85910fdd909df85f49ee9e8a4287c1587828d49cb2e4917a0c3"
     },
     {
       "position": 792,
@@ -251,30 +251,30 @@
       "note": "Hypergeometric richness proved locally; main theorem accepts p_R. Claims restoring unconditional switching inherit exact hypotheses and unresolved premises of imported p_R.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-observation",
           "sha256": "ce51261a721c5374ba72c9c507dd8d87cb08bc3cd2c66e34f2add4ba429dcede"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-richness",
           "sha256": "7667ce282d5193b48f1cee6e8bc2b86b4c9737f60c5ba12c3f36d4182a51a680"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-remaining",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-remaining",
           "sha256": "8f7f848de4a14be9109c082be59683baa02a68f10c5b59006d5a4ace4c30ae6d"
         }
       ],
-      "source_fields_sha256": "a7866997f868bf1e204996cb2310930d21009d47f3494d9425ad03565e6cede1"
+      "source_fields_sha256": "6d017633feed553e0a45d81db0ad842c8a62bd7a69eb08e227244344a54b765d"
     },
     {
       "position": 793,
@@ -283,25 +283,25 @@
       "note": "Conditional on both round and wide-move bounds for same tree; does not prove a wide-move bound. Later wide-round theorem replaces it.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rows-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
-        "https://kbr.is-a.dev/math-research/#wide-rows-tool"
+        "https://kbr.dev/noemesis/#wide-rows-composition",
+        "https://kbr.dev/noemesis/#wide-rows-remaining",
+        "https://kbr.dev/noemesis/#wide-rows-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-composition",
+          "target": "https://kbr.dev/noemesis/#wide-rows-composition",
           "sha256": "e56f0c1a9caec16a662e8c2fd2b9e36c8b49048f3ec75a117adc96774aec8a3c"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
+          "target": "https://kbr.dev/noemesis/#wide-rows-remaining",
           "sha256": "47cbbb9a02bf33436c53bd6bef252fa22826fd442feff7eb6caed01820938111"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-tool",
-          "sha256": "0470943be1a398f38413a2e161c4bb32f123eafdc2094c7ffea83ebde87a9203"
+          "target": "https://kbr.dev/noemesis/#wide-rows-tool",
+          "sha256": "81bbe6ff26a2ac238ad6e7ce6cb86c0f5a968d3d523d55bb37b4936767cfc19b"
         }
       ],
-      "source_fields_sha256": "d5a26c0cab97894b82e2da4182a5834c78d2fbbcfce9864bd6121b980e3aa023"
+      "source_fields_sha256": "9f7cafdd1bb8411d465707d34a87136b150c87f747caf894a6168541d27e3a46"
     },
     {
       "position": 794,
@@ -310,20 +310,20 @@
       "note": "Shared-cube analytic example and distinct near-full patterns refute usefulness of complete-term wide-move bound, not switching of the reader.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rows-obstruction",
-        "https://kbr.is-a.dev/math-research/#wide-rows-tool"
+        "https://kbr.dev/noemesis/#wide-rows-obstruction",
+        "https://kbr.dev/noemesis/#wide-rows-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-obstruction",
+          "target": "https://kbr.dev/noemesis/#wide-rows-obstruction",
           "sha256": "ba24de01effa7c5c1b3d175bb1e5752caf290967fe96cafe8198a5fc307e80de"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-tool",
-          "sha256": "0470943be1a398f38413a2e161c4bb32f123eafdc2094c7ffea83ebde87a9203"
+          "target": "https://kbr.dev/noemesis/#wide-rows-tool",
+          "sha256": "81bbe6ff26a2ac238ad6e7ce6cb86c0f5a968d3d523d55bb37b4936767cfc19b"
         }
       ],
-      "source_fields_sha256": "f78a162a73114b82eb6160f9c298e33ef3b154b070946178f2cc521e93aab712"
+      "source_fields_sha256": "4be9a8b859f62e913ad6e92e5e3b09dd0d9e0398f6020c70ad8181819fb96d6c"
     },
     {
       "position": 795,
@@ -332,15 +332,15 @@
       "note": "Only unplaced wide rows are skipped; residual row axioms and exclusions justify image sum. No repetition of refuted placed-row q-skip rule.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tree"
+        "https://kbr.dev/noemesis/#wide-rounds-tree"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-tree",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-tree",
           "sha256": "ba6c83afb32143803793317e0f7ea80f8d4b2c263a99a5469d92997e2e435508"
         }
       ],
-      "source_fields_sha256": "822bf82ee2b6254b82d3cf517ec399ae28cf626d7d7e0f51b9b1dd9f1de1e1ef"
+      "source_fields_sha256": "0626478a3b0bf3d2029a0ad43362a6c77c7ee44fd6994e10b74a8e55300adf86"
     },
     {
       "position": 796,
@@ -349,20 +349,20 @@
       "note": "Fixed root vertex-cover charges each wide row/hole once; standard Konig equality recorded as external prerequisite with local provenance, no fresh source audit.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-cover",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-cover",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-cover",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-cover",
           "sha256": "71593fbfdf4bb76d162db95526b2f0f1dd4945ccda69ba9de1b6f271763a758c"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-tool",
-          "sha256": "d748d89907df2a25280fdf0298f083767f7e083322845d056a1c46db3f9a79d7"
+          "target": "https://kbr.dev/noemesis/#wide-rounds-tool",
+          "sha256": "ad53616692636b2eb1171f9ded135bd2571698b32591f8254ac169ddbaa3b2bd"
         }
       ],
-      "source_fields_sha256": "fe9e586e216758c3fbf23ff28af0d39b0d5977f8ba4afe37b66d10ecece33d19"
+      "source_fields_sha256": "93be67ff3c2453651f0eeb5ca9297bfbf1dc6f5007184bc569726e64641c79f6"
     },
     {
       "position": 797,
@@ -371,15 +371,15 @@
       "note": "Light matching count uses uniform residual subset and union bound, not disputed injection-event negative association; exact polynomial mass regime retained.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-matching"
+        "https://kbr.dev/noemesis/#wide-rounds-matching"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-matching",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-matching",
           "sha256": "685552dad0b32bce662b77188a8487965615c5309f557f9e737b469abe58201c"
         }
       ],
-      "source_fields_sha256": "e19482f38832abe6c8595591a1753caedad6fa472ba23f9569b370dc441fba10"
+      "source_fields_sha256": "adf3c5f8b9973724981edfacf891f1bfb75faa09ee9f05d0795895a9c9b6daef"
     },
     {
       "position": 798,
@@ -388,20 +388,20 @@
       "note": "Transfer does not reprove probabilistic heavy-host premise; therefore inherits its audit concern. Exposure/few-row/two-role transfers explicitly excluded at this stage.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-rounds",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-rounds",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-rounds",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-rounds",
           "sha256": "70f83714c86243f4f49e41795386dfcab8a02f95e69f4bd26088fed815a1a43c"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-remaining",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-remaining",
           "sha256": "0cee96bf897b33d88ce5602fbd7b3d27a8f6edc4ccd0751e96ff461208995b4e"
         }
       ],
-      "source_fields_sha256": "b80a4f655536036db50ec5966b96a306aed0db10c7e7e225bca74d41ebf6af92"
+      "source_fields_sha256": "4b6da80bf6da9eb88123461daf87926e8701447fc0b65a36376ea91ea146d539"
     },
     {
       "position": 799,
@@ -410,20 +410,20 @@
       "note": "Theorem is conditional on p_R and p_W; local decoder/count leave wide rows unplaced. No unconditional round estimate inferred.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-composition",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-composition",
           "sha256": "af3280f1d761ec431db42f81faf9e6261ea7e9322824814e44b5d056f77a1244"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-tool",
-          "sha256": "d748d89907df2a25280fdf0298f083767f7e083322845d056a1c46db3f9a79d7"
+          "target": "https://kbr.dev/noemesis/#wide-rounds-tool",
+          "sha256": "ad53616692636b2eb1171f9ded135bd2571698b32591f8254ac169ddbaa3b2bd"
         }
       ],
-      "source_fields_sha256": "4b8956b4bfefc9366381aa62389dabaf343b0fbec87cf2ef4e04aeb0a087e3c8"
+      "source_fields_sha256": "132c35ecb1e7ec72d20bbc9e8a79ae85bd172089c9f28acac9a0bf73d2fa650c"
     },
     {
       "position": 800,
@@ -432,15 +432,15 @@
       "note": "Pin-free corollary does not import any dense pinned-host avoidance claim; width overlap and rare narrow incidences accounted explicitly.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-corollaries"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-corollaries",
           "sha256": "da88dc258be9d4cf5d02f2e3607dbfa491559452d188f58131bc8ba4a10e8bea"
         }
       ],
-      "source_fields_sha256": "20d11e32aa2d9755b87e057f73de285ef8c451102bc7e2e48e243dcdd11e4492"
+      "source_fields_sha256": "3dc8248627f24fff82eccfade261406c6e5d461e760aa131043c73d42b5f1ac1"
     },
     {
       "position": 801,
@@ -449,20 +449,20 @@
       "note": "Role-separated corollary imports p_R from flagged round chain; distinct from pin-free corollary sharing source anchor.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-corollaries",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-corollaries",
           "sha256": "da88dc258be9d4cf5d02f2e3607dbfa491559452d188f58131bc8ba4a10e8bea"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-remaining",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-remaining",
           "sha256": "0cee96bf897b33d88ce5602fbd7b3d27a8f6edc4ccd0751e96ff461208995b4e"
         }
       ],
-      "source_fields_sha256": "f21016a9053dbb0a87407002c506360a813ba0fc8c94d229c6e9a6259e80f990"
+      "source_fields_sha256": "011352aa91780333bf69c547d62ee5753d37618bb756a48eebd24e32885f3a9c"
     },
     {
       "position": 802,
@@ -471,20 +471,20 @@
       "note": "Reordering preserves conditional results and existing corollaries with their original premises; it does not repair probabilistic prerequisites.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tree",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tree",
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tree",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-exposed-tree",
           "sha256": "4db3bf37be86d4a58f49248f17658ddd4b91dd5d0c861900a703278795da07fc"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tool",
-          "sha256": "a165099e2fe9525ae7ba8f2542d46db18999826e699f67c171c33137c9dbf6a5"
+          "target": "https://kbr.dev/noemesis/#wide-rounds-exposed-tool",
+          "sha256": "b73db6d29c8efaab4cac42879ed31f4cdd4201d5222080dffa492cb8e55427c0"
         }
       ],
-      "source_fields_sha256": "1e989f017241ac3c42de8f22bc2b97b311e8735dc9499a18f20711177e733656"
+      "source_fields_sha256": "5225fd3e96817423c2f7d2f32e3532bb8df246be806331954f919ead6c4e058f"
     },
     {
       "position": 803,
@@ -493,15 +493,15 @@
       "note": "Path labeling and consistency proof supplies the two exposed-row facts. Explicit round-first counterexample explains need for reordering.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-facts"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-facts"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-facts",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-exposed-facts",
           "sha256": "6d3c834b621b6ac1ccacbb4dea1cb60f42c73a2cd35ee8b90adfef8cad1aa935"
         }
       ],
-      "source_fields_sha256": "3267779bc8ece8a03d198313bc486c8ca7c2bef784eab529c1c0b42c8ea7a818"
+      "source_fields_sha256": "5e56093e6be9ece637a4861666daa7cf9029a45e96c2caf50118a4c1be3a93a8"
     },
     {
       "position": 804,
@@ -510,15 +510,15 @@
       "note": "Transfer rechecks only tree-dependent facts; unchanged probabilistic H/K/E steps retain any audit concerns in their source proofs.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer",
           "sha256": "8aba57c35ad9a596d204ddde165cbdd248cf17e73d16e86e232ea8a05471b623"
         }
       ],
-      "source_fields_sha256": "3bc63b234022a3ea4ecf6f9bf2c8c87292b9924d418c1b5e87273b7e3d81ef59"
+      "source_fields_sha256": "87de200578595e5457de0af75f7f2f15f32d64ce9d40d764fef266c9df764458"
     },
     {
       "position": 805,
@@ -527,15 +527,15 @@
       "note": "Uniform residual-subset factorial ratio and union bound prove few-wide-row matching tail directly; no injection-event NA assumption.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries",
           "sha256": "67954f6267fb04fcb2a98645522bb37aece0814b60f3bb39f28545dd1fd9a79d"
         }
       ],
-      "source_fields_sha256": "448ebd81a534e825b45607c40d9d47fd6f1e869c59495aefb8beac1c3328c0b1"
+      "source_fields_sha256": "2517b2ad613775b8e6e68132615ea89bcf1afeca97687c331eb71c4601886229"
     },
     {
       "position": 806,
@@ -544,15 +544,15 @@
       "note": "Shared source includes both corollaries; this one uses few total tail rows and imported few-row p_R.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries",
           "sha256": "67954f6267fb04fcb2a98645522bb37aece0814b60f3bb39f28545dd1fd9a79d"
         }
       ],
-      "source_fields_sha256": "eab8053a76ae4e593273f3e70ca295b4029b621665afb128beb3e75ab5f09c77"
+      "source_fields_sha256": "9c02d85d6d4633659ef7cb4958e11f5ce88f765a683c00f3af275ec328d07d99"
     },
     {
       "position": 807,
@@ -561,15 +561,15 @@
       "note": "Uses size-round estimate rather than mass; inherits its unresolved probabilistic premise.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries",
           "sha256": "67954f6267fb04fcb2a98645522bb37aece0814b60f3bb39f28545dd1fd9a79d"
         }
       ],
-      "source_fields_sha256": "a63a1a170410bb1592d3b74b4d38fde868bf7b3e70f54dd71102acb7f73f20f4"
+      "source_fields_sha256": "2f5dbf253f79c875197eb077421b4ecc7590f116044458ec37098d54c9f8beed"
     },
     {
       "position": 808,
@@ -578,15 +578,15 @@
       "note": "Literal union of row cubes sharpens degree/mass bookkeeping only.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-rows"
+        "https://kbr.dev/noemesis/#wide-mass-rows"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-mass-rows",
+          "target": "https://kbr.dev/noemesis/#wide-mass-rows",
           "sha256": "1230ae1c19b2da459fa4a1dc5086a9a228b577e8d332f298fd02da721784514c"
         }
       ],
-      "source_fields_sha256": "df511eb6a9782d82557eb382923c6a92c37e823a7e0d6c1004f424ec69c84352"
+      "source_fields_sha256": "b0ea15fd2b75c1f21361eb277a47790f1eaf4d7b0709aa95d278691c8c1667ab"
     },
     {
       "position": 809,
@@ -595,25 +595,25 @@
       "note": "High-mass NA step flagged separately; low-mass conclusion and tree identities do not by themselves establish whole theorem.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#wide-mass-scope",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-theorem",
+        "https://kbr.dev/noemesis/#wide-mass-scope",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-mass-theorem",
+          "target": "https://kbr.dev/noemesis/#wide-mass-theorem",
           "sha256": "c026222222d6623e23c38421d17f43a49d4032ab6ea2d7c268fc2ca8d6c63d24"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-mass-scope",
+          "target": "https://kbr.dev/noemesis/#wide-mass-scope",
           "sha256": "c871ad59d508a9246ef7873e73f21cfa5026f205d23fa71ef3173d7a456f3c4d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-mass-remaining",
-          "sha256": "3264b22f9689b1c9bafee11c2a61328702568c5f3538f625366326844355c652"
+          "target": "https://kbr.dev/noemesis/#wide-mass-remaining",
+          "sha256": "2ef1d7f35b536caa478eb4f5626e92d1e271cea44e3cbc3e762d9a0ddc887cbb"
         }
       ],
-      "source_fields_sha256": "2377a489d4a3af1dbe6cc826bf50def0101891635204d5916cf0bb1d8dd07657"
+      "source_fields_sha256": "5bbd2ce586796dc90b66865fa8175e2bdc9b000320687ac9befac57553940ba8"
     },
     {
       "position": 810,
@@ -622,15 +622,15 @@
       "note": "Extra cover entropy recomputed explicitly; analytic extension not implemented in checker.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-pinned"
+        "https://kbr.dev/noemesis/#wide-mass-pinned"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-mass-pinned",
+          "target": "https://kbr.dev/noemesis/#wide-mass-pinned",
           "sha256": "e281aae4f207d4d87b9816c688ed69043ff691e5ffbdb92d52b80e36cc4f914f"
         }
       ],
-      "source_fields_sha256": "4447e4d0f32999ebafcf7322e25a8a66190e2e15dcfde3b5933e80d2d64f5a29"
+      "source_fields_sha256": "806e21214af1b7a1bdd48c999eede556a9b09193e2207bf5638076c88dd859a8"
     },
     {
       "position": 811,
@@ -639,20 +639,20 @@
       "note": "Open analysis, not established concentration theorem; mass concentration and alive-pin count remain missing and NA premise is additionally flagged.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-pinned",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-pinned",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-mass-pinned",
+          "target": "https://kbr.dev/noemesis/#wide-mass-pinned",
           "sha256": "e281aae4f207d4d87b9816c688ed69043ff691e5ffbdb92d52b80e36cc4f914f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-mass-remaining",
-          "sha256": "3264b22f9689b1c9bafee11c2a61328702568c5f3538f625366326844355c652"
+          "target": "https://kbr.dev/noemesis/#wide-mass-remaining",
+          "sha256": "2ef1d7f35b536caa478eb4f5626e92d1e271cea44e3cbc3e762d9a0ddc887cbb"
         }
       ],
-      "source_fields_sha256": "45dff10f25154df11480093255e420bae1abc181d858568438a0a7334cc30be4"
+      "source_fields_sha256": "553f28efe42ec55eb5599e591b13432d3fd2ae664d5fd34408fed8657d679f6a"
     },
     {
       "position": 812,
@@ -661,20 +661,20 @@
       "note": "Conjecture and route-review synthesis, not theorem. Previously recorded claimed cases retain their hypotheses and any subsequent audit caveats.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#route-review-conjecture",
+          "target": "https://kbr.dev/noemesis/#route-review-conjecture",
           "sha256": "2a5689ab072b00c37d7e507a207f0d9c3a6ec6615bb3ae397f1ba1dd64b309a1"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#route-review-need",
+          "target": "https://kbr.dev/noemesis/#route-review-need",
           "sha256": "42dea34c244f1e020a3b391e4c5eba664cccf45bace5471aaafd38c71ccc85cc"
         }
       ],
-      "source_fields_sha256": "af7e35d22a80b60c2ebb94ccb0e2b345464b66820529c0d523e2b6cdae141867"
+      "source_fields_sha256": "8ca4b28c0346c3bdbed0e175c228a80e6a999ddacaea32fde201bd6edb9fa66c"
     },
     {
       "position": 813,
@@ -683,15 +683,15 @@
       "note": "Open dense-form distribution/coverage/certificate question. Sparse-row argument and deterministic equal-function constants are orientation calculations, not a proof of the general question.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-alternatives"
+        "https://kbr.dev/noemesis/#route-review-alternatives"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#route-review-alternatives",
+          "target": "https://kbr.dev/noemesis/#route-review-alternatives",
           "sha256": "2fd1d2fea03c8b9aca188890c6e51ffff533e63ff77f549e583b1cf2d12046d2"
         }
       ],
-      "source_fields_sha256": "3e45f8ee7fe9500e8eeb67ce9a9c7ffa57bfa9b9b232c0feed1007f4b7e851b5"
+      "source_fields_sha256": "d4086feaa7c88cb3b87a597f59d574ec928042f0bbd86164427c6971be410171"
     }
   ],
   "relationships": [
@@ -710,8 +710,8 @@
       "type": "depends_on",
       "scope": "Uses heavy-term dichotomy proof with single-label heavy rows and pin-free light lemma; not an out-of-range invocation of its literal width statement.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -736,8 +736,8 @@
       "type": "cites",
       "scope": "Explains why existing per-reader switching restoration still needs composition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -762,8 +762,8 @@
       "type": "cites",
       "scope": "Same per-reader versus total-size limitation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -788,8 +788,8 @@
       "type": "cites",
       "scope": "Window comparison only.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -814,7 +814,7 @@
       "type": "depends_on",
       "scope": "Supplies complete-term rule and disjoint trigger pairs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-setting"
+        "https://kbr.dev/noemesis/#pair-space-setting"
       ],
       "review_status": "reviewed",
       "review": {
@@ -839,7 +839,7 @@
       "type": "depends_on",
       "scope": "Supplies admissibility/functional annihilation at hole-query and dead nodes.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-setting"
+        "https://kbr.dev/noemesis/#pair-space-setting"
       ],
       "review_status": "reviewed",
       "review": {
@@ -864,7 +864,7 @@
       "type": "cites",
       "scope": "Uses reader setting only, not its probabilistic round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-setting"
+        "https://kbr.dev/noemesis/#pair-space-setting"
       ],
       "review_status": "reviewed",
       "review": {
@@ -889,8 +889,8 @@
       "type": "depends_on",
       "scope": "Uses fixed-S pair space and compact residual-row count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#pair-space-tool"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#pair-space-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -915,8 +915,8 @@
       "type": "depends_on",
       "scope": "Reuses sparse pinned-label richness argument with global excluded set.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#pair-space-tool"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#pair-space-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -941,8 +941,8 @@
       "type": "refines",
       "scope": "Narrows extension-encoding limitation to encodings that move arbitrary slack residual rows.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#pair-space-tool"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#pair-space-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -967,7 +967,7 @@
       "type": "depends_on",
       "scope": "Transfers H1\u2013H3 proof to pair space, including its heavy-host avoidance premise.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -992,7 +992,7 @@
       "type": "depends_on",
       "scope": "Disjoint trigger-pair argument converts matching counts into rounds.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1017,7 +1017,7 @@
       "type": "depends_on",
       "scope": "Uses activated union matching-tail count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1042,7 +1042,7 @@
       "type": "depends_on",
       "scope": "A0 transfers averaged pair-space event to uniform compact restriction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1067,7 +1067,7 @@
       "type": "depends_on",
       "scope": "Supplies injective encoding and count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1092,7 +1092,7 @@
       "type": "depends_on",
       "scope": "Supplies p_R for unconditional Theorem F only; Theorem D accepts an independently supplied round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1117,7 +1117,7 @@
       "type": "obstructs",
       "scope": "Dense pinned cubes make code label occupancy ambiguous.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-obstruction"
+        "https://kbr.dev/noemesis/#pair-space-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1142,7 +1142,7 @@
       "type": "cites",
       "scope": "Total-size dichotomy remains a separate fallback.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-obstruction"
+        "https://kbr.dev/noemesis/#pair-space-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1167,7 +1167,7 @@
       "type": "cites",
       "scope": "Two-role own-pin exclusion device is mentioned as an untransferred repair.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-obstruction"
+        "https://kbr.dev/noemesis/#pair-space-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1192,8 +1192,8 @@
       "type": "depends_on",
       "scope": "Uses same pair space and A0 setting.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-code",
-        "https://kbr.is-a.dev/math-research/#compact-composition-tool"
+        "https://kbr.dev/noemesis/#compact-composition-code",
+        "https://kbr.dev/noemesis/#compact-composition-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1218,8 +1218,8 @@
       "type": "depends_on",
       "scope": "Reuses exact family-ratio counting, replacing slack decoder by compact tree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-code",
-        "https://kbr.is-a.dev/math-research/#compact-composition-tool"
+        "https://kbr.dev/noemesis/#compact-composition-code",
+        "https://kbr.dev/noemesis/#compact-composition-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1244,8 +1244,8 @@
       "type": "refines",
       "scope": "Changes encoded tree and valid-code rule.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-code",
-        "https://kbr.is-a.dev/math-research/#compact-composition-tool"
+        "https://kbr.dev/noemesis/#compact-composition-code",
+        "https://kbr.dev/noemesis/#compact-composition-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1270,7 +1270,7 @@
       "type": "applies",
       "scope": "Supplies enough valid own-row code labels for that decoder.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-richness"
+        "https://kbr.dev/noemesis/#compact-composition-richness"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1295,8 +1295,8 @@
       "type": "depends_on",
       "scope": "A0 averaging transfers compact-event bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1321,8 +1321,8 @@
       "type": "depends_on",
       "scope": "Compact injective code/count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1347,8 +1347,8 @@
       "type": "depends_on",
       "scope": "Own-row richness.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1373,8 +1373,8 @@
       "type": "depends_on",
       "scope": "Instantiates p_R for size corollary, conditional on round bound validity.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1399,8 +1399,8 @@
       "type": "depends_on",
       "scope": "Instantiates crowded-reader round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1425,8 +1425,8 @@
       "type": "depends_on",
       "scope": "Instantiates few-light-row round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1451,8 +1451,8 @@
       "type": "depends_on",
       "scope": "Transfers round bounds to complete-term tree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1477,8 +1477,8 @@
       "type": "supersedes",
       "scope": "Compact tree removes need for earlier slack-tree round transfer; conditional pair-space technique retained.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1503,7 +1503,7 @@
       "type": "obstructs",
       "scope": "Dense cube leaves no valid labels under own-row condition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1528,7 +1528,7 @@
       "type": "obstructs",
       "scope": "Two-role moved rows can alter own-pin status.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1553,9 +1553,9 @@
       "type": "depends_on",
       "scope": "Compact decoder/count extended by own-pinned-label exclusion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-theorem"
+        "https://kbr.dev/noemesis/#two-role-compact-decoder",
+        "https://kbr.dev/noemesis/#two-role-compact-richness",
+        "https://kbr.dev/noemesis/#two-role-compact-theorem"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1580,9 +1580,9 @@
       "type": "depends_on",
       "scope": "Richness proof reused with both exclusions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-theorem"
+        "https://kbr.dev/noemesis/#two-role-compact-decoder",
+        "https://kbr.dev/noemesis/#two-role-compact-richness",
+        "https://kbr.dev/noemesis/#two-role-compact-theorem"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1607,9 +1607,9 @@
       "type": "depends_on",
       "scope": "A0 applies with filling rows outside all tails.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-theorem"
+        "https://kbr.dev/noemesis/#two-role-compact-decoder",
+        "https://kbr.dev/noemesis/#two-role-compact-richness",
+        "https://kbr.dev/noemesis/#two-role-compact-theorem"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1634,9 +1634,9 @@
       "type": "depends_on",
       "scope": "Supplies few-row p_R only for instantiated corollary.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-theorem"
+        "https://kbr.dev/noemesis/#two-role-compact-decoder",
+        "https://kbr.dev/noemesis/#two-role-compact-richness",
+        "https://kbr.dev/noemesis/#two-role-compact-theorem"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1661,9 +1661,9 @@
       "type": "depends_on",
       "scope": "Supplies exposed p_R only for instantiated corollary.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-theorem"
+        "https://kbr.dev/noemesis/#two-role-compact-decoder",
+        "https://kbr.dev/noemesis/#two-role-compact-richness",
+        "https://kbr.dev/noemesis/#two-role-compact-theorem"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1688,9 +1688,9 @@
       "type": "depends_on",
       "scope": "Supplies many-row p_R only for instantiated corollary.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-theorem"
+        "https://kbr.dev/noemesis/#two-role-compact-decoder",
+        "https://kbr.dev/noemesis/#two-role-compact-richness",
+        "https://kbr.dev/noemesis/#two-role-compact-theorem"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1715,9 +1715,9 @@
       "type": "refines",
       "scope": "Allows two-role rows under both sparse pinning and column-sparseness.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-decoder",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-richness",
-        "https://kbr.is-a.dev/math-research/#two-role-compact-theorem"
+        "https://kbr.dev/noemesis/#two-role-compact-decoder",
+        "https://kbr.dev/noemesis/#two-role-compact-richness",
+        "https://kbr.dev/noemesis/#two-role-compact-theorem"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1742,8 +1742,8 @@
       "type": "depends_on",
       "scope": "Reuses compact code format/count with altered decoder slot rule.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-decoder",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-tool"
+        "https://kbr.dev/noemesis/#current-term-rule-decoder",
+        "https://kbr.dev/noemesis/#current-term-rule-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1768,8 +1768,8 @@
       "type": "depends_on",
       "scope": "Current term resolves all uncovered light rows.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-decoder",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-tool"
+        "https://kbr.dev/noemesis/#current-term-rule-decoder",
+        "https://kbr.dev/noemesis/#current-term-rule-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1794,8 +1794,8 @@
       "type": "depends_on",
       "scope": "Two-role own-pin decoder considerations retained.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-decoder",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-tool"
+        "https://kbr.dev/noemesis/#current-term-rule-decoder",
+        "https://kbr.dev/noemesis/#current-term-rule-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1820,8 +1820,8 @@
       "type": "refines",
       "scope": "Replaces own-row restriction with current-term exclusion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-decoder",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-tool"
+        "https://kbr.dev/noemesis/#current-term-rule-decoder",
+        "https://kbr.dev/noemesis/#current-term-rule-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1846,10 +1846,10 @@
       "type": "depends_on",
       "scope": "Current-term injectivity/count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1874,10 +1874,10 @@
       "type": "depends_on",
       "scope": "A0 compact-event transfer.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1902,10 +1902,10 @@
       "type": "depends_on",
       "scope": "Size p_R instantiation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1930,10 +1930,10 @@
       "type": "depends_on",
       "scope": "Crowded p_R instantiation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1958,10 +1958,10 @@
       "type": "depends_on",
       "scope": "Few-row p_R instantiation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1986,10 +1986,10 @@
       "type": "depends_on",
       "scope": "General mass p_R instantiation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2014,10 +2014,10 @@
       "type": "depends_on",
       "scope": "Two-role few-row p_R instantiation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2042,10 +2042,10 @@
       "type": "depends_on",
       "scope": "Two-role exposed p_R instantiation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2070,10 +2070,10 @@
       "type": "depends_on",
       "scope": "Two-role size p_R instantiation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2098,10 +2098,10 @@
       "type": "supersedes",
       "scope": "Removes column-sparseness requirement from role-separated composition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2126,10 +2126,10 @@
       "type": "supersedes",
       "scope": "Removes column-sparseness while retaining two-role sparse own pinning.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
-        "https://kbr.is-a.dev/math-research/#current-term-rule-remaining"
+        "https://kbr.dev/noemesis/#current-term-rule-observation",
+        "https://kbr.dev/noemesis/#current-term-rule-richness",
+        "https://kbr.dev/noemesis/#current-term-rule-theorem",
+        "https://kbr.dev/noemesis/#current-term-rule-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2154,9 +2154,9 @@
       "type": "depends_on",
       "scope": "Decoder simulates unchanged tree with wide rows left residual in code.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rows-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
-        "https://kbr.is-a.dev/math-research/#wide-rows-tool"
+        "https://kbr.dev/noemesis/#wide-rows-composition",
+        "https://kbr.dev/noemesis/#wide-rows-remaining",
+        "https://kbr.dev/noemesis/#wide-rows-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2181,9 +2181,9 @@
       "type": "depends_on",
       "scope": "A0 transfer.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rows-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
-        "https://kbr.is-a.dev/math-research/#wide-rows-tool"
+        "https://kbr.dev/noemesis/#wide-rows-composition",
+        "https://kbr.dev/noemesis/#wide-rows-remaining",
+        "https://kbr.dev/noemesis/#wide-rows-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2208,9 +2208,9 @@
       "type": "depends_on",
       "scope": "Reuses current-term richness and composition accounting.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rows-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
-        "https://kbr.is-a.dev/math-research/#wide-rows-tool"
+        "https://kbr.dev/noemesis/#wide-rows-composition",
+        "https://kbr.dev/noemesis/#wide-rows-remaining",
+        "https://kbr.dev/noemesis/#wide-rows-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2235,9 +2235,9 @@
       "type": "cites",
       "scope": "Compares per-reader target with dichotomy failure.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rows-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
-        "https://kbr.is-a.dev/math-research/#wide-rows-tool"
+        "https://kbr.dev/noemesis/#wide-rows-composition",
+        "https://kbr.dev/noemesis/#wide-rows-remaining",
+        "https://kbr.dev/noemesis/#wide-rows-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2262,8 +2262,8 @@
       "type": "obstructs",
       "scope": "Required wide-move tail bound fails for this tree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rows-obstruction",
-        "https://kbr.is-a.dev/math-research/#wide-rows-tool"
+        "https://kbr.dev/noemesis/#wide-rows-obstruction",
+        "https://kbr.dev/noemesis/#wide-rows-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2288,8 +2288,8 @@
       "type": "applies",
       "scope": "Hole queries give a short alternative for the shared cube.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rows-obstruction",
-        "https://kbr.is-a.dev/math-research/#wide-rows-tool"
+        "https://kbr.dev/noemesis/#wide-rows-obstruction",
+        "https://kbr.dev/noemesis/#wide-rows-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2314,7 +2314,7 @@
       "type": "depends_on",
       "scope": "Resolved-hole factor annihilation supplies each summand.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tree"
+        "https://kbr.dev/noemesis/#wide-rounds-tree"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2339,7 +2339,7 @@
       "type": "depends_on",
       "scope": "Complete-term leaf interpretation adapted to wide rows.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tree"
+        "https://kbr.dev/noemesis/#wide-rounds-tree"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2364,7 +2364,7 @@
       "type": "cites",
       "scope": "Explains why earlier q-skip counterexample does not apply.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tree"
+        "https://kbr.dev/noemesis/#wide-rounds-tree"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2389,7 +2389,7 @@
       "type": "applies",
       "scope": "Static missing-cube skip addresses that obstruction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tree"
+        "https://kbr.dev/noemesis/#wide-rounds-tree"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2414,8 +2414,8 @@
       "type": "applies",
       "scope": "Fixed cover repairs the shared-cube query explosion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-cover",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-cover",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2440,8 +2440,8 @@
       "type": "cites",
       "scope": "Per-node adaptive rule is not used.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-cover",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-cover",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2466,8 +2466,8 @@
       "type": "cites",
       "scope": "Single-row star chooses row side instead of hole-only failure.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-cover",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-cover",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2492,7 +2492,7 @@
       "type": "depends_on",
       "scope": "Independent-points flat-rank tail bounds heavy-hole intersections.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-matching"
+        "https://kbr.dev/noemesis/#wide-rounds-matching"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2517,8 +2517,8 @@
       "type": "depends_on",
       "scope": "Only disjoint trigger-pair facts transfer directly.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-rounds",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-rounds",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2543,8 +2543,8 @@
       "type": "depends_on",
       "scope": "Imports H1\u2013H4 round argument on new tree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-rounds",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-rounds",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2569,8 +2569,8 @@
       "type": "depends_on",
       "scope": "Size consequence supplies numerical p_R.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-rounds",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-rounds",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2595,8 +2595,8 @@
       "type": "depends_on",
       "scope": "Current-term pin decoder and light richness reused.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-composition",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2621,8 +2621,8 @@
       "type": "depends_on",
       "scope": "A0 event transfer.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-composition",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2647,8 +2647,8 @@
       "type": "depends_on",
       "scope": "Wide skip annihilation gives valid leaves.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-composition",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2673,8 +2673,8 @@
       "type": "depends_on",
       "scope": "Fixed cover bounds wide-query budget.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-composition",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2699,8 +2699,8 @@
       "type": "supersedes",
       "scope": "Replaces wide-move hypothesis with wide graph matching bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-composition",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2725,7 +2725,7 @@
       "type": "depends_on",
       "scope": "Composition with p_R=0 for pin-free readers.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2750,7 +2750,7 @@
       "type": "depends_on",
       "scope": "Wide-mass matching tail supplies p_W.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2775,8 +2775,8 @@
       "type": "depends_on",
       "scope": "Conditional wide-round composition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-corollaries",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2801,8 +2801,8 @@
       "type": "depends_on",
       "scope": "Supplies wide matching tail.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-corollaries",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2827,8 +2827,8 @@
       "type": "depends_on",
       "scope": "Transfers multi-row size round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-corollaries",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2853,8 +2853,8 @@
       "type": "refines",
       "scope": "Adds split wide-row coverage under stated mass regime.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-corollaries",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-remaining"
+        "https://kbr.dev/noemesis/#wide-rounds-corollaries",
+        "https://kbr.dev/noemesis/#wide-rounds-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2879,8 +2879,8 @@
       "type": "depends_on",
       "scope": "Order-independent wide annihilation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tree",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tree",
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2905,8 +2905,8 @@
       "type": "depends_on",
       "scope": "Order-independent cover charging.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tree",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tree",
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2931,8 +2931,8 @@
       "type": "depends_on",
       "scope": "Tree-order independent graph tail.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tree",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tree",
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2957,8 +2957,8 @@
       "type": "depends_on",
       "scope": "Disjoint rounds preserved.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tree",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tree",
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2983,8 +2983,8 @@
       "type": "depends_on",
       "scope": "Decoder/count processes revised node order.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tree",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tree",
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3009,7 +3009,7 @@
       "type": "depends_on",
       "scope": "Wide-first node order ensures wide exposed rows assigned before a surviving round.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-facts"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-facts"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3034,7 +3034,7 @@
       "type": "depends_on",
       "scope": "Uses matched-first/complete-term logic and charged light rows.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-facts"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-facts"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3059,7 +3059,7 @@
       "type": "depends_on",
       "scope": "Supplies exposed consistency and matched-host facts.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3084,7 +3084,7 @@
       "type": "depends_on",
       "scope": "Supplies disjoint trigger pairs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3109,7 +3109,7 @@
       "type": "depends_on",
       "scope": "Few-row probabilistic bound reused.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3134,7 +3134,7 @@
       "type": "depends_on",
       "scope": "Combined/exposed probabilistic bound reused.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3159,7 +3159,7 @@
       "type": "depends_on",
       "scope": "Two-role few-row probabilistic bound reused.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3184,7 +3184,7 @@
       "type": "depends_on",
       "scope": "Two-role exposed probabilistic bound reused.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3209,7 +3209,7 @@
       "type": "depends_on",
       "scope": "Two-role size corollaries reused.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-transfer"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3234,7 +3234,7 @@
       "type": "depends_on",
       "scope": "Few wide rows supply p_W.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3259,7 +3259,7 @@
       "type": "depends_on",
       "scope": "Few-row transferred p_R.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3284,7 +3284,7 @@
       "type": "depends_on",
       "scope": "Conditional wide composition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3309,7 +3309,7 @@
       "type": "depends_on",
       "scope": "Composition remains valid on reordered tree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3334,7 +3334,7 @@
       "type": "depends_on",
       "scope": "Few wide rows supply p_W.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3359,7 +3359,7 @@
       "type": "depends_on",
       "scope": "Role-separated/two-role size p_R transfer.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3384,7 +3384,7 @@
       "type": "depends_on",
       "scope": "Conditional wide composition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3409,7 +3409,7 @@
       "type": "refines",
       "scope": "Reaches larger size range by stronger few-wide-rows hypothesis.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-corollaries"
+        "https://kbr.dev/noemesis/#wide-rounds-exposed-corollaries"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3434,7 +3434,7 @@
       "type": "depends_on",
       "scope": "Same heavy/light matching proof counts actual adjacent rows rather than incidences.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-rows"
+        "https://kbr.dev/noemesis/#wide-mass-rows"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3459,7 +3459,7 @@
       "type": "refines",
       "scope": "Replaces incidence multiplicity by row adjacency.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-rows"
+        "https://kbr.dev/noemesis/#wide-mass-rows"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3484,9 +3484,9 @@
       "type": "depends_on",
       "scope": "Low-mass case uses matching-number tail.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#wide-mass-scope",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-theorem",
+        "https://kbr.dev/noemesis/#wide-mass-scope",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3511,9 +3511,9 @@
       "type": "depends_on",
       "scope": "Converts matching number to query count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#wide-mass-scope",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-theorem",
+        "https://kbr.dev/noemesis/#wide-mass-scope",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3538,9 +3538,9 @@
       "type": "depends_on",
       "scope": "Supplies valid annihilating leaves.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#wide-mass-scope",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-theorem",
+        "https://kbr.dev/noemesis/#wide-mass-scope",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3565,9 +3565,9 @@
       "type": "depends_on",
       "scope": "High-mass satisfaction invokes H4c negative-association argument.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#wide-mass-scope",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-theorem",
+        "https://kbr.dev/noemesis/#wide-mass-scope",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3592,7 +3592,7 @@
       "type": "depends_on",
       "scope": "Modifies W4/W5 code by storing a small cover.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-pinned"
+        "https://kbr.dev/noemesis/#wide-mass-pinned"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3617,7 +3617,7 @@
       "type": "depends_on",
       "scope": "Cover still charges actual queried edges.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-pinned"
+        "https://kbr.dev/noemesis/#wide-mass-pinned"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3642,8 +3642,8 @@
       "type": "depends_on",
       "scope": "Uses row-mass matching count to identify size barrier.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-pinned",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-pinned",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3668,8 +3668,8 @@
       "type": "depends_on",
       "scope": "Proposed heavy-pin and matched-mass satisfaction reuse its D1 step.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-pinned",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-pinned",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3694,8 +3694,8 @@
       "type": "depends_on",
       "scope": "Alive graph cover can be included in code.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-mass-pinned",
-        "https://kbr.is-a.dev/math-research/#wide-mass-remaining"
+        "https://kbr.dev/noemesis/#wide-mass-pinned",
+        "https://kbr.dev/noemesis/#wide-mass-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3720,8 +3720,8 @@
       "type": "refines",
       "scope": "Generalizes earlier column conjecture to full literal frontier.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3746,8 +3746,8 @@
       "type": "cites",
       "scope": "Total-size dichotomy case.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3772,8 +3772,8 @@
       "type": "cites",
       "scope": "Unary case.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3798,8 +3798,8 @@
       "type": "cites",
       "scope": "Split-row case.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3824,8 +3824,8 @@
       "type": "cites",
       "scope": "Few-tail-row case.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3850,8 +3850,8 @@
       "type": "cites",
       "scope": "Few-wide-row case.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3876,8 +3876,8 @@
       "type": "cites",
       "scope": "Single-row wide case, with now-flagged satisfaction premise.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3902,8 +3902,8 @@
       "type": "cites",
       "scope": "Open pinned-wide case.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3928,8 +3928,8 @@
       "type": "cites",
       "scope": "Different restriction family obstruction does not refute compact-family conjecture.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3954,8 +3954,8 @@
       "type": "cites",
       "scope": "Pigeon-only tree obstruction does not refute all admissible trees.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3980,8 +3980,8 @@
       "type": "cites",
       "scope": "Shared-cube tree obstruction motivates alternative trees.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-conjecture",
-        "https://kbr.is-a.dev/math-research/#route-review-need"
+        "https://kbr.dev/noemesis/#route-review-conjecture",
+        "https://kbr.dev/noemesis/#route-review-need"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4006,7 +4006,7 @@
       "type": "cites",
       "scope": "Middle-rank source frontier supplies motivation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-alternatives"
+        "https://kbr.dev/noemesis/#route-review-alternatives"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4031,7 +4031,7 @@
       "type": "cites",
       "scope": "High-threshold exclusion motivates compact residual scale.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-alternatives"
+        "https://kbr.dev/noemesis/#route-review-alternatives"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4056,7 +4056,7 @@
       "type": "cites",
       "scope": "Literal conjecture alone is insufficient for dense forms.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-alternatives"
+        "https://kbr.dev/noemesis/#route-review-alternatives"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4081,7 +4081,7 @@
       "type": "cites",
       "scope": "Conditional injection concentration idea is proposed, not an established tool.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#route-review-alternatives"
+        "https://kbr.dev/noemesis/#route-review-alternatives"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4101,13 +4101,13 @@
       "target": {
         "namespace": "external",
         "id": "Konig-bipartite-matching-cover",
-        "locator": "https://kbr.is-a.dev/math-research/#wide-rounds-cover"
+        "locator": "https://kbr.dev/noemesis/#wide-rounds-cover"
       },
       "type": "depends_on",
       "scope": "Standard bipartite maximum-matching/minimum-vertex-cover equality, as invoked in this proof; no fresh primary-source audit.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-cover",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-cover",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {

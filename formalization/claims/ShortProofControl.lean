@@ -1,6 +1,6 @@
 /-
 Claim: obs:generic-criterion-short-proof-control
-Source: https://kbr.is-a.dev/math-research/#lean-generic-criterion-short-proof-control
+Source: https://kbr.dev/noemesis/#lean-generic-criterion-short-proof-control
 Scope: Over any field and variable type. If a base derives one through degree d, then every polynomial of total degree at most B is derivable through B whenever d ≤ B; hence no nonzero subspace of degree-at-most-k polynomials is separated at any degree B ≥ max d k. Instantiated for a base containing a degree-at-most-one polynomial L and 1 - L, which derives one through degree one. This is the consistency control for the generic criterion on the easiest parity contradiction; it is not an audit of known short Res(⊕) refutations.
 Declarations: MathResearch.PolynomialCalculus.derives_all_of_derives_one MathResearch.PolynomialCalculus.complementary_pair_derives_one MathResearch.PolynomialCalculus.no_separated_subspace_of_complementary_pair
 -/

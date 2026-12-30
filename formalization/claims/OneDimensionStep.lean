@@ -1,6 +1,6 @@
 /-
 Claim: lem:one-dimension-degree-step
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#one-dimension-degree-step
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#one-dimension-degree-step
 Scope: Over F_2 with variables Option σ (σ finite, |Option σ| = n): if k < 2^n and P has Hasse
 multiplicity ≥ k at every nonzero point and origin order < k, then some S in the variables σ has
 multiplicity ≥ k at every nonzero point, the same origin order as P, and totalDegree S + 1 ≤ totalDegree P.

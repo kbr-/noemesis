@@ -1,6 +1,6 @@
 /-
 Claim: lem:affine-clause-resolution-PC-degree
-Source: https://kbr.is-a.dev/math-research/#lean-affine-clause-resolution-PC-degree
+Source: https://kbr.dev/noemesis/#lean-affine-clause-resolution-PC-degree
 Scope: Complementary-parity resolution preserves max(K,4h+1), using completed premise derivations in one fixed complete registry; contexts may overlap and the conclusion may be empty. A general concrete-certificate engine is instantiated by the registry definitions.
 Declarations: MathResearch.PolynomialCalculus.PCClause.resolve MathResearch.PolynomialCalculus.registry_resolution
 -/

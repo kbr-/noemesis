@@ -275,7 +275,7 @@
   "input_revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f",
   "input_registry_sha256": "4e9523b10022a3bffddf12aa723f850a667d4f7aa18172784ce937bc2bb8bb4b",
   "locator_aliases": {
-    "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-homological-cover-lemma": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-homological-cover"
+    "https://kbr.dev/noemesis/#entry-2026-09-15-lean-homological-cover-lemma": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-homological-cover"
   },
   "resolve_pending_reviews": {
     "lem:dense-labels-satisfied": "41d7fdfea2ae56dcd5b5675152b78db043c7756e81e3dc72bea1e24cf757692d",

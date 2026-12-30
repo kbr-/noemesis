@@ -1,6 +1,6 @@
 /-
 Claim: lem:grid-reduction-coefficients
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-value-all-dimensions
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-value-all-dimensions
 Scope: Let D be an integral domain, V ⊆ D a finite set, L_V = ∏_{v∈V} (Y − v) and
 ρ_N = Y^N mod L_V. If an expression Σ_i c_i ∏_a v_a^{d_{i,a}} (finitely many i, variables a < h)
 vanishes for every v ∈ V^h, then for all exponents e_a < |V|,

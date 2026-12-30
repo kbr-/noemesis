@@ -1,6 +1,6 @@
 # Coded-source closure route review
 
-The [notebook review](https://kbr.is-a.dev/math-research/#entry-2026-09-20-coded-source-route-review)
+The [notebook review](https://kbr.dev/noemesis/#entry-2026-09-20-coded-source-route-review)
 records the general source-existence claim, actual endpoint, falsification controls,
 a conditional mixed-product closure lemma and its original-cost ledger.
 

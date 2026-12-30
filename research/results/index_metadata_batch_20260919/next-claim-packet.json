@@ -5,14 +5,14 @@
   "references": [
     {
       "label": "Statement and proof",
-      "target": "https://kbr-.github.io/math-research/#overlap-matching-rigidity",
+      "target": "https://kbr-.github.io/noemesis/#overlap-matching-rigidity",
       "field": "record"
     }
   ],
   "passages": [
     {
-      "target": "https://kbr.is-a.dev/math-research/#overlap-matching-rigidity",
-      "source_sha256": "83284fe60e9420d23debd3edc882ae7c188dd851568f05a208b44449372079fb",
+      "target": "https://kbr.dev/noemesis/#overlap-matching-rigidity",
+      "source_sha256": "a0f7d5c24b41539bff8e2c536f2991b28d177cd429ddfb6ce6cfc079720efa40",
       "widened": false,
       "excerpts": [
         {

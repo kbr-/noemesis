@@ -12,16 +12,16 @@
   {
     "original_path": "logs/r04_pc_duality_20260915-030a238778.output.txt",
     "canonical_path": "results/r04_pc_duality_20260915/linear-verification.txt",
-    "sha256": "5cf9a6eb6e4a79523ef8ccda6180748e7e839aadcea1179572a6ce5de1ce2803"
+    "sha256": "1df4d95e05248b197f70f31d4750f8ecb5a4d806e5ed1bd2485f089cf81e1b31"
   },
   {
     "original_path": "logs/r04_pc_duality_20260915-910682aa96.output.txt",
     "canonical_path": "results/r04_pc_duality_20260915/lean-verification.txt",
-    "sha256": "9e0c000656064439026b5a1c98bbd262efd59a54719f4f5722e5683728f12d0b"
+    "sha256": "445943e07ef265db75c4783dad5ef14da823444a306e85cccd2703c7f282ac89"
   },
   {
     "original_path": "logs/r04_pc_duality_20260915-c597b1ce71.output.txt",
     "canonical_path": "results/r04_pc_duality_20260915/linear-verification-final.txt",
-    "sha256": "bc4e5e9418623b0058ae2f4dfdf54a62b5512d4e2b130d47c8f8e93bb2dfa1aa"
+    "sha256": "fc01cc92e58d91a2021e451dcc60a4b407952ce8f6ce032512a458ba4ca2c32a"
   }
 ]

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/conditioned_bit_quotient_20260913_110/README.md",
-      "bytes": 2581,
-      "sha256": "cd4fb1c1e4d16c7ba24bf7999e8a6880d30e23bfdea64666d7efcf49813462ed"
+      "bytes": 2576,
+      "sha256": "c446c8b2e88d9af57c5645457210af45d6d7fac212c0b1cfe65684224b327658"
     },
     {
       "path": "research/results/conditioned_bit_quotient_20260913_110/quotient-checks.jsonl",

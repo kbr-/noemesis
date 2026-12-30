@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/binary_restriction_goal_review_20261012/claim-spec.json",
-      "bytes": 3714,
-      "sha256": "03dc876e3e4b9d2dec8f75440ea62abf2e11a081a5bfa54ed2232efb81c89c22"
+      "bytes": 3704,
+      "sha256": "a164aaa06a3fbb5bc8f94b4d893742178fe580291e455e5424cbd2af215655dc"
     },
     {
       "path": "research/results/binary_restriction_goal_review_20261012/entry.html",
-      "bytes": 35226,
-      "sha256": "ca6540f2bbbe997348d0b7a2207893cc042357480aaaadfe41905ee3c5e1fcd2"
+      "bytes": 35216,
+      "sha256": "12b0f1c82e59eaa0885f80acd22d3b4feeb3f5e7c72481a6fbe1501666cc5798"
     },
     {
       "path": "research/results/binary_restriction_goal_review_20261012/review.txt",

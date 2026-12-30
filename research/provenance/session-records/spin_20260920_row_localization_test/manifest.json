@@ -2,7 +2,7 @@
   {
     "original_path": "logs/spin_20260920_row_localization_test.jsonl",
     "archived_path": "session.jsonl",
-    "sha256": "2d02e9b22fd59504df40bbc59cde897e0ad6bc386d2c1f0548a86283fecb6c64"
+    "sha256": "76e2361b18a96f922e5168acc8ad800a03b4de7bc75ea5e3fbaefc97ee06cada"
   },
   {
     "original_path": "logs/spin_20260920_row_localization_test.summary.json",
@@ -22,7 +22,7 @@
   {
     "original_path": "logs/spin_20260920_row_localization_test-693d7b07d1.output.txt",
     "archived_path": "outputs/spin_20260920_row_localization_test-693d7b07d1.output.txt",
-    "sha256": "05ed7d3d2dcc882020d33be53aff4f9dd62528e707fc35b2e97dd2500b46645b"
+    "sha256": "7a617d519054adbab5e67a29d6a5999f6a791c15b72165a55a260ca9276b6acc"
   },
   {
     "original_path": "logs/spin_20260920_row_localization_test-026e472953.output.txt",

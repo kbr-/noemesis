@@ -3,23 +3,23 @@
   "files": [
     {
       "path": "formalization/claims/AffineBlockRestriction.lean",
-      "bytes": 6474,
-      "sha256": "06725776da89c70c95e849e9822c359761227c5a39a41e65866641825402d7f4"
+      "bytes": 6464,
+      "sha256": "048f95b0f55223d1e2de7d1afabd7c8c1e646f2d392178b97cf818f0d4509935"
     },
     {
       "path": "formalization/claims/CommonAffineRestrictionKernel.lean",
-      "bytes": 9209,
-      "sha256": "5d84142b162fe1329edc86e57376ebc8fc0f8ef0682afe9205906cbfc2c715f0"
+      "bytes": 9199,
+      "sha256": "a5d88f2682ef25c302a77f53746335520faf203ffe0ad919c134581325cbffe6"
     },
     {
       "path": "research/results/r15_assembly_20260915_02/block-restriction-verification.txt",
-      "bytes": 3058,
-      "sha256": "d1ecaef11cfc06d86050719a54d5b40126f3ec1e858e77eb835a57d37cb138a8"
+      "bytes": 3048,
+      "sha256": "676e413b8477ca18048d7894a6cc70ee6e7218dc57db8b46b7efa9ae155ec6e9"
     },
     {
       "path": "research/results/r15_assembly_20260915_02/kernel-verification-complete.txt",
-      "bytes": 5525,
-      "sha256": "2bbc42d7af4089bab7f3acaaf9d6ed39b7a02519a25eeb94e6df7a4bfbb7c970"
+      "bytes": 5515,
+      "sha256": "7a42afccebe557abe214c308d888a387e3d47b4f541123afc443b8c6a2b547f9"
     },
     {
       "path": "research/results/r15_assembly_20260915_02/scope.md",

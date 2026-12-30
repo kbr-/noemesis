@@ -14,7 +14,7 @@ and review-status wording without changing its mathematics. `reviewed-files.json
 identifies the reviewed TeX files and resulting PDF by SHA-256, so these unstaged
 edits are not misleadingly attributed to a new commit.
 All project Lean sources and dependency pins are unchanged from published
-[`54f0937`](https://github.com/kbr-/math-research/tree/54f09378e97465522b7f1caf115f90ad1faa7a57).
+[`54f0937`](https://github.com/kbr-/noemesis/tree/54f09378e97465522b7f1caf115f90ad1faa7a57).
 The permanent Lean links therefore still identify the checked mathematical sources.
 
 The review reused the completed route, its per-claim scope records and the
@@ -78,7 +78,7 @@ See the [official validation guide](https://lean-lang.org/doc/reference/latest/V
 ## Primary-literature refresh
 
 This bounded search on 15 September 2026 updates the earlier
-[publication audit](https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict).
+[publication audit](https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict).
 It reviewed primary report/publisher abstracts, revision metadata and author
 publication listings; it did not reread every cited proof or establish exhaustive
 novelty. Queries included “resolution over parities bit pigeonhole principle

@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "research/results/binary_tree_weight_20261015/claim-report.json",
-      "bytes": 7228,
-      "sha256": "6d68b92ee1898c9403116429bbba0a8ae8c0d74124c545fab69ed97e0a5d01d2"
+      "bytes": 7223,
+      "sha256": "f7591c3569903049cb305faf9d3a610e885e057f0fb8aa0949b416c12c306351"
     },
     {
       "path": "research/results/binary_tree_weight_20261015/claim-request.json",
-      "bytes": 39827,
-      "sha256": "6f9cd273b139ef9616961ffff6dec327151d94b0d7f52606cb5347bd142d9b02"
+      "bytes": 39627,
+      "sha256": "f6bf28063b14fbd8253c71ecfaff055a5aff2fccad0ba7835c89e9d75b362a5a"
     },
     {
       "path": "research/results/binary_tree_weight_20261015/claim-spec.json",
-      "bytes": 5461,
-      "sha256": "df6a5c097b3116c6e4a609b850a0d1e1a02f4e1c07b20c99bf1bf5384cdc2c0e"
+      "bytes": 5451,
+      "sha256": "9a8e5a52948ec8d81f876fcfbfc481294eb301b72cc872a6b4e950e15ff95977"
     },
     {
       "path": "research/results/binary_tree_weight_20261015/dependency-affine.html",
@@ -33,8 +33,8 @@
     },
     {
       "path": "research/results/binary_tree_weight_20261015/dependency-statements.html",
-      "bytes": 7855,
-      "sha256": "f5e6399d3178cd9bbfd38f1f92ab93b9e0e3a5461e2b2fc5a072553d928d4c54"
+      "bytes": 7815,
+      "sha256": "5bc201cd5edce1c1f329183dfc33822413914a941dca66bce3bb3895f09965a7"
     },
     {
       "path": "research/results/binary_tree_weight_20261015/dependency-weighted.html",

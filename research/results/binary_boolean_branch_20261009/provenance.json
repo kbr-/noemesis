@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_boolean_branch_20261009/claim-spec.json",
-      "bytes": 3476,
-      "sha256": "c96053692244dd41863db69b8959755cd3c0d4c380cb495ce61f3feca4e6810a"
+      "bytes": 3466,
+      "sha256": "c38f5f416197dfe8396eacc5e47dd9f795c11e1901f3b7896edd266b5658adcd"
     },
     {
       "path": "research/results/binary_boolean_branch_20261009/entry.html",

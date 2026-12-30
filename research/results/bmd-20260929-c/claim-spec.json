@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Binary-face Weierstrass points](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-binary-face-weierstrass)",
+    "record": "[Binary-face Weierstrass points](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-binary-face-weierstrass)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-binary-face-weierstrass",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20260929-c/provenance.json"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-binary-face-weierstrass",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20260929-c/provenance.json"
     ],
     "label": "Binary-face Weierstrass points"
   },

@@ -1,6 +1,6 @@
 /-
 Claim: lem:affine-clause-basis-compression
-Source: https://kbr.is-a.dev/math-research/#lean-affine-clause-basis-compression
+Source: https://kbr.dev/noemesis/#lean-affine-clause-basis-compression
 Scope: Every finite binary affine clause has a semantically equivalent subclause with at most dim(V)+1 literals; no satisfiability hypothesis is needed.
 Declarations: MathResearch.affine_clause_basis_compression MathResearch.affine_clause_registry_compression
 -/

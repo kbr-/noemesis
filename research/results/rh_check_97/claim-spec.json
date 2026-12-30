@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Riesz mean formula from one premise](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-riesz-formula-one-premise)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-riesz-formula-one-premise"],
+    "record": "[Riesz mean formula from one premise](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-riesz-formula-one-premise)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-riesz-formula-one-premise"],
     "label": "The explicit formula for the Riesz mean from the real-part identity for xi'/xi alone, and the tilted reach in two strata"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

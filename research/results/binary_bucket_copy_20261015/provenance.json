@@ -28,8 +28,8 @@
     },
     {
       "path": "research/results/binary_bucket_copy_20261015/claim-spec.json",
-      "bytes": 5813,
-      "sha256": "bcd937c81af52336984fffef61ac1578177a79ee9f5bfb131186f5860a5e22f1"
+      "bytes": 5803,
+      "sha256": "3aa8df5321db3933540606117a10b6db31c35f4b2815422d563fe9da9db3e059"
     },
     {
       "path": "research/results/binary_bucket_copy_20261015/initial-output.txt",

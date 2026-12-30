@@ -1,7 +1,7 @@
 # MOD recursion with current PC value interfaces
 
 The full analytic proof is in the
-[12 September notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-virtual-mod-recursion).
+[12 September notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-virtual-mod-recursion).
 This extends the previous conditional Boolean-frame compiler to the recorded
 MOD recursion and empty cases. It does not construct a normalized coefficient
 assignment, remove the six schema blocks, or supply strict leaf support.

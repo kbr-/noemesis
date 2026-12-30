@@ -1,6 +1,6 @@
 # Cubic branch-budget refinement
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-20-cubic-branch-budget-refinement)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-20-cubic-branch-budget-refinement)
 checks the finite quadratic endpoint with selector degree and log branch inventory
 of order n^epsilon for every fixed epsilon<1/13. It derives a larger sufficient
 cubic-rank range, c_* log n for a small absolute constant, using the unchanged

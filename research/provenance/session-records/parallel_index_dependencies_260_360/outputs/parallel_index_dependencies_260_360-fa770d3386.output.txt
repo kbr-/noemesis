@@ -3,7 +3,7 @@ POSITION 350 audit:recent-MP-retained-source-scope
 Summary: The nonzero independent affine antecedent application is vacuous for original level-one MP theorem boundaries in the selected direct simulation
 Assessment: Dated source-application correction; conditional algebraic theorems and finite checks remain valid
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#recent-MP-source-application-scope
+Source: https://kbr.dev/noemesis/#recent-MP-source-application-scope
 9673: In an actual literal implication \(\neg\varphi\vee\psi\) at original structural level one, the antecedent \(\varphi\) has level zero: its occurrence is under the new outer OR, and negation does not increase the structural level. In the assumption-free theorem proof, Section 1 gives \(a=0\). The implication itself is a theorem, so Section 2 removes its level-one OR block. If \(\psi\) begins directly with OR at that level, its theorem boundary is likewise removable.
 9674: Consequently the recent independent-affine-antecedent theorem is a valid conditional algebraic statement, but its nonzero independent antecedent hypothesis is not realized by these original level-one MP boundaries in the selected direct theorem simulation. Its suggested source application is vacuous for that subclass. The mixed coefficient identity is also correct for its stated formal inputs; the nonzero affine-antecedent examples must not be described as essential instances of those theorem boundaries.
 9675: This is not a retraction of the faithful-pair theorem, the coefficient-space criteria, the shared-support restriction theorem, or their exact finite applications. They remain potential tools for other retained objects. What is withdrawn is the inference that covering this particular MP pattern advances coverage of the hard original level-one theorem boundaries.
@@ -20,7 +20,7 @@ POSITION 351 note:retained-affine-subspace-source-objects
 Summary: Nonconstant proper level-one ORs represent affine-subspace indicators; comparisons and higher-level value uses remain after theorem-boundary cleanup
 Assessment: Source-object clarification with an existing equal-span comparison example; no essential-support claim
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#retained-affine-subspace-objects
+Source: https://kbr.dev/noemesis/#retained-affine-subspace-objects
 9679: A nonconstant proper original level-one OR subformula need not be a theorem. Its affine common-zero set
 9680: \[ Z_G=\{x:g_i(x)=0\text{ for every }i\} \]
 9683: is a nonempty proper affine subspace, after zero/unit cleanup. With the source's TRUE-by-zero convention, its exact Boolean value is the indicator of \(Z_G\). Its ENS product is the algebraic approximation of that value, not automatically the same polynomial function on arbitrary coefficient assignments. Proper comparisons, Booleanity witnesses, MOD combinations, and higher-level inputs can use these blocks. They do not inherit theorem proofs merely by occurring inside a proved formula.
@@ -40,11 +40,11 @@ POSITION 352 cor:binary-source-domain-and-copy-cleanup
 Summary: Binary source Booleanity modules can use domains only; the affine quotient/packing passes preserve NS degree, and canonical equal-flat comparisons have zero targets
 Assessment: Working source application of existing domain, span, and packing identities; residual affine ranks exceed 2h
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#binary-source-companion-support-cleanup
+Source: https://kbr.dev/noemesis/#binary-source-companion-support-cleanup
 9723: Source-support consequence. In the binary direct NS construction, replace an OR-Booleanity module \(P^2-P=-\sum_iU_iE_i\) by its domain-only certificate. Multiplying either module by its source context preserves the same degree budget. Thus companion contributions arising solely from Booleanity can be omitted without increasing the supplied NS ceiling. This is a new use of the recorded domain argument, not a new Booleanity theorem. It does not remove companions used for value or comparison statements.
 9724: For compact source circuits the existing Frobenius witness construction also uses only domains: \(\Phi(A+B)=\Phi(A)+\Phi(B)\) and \(\Phi(AB)=B^2\Phi(A)+A\Phi(B)\), where \(\Phi(T)=T^2-T\). Its structural degree bounds fit the source majorants. Ordinary Boolean division gives the sharper actual-degree existence statement above; a cancellation in an arbitrary circuit is not by itself a bound on its formal degree.
 Blocks: 2/5; 0 additional signal blocks omitted.
-Source: https://kbr.is-a.dev/math-research/#proper-affine-source-normal-form
+Source: https://kbr.dev/noemesis/#proper-affine-source-normal-form
 9728: Equal-span sharing. For a common affine basis \(F\), write each tuple as \(G_b=L_bF\). Choose a constant matrix \(M_b\) with \(L_b^{\mathsf T}M_b=I\), and send its coefficient vector in each row to \(M_bS\), using common canonical coefficients \(S\). Every product becomes \(P_F\), every companion image is a constant combination of \(F_jP_F\), and every coefficient field image is a constant combination of \(S_j^2-S_j\). All nonzero affine companions retain their ceiling \(2h+1\); field images fit degree two. The whole map is affine, including when applied to later inputs. This is the affine special case of the existing quotient operation, not elimination of the canonical block.
 9735: After these selected passes, the remaining original level-one spans are distinct, exclude one, and have rank \(r>2h\). They correspond to nonempty proper affine zero spaces. Because a consistent affine zero set determines its affine vanishing span, equal-flat level-one copies can use the same canonical product. Their equality target is then identically zero, so the source can omit that entire known comparison module, including its contextual multiples. This does not assert that arbitrary input differences vanish or that all comparison contributions disappear.
 9736: Other PHP-specific normalizers or restrictions may remove more blocks. The statement describes the passes just specified, not essential survival under every possible transformation. Later inputs are always the actual specialized polynomials; they are not renumbered and declared affine.
@@ -60,7 +60,7 @@ POSITION 353 prop:proper-OR-union-complete-support
 Summary: The actual proper OR-union comparison has a collected cofactor -P_2*U_i^0 with nonzero two-foreign-block extraction f_i^(h-1)*f_k^h and a degree-6h companion term
 Assessment: Exact refinement of the existing source OR-comparison certificate; no essential global-support assertion
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#proper-OR-union-complete-support
+Source: https://kbr.dev/noemesis/#proper-OR-union-complete-support
 9739: The source's OR comparison is an already proved identity, not a new formula. Take disjoint index sets \(I_1,I_2\), \(I_0=I_1\cup I_2\), affine inputs \(f_i\), and independent coefficient blocks with products \(P_0,P_1,P_2\), prefixes \(U_i^b\), and companions \(E_{b,i}=f_iP_b\). Its collected local certificate is
 9740: \[ \begin{aligned} P_0-P_1P_2={}&\sum_{i\in I_1}U_i^1E_{0,i} +\sum_{k\in I_2}P_1U_k^2E_{0,k}\\ &-\sum_{i\in I_1}P_2U_i^0E_{1,i} -\sum_{k\in I_2}P_1U_k^0E_{2,k}. \end{aligned} \tag{PROPER-union} \]
 9758: These are coefficients of an actual proper source-comparison module after collecting its individual companion coefficients, not an invented nonzero theorem antecedent. The three-block coefficients of the entire polynomial identity still cancel, as they must. No claim is made that this local term survives every possible global certificate rewrite, or that higher-component values must be nonzero; the first-band justification for omitting their equations simply does not apply.
@@ -75,7 +75,7 @@ POSITION 354 thm:proper-OR-union-NS-degree-six
 Summary: At h=1, two affine input tuples with jointly independent linear parts and at least three inputs each have OR-union comparison target of minimum NS degree six over Boolean domains and the three complete ENS blocks
 Assessment: Computer-assisted theorem: explicit degree-six certificate, full degree-five separation for ranks 3+3, and a degree-preserving restriction argument; not a PHP-base claim
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#proper-OR-degree-six
+Source: https://kbr.dev/noemesis/#proper-OR-degree-six
 9762: Computer-assisted degree theorem. Over the Boolean domain base alone, let \(h=1\), let each child tuple consist of three independent coordinate inputs, and let the union tuple contain all six. Use all twelve companions and all Boolean equations in the resulting eighteen variables. The target
 9763: \[ T=P_0-P_1P_2 \]
 9768: Lower-bound certificate. After degree-complete Boolean reduction, degree-five polynomials have the \(12{,}616\) squarefree monomials in eighteen variables as a basis. Every original companion has degree three, so its allowed cofactors have degree at most two. It suffices to take the \(172=1+18+\binom{18}{2}\) squarefree cofactors for each of twelve companions, giving \(2{,}064\) rows. Replacing a nonsquarefree cofactor by its Boolean reduction contributes only Boolean multiples through the same degree five; no PC reuse is included.
@@ -89,7 +89,7 @@ POSITION 355 ex:proper-OR-source-interface-certificates
 Summary: Rank-3/5 child examples above the packing threshold verify 68 support equations and six domain-only Booleanity certificates; the degree-five span has rank 1450 in 12616 coordinates and separates the union target
 Assessment: Complete ordinary-polynomial and exact NS elimination evidence; h=2 has only the displayed degree-twelve upper bound
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#proper-OR-source-interface-checks
+Source: https://kbr.dev/noemesis/#proper-OR-source-interface-checks
 9784: The reproduction record describes the complete ordinary source and domain certificates and the degree-five separation certificate . The checks use exact compiled arithmetic and modest protected matrix storage. No large fifty-variable degree-eleven space was constructed, and no PHP refutation was computed.
 9785: What changed. Binary Booleanity and equal-flat agreement need not contribute hard companion uses after the chosen source reductions. Proper union/intersection comparison is a concrete remaining source relation, with a real degree-six obstruction at the smallest tested accuracy. Its two-foreign-block cofactor shows why analysis must go beyond the first band. This does not yet control the whole retained family or the interactions among many such modules.
 9787: Process assessment. The existing domain, quotient, packing, and union identities were reused; testing degree-five membership resolved a concrete uncertainty about the local certificate rather than rerunning historical suites, so no framework rule was added.
@@ -102,7 +102,7 @@ POSITION 356 thm:proper-comparison-theorem-grid
 Summary: A bounded-depth parity theorem has, after the specified rank/span cleanup, a source-compatible degree-6h NS certificate on m^2+2m distinct proper affine blocks of ranks above 2h
 Assessment: Working construction for h>=2 with dense affine signals, explicit syntax barriers, and polynomial-size theorem proofs; target is selector-valued
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#proper-comparison-grid-construction
+Source: https://kbr.dev/noemesis/#proper-comparison-grid-construction
 9820: All blocks have accuracy \(h\). Their spans are distinct, exclude one, and have ranks \(r,r,2r>2h\). Every zero space is nonempty and proper. Thus none is a semantically constant theorem OR boundary, an equal-span duplicate, or eligible for the stated affine rank-packing test.
 9821: Dense realization. This need not be a literal-input family. Set \(v=2mr\), take independent old coordinates \(x_0,\ldots,x_{v-1}\), and use signals
 9822: \[ u_s=\sum_{t\ne s}x_t. \]
@@ -121,7 +121,7 @@ POSITION 357 prop:proper-comparison-collected-grid-support
 Summary: Collecting the grid certificate leaves each child cofactor as a sum of distinct union-prefix terms; selecting one union/other-child pair isolates a nonzero coefficient
 Assessment: Working exact formula, not an assertion about every alternative certificate
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#proper-comparison-collected-support
+Source: https://kbr.dev/noemesis/#proper-comparison-collected-support
 9846: This uses the previously proved exact prefix formula. The independent affine signals make the displayed ordinary polynomial nonzero; its Boolean reduction is nonzero as well. Thus every \((i,j)\) contributes a genuine two-foreign-block support even after collecting all the modules. Each child cofactor has degree exactly \(4h-1\), and its nonzero companion multiple has degree \(6h\). The target itself has degree \(4h\). These are degrees of this supplied certificate, not minimum-degree claims for the global target.
 9847: The construction provides a complete factored certificate: one verified local template per \((i,j)\), injective variable renamings for its child/union coefficient scopes, the common old affine coordinate change, and the collected sums (GRID-collected). Expanding every local polynomial again is unnecessary. No assumption that a local coefficient survives arbitrary later proof rewrites is made.
 Blocks: 2/6; 0 additional signal blocks omitted.
@@ -133,7 +133,7 @@ POSITION 358 thm:proper-comparison-grid-separator
 Summary: The specified child-weighted comparison graph has minimum balanced separator ceil(2m/3), and meeting every comparison triple needs m blocks
 Assessment: Working elementary graph proof; generic source height does not imply a small separator for this registry
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#proper-comparison-separator-bound
+Source: https://kbr.dev/noemesis/#proper-comparison-separator-bound
 9851: Working graph bound. The minimum balanced-separator cost is
 9852: \[ \left\lceil\frac{2m}{3}\right\rceil. \]
 9855: Proof. Suppose \(t\) children and \(u\) union vertices are deleted, with \(t+u<m\). Contracting each remaining two-edge child path gives a complete bipartite graph on the remaining children with at most \(u\) edges missing. Both sides contain more than \(u\) vertices. At most \(u\) vertices on either side touch a missing edge, so there is a vertex on each side adjacent to the whole opposite side. All remaining children are therefore connected. Their component has weight \(2m-t\). A deletion set of size less than \(\lceil2m/3\rceil\) leaves that weight above \(4m/3\), so it is not balanced. Conversely deleting \(\lceil2m/3\rceil\) children from the \(A\) side leaves total child weight at most \(4m/3\), proving the bound.
@@ -147,7 +147,7 @@ POSITION 359 prop:proper-comparison-fixed-target-necessity
 Summary: Omitting any whole block from the displayed grid system admits a Boolean model with T_m=1, so every block is needed to derive that fixed target at any degree
 Assessment: Working semantic NS/PC nonderivability; additional axioms or a target-changing transformation are outside the claim, and T_m is not the PHP target one
 Orientation only: selected excerpts do not establish proof readiness.
-Source: https://kbr.is-a.dev/math-research/#proper-comparison-fixed-target-essentiality
+Source: https://kbr.dev/noemesis/#proper-comparison-fixed-target-essentiality
 9860: Let \(\Gamma_m\) consist of Boolean equations for all old and coefficient variables and all companions of the displayed \(m^2+2m\) blocks. If the companions of any one block are removed, while its coefficient domains and every other block are retained, then \(T_m\) is no longer a consequence, at any degree, even in PC. This is a semantic necessity statement for the specified system and fixed target.
 9861: Proof by explicit countermodels. The independent affine signals can take any prescribed Boolean values. Call a tuple zero if all its inputs are zero, and nonzero otherwise. A zero tuple always has product one. For any nonzero retained tuple, choose one nonzero input, put coefficient one at that input in the first row, and set all other coefficients to zero. Its product is zero and all its companions hold. Set every coefficient of the omitted block to zero, giving its product one. Then use the following old signal values:
 9867: All variable assignments are Boolean, every retained companion vanishes, and the missing block has a nonzero input. Each countermodel disproves derivability of the target from the reduced system. The dense realization causes no problem because its old coordinate map is invertible.

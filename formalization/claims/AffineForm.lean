@@ -1,6 +1,6 @@
 /-
 Claim: lem:affine-form-polynomial-interface
-Source: https://kbr.is-a.dev/math-research/#lean-affine-form-polynomial-interface
+Source: https://kbr.dev/noemesis/#lean-affine-form-polynomial-interface
 Scope: Canonical finite affine coefficient forms, their faithful ordinary polynomial representation and bridge from AffineMap; degree at most one over any field.
 Declarations: MathResearch.affinePolynomial_eval MathResearch.affinePolynomial_degree MathResearch.affineValue_ext MathResearch.affinePolynomial_injective MathResearch.affineFormOfMap_value MathResearch.affineFormOfMap_polynomial_eval MathResearch.affinePolynomial_unit
 -/

@@ -11,13 +11,13 @@
         "id": "lem:pair-occupancy",
         "summary": "Pair occupancy: in the charged character window (any graph, multigraphs included), for s vectors psi_i of support exactly two on pairwise disjoint edge pairs, W their span, pi the largest number of paired edges at a vertex, beta_W = 2 sqrt(K/(m - s)) and eta_W = (1 + 2 beta_W^(epsilon - pi))^n - 1, if 2K + 2s <= 2D and 4K < m - s then the number q_W(K) of cosets of the cut space plus W met by the support-K ball satisfies (1 - eta_W) B_(m-s)(K) <= q_W(K) <= B_(m-s)(K): each pair is one merged coordinate of the quotient by W, whose nonzero classes have representatives of support one, and the cut of a small potential keeps at least (epsilon - pi) times its support of unpaired edges, so good classes lie in distinct cosets.",
         "assessment": "Working proof by the good-character union bound of lem:high-incidence-occupancy run on the classes of the quotient by W, the paired edges discarded.",
-        "record": "[Pair occupancy](https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy)",
+        "record": "[Pair occupancy](https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "artifacts": []
         },
@@ -31,7 +31,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": "The rank profile of the products inside one sector, starting with sectors whose good representative touches no pair."
         }
@@ -41,7 +41,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         },
@@ -49,7 +49,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         },
@@ -57,7 +57,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         },
@@ -65,7 +65,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         },
@@ -73,7 +73,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         }
@@ -84,13 +84,13 @@
         "id": "cor:pair-sector-bounds",
         "summary": "Pair sector bounds: in lem:pair-occupancy's setting with pi < epsilon, for a nonzero P in the span of the characters of W of support at most e, K + e <= D, with c(k) the rank of f -> R_D(P f) on degree <= k and c_C(k) that rank on the characters of support <= k of a coset C of B + W: (i) c(k) = sum_C c_C(k) (lem:cut-code-sectors with S = (W+B)/B); (ii) 1 <= c_C(k) <= min(n_C(k), 3^s), W meeting B only in 0, so q_W(k) <= c(k) <= min(h(k), 3^s q_W(k)) for k <= K; (iii) the two ratio bounds these give, 3^s q_W(K-d)/q_W(K) and h(K-d)/q_W(K), exceed h(K-d)/h(K) by at least 3^s (1 - eta_W)(1 - eta_occ) and (1 - eta_occ)(1 - q) e^(sK/m), q = K/(2(m-s-K+1)), using that ball ratios B_n'(k-d)/B_n'(k) do not fall when coordinates are removed. (i) and (ii) need only K + e <= D, s <= D and pi < epsilon; (iii) also needs the lemma's hypotheses at levels K-d and K and eta_occ < 1. On the power-growing charged family, for D/2 < s <= D - K and pi <= Delta/8, both factors are N^(Omega(n)), so these two bounds built from c_C >= 1 cannot give the decisive test's yes outcome; a block form combining the counts with the ranks of P inside the sectors is not covered.",
         "assessment": "Working composition of lem:cut-code-sectors, lem:cut-code-classes, the new lemma and lem:cut-ball-occupancy, with an elementary ball-ratio monotonicity.",
-        "record": "[Pair occupancy](https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy)",
+        "record": "[Pair occupancy](https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "artifacts": []
         },
@@ -104,7 +104,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": "The rank profile of P inside the sectors whose good representative touches no pair, a question in the group algebra of F_3^s."
         }
@@ -114,7 +114,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         },
@@ -122,7 +122,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         },
@@ -130,7 +130,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         },
@@ -138,7 +138,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         },
@@ -146,7 +146,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
           ],
           "next_action": null
         }
@@ -157,13 +157,13 @@
         "id": "lem:high-incidence-occupancy",
         "summary": "High-incidence occupancy: in the charged character pseudoideal window (edge expansion epsilon, max(4,2Delta) <= D < epsilon n/8), on any graph (multigraphs included), let T be an edge set with |T| = tau, K + tau <= D and 4K < m - tau, and V_hi any vertex set with h = |V_hi|. Let theta be the largest number of edges of T at a vertex outside V_hi and mu the largest number of edges off T joining a vertex outside V_hi to V_hi, with theta + mu < epsilon. With beta_T = 2 sqrt(K/(m - tau)) and eta_hi = 3^h((1 + 2 beta_T^(epsilon - theta - mu))^n - 1), the number q_T(K) of cosets of the cut space plus F_3^T met by the support-K ball satisfies q_T(K) >= 3^(-h)(1 - eta_hi) B_(m-tau)(K), vacuous when eta_hi >= 1. Potentials split into parts on and off V_hi; a nonzero part off V_hi forces a cut meeting (epsilon - theta - mu) times its support of off-T edges, so each coset holds at most 3^h good characters. In a simple graph, V_hi = the vertices with more than theta edges of T gives mu <= h. With V_hi empty it is lem:off-support-occupancy.",
         "assessment": "Working proof extending the union bound of lem:off-support-occupancy to mixed potentials, the step its reviewer named as unproved, passed by a fresh-context medium reviewer after corrections (simple-graph assumption removed by the count mu). No novelty is claimed.",
-        "record": "[High-incidence occupancy](https://kbr.is-a.dev/math-research/#entry-2026-10-16-high-incidence-occupancy)",
+        "record": "[High-incidence occupancy](https://kbr.dev/noemesis/#entry-2026-10-16-high-incidence-occupancy)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-high-incidence-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-high-incidence-occupancy"
           ],
           "artifacts": []
         },
@@ -177,7 +177,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-high-incidence-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-high-incidence-occupancy"
           ],
           "next_action": "Use in a relative level comparison for components on axiom stars."
         }
@@ -187,7 +187,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-high-incidence-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-high-incidence-occupancy"
           ],
           "next_action": null
         },
@@ -195,7 +195,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-high-incidence-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-high-incidence-occupancy"
           ],
           "next_action": null
         },
@@ -203,7 +203,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-high-incidence-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-high-incidence-occupancy"
           ],
           "next_action": null
         },
@@ -211,7 +211,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-high-incidence-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-high-incidence-occupancy"
           ],
           "next_action": null
         },
@@ -219,7 +219,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Local tuple ratio: new relationship with lem:local-tuple-ratio. Star closure ratio: new relationship with lem:exposed-vertex-occupancy. Exposed degree occupancy: new relationship with lem:exposed-degree-occupancy. Pair occupancy: new relationship with lem:pair-occupancy.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-high-incidence-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-high-incidence-occupancy"
           ],
           "next_action": null
         }
@@ -230,13 +230,13 @@
         "id": "lem:exposed-degree-occupancy",
         "summary": "Exposed degree occupancy: in lem:high-incidence-occupancy's charged character window (any graph, multigraphs included), for an edge set T, |T| = tau, with 2K + tau <= 2D and 4K < m - tau, and any vertex set V_hi, let theta(u) and mu(u) be the numbers of edges of T at u and of off-T edges from u to V_hi (u outside V_hi), nu = max_u (theta(u) + 2 mu(u)), X_0 the exposed vertices (those of V_hi with an off-T edge), and for x in X_0 g(x) = s(x) - kappa(x), its off-T edges minus those ending in V_hi (loops counted there). Then q_T(K) >= (1 - eta_ex) B_(m-tau)(K) with eta_ex = (1 + 2 beta_T^(epsilon - nu))^n prod_(x in X_0) (1 + 2 beta_T^(g(x))) - 1, beta_T = 2 sqrt(K/(m - tau)): a potential's nonzero values at exposed vertices are charged by their own off-T edges, d'_s >= (epsilon - nu) sigma + sum_(x in X) g(x), so a coset holds at most one good character and no factor 3^(h') is paid; eta_ex < 1 forces epsilon > nu and every g(x) >= 1. Closing any Y of X_0 (T_Y = T with the off-T edges at Y) gives q_T(K) >= q_(T_Y)(K) >= (1 - eta_Y) B_(m - tau_Y)(K) under 2K + tau_Y <= 2D, the star closure route at Y = X_0.",
         "assessment": "Working proof by lem:high-incidence-occupancy's argument with a second disjoint family of cut edges at the exposed vertices, per vertex, under the weaker 2K + tau <= 2D its collision step needs.",
-        "record": "[Exposed degree occupancy](https://kbr.is-a.dev/math-research/#entry-2026-10-17-exposed-degree-occupancy)",
+        "record": "[Exposed degree occupancy](https://kbr.dev/noemesis/#entry-2026-10-17-exposed-degree-occupancy)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-exposed-degree-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-exposed-degree-occupancy"
           ],
           "artifacts": []
         },
@@ -250,7 +250,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-exposed-degree-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-exposed-degree-occupancy"
           ],
           "next_action": "The decisive test's per-pair occupancy for cosets of the cut space plus the span of disjoint pair exponents."
         }
@@ -260,7 +260,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-exposed-degree-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-exposed-degree-occupancy"
           ],
           "next_action": null
         },
@@ -268,7 +268,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-exposed-degree-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-exposed-degree-occupancy"
           ],
           "next_action": null
         },
@@ -276,7 +276,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-exposed-degree-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-exposed-degree-occupancy"
           ],
           "next_action": null
         },
@@ -284,7 +284,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-exposed-degree-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-exposed-degree-occupancy"
           ],
           "next_action": null
         },
@@ -292,7 +292,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Pair occupancy: new relationship with lem:pair-occupancy.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-17-exposed-degree-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-17-exposed-degree-occupancy"
           ],
           "next_action": null
         }
@@ -303,13 +303,13 @@
         "id": "lem:off-support-occupancy",
         "summary": "Off-support occupancy: in the charged character pseudoideal window (edge expansion epsilon, max(4,2Delta)<=D<epsilon n/8), let T be an edge set with |T|=tau and at most theta<epsilon edges of T at every vertex, and K+tau<=D. With beta_T=2 sqrt(K/(m-tau))<1 and eta_T=(1+2 beta_T^(epsilon-theta))^n-1, the number q_T(K) of cosets of the cut space plus F_3^T met by the support-K ball satisfies q_T(K)>=(1-eta_T) B_{m-tau}(K) >= (1-eta_T)(1-tau/(m-K))^K B_m(K). Consequently, in cor:edge-supported-error-ratio, for T also of bounded incidence, c(K-d)/c(K) <= (1-tau/(m-K))^(-K)/(1-eta_T) times B_m(K-d)/B_m(K), a factor at most e^(tau K/(m-K-tau))/(1-eta_T), polynomial in the inventory M when tau K/m = O(log M). Without the incidence bound the stated form fails by a constant factor: if T holds all but one edge f at a vertex v, the cut of 1_v is +-e_f off T. Error components touching a vertex axiom have incidence at least epsilon and fall outside the lemma.",
         "assessment": "Working proof passed by a fresh-context medium reviewer, adapting the union bound of lem:cut-ball-occupancy to characters supported off T, with the small-potential step proved inline by the level-set argument and the incidence condition keeping off-T cut supports at least (epsilon-theta) times the potential size. On the power-growing family m/K is bounded, so the polynomial range is still tau=O(log M); components touching an axiom are not covered.",
-        "record": "[Off-support occupancy](https://kbr.is-a.dev/math-research/#entry-2026-10-16-off-support-occupancy)",
+        "record": "[Off-support occupancy](https://kbr.dev/noemesis/#entry-2026-10-16-off-support-occupancy)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-off-support-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-off-support-occupancy"
           ],
           "artifacts": []
         },
@@ -323,7 +323,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-off-support-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-off-support-occupancy"
           ],
           "next_action": "Prove a count tolerating full vertex stars (quotient first by the high-incidence vertex cuts), or decide whether degree gaps d=Omega(k Delta) are available in the window."
         }
@@ -333,7 +333,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-off-support-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-off-support-occupancy"
           ],
           "next_action": null
         },
@@ -341,7 +341,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-off-support-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-off-support-occupancy"
           ],
           "next_action": null
         },
@@ -349,7 +349,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-off-support-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-off-support-occupancy"
           ],
           "next_action": null
         },
@@ -357,7 +357,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-off-support-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-off-support-occupancy"
           ],
           "next_action": null
         },
@@ -365,7 +365,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. High-incidence occupancy: new relationship with lem:high-incidence-occupancy. Star closure ratio: new relationship with cor:star-closure-ratio. Affine gap ratio: new relationship with cor:affine-gap-error-ratio. Pin transfer cost: new relationship with cor:pin-transfer-cost. Exposed degree occupancy: new relationship with lem:exposed-degree-occupancy. Pair occupancy: new relationship with lem:pair-occupancy.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-off-support-occupancy"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-off-support-occupancy"
           ],
           "next_action": null
         }
@@ -376,7 +376,7 @@
         "id": "lem:cut-ball-occupancy",
         "summary": "In the charged ternary graph window max(4,2Delta)<=D<epsilon n/8, for 1<=K<=D, beta=2sqrt(K/m)<1 and eta=(1+2beta^epsilon)^n-1, actual cut-code quotient dimension h(K)>=(1-eta)sum_(j<=K)2^j binom(m,j). If beta^epsilon<=1/(8n), h(K)>B_m(K)/2.",
         "assessment": "Working union bound and distinct good-character injection using small cut representatives. Useful only for positive right side; no later weighted survival conclusion.",
-        "record": "[Affine annihilator image](https://kbr.is-a.dev/math-research/#entry-2026-10-09-affine-annihilator-image)",
+        "record": "[Affine annihilator image](https://kbr.dev/noemesis/#entry-2026-10-09-affine-annihilator-image)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -450,7 +450,7 @@
         "id": "lem:cut-collision-bound",
         "summary": "In the charged ternary quotient window, for 1<=K<=D, beta=2sqrt(K/m)<1 and eta=(1+2beta^epsilon)^n-1, the actual quotient rank h(K) is at least B_m(K)/(1+2eta), B_m(K)=sum_{j<=K}2^j binomial(m,j). Count ordered same-coset pairs in a nonincreasing-support orientation, then use Cauchy-Schwarz. The earlier no-collision lower bound remains and may be better for small eta.",
         "assessment": "Elementary second-moment extension of the existing small-cut occupancy argument. Orientation is essential; ball membership alone does not force half-boundary overlap at a smaller shell. The estimate remains positive when the old union-bound lower bound is nonpositive. No weighted-rank lower bound is asserted without further data.",
-        "record": "[Three-state coded batches](https://kbr.is-a.dev/math-research/#entry-2026-10-09-three-state-coded-batches)",
+        "record": "[Three-state coded batches](https://kbr.dev/noemesis/#entry-2026-10-09-three-state-coded-batches)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -525,13 +525,13 @@
         "id": "lem:cut-code-sectors",
         "summary": "In the charged F4 Tseitin degree-D quotient, any subgroup S of the ternary cut-code quotient defines degree-preserving character-coordinate sectors. Multiplication by a degree-e polynomial with quotient support in lambda+S maps the degree-K sector gamma into gamma+lambda when K+e<=D. Stacked ranks add across domain sectors, allowing distinct output shifts. For original errors w*b_nu,i within degw+K+degb<=D, one sector with summed error ranks below its weight rank supplies a common surviving multiplier; global strict inequality implies such a sector but is not required if one is found.",
         "assessment": "Working bounded-degree grading and kernel argument passed medium review. Isolates the existing conjunction-orbit mechanism; projections are rank-analysis maps, not proof rules. No within-sector contraction is supplied.",
-        "record": "[Cut-code sectors](https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-sectors)",
+        "record": "[Cut-code sectors](https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-sectors)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-sectors"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-sectors"
           ],
           "artifacts": []
         },
@@ -546,7 +546,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-sectors"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-sectors"
           ],
           "next_action": "Test a genuinely different quantum-syndrome linear construction against this baseline and the complete contradiction requirement."
         }
@@ -556,7 +556,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-sectors"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-sectors"
           ],
           "next_action": null
         },
@@ -564,7 +564,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-sectors"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-sectors"
           ],
           "next_action": null
         },
@@ -572,7 +572,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-sectors"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-sectors"
           ],
           "next_action": null
         },
@@ -580,7 +580,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-sectors"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-sectors"
           ],
           "next_action": null
         },
@@ -588,7 +588,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Matching projection and cost: new relationship with thm:matching-flat-projection. Chosen error sectors: new relationship with prop:weighted-sector-opening. Weighted circulation test: new relationship with prop:orbit-kernel-saturation. Weighted sector test: new relationship with cor:weighted-conjunction-sector-floor. Pair occupancy: new relationship with cor:pair-sector-bounds.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-sectors"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-sectors"
           ],
           "next_action": null
         }
@@ -599,13 +599,13 @@
         "id": "lem:cut-code-classes",
         "summary": "In the ternary Tseitin character-pseudoideal window, characters of degree<=D share a quotient coordinate iff their exponents are in the same ternary cut-code coset. Thus h(K) counts cut-code cosets meeting the support-K ball. The relative charged phases remain truncated, not a global evaluation map.",
         "assessment": "Working all-parameter majority-level-set proof, passed the sole medium reviewer.",
-        "record": "[Cut-code rank normalization](https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-rank-normalization)",
+        "record": "[Cut-code rank normalization](https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-rank-normalization)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-rank-normalization"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-rank-normalization"
           ],
           "artifacts": []
         },
@@ -620,7 +620,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-rank-normalization"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-rank-normalization"
           ],
           "next_action": "Test actual Frege gate representations and updated-weight support against the strict removal inequality; retain full original degree costs."
         }
@@ -630,7 +630,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-rank-normalization"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-rank-normalization"
           ],
           "next_action": null
         },
@@ -638,7 +638,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-rank-normalization"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-rank-normalization"
           ],
           "next_action": null
         },
@@ -646,7 +646,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-rank-normalization"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-rank-normalization"
           ],
           "next_action": null
         },
@@ -654,7 +654,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-rank-normalization"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-rank-normalization"
           ],
           "next_action": null
         },
@@ -662,7 +662,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Matching flat width: new relationship with thm:matching-flat-conjunction-width. Cut-code sectors: new relationship with lem:cut-code-sectors. Algebraic syndrome packing: new relationship with lem:character-syndrome-packing. Degree-weighted conditioning: new relationship with prop:charged-star-kernel. Cut-code ball growth: new relationship with cor:charged-growth-budget. Bounded weighted magnification: new relationship with cor:weighted-growth-floor. Chosen error sectors: new relationship with prop:prefix-sector-collapse. Actual-error goal review: new relationship with cor:charged-magnification-window. Source coverage review: new relationship with prop:compressed-character-commutator. Affine annihilator image: new relationship with lem:cut-ball-occupancy. Exposed reader cleanup: new relationship with thm:exposed-reader-cleanup. Independent feature transfer: new relationship with thm:independent-feature-transfer. Three-state coded batches: new relationship with lem:cut-collision-bound. Dense monomial profile: new relationship with prop:dense-monomial-error-profile. Extraction goal review: new relationship with prop:charged-thin-tail-obstruction. Integral source test: new relationship with cor:charged-matching-saturation. Minor pairing test: new relationship with cor:layered-translation-capacity. Paid reference rows: new relationship with thm:paid-reference-row-law. Charge affine gap: new relationship with prop:charge-affine-rank-gap. Disjoint feature transfer: new relationship with thm:disjoint-feature-transfer. Mixed feature transfer: new relationship with thm:mixed-feature-transfer. Refresh citing article evidence after unchanged sibling follow-up declarations; quotient scope unchanged. Cut support transfer: new relationship with thm:cut-support-transfer. Affine majority transfer: new relationship with thm:affine-majority-transfer. Weighted majority transfer: new relationship with thm:weighted-majority-transfer. Tree weight transport: new relationship with thm:tree-weight-transport. Leaf weight cleanup: new relationship with cor:leaf-weight-cleanup. Incidence weight cleanup: new relationship with thm:incidence-weight-cleanup. Local tuple ratio: new relationship with lem:local-tuple-ratio. Pin transfer cost: new relationship with cor:pin-transfer-cost. Coset ratio reduction: new relationship with lem:coset-ratio-reduction. Pair occupancy: new relationship with cor:pair-sector-bounds.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-cut-code-rank-normalization"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-cut-code-rank-normalization"
           ],
           "next_action": null
         }
@@ -673,13 +673,13 @@
         "id": "lem:coset-ratio-reduction",
         "summary": "Coset ratio reduction: in lem:local-tuple-ratio's window (charged character pseudoideal, e_max+K<=D, K+tau+|supp gamma_i|<=D), for a tuple whose components E_i=P_i m_(gamma_i) have P_i functions of the states of one edge set T (any incidence), with R_j the span of the images of E_i g over T-characters g of support <=j and r_j=dim R_j: (i) c(k) <= r_tau q_T(k) for k<=K, r_tau for one component the number of compatible labels where it is nonzero (at most 3^(tau-dim B_T)); (ii) if c(K)>0, for 0<=J<=K with r_J>0, c(K-d)/c(K) <= (r_tau/r_J) q_T(K-d)/q_T(K-J) = (r_tau/r_J) h_(G-T)(K-d)/h_(G-T)(K-J) (lem:pin-rank-transfer (b)), with r_tau/r_J=1 at J=j*, the least j with r_j=r_tau. (i) groups lem:local-tuple-ratio's translates by cosets of B+W, using lem:cut-code-classes; it is the decomposition into conjunctions with the exact count.",
         "assessment": "Working elementary proof; the conjunction decomposition is a recorded remark, the reduction of the ratio to the residual graph's two-level coset counts the new part.",
-        "record": "[Coset ratio reduction](https://kbr.is-a.dev/math-research/#entry-2026-10-16-coset-ratio-reduction)",
+        "record": "[Coset ratio reduction](https://kbr.dev/noemesis/#entry-2026-10-16-coset-ratio-reduction)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-coset-ratio-reduction"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-coset-ratio-reduction"
           ],
           "artifacts": []
         },
@@ -693,7 +693,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-coset-ratio-reduction"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-coset-ratio-reduction"
           ],
           "next_action": "Bound the residual two-level coset ratio for graphs that are expanders apart from low-degree vertices."
         }
@@ -703,7 +703,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-coset-ratio-reduction"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-coset-ratio-reduction"
           ],
           "next_action": null
         },
@@ -711,7 +711,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-coset-ratio-reduction"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-coset-ratio-reduction"
           ],
           "next_action": null
         },
@@ -719,7 +719,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-coset-ratio-reduction"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-coset-ratio-reduction"
           ],
           "next_action": null
         },
@@ -727,7 +727,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-coset-ratio-reduction"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-coset-ratio-reduction"
           ],
           "next_action": null
         },
@@ -735,7 +735,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Pair occupancy: new relationship with cor:pair-sector-bounds.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-coset-ratio-reduction"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-coset-ratio-reduction"
           ],
           "next_action": null
         }
@@ -746,13 +746,13 @@
         "id": "lem:local-tuple-ratio",
         "summary": "Local tuple ratio: in the charged character pseudoideal J_D (one-hot coordinates over F containing F_4, window max(4,2Delta) <= D < epsilon n/8), let every component of an error tuple of degree <= e_max be E_i = P_i m_(gamma_i) with P_i, on the one-hot domain, a function of the states of one edge set T, |T| = tau, with e_max + K <= D and K + tau + |supp gamma_i| <= D. With R_j the span of the tuples (R_D(E_i g))_i over characters g on T of support <= j, r_j = dim R_j and Delta r_j = r_j - r_(j-1), the tuple's ranks satisfy sum_(j<=k) Delta r_j q_T(k-j) <= c(k) <= sum_(j<=k) Delta r_j B_(m-tau)(k-j) for k <= K, by translating with off-T characters, which act on cut-code classes as translations with phases depending only on the class (orbit argument of thm:conjunction-quotient-rank) and carry the image into disjoint blocks of cosets of the cut space plus F_3^T. Hence, if c(K) > 0, 4K < m - tau and V_hi, h, theta, mu, eta_hi are as in lem:high-incidence-occupancy with theta + mu < epsilon and eta_hi < 1, c(K-d)/c(K) <= 3^h/(1 - eta_hi) B_(m-tau)(K-d)/B_(m-tau)(K) for 0 <= d <= K.",
         "assessment": "Working proof passed by a fresh-context medium reviewer after corrections. Its translation remark (multiplication by an exponent of small support is a linear injection on the class span, translating class supports, by the orbit phases of thm:conjunction-quotient-rank) is part of this proof. The lower bound uses least-support off-T representatives of the cosets of the cut space plus F_3^T, and the ratio uses lem:high-incidence-occupancy and the monotonicity of lem:ball-ratio-comparison. All components must live on the one edge set T; lem:component-ratio-combination handles tuples of components on different edge sets.",
-        "record": "[Local tuple ratio](https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio)",
+        "record": "[Local tuple ratio](https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "artifacts": []
         },
@@ -766,7 +766,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": "Bound components on the stars of more than Delta/8 vertices, or find one whose ratio beats canonical by more than a polynomial factor."
         }
@@ -776,7 +776,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         },
@@ -784,7 +784,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         },
@@ -792,7 +792,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         },
@@ -800,7 +800,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         },
@@ -808,7 +808,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Star closure ratio: new relationship with cor:star-closure-ratio. Affine gap ratio: new relationship with cor:affine-gap-error-ratio. Coset ratio reduction: new relationship with lem:coset-ratio-reduction. Exposed degree occupancy: new relationship with cor:exposed-degree-tuple-ratio. Pair occupancy: new relationship with cor:pair-sector-bounds.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         }
@@ -819,13 +819,13 @@
         "id": "lem:ball-ratio-comparison",
         "summary": "Ball ratio comparison: with t_i(n) = 2^i binom(n,i) and B_n(k) = sum_(i<=k) t_i(n), (i) B_n(k-d)/B_n(k) does not decrease in k for 0 <= d <= k <= n (partial sums of a log-concave sequence are log-concave); (ii) for n' = n - tau >= k >= 1, q = k/(2(n-k+1)), rho = 1 + tau/(n'-k+1) with q rho < 1 and lambda = rho(1 + q(rho-1)/((1-q rho)(1-q))), B_n'(k-d)/B_n'(k) <= lambda^d B_n(k-d)/B_n(k) for 0 <= d <= k. Removing tau coordinates raises a d-step ball ratio by about e^(tau d/(n-tau-k)), not e^(tau k/n).",
         "assessment": "Working elementary proof by log-concavity and a term-ratio comparison of consecutive partial-sum ratios.",
-        "record": "[Local tuple ratio](https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio)",
+        "record": "[Local tuple ratio](https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "artifacts": []
         },
@@ -839,7 +839,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         }
@@ -849,7 +849,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         },
@@ -857,7 +857,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         },
@@ -865,7 +865,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         },
@@ -873,7 +873,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         },
@@ -881,7 +881,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Star closure ratio: new relationship with cor:star-closure-ratio. Affine gap ratio: new relationship with cor:affine-gap-error-ratio. Pin transfer cost: new relationship with cor:pin-transfer-cost. Exposed degree occupancy: new relationship with cor:exposed-degree-tuple-ratio. Pair occupancy: new relationship with cor:pair-sector-bounds.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-local-tuple-ratio"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-local-tuple-ratio"
           ],
           "next_action": null
         }
@@ -892,13 +892,13 @@
         "id": "cor:pin-transfer-cost",
         "summary": "Pin transfer cost: for a pin of tau edges F as in lem:pin-rank-transfer (a), any short-range ratio bound obtained from c(K-d)<=h(K-d) and (a), i.e. c(K-d)/c(K)<=h(K-d)/c'(K), is at least h(K-d)/h(K) times h(K)/h_(G-F)(K) >= lambda^(-a(F)), lambda=(K+2m)/(3K+2m), a(F)=tau-dim B_F >= (1-1/eps)tau when eps>1 and tau<=D, by lem:pin-rank-transfer (b) and thm:punctured-quotient-contraction. On the power-growing charged family the factor over canonical is at least e^(c tau) for tau<=D, superpolynomial whenever tau/Delta -> infinity, while cor:star-closure-ratio proves at most e^(9.5 tau d/(n Delta)) for components with a low-incidence closure inside the window. A limit of that bookkeeping, not of the components.",
         "assessment": "Working consequence of thm:punctured-quotient-contraction read through lem:pin-rank-transfer (b) as a limit of the pin bookkeeping; lem:off-support-occupancy met the matching factor for functions of bounded-incidence sets. Passed by the sole fresh-context medium reviewer with corrections.",
-        "record": "[Pin transfer cost](https://kbr.is-a.dev/math-research/#entry-2026-10-16-pin-transfer-cost)",
+        "record": "[Pin transfer cost](https://kbr.dev/noemesis/#entry-2026-10-16-pin-transfer-cost)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-pin-transfer-cost"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-pin-transfer-cost"
           ],
           "artifacts": []
         },
@@ -912,7 +912,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-pin-transfer-cost"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-pin-transfer-cost"
           ],
           "next_action": "Find an upper bound at level K-d in a pinned space for components of the open class."
         }
@@ -922,7 +922,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-pin-transfer-cost"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-pin-transfer-cost"
           ],
           "next_action": null
         },
@@ -930,7 +930,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-pin-transfer-cost"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-pin-transfer-cost"
           ],
           "next_action": null
         },
@@ -938,7 +938,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-pin-transfer-cost"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-pin-transfer-cost"
           ],
           "next_action": null
         },
@@ -946,7 +946,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-pin-transfer-cost"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-pin-transfer-cost"
           ],
           "next_action": null
         },
@@ -954,7 +954,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Pair occupancy: new relationship with cor:pair-sector-bounds.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-16-pin-transfer-cost"
+            "https://kbr.dev/noemesis/#entry-2026-10-16-pin-transfer-cost"
           ],
           "next_action": null
         }
@@ -965,7 +965,7 @@
         "id": "prop:charge-affine-rank-gap",
         "summary": "On the fixed binary charged power-growing family Delta=ceil(n^alpha), ell>=2, 0<alpha<min(1/17,1/ell), nDelta/8<=m<=nDelta, min degree>=Delta/4,max<=2Delta, expansion>=Delta/4, D=floor(nDelta/64),K=floor(D/8),h=ceil(Delta log n),B=ceil(h^ell log n),log N=Theta(Delta), choose q=floor(n/(64Delta)) disjoint vertex stars and q private edges outside them. Let a_i be each binary local charge-violation indicator, z_i the private edge nonzero-state indicator, g_i=z_i+a_i. Eventually h<q. For every constant h-by-q binary C, P_C=product_u(1+(Cg)_u), the full local error rank on the SAME V_K is at least (1-q(15/16)^floor(Delta/8))B_m(K)=(1-o(1))B_m(K). Both fibers of g_i inject through degree floor(Delta/8)-1 by ternary hyperplane character independence and private-state conditioning; tensor injection gives the floor. Yet 1,[g_i] are charged-quotient independent and g_i have no nonzero local affine combination, while the supported choice C=(I_h 0) has charged rank/H<=exp(-h/3072), H=dim[V_K]>0, and surviving kernel f=z_1. Paid reference g_i=z_i modulo J turns its prefix into a length-h private-edge conjunction; exact puncturing gives the bound. Complete literal pattern bottoms realize the tuple with all companions/fields, written added size<=N^9 eventually, original ceilings 2h+1 and 2h^2+3h and sampled replay K+RB<=D,R<=2Delta. Refutes a uniform positive constant normalized local-to-charged lower comparison based on fiber immunity plus surviving independent inputs. Does not refute a majority-specific transfer or optimized source maps; this source has explicit supported cleanup. Arbitrary-source Frege implication unchanged.",
         "assessment": "The sole fresh-context medium reviewer passed after deletion of an unsupported positive-rank assertion; the charged rank may be zero and only its upper bound is used. All fiber, tensor, source, same-domain and original-budget arguments passed, with no unused substantive hypothesis. A scoped application/control of recorded engines; no new removal mechanism or literature novelty claimed.",
-        "record": "[Charge affine gap](https://kbr.is-a.dev/math-research/#entry-2026-10-15-charge-affine-gap)",
+        "record": "[Charge affine gap](https://kbr.dev/noemesis/#entry-2026-10-15-charge-affine-gap)",
         "mathematical_status": "refutation",
         "formalization": {
           "status": "not_started",
@@ -1051,7 +1051,7 @@
       },
       "scope": "Its good-character union bound and small-potential remark.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1076,7 +1076,7 @@
       },
       "scope": "The edge-set count for the paired edges, which the lemma refines for pair spans.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1101,7 +1101,7 @@
       },
       "scope": "The edge-set count with V_hi empty.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1126,7 +1126,7 @@
       },
       "scope": "The case s = 0.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1151,7 +1151,7 @@
       },
       "scope": "Its second-moment form would apply the same way; not done.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1176,7 +1176,7 @@
       },
       "scope": "Part (i): ranks add across the sectors of S = (W+B)/B.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1201,7 +1201,7 @@
       },
       "scope": "R_D(m_alpha) a nonzero multiple of its class's basis vector.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1226,7 +1226,7 @@
       },
       "scope": "The sector count at both levels.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1251,7 +1251,7 @@
       },
       "scope": "Its part (i) for F_3^T, here for the span W with 3^s in place of r_tau.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1276,7 +1276,7 @@
       },
       "scope": "The translation remark behind c_C(k) >= 1.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1301,7 +1301,7 @@
       },
       "scope": "h(K) >= (1 - eta_occ) B_m(K).",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1326,7 +1326,7 @@
       },
       "scope": "The opposite direction of its coordinate-removal comparison.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1351,7 +1351,7 @@
       },
       "scope": "Like it, a limit of a bookkeeping, here the coset counts.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1376,7 +1376,7 @@
       },
       "scope": "The power-growing family's parameters.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-17-pair-occupancy"
+        "https://kbr.dev/noemesis/#entry-2026-10-17-pair-occupancy"
       ],
       "review_status": "reviewed",
       "review": {

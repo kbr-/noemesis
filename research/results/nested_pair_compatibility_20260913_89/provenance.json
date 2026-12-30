@@ -14,7 +14,7 @@
     {
       "path": "research/results/affine_mixed_moment_interface_20260913_88/provenance.json",
       "bytes": 1667,
-      "sha256": "7aa29bc3736da720fb745d201d6d30d33d321f76f3008540879f3982b1205000"
+      "sha256": "7ef1fa7d47c165b3a436830553568148d438f2a70a5adaa7773b116e556d06cd"
     },
     {
       "path": "research/results/affine_mixed_moment_interface_20260913_88/square-pairs-N11.jsonl",
@@ -23,8 +23,8 @@
     },
     {
       "path": "research/results/nested_pair_compatibility_20260913_89/README.md",
-      "bytes": 8461,
-      "sha256": "f2faf3ecb419949aebe89d567478ea236bcfa40c2a298b55f4df06d505e102e6"
+      "bytes": 8456,
+      "sha256": "014e2644fcb63d49d9214a616495f099b44b0e706d16af2aae5746ab27115e42"
     },
     {
       "path": "research/results/nested_pair_compatibility_20260913_89/ambient-certificate.json",
@@ -39,7 +39,7 @@
     {
       "path": "research/results/quadratic_relative_kernel_20260913_87/provenance.json",
       "bytes": 1263,
-      "sha256": "c2fe987914c1cddac4f8f088bb7cc9adfbde191f3f6a152ed8f9ca368364cae8"
+      "sha256": "552c7a11858f890d96aea856034e34252a2f918aa9332d20b2765e192cdcc40a"
     },
     {
       "path": "research/results/quadratic_relative_kernel_20260913_87/relative-kernel-checks.jsonl",

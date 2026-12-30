@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/binary_filtered_shared_cleanup_20261014/claim-spec.json",
-      "bytes": 8240,
-      "sha256": "3c2f457795bbc04604becdd46adb1ea1140ae01180bbc283f0ddbe996f57e259"
+      "bytes": 8230,
+      "sha256": "3881bd9ba2ccd0443d7a999e67aaf62f1b38f76055485824295e130108262a73"
     },
     {
       "path": "research/results/binary_filtered_shared_cleanup_20261014/entry.html",
@@ -28,8 +28,8 @@
     },
     {
       "path": "research/results/binary_filtered_shared_cleanup_20261014/registry-report.json",
-      "bytes": 9214,
-      "sha256": "80cd1aa150897e4b56c4ee8ebfa5c099bea2f7a32b9f75ba5f2336ae48874fbd"
+      "bytes": 9209,
+      "sha256": "60b8de67ab46e06d0c948d9180ae068068b1faa08c9f14971434a40f6be17ac0"
     },
     {
       "path": "research/results/binary_filtered_shared_cleanup_20261014/review.txt",

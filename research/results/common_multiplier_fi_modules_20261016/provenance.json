@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/common_multiplier_fi_modules_20261016/claim-spec.json",
-      "bytes": 3010,
-      "sha256": "f79dd88bda65d14ed46acfb8659636393684d8d291a8b0b54ed1c95a600dfa3e"
+      "bytes": 3000,
+      "sha256": "0c04893cd0263d8bac3c7c1b0531e840c572f4ed44d5b232a494e334c7032197"
     },
     {
       "path": "research/results/common_multiplier_fi_modules_20261016/entry.html",

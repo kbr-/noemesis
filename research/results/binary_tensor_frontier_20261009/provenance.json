@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_tensor_frontier_20261009/claim-spec.json",
-      "bytes": 2531,
-      "sha256": "f72c56b15ff60aa531a675e243bceaddd70de95a6e0bbc1234123061817f97f8"
+      "bytes": 2521,
+      "sha256": "dd49d96d82f9e49a432dd17d26c3ce4dd0a3fe1ac602206b9cd10b5d84f38e85"
     },
     {
       "path": "research/results/binary_tensor_frontier_20261009/entry.html",

@@ -1,6 +1,6 @@
 # Elementary fillings and the mixed-selector interface
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-elementary-fillings-and-selector-gap)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-elementary-fillings-and-selector-gap)
 contains the full proof and audit. No new multilevel ENS extension was obtained.
 
 ## Exact mathematical scope

@@ -28,7 +28,7 @@ def source(root, name):
     body=(root/item['source']).read_text()
     # Public notebook hyperlinks also work when served locally and below a project prefix.
     for other in catalogue(root).values():
-        for host in ('https://kbr.dev/noemesis/','https://kbr.is-a.dev/math-research/','https://kbr-.github.io/math-research/'):
+        for host in ('https://kbr.dev/noemesis/','https://kbr-.github.io/noemesis/'):
             body=body.replace('href="'+host+other['route']+'#','href="'+relative(other['route'],item['route'])+'#')
     return protect_math(body)
 

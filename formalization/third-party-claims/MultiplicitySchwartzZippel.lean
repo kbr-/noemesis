@@ -1,6 +1,6 @@
 /-
 Claim: third-party:DKSS-multiplicity-schwartz-zippel
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-lean-multiplicity-schwartz-zippel
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-lean-multiplicity-schwartz-zippel
 Scope: Dvir, Kopparty, Saraf and Sudan, "Extensions to the method of multiplicities", SICOMP 2013,
 Lemma 2.7 (arXiv 0901.2529v2, Lemma 8), for Hasse multiplicity as in their Definition 2.2 / Definition 3:
 for any field F, finite index type σ with at least one variable, nonzero P ∈ F[x_σ] and finite S ⊆ F,

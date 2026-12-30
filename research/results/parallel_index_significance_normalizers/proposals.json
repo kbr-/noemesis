@@ -5,7 +5,7 @@
   "claims": [
     {
       "id": "thm:odd-affine-Booleanity-classification",
-      "baseline_claim_sha256": "681f0440b9faf5250c5d035fe4eff856970eaa24169d4b19621e8dc09de58fc2",
+      "baseline_claim_sha256": "c03229ed93f570289299781ffdb30cd1bf15fdaa0268dec12ba53e11c3518fb4",
       "fields": {
         "significance": {
           "category": "general_tool",
@@ -13,8 +13,8 @@
           "novelty": "unknown",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#affine-Booleanity-classification",
-            "https://kbr.is-a.dev/math-research/#affine-Booleanity-extension-scope",
+            "https://kbr.dev/noemesis/#affine-Booleanity-classification",
+            "https://kbr.dev/noemesis/#affine-Booleanity-extension-scope",
             "results/parallel_index_significance_normalizers/AUDIT.md",
             "results/parallel_index_significance_normalizers/sources.json",
             "https://arxiv.org/pdf/1011.3342",
@@ -31,15 +31,15 @@
           "reviewer": "Codex parallel significance audit",
           "note": "Completed targeted primary-literature comparison and exact local scope review. Unknown novelty is an assessed residual uncertainty, not an unperformed-audit placeholder; see the source-backed report.",
           "next_action": null,
-          "claim_sha256": "681f0440b9faf5250c5d035fe4eff856970eaa24169d4b19621e8dc09de58fc2",
-          "value_sha256": "efc9f034137efa4e5ff61b6544416d9d8b28dc3938517643e13d772cd08c3d99",
+          "claim_sha256": "c03229ed93f570289299781ffdb30cd1bf15fdaa0268dec12ba53e11c3518fb4",
+          "value_sha256": "e4aeb93aac295034cc89e878778d7ad8453f1b01b31976ef312a8e6876915b92",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#affine-Booleanity-classification",
+              "target": "https://kbr.dev/noemesis/#affine-Booleanity-classification",
               "sha256": "883306dfdc9af98b02940875fa81b1bd4ad9c0dfbae87eac31447d9a4b094c09"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#affine-Booleanity-extension-scope",
+              "target": "https://kbr.dev/noemesis/#affine-Booleanity-extension-scope",
               "sha256": "794369e494224ed5a807e522db7fbae9866312412d7d1026cb16fb0fc65d7e72"
             },
             {
@@ -56,7 +56,7 @@
     },
     {
       "id": "thm:reduced-product-Booleanity-PC-NS-gap",
-      "baseline_claim_sha256": "a12baa8598f7936d437d6ef9f307cc7edbcded1be39c47b9842955d394ecbe9d",
+      "baseline_claim_sha256": "deaf079ca0bee45a564a213d47954a88103f75b629e54177c518765e5ce90135",
       "fields": {
         "significance": {
           "category": "general_tool",
@@ -64,7 +64,7 @@
           "novelty": "unknown",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#input-reduction-Booleanity-gap",
+            "https://kbr.dev/noemesis/#input-reduction-Booleanity-gap",
             "results/parallel_index_significance_normalizers/AUDIT.md",
             "results/parallel_index_significance_normalizers/sources.json",
             "https://www.cs.utoronto.ca/~toni/Papers/homo-icalp.pdf"
@@ -80,11 +80,11 @@
           "reviewer": "Codex parallel significance audit",
           "note": "Completed targeted primary-literature comparison and exact local scope review. Unknown novelty is an assessed residual uncertainty, not an unperformed-audit placeholder; see the source-backed report.",
           "next_action": null,
-          "claim_sha256": "a12baa8598f7936d437d6ef9f307cc7edbcded1be39c47b9842955d394ecbe9d",
-          "value_sha256": "25179a9f9a306ab8d5b29131f51d6ea796879fe086343475ed0bdcccc8dc4aad",
+          "claim_sha256": "deaf079ca0bee45a564a213d47954a88103f75b629e54177c518765e5ce90135",
+          "value_sha256": "fe6b3a2691c5bdf26e7575a0d6ae24ababa8ce997125fe54e81036f5f4b2ab6a",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#input-reduction-Booleanity-gap",
+              "target": "https://kbr.dev/noemesis/#input-reduction-Booleanity-gap",
               "sha256": "f7c84f141461f478db07fbc73001cddd799d79eaeb1e20f63dd00b2d2d84095a"
             },
             {
@@ -101,7 +101,7 @@
     },
     {
       "id": "thm:PHP-reduced-product-Booleanity-gap",
-      "baseline_claim_sha256": "8e63cd7247b28d9faf7b1fd406699e7320c2a83b113a92fc598e8954c4f1ea9f",
+      "baseline_claim_sha256": "ffd592f2aad44488b1611807bdb542515d1e4fd7eee176dadba1b1a2850d3596",
       "fields": {
         "significance": {
           "category": "general_tool",
@@ -109,9 +109,9 @@
           "novelty": "unknown",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-theorem",
-            "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-design",
-            "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-PC",
+            "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-theorem",
+            "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-design",
+            "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-PC",
             "results/parallel_index_significance_normalizers/AUDIT.md",
             "results/parallel_index_significance_normalizers/sources.json",
             "https://www.cs.utoronto.ca/~toni/Papers/homo-icalp.pdf",
@@ -128,19 +128,19 @@
           "reviewer": "Codex parallel significance audit",
           "note": "Completed targeted primary-literature comparison and exact local scope review. Unknown novelty is an assessed residual uncertainty, not an unperformed-audit placeholder; see the source-backed report.",
           "next_action": null,
-          "claim_sha256": "8e63cd7247b28d9faf7b1fd406699e7320c2a83b113a92fc598e8954c4f1ea9f",
-          "value_sha256": "438739af283ea4dead41202001807ba45e0b94c1a6c1b8a62a7f8b2eb40002d6",
+          "claim_sha256": "ffd592f2aad44488b1611807bdb542515d1e4fd7eee176dadba1b1a2850d3596",
+          "value_sha256": "a1bc61ce4629e0815264dcdfd1d4d27022a7e4a6750e043773b66233822a3834",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-theorem",
+              "target": "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-theorem",
               "sha256": "5e9fc9a131a01a30f77514882f1c71994f0aebbcf9924b28ad9176462def0d62"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-design",
-              "sha256": "344c669777da7acb4a2c5bb8e5425c24a6929989520392ef60c2d224deaad6ea"
+              "target": "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-design",
+              "sha256": "2ed9c4ef45e46640d8460bba237434be20ac7165f7a1ab58531d6074e7814a58"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-PC",
+              "target": "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-PC",
               "sha256": "c5257f93f2a53cac870d91922d513164bb948d398ad7de1e73c0425806eb7936"
             },
             {
@@ -157,7 +157,7 @@
     },
     {
       "id": "thm:ternary-coefficient-degree-frontier",
-      "baseline_claim_sha256": "03b076c69b00da14c27b8b79857651e57543494d34c5e68b405c79a36a73d2ff",
+      "baseline_claim_sha256": "d8c0f8f0e5bec1bc5f40bb98768cde0d83d753b705b5aeeaf90f4d87cf31a5b5",
       "fields": {
         "significance": {
           "category": "general_tool",
@@ -165,8 +165,8 @@
           "novelty": "unknown",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier",
-            "https://kbr.is-a.dev/math-research/#ternary-frontier-proof-transfer",
+            "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier",
+            "https://kbr.dev/noemesis/#ternary-frontier-proof-transfer",
             "results/parallel_index_significance_normalizers/AUDIT.md",
             "results/parallel_index_significance_normalizers/sources.json",
             "https://community.middlebury.edu/~jschmitt/papers/on_zeros_of_a_polynomial_in_a_finite_grid.pdf"
@@ -182,15 +182,15 @@
           "reviewer": "Codex parallel significance audit",
           "note": "Completed targeted primary-literature comparison and exact local scope review. Unknown novelty is an assessed residual uncertainty, not an unperformed-audit placeholder; see the source-backed report.",
           "next_action": null,
-          "claim_sha256": "03b076c69b00da14c27b8b79857651e57543494d34c5e68b405c79a36a73d2ff",
-          "value_sha256": "cfb3538435fb9dd446dbe853ba0b0faa85439e8ff0eeeccf5c1917c5c7926313",
+          "claim_sha256": "d8c0f8f0e5bec1bc5f40bb98768cde0d83d753b705b5aeeaf90f4d87cf31a5b5",
+          "value_sha256": "54b4623c9994a286bad0db8399563e74047fa22b20a3807cd9642e9cb586db75",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier",
+              "target": "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier",
               "sha256": "db01a55a360cb6fc99410d3c414e0cfc1a2be658512636966a4b0eb099ccbf6f"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#ternary-frontier-proof-transfer",
+              "target": "https://kbr.dev/noemesis/#ternary-frontier-proof-transfer",
               "sha256": "99fc275c1b12d49323d2fa63b7edd065e00da4559c31a57290664b4b3261610f"
             },
             {
@@ -207,7 +207,7 @@
     },
     {
       "id": "thm:heterogeneous-scalar-profile-frontier",
-      "baseline_claim_sha256": "4390308f1ae6ab45ce0cdbf1bef1ed403b046e0b3fd36e36737ea8306f97abd0",
+      "baseline_claim_sha256": "79d639ba0761e2393d5a1905c345af40d282363f640bb5a3466d1899f0ebe2c4",
       "fields": {
         "significance": {
           "category": "independent_result",
@@ -215,9 +215,9 @@
           "novelty": "unknown",
           "publication_status": "candidate",
           "references": [
-            "https://kbr.is-a.dev/math-research/#categorical-heterogeneous-frontier",
-            "https://kbr.is-a.dev/math-research/#categorical-frontier-lower",
-            "https://kbr.is-a.dev/math-research/#categorical-frontier-upper",
+            "https://kbr.dev/noemesis/#categorical-heterogeneous-frontier",
+            "https://kbr.dev/noemesis/#categorical-frontier-lower",
+            "https://kbr.dev/noemesis/#categorical-frontier-upper",
             "results/parallel_index_significance_normalizers/AUDIT.md",
             "results/parallel_index_significance_normalizers/sources.json",
             "https://community.middlebury.edu/~jschmitt/papers/on_zeros_of_a_polynomial_in_a_finite_grid.pdf"
@@ -233,19 +233,19 @@
           "reviewer": "Codex parallel significance audit",
           "note": "Completed targeted primary-literature comparison and exact local scope review. Unknown novelty is an assessed residual uncertainty, not an unperformed-audit placeholder; see the source-backed report.",
           "next_action": null,
-          "claim_sha256": "4390308f1ae6ab45ce0cdbf1bef1ed403b046e0b3fd36e36737ea8306f97abd0",
-          "value_sha256": "836e86ef5104a019bd5d9d25de4f8cdf41088265b7fec224de2e0c9079f5c625",
+          "claim_sha256": "79d639ba0761e2393d5a1905c345af40d282363f640bb5a3466d1899f0ebe2c4",
+          "value_sha256": "23f3f47f322fa66b221aa5a0a94e4d4784a2d940ffa7349a3cdb62bbac526dda",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#categorical-heterogeneous-frontier",
+              "target": "https://kbr.dev/noemesis/#categorical-heterogeneous-frontier",
               "sha256": "12111273ae660a9cc2526be021c5299e5aeceecf03a4e62513d8c4d496753074"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#categorical-frontier-lower",
+              "target": "https://kbr.dev/noemesis/#categorical-frontier-lower",
               "sha256": "16190997b2246717ebdf7e6033f5c80a8174be6200018c1880c01b3915ac29e3"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#categorical-frontier-upper",
+              "target": "https://kbr.dev/noemesis/#categorical-frontier-upper",
               "sha256": "9adce3465fb7f8c374b465caa4146a3e451edd12ea2cc5fbd4ff4da63ec7cb55"
             },
             {

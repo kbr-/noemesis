@@ -14,12 +14,12 @@
     {
       "path": "research/results/column_literal_selector_profiles_20260912_71/provenance.json",
       "bytes": 842,
-      "sha256": "b155f2eac441975656d71dc6a15eadf54e4aa909a8cee6ed761e813c6b9ef441"
+      "sha256": "140c47e41751324d6cfca476876e302bfd667ef061619c050c1584616aee7a44"
     },
     {
       "path": "research/results/route_viability_audit_20260912_72/README.md",
-      "bytes": 3128,
-      "sha256": "930046b92d6f53ba4a8d11ed94bb4130c7b4118a56aa82adb5b36a950a8675a3"
+      "bytes": 3123,
+      "sha256": "9005559ae612d67e0c0ac6665767fd9e0c44d7e9645db66e8966d17cb4beb3e2"
     }
   ],
   "session": "route_viability_audit_20260912_72"

@@ -11,7 +11,7 @@
         "id": "lem:row-success-parity",
         "summary": "For a finite row-parameter set A of Boolean functions q_a on a finite Omega and any F2-valued predicate sigma of their product, sum_(a1,...,ah) sigma(product q_ai)=sum_a sigma(q_a) in F2 for every h>=1. Formal Boolean-function monoid algebra gives Q^2=Q. The same holds for multiple independent blocks and joint predicates of their products. For identical binary row grids, the full-row coefficient of the multilinear success indicator equals one-active-row success parity, pointwise in weight-chart parameters. For a fixed fresh source batch with binary degree<=T polynomial row maps, degree<=delta_a old inputs and weight degree<=b, b+max_a{h_a(T+delta_a)+delta_a,2T}<=D makes complete weighted companion success a product-function predicate. Original replay separately pays b+TB<=D. Raw-row-dependent later readers are excluded.",
         "assessment": "Working elementary identity and exact paid source application, medium reviewed. The formal monoid algebra is not the old charged quotient; Boolean reduction justifies equality of low-degree representatives. No nonvanishing or arbitrary-source success theorem, no efficient enumeration of functions, and no loss of original accuracy costs under zero padding.",
-        "record": "[Success parity test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-success-parity-test)",
+        "record": "[Success parity test](https://kbr.dev/noemesis/#entry-2026-10-11-success-parity-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "cor:packed-success-chart",
         "summary": "For h>=2,T>=1,r=h(T+1) independent Boolean inputs, a complete accuracy-h block with row coefficients of degree<=T in those variables over the Boolean-only base through D>=T(2h+1) has successful maps but zero full coefficient of its identical-row-grid success indicator. One active row cannot realize the degree-r zero-test. Historical factor packing gives an asymmetric affine h-bit parameter chart tau_u, controlling each group's last coefficient, on which success is exactly product tau_u and the full coefficient is one. Companion degree r+1 and field degree2T fit the original replay ceiling.",
         "assessment": "Reviewed explicit application of historical packing and pointwise barrier, not a new packing theorem or a hard-family lower bound. The source base is a consistent Boolean cube; the successful construction is known before the chart is made.",
-        "record": "[Success parity test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-success-parity-test)",
+        "record": "[Success parity test](https://kbr.dev/noemesis/#entry-2026-10-11-success-parity-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "lem:coefficient-kernel-counts",
         "summary": "For finite-field W<=Fq^k tensor Q, m=dimW, input support R(Z) of Z<=W and r(Z)=dimR(Z), the number N_j(h) of h-row matrices whose tensor kernel meets W in dimension j equals sum_(Z<=W,dimZ=d>=j) Gaussian(d,j,q)*(-1)^(d-j)*q^binom(d-j,2)*q^(h(k-r(Z))). For full-row-rank choices replace the final power by product_(i<h)(q^(k-r(Z))-q^i). The coefficient-pencil matrix code has rank function r(Z), and N_0(h)=q^(h(k-r(W)))*chi_W(q^h). Includes zero-space/zero-row boundaries by direct inversion proof.",
         "assessment": "Working application of established subspace-lattice Mobius/critical-polynomial counting, passed by a medium reviewer and checked exhaustively on all67 binary2x2 tensor subspaces and two direction controls. Retains subspace input directions; signed integer counts do not give a general efficient source bound or authorize extension-field source coefficients.",
-        "record": "[Legal coefficient kernel counts](https://kbr.is-a.dev/math-research/#entry-2026-10-09-coefficient-kernel-counts)",
+        "record": "[Legal coefficient kernel counts](https://kbr.dev/noemesis/#entry-2026-10-09-coefficient-kernel-counts)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -236,7 +236,7 @@
         "id": "lem:marked-relation-threshold",
         "summary": "For a codimension-t subspace of s-by-m matrices over Fq, s>=2,m>=1, t<m guarantees a rank-one element u v^T for every fixed first-factor u with u0=1 and some nonzero v. This threshold is sharp from dimension data alone: first-row-zero codes fail for every t>=m; at s2,m>=2 a field-multiplication graph has codimension m and surjective first-row projection but no marked rank-one element. In the binary complete one-active-row source relation map with surviving degree-b weight domain, degree-delta inputs and degree-T features, b+TB<=D, B>=2delta+1, marked rank one is equivalent to a weight and legal binary feature coefficients killing all companions; fields follow from old Booleanity. The codimension guarantee already works with all coefficients zero, recovering the existing common kernel. Multiple active rows are not encoded by this linear map.",
         "assessment": "Elementary working criterion and source linearization, reviewed with exact fixed controls. The complete tuple (x,y,x+y), weight one, has no constant marked solution but has affine polynomial maps at the same relation codimension3; degree-three Boolean certificates supplied. Abstract graph calibration is not claimed to be a hard-PC source realization.",
-        "record": "[Marked relation test](https://kbr.is-a.dev/math-research/#entry-2026-10-10-marked-relation-test)",
+        "record": "[Marked relation test](https://kbr.dev/noemesis/#entry-2026-10-10-marked-relation-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -311,7 +311,7 @@
         "id": "thm:optimal-linear-core-factor-packing",
         "summary": "Factor bins give the minimum coefficient degree for a prescribed independent linear-input product",
         "assessment": "Working construction and restricted optimality proof",
-        "record": "[Statement, proof, and scope](https://kbr-.github.io/math-research/#relative-optimal-linear-packing)",
+        "record": "[Statement, proof, and scope](https://kbr-.github.io/noemesis/#relative-optimal-linear-packing)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -332,7 +332,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#relative-optimal-linear-packing"
+            "https://kbr.dev/noemesis/#relative-optimal-linear-packing"
           ],
           "next_action": null
         }
@@ -342,7 +342,7 @@
           "state": "reviewed",
           "note": "Reviewed verbatim indexed assessment and compact statement/qualification evidence. Preserve all original scope limits; classification is not a new proof audit or novelty finding.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#relative-optimal-linear-packing"
+            "https://kbr.dev/noemesis/#relative-optimal-linear-packing"
           ],
           "next_action": null
         },
@@ -358,7 +358,7 @@
           "state": "reviewed",
           "note": "Reviewed verbatim indexed assessment and compact statement/qualification evidence. Preserve all original scope limits; classification is not a new proof audit or novelty finding.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#relative-optimal-linear-packing"
+            "https://kbr.dev/noemesis/#relative-optimal-linear-packing"
           ],
           "next_action": null
         },
@@ -366,7 +366,7 @@
           "state": "reviewed",
           "note": "Reviewed verbatim indexed assessment and compact statement/qualification evidence. Preserve all original scope limits; classification is not a new proof audit or novelty finding.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#relative-optimal-linear-packing"
+            "https://kbr.dev/noemesis/#relative-optimal-linear-packing"
           ],
           "next_action": null
         },
@@ -374,8 +374,8 @@
           "state": "reviewed",
           "note": "Reviewed factor-bin construction, retained-core companion images, domain images and independent-input sharpness. Integrated only after pinned core/source validation. Weighted feature pullback: new relationship with lem:weighted-feature-removal. Success parity test: new relationship with cor:packed-success-chart.",
           "targets": [
-            "https://kbr-.github.io/math-research/#relative-optimal-linear-packing",
-            "https://kbr.is-a.dev/math-research/#relative-optimal-linear-packing"
+            "https://kbr-.github.io/noemesis/#relative-optimal-linear-packing",
+            "https://kbr.dev/noemesis/#relative-optimal-linear-packing"
           ],
           "next_action": null
         }

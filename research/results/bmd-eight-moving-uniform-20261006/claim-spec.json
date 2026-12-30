@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Uniform dimension-eight moving family](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-frobenius-family)",
+    "record": "[Uniform dimension-eight moving family](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-frobenius-family)",
     "label": "Uniform dimension-eight moving family",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-frobenius-family",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-frobenius-family",
       "results/bmd-eight-moving-uniform-20261006/precision192.txt",
       "results/bmd-eight-moving-uniform-20261006/precision-audit-direct.json",
       "results/bmd-eight-moving-uniform-20261006/global-tail-control.txt",
@@ -60,7 +60,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-matching",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-matching",
           "results/bmd-eight-moving-source-20261006/control-initial.txt",
           "results/bmd-eight-moving-source-20261006/conic-control.txt",
           "results/bmd-eight-moving-source-20261006/matching-control.txt",
@@ -77,7 +77,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-matching",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-matching",
           "results/bmd-eight-moving-source-20261006/control-initial.txt",
           "results/bmd-eight-moving-source-20261006/conic-control.txt",
           "results/bmd-eight-moving-source-20261006/matching-control.txt",

@@ -1,6 +1,6 @@
 /-
 Claim: cor:bit-PHP-exponential-parameter-bound
-Source: https://kbr.is-a.dev/math-research/#bit-PHP-exponential-parameter-corollary
+Source: https://kbr.dev/noemesis/#bit-PHP-exponential-parameter-corollary
 Scope: Full usual-CNF bit-PHP exponential node lower bound for the finite affine DAG calculus containing both recorded rule conventions. For every bit length ℓ ≥ 32, with n = 2^ℓ holes and n+1 pigeons, every refutation has more than exp(n/(32768 ℓ²)) nodes. The explicit threshold 32 strengthens the notebook's "sufficiently large"; the base-two form is a direct consequence. No optimization of the constant is claimed.
 Declarations: MathResearch.bitPHP_exponential_room MathResearch.bitPHP_exponential MathResearch.bitPHP_exponential_base_two
 -/

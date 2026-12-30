@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/bounded_exception_layouts_20260912_64/README.md",
-      "bytes": 4115,
-      "sha256": "ef8efd8b66ca8d6d55d5c080dd596c6f72aa1f2216a5825168b21072282c5b64"
+      "bytes": 4110,
+      "sha256": "37bf1338802ff871ff0bd73d58ea9d6ef7be90b92436b735454189e18bd7ec05"
     },
     {
       "path": "research/results/bounded_exception_layouts_20260912_64/checks-01.jsonl",

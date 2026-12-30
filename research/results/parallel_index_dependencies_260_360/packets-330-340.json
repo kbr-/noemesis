@@ -13,14 +13,14 @@
       "references": [
         {
           "label": "Hypotheses and full proof",
-          "target": "https://kbr-.github.io/math-research/#pair-separated-NS-PC-transfer",
+          "target": "https://kbr-.github.io/noemesis/#pair-separated-NS-PC-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-separated-NS-PC-transfer",
-          "source_sha256": "b3f1535484ab87053129e1bdefbff1328983cf7972b56a87a29464439bbb2546",
+          "target": "https://kbr.dev/noemesis/#pair-separated-NS-PC-transfer",
+          "source_sha256": "c95d3da226a06642ee5f39926a616d9939c5229b3f8d9e1e3d5245652cb73b3b",
           "widened": false,
           "excerpts": [
             {
@@ -63,13 +63,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#pair-separated-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#pair-separated-NS-PC-transfer",
         "token": "PAIR-band",
-        "id": "06dd22e62c63e73f66c99801",
-        "source_sha256": "b3f1535484ab87053129e1bdefbff1328983cf7972b56a87a29464439bbb2546",
-        "source_claim_sha256": "c326a156968367021e393581e027f27b203c83462ce403ab1ffe2e64e1ba2c79",
+        "id": "e9001eee20191c1793c2edb5",
+        "source_sha256": "c95d3da226a06642ee5f39926a616d9939c5229b3f8d9e1e3d5245652cb73b3b",
+        "source_claim_sha256": "35031a97a2a6b7c1391f25ffad59c7fde36c054400e2f038cbde32ea0303b4d1",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -86,12 +86,12 @@
             "claims": [
               "prop:first-mixed-band-pair-duality"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#first-mixed-band-equations",
-            "sha256": "d3a015fc523d03e95d7807f1d184f170b3a55698c46f0fb48905f556f2305972",
+            "locator": "https://kbr.dev/noemesis/#first-mixed-band-equations",
+            "sha256": "6feafeb28b461547934fbd77c1262b26f84b9dd58e2d7bd436299dbc9ef8974f",
             "widened": false
           }
         ],
-        "candidate_sha256": "205af9f149dba0392c1c87bd1a2a1e557590c19126a300c99957729452740a63"
+        "candidate_sha256": "83e0e668820e5d8b47020ff5c57a4969463e4e1e032151638f25a238efdbd562"
       },
       {
         "source": "thm:pair-separated-NS-PC-transfer",
@@ -99,13 +99,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#pair-separated-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#pair-separated-NS-PC-transfer",
         "token": "PAIR-root",
-        "id": "ab2167f70fc868254840919f",
-        "source_sha256": "b3f1535484ab87053129e1bdefbff1328983cf7972b56a87a29464439bbb2546",
-        "source_claim_sha256": "c326a156968367021e393581e027f27b203c83462ce403ab1ffe2e64e1ba2c79",
+        "id": "18166631c5f3e9d54c89b378",
+        "source_sha256": "c95d3da226a06642ee5f39926a616d9939c5229b3f8d9e1e3d5245652cb73b3b",
+        "source_claim_sha256": "35031a97a2a6b7c1391f25ffad59c7fde36c054400e2f038cbde32ea0303b4d1",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -122,12 +122,12 @@
             "claims": [
               "prop:first-mixed-band-pair-duality"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#first-mixed-band-equations",
-            "sha256": "d3a015fc523d03e95d7807f1d184f170b3a55698c46f0fb48905f556f2305972",
+            "locator": "https://kbr.dev/noemesis/#first-mixed-band-equations",
+            "sha256": "6feafeb28b461547934fbd77c1262b26f84b9dd58e2d7bd436299dbc9ef8974f",
             "widened": false
           }
         ],
-        "candidate_sha256": "ee2dc11290b304da4376b032812b8b50846c35b557fb385aea48306299af6b5b"
+        "candidate_sha256": "c5c120ba98f9450ccbc6b1c50de12408f0e95a2b2ea7e58b6f85d7024f183f8e"
       },
       {
         "source": "thm:pair-separated-NS-PC-transfer",
@@ -135,13 +135,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#pair-separated-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#pair-separated-NS-PC-transfer",
         "token": "PAIR-own",
-        "id": "0a176a215a28ea3f41ef29d9",
-        "source_sha256": "b3f1535484ab87053129e1bdefbff1328983cf7972b56a87a29464439bbb2546",
-        "source_claim_sha256": "c326a156968367021e393581e027f27b203c83462ce403ab1ffe2e64e1ba2c79",
+        "id": "251fa19fc041b2701ae279c1",
+        "source_sha256": "c95d3da226a06642ee5f39926a616d9939c5229b3f8d9e1e3d5245652cb73b3b",
+        "source_claim_sha256": "35031a97a2a6b7c1391f25ffad59c7fde36c054400e2f038cbde32ea0303b4d1",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -158,12 +158,12 @@
             "claims": [
               "prop:first-mixed-band-pair-duality"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#first-mixed-band-equations",
-            "sha256": "d3a015fc523d03e95d7807f1d184f170b3a55698c46f0fb48905f556f2305972",
+            "locator": "https://kbr.dev/noemesis/#first-mixed-band-equations",
+            "sha256": "6feafeb28b461547934fbd77c1262b26f84b9dd58e2d7bd436299dbc9ef8974f",
             "widened": false
           }
         ],
-        "candidate_sha256": "27306180e9a224883ca97a566e6d2b6805f76703f2026576e6242f8c2ffc2b1b"
+        "candidate_sha256": "d319e42220bd54e6fddf523ac13e443752a44b87f00a1bad38764b84f3a3d27a"
       },
       {
         "source": "thm:pair-separated-NS-PC-transfer",
@@ -171,13 +171,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#pair-separated-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#pair-separated-NS-PC-transfer",
         "token": "PAIR-dual",
-        "id": "d83517f80d2a09ddb9369a8b",
-        "source_sha256": "b3f1535484ab87053129e1bdefbff1328983cf7972b56a87a29464439bbb2546",
-        "source_claim_sha256": "c326a156968367021e393581e027f27b203c83462ce403ab1ffe2e64e1ba2c79",
+        "id": "665410f90de946e62d1a0a52",
+        "source_sha256": "c95d3da226a06642ee5f39926a616d9939c5229b3f8d9e1e3d5245652cb73b3b",
+        "source_claim_sha256": "35031a97a2a6b7c1391f25ffad59c7fde36c054400e2f038cbde32ea0303b4d1",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -198,12 +198,12 @@
             "claims": [
               "prop:first-mixed-band-pair-duality"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#pair-product-compatibility-dual",
+            "locator": "https://kbr.dev/noemesis/#pair-product-compatibility-dual",
             "sha256": "8046210316e205380f0977375f874ae5083ae5baa16db8fab089a07306e08bf4",
             "widened": false
           }
         ],
-        "candidate_sha256": "b7644e95b55f21b4eff667588250726cc963043fe8e4dde1654679fb4dfc4379"
+        "candidate_sha256": "03b52c2f37688c1bc19d2890928951cb4419d034e234df9679a47020bdad7ba4"
       },
       {
         "source": "thm:pair-separated-NS-PC-transfer",
@@ -211,13 +211,13 @@
           "thm:functional-PHP-stable-filtration"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#pair-separated-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#pair-separated-NS-PC-transfer",
         "token": "#functional-PHP-stable-filtration",
-        "id": "609afc93f817520e7eabf6c0",
-        "source_sha256": "b3f1535484ab87053129e1bdefbff1328983cf7972b56a87a29464439bbb2546",
-        "source_claim_sha256": "c326a156968367021e393581e027f27b203c83462ce403ab1ffe2e64e1ba2c79",
+        "id": "2f237f7f830dfc8be0caa1f6",
+        "source_sha256": "c95d3da226a06642ee5f39926a616d9939c5229b3f8d9e1e3d5245652cb73b3b",
+        "source_claim_sha256": "35031a97a2a6b7c1391f25ffad59c7fde36c054400e2f038cbde32ea0303b4d1",
         "target_claim_sha256": {
-          "thm:functional-PHP-stable-filtration": "b92ca93128372008d758d6b39de1fe57431e7c7522ad69384d8954297e7f34df"
+          "thm:functional-PHP-stable-filtration": "2b2a5bb59950542951414bf427b2c44a4f1b482b8e06e9f55d591d16c5fed18b"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -229,7 +229,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "941e0b4cb1d4b9814eccb540dc8aa7d46133478a2a1e574885664c653db95788"
+        "candidate_sha256": "3fbeb7bf70e37c09419efc597094b693ff06a5f73545577d3d8392859b473343"
       }
     ]
   },
@@ -247,13 +247,13 @@
       "references": [
         {
           "label": "Coefficient identities, support graph, and proof",
-          "target": "https://kbr-.github.io/math-research/#source-cofactor-pair-graph",
+          "target": "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-cofactor-pair-graph",
+          "target": "https://kbr.dev/noemesis/#source-cofactor-pair-graph",
           "source_sha256": "0f63282711a088995c092d941851f09ed27f08f5b4978804d824f13682d7346e",
           "widened": false,
           "excerpts": [
@@ -302,13 +302,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#source-cofactor-pair-graph",
+        "locator": "https://kbr.dev/noemesis/#source-cofactor-pair-graph",
         "token": "PAIR-dual",
-        "id": "e36db36c39473c3ad8258fd0",
+        "id": "651056b9103173034c8cbe5f",
         "source_sha256": "0f63282711a088995c092d941851f09ed27f08f5b4978804d824f13682d7346e",
-        "source_claim_sha256": "96bd0900d4709286dec5612f964b05681bb6eb2bf776e65084d188e8f002640e",
+        "source_claim_sha256": "bceb4d41921604aa90f7705b370a1b82a961b65989effa3c7308f95da90d2309",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -325,12 +325,12 @@
             "claims": [
               "prop:first-mixed-band-pair-duality"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#pair-product-compatibility-dual",
+            "locator": "https://kbr.dev/noemesis/#pair-product-compatibility-dual",
             "sha256": "8046210316e205380f0977375f874ae5083ae5baa16db8fab089a07306e08bf4",
             "widened": false
           }
         ],
-        "candidate_sha256": "bdad5d610bca45e474f682b492bfb6b73e059aeecaa2943422da5f2fa1c48e6c"
+        "candidate_sha256": "a50f6263dcd4941dc754453ee35acaac1e9346ececf4b839cdb6a62360e6efd4"
       },
       {
         "source": "cor:source-cofactor-pair-support",
@@ -338,13 +338,13 @@
           "thm:pair-separated-NS-PC-transfer"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#source-cofactor-pair-graph",
+        "locator": "https://kbr.dev/noemesis/#source-cofactor-pair-graph",
         "token": "PAIR-separation",
-        "id": "fed1a95621575f50a6e33050",
+        "id": "e64df08af1f1dc3f983b9214",
         "source_sha256": "0f63282711a088995c092d941851f09ed27f08f5b4978804d824f13682d7346e",
-        "source_claim_sha256": "96bd0900d4709286dec5612f964b05681bb6eb2bf776e65084d188e8f002640e",
+        "source_claim_sha256": "bceb4d41921604aa90f7705b370a1b82a961b65989effa3c7308f95da90d2309",
         "target_claim_sha256": {
-          "thm:pair-separated-NS-PC-transfer": "c326a156968367021e393581e027f27b203c83462ce403ab1ffe2e64e1ba2c79"
+          "thm:pair-separated-NS-PC-transfer": "35031a97a2a6b7c1391f25ffad59c7fde36c054400e2f038cbde32ea0303b4d1"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -361,12 +361,12 @@
             "claims": [
               "thm:pair-separated-NS-PC-transfer"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#pair-separated-NS-PC-transfer",
-            "sha256": "b3f1535484ab87053129e1bdefbff1328983cf7972b56a87a29464439bbb2546",
+            "locator": "https://kbr.dev/noemesis/#pair-separated-NS-PC-transfer",
+            "sha256": "c95d3da226a06642ee5f39926a616d9939c5229b3f8d9e1e3d5245652cb73b3b",
             "widened": false
           }
         ],
-        "candidate_sha256": "29926b5deb9336affb6ea12150412490ab87e8e367dd7bd5852499d2bedc6588"
+        "candidate_sha256": "7921edce54a564d27c689592047178801e57296576e0cf3d04ca75a630aec8e5"
       }
     ]
   },
@@ -384,14 +384,14 @@
       "references": [
         {
           "label": "Finite applications, controls, and source gap",
-          "target": "https://kbr-.github.io/math-research/#pair-separated-finite-applications",
+          "target": "https://kbr-.github.io/noemesis/#pair-separated-finite-applications",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-separated-finite-applications",
-          "source_sha256": "e25cfc7f48041a2a60ec61ce8ac1b2517b739c6736616cab7afa4daea6907a6b",
+          "target": "https://kbr.dev/noemesis/#pair-separated-finite-applications",
+          "source_sha256": "3f42010e809276d1b74d83bd34619f25b367fd002bfb0db016bba7ace409604c",
           "widened": false,
           "excerpts": [
             {
@@ -434,13 +434,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#pair-separated-finite-applications",
+        "locator": "https://kbr.dev/noemesis/#pair-separated-finite-applications",
         "token": "PAIR-dual",
-        "id": "f9e75ab3fff5bc2ab59c95e8",
-        "source_sha256": "e25cfc7f48041a2a60ec61ce8ac1b2517b739c6736616cab7afa4daea6907a6b",
-        "source_claim_sha256": "e2dd8453ee7c014daceb75f6fb43250cf2ecec969edbbad32bcbf3048ecf1b8b",
+        "id": "50d8bded8b7bfc9343e726dd",
+        "source_sha256": "3f42010e809276d1b74d83bd34619f25b367fd002bfb0db016bba7ace409604c",
+        "source_claim_sha256": "28b0bd8cd48488c7433ff3319f788aa68a6a3fe54fce23d62b9b089d642ab026",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -457,12 +457,12 @@
             "claims": [
               "prop:first-mixed-band-pair-duality"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#pair-product-compatibility-dual",
+            "locator": "https://kbr.dev/noemesis/#pair-product-compatibility-dual",
             "sha256": "8046210316e205380f0977375f874ae5083ae5baa16db8fab089a07306e08bf4",
             "widened": false
           }
         ],
-        "candidate_sha256": "5a6667afddc7a095677ecdce41bc990936b2eecae10449e8ed817fff7a65b1a5"
+        "candidate_sha256": "f9e12c3b70130a13f220992516200368df76b00e6ffeb4b0b55200e108125b3d"
       },
       {
         "source": "ex:pair-separated-ENS-applications",
@@ -470,13 +470,13 @@
           "ex:quadratic-relative-kernel-comparison"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#pair-separated-finite-applications",
+        "locator": "https://kbr.dev/noemesis/#pair-separated-finite-applications",
         "token": "#quadratic-relative-kernel-comparison",
-        "id": "db9bf772329336b066eb3a47",
-        "source_sha256": "e25cfc7f48041a2a60ec61ce8ac1b2517b739c6736616cab7afa4daea6907a6b",
-        "source_claim_sha256": "e2dd8453ee7c014daceb75f6fb43250cf2ecec969edbbad32bcbf3048ecf1b8b",
+        "id": "e6410911a73de66b322be413",
+        "source_sha256": "3f42010e809276d1b74d83bd34619f25b367fd002bfb0db016bba7ace409604c",
+        "source_claim_sha256": "28b0bd8cd48488c7433ff3319f788aa68a6a3fe54fce23d62b9b089d642ab026",
         "target_claim_sha256": {
-          "ex:quadratic-relative-kernel-comparison": "3f4edb2d75f01082cacbc9d51378d7d2bcfcf9c68b9a0625945b731f65afe204"
+          "ex:quadratic-relative-kernel-comparison": "ed24eb29d3901d66c0cda16935eae5abe66c6542317610738cea19a47906e84e"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -488,7 +488,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "3753f49fe3ebf7b84e9e6ae1f27f10656374e0dc708811040b7874120814b380"
+        "candidate_sha256": "6ebb56a52548681462af6d2621da2a548d21ca2be5200854b479e7f71426f4fc"
       },
       {
         "source": "ex:pair-separated-ENS-applications",
@@ -496,13 +496,13 @@
           "lem:mp-identities"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#pair-separated-finite-applications",
+        "locator": "https://kbr.dev/noemesis/#pair-separated-finite-applications",
         "token": "#mp-two-cases",
-        "id": "9f355057f002988ac73c6f82",
-        "source_sha256": "e25cfc7f48041a2a60ec61ce8ac1b2517b739c6736616cab7afa4daea6907a6b",
-        "source_claim_sha256": "e2dd8453ee7c014daceb75f6fb43250cf2ecec969edbbad32bcbf3048ecf1b8b",
+        "id": "9790ebdd0b4f5e884c26fd07",
+        "source_sha256": "3f42010e809276d1b74d83bd34619f25b367fd002bfb0db016bba7ace409604c",
+        "source_claim_sha256": "28b0bd8cd48488c7433ff3319f788aa68a6a3fe54fce23d62b9b089d642ab026",
         "target_claim_sha256": {
-          "lem:mp-identities": "dd7346c4ee73d5485d26644bf0cb0d6c4bc98117ac6ed37f2c47966a2f57cc71"
+          "lem:mp-identities": "56415a984e0b472cd84920c3d506805acb614d1d407352e4fb74571dba4b0d78"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -514,7 +514,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "39f12b3f3efd145141ed11483ce4854713b460a04c4d8fe34b04ce7f114b5862"
+        "candidate_sha256": "95cbcadfb4a1ba04831067c186696c9bb2a83cecca7718314b5500eb162cc76e"
       }
     ]
   },
@@ -532,13 +532,13 @@
       "references": [
         {
           "label": "Hypothesis and proof",
-          "target": "https://kbr-.github.io/math-research/#faithful-affine-pair-kernel",
+          "target": "https://kbr-.github.io/noemesis/#faithful-affine-pair-kernel",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#faithful-affine-pair-kernel",
+          "target": "https://kbr.dev/noemesis/#faithful-affine-pair-kernel",
           "source_sha256": "9c0e2fec23198f3751e564d572ad1299248319f903ca24550038009c8bb87868",
           "widened": false,
           "excerpts": [
@@ -587,13 +587,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#faithful-affine-pair-kernel",
+        "locator": "https://kbr.dev/noemesis/#faithful-affine-pair-kernel",
         "token": "PAIR-dual",
-        "id": "4be316993da830db7ed4a6a1",
+        "id": "f279096e160801d962ef7766",
         "source_sha256": "9c0e2fec23198f3751e564d572ad1299248319f903ca24550038009c8bb87868",
-        "source_claim_sha256": "8e03cb8472c4612d11683c25e7c235ae7f320d2884e074139298ea7409f3c797",
+        "source_claim_sha256": "af1f128237e4a891996cbe648c952739e3aa34d90b8d0f14e0ae7b13f336a281",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -610,12 +610,12 @@
             "claims": [
               "prop:first-mixed-band-pair-duality"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#pair-product-compatibility-dual",
+            "locator": "https://kbr.dev/noemesis/#pair-product-compatibility-dual",
             "sha256": "8046210316e205380f0977375f874ae5083ae5baa16db8fab089a07306e08bf4",
             "widened": false
           }
         ],
-        "candidate_sha256": "251f1357fb8dafbcffb70aa3574252b2b9c716c72c8ac7d3bdb402703cec3e21"
+        "candidate_sha256": "70a0a42a8592d8a04c61fbdcea9ee7bbda8ccb312b89215b59a06f7176869db0"
       },
       {
         "source": "lem:faithful-affine-pair-kernel",
@@ -623,13 +623,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#faithful-affine-pair-kernel",
+        "locator": "https://kbr.dev/noemesis/#faithful-affine-pair-kernel",
         "token": "#pair-product-compatibility-dual",
-        "id": "fe1991ab7deaa15059cca39e",
+        "id": "c0cf7d2d1a3b8baaf78b68cb",
         "source_sha256": "9c0e2fec23198f3751e564d572ad1299248319f903ca24550038009c8bb87868",
-        "source_claim_sha256": "8e03cb8472c4612d11683c25e7c235ae7f320d2884e074139298ea7409f3c797",
+        "source_claim_sha256": "af1f128237e4a891996cbe648c952739e3aa34d90b8d0f14e0ae7b13f336a281",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -641,7 +641,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "d0889389b82648b0009b03da76c43d8148267cd055d11124b6712d7c76c7ffd6"
+        "candidate_sha256": "4b61ab4a827408728175ab4956a7a4bcf67f4e8bb015687aebbf0f51baa86925"
       }
     ]
   },
@@ -659,13 +659,13 @@
       "references": [
         {
           "label": "Coordinate and proof",
-          "target": "https://kbr-.github.io/math-research/#equal-span-singleton-coordinate",
+          "target": "https://kbr-.github.io/noemesis/#equal-span-singleton-coordinate",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#equal-span-singleton-coordinate",
+          "target": "https://kbr.dev/noemesis/#equal-span-singleton-coordinate",
           "source_sha256": "2e0cbdf63c4c3d423a27daabcadf01d566967248b227c34d081cc71041624eb8",
           "widened": false,
           "excerpts": [
@@ -713,13 +713,13 @@
       "references": [
         {
           "label": "Transfer and full proof",
-          "target": "https://kbr-.github.io/math-research/#faithful-pair-NS-PC-transfer",
+          "target": "https://kbr-.github.io/noemesis/#faithful-pair-NS-PC-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer",
+          "target": "https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer",
           "source_sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989",
           "widened": false,
           "excerpts": [
@@ -768,13 +768,13 @@
           "lem:faithful-affine-pair-kernel"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer",
         "token": "FAITH-pair",
-        "id": "505ee6dbc01675eb4535c6ca",
+        "id": "2e39711ef0a0d11ed3443fec",
         "source_sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989",
-        "source_claim_sha256": "f3c2053f51b258f1653507bdd0bfd41ef28360cc153903a4e6ac9cf3e60efe30",
+        "source_claim_sha256": "7605447f9f39c1ce8a0e21fcd46fbe03187a9b8450997198a777d4e29c9b7e28",
         "target_claim_sha256": {
-          "lem:faithful-affine-pair-kernel": "8e03cb8472c4612d11683c25e7c235ae7f320d2884e074139298ea7409f3c797"
+          "lem:faithful-affine-pair-kernel": "af1f128237e4a891996cbe648c952739e3aa34d90b8d0f14e0ae7b13f336a281"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -795,12 +795,12 @@
             "claims": [
               "lem:faithful-affine-pair-kernel"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#faithful-affine-pair-kernel",
+            "locator": "https://kbr.dev/noemesis/#faithful-affine-pair-kernel",
             "sha256": "9c0e2fec23198f3751e564d572ad1299248319f903ca24550038009c8bb87868",
             "widened": false
           }
         ],
-        "candidate_sha256": "6a3f4abaa9e844b3a3b5aff9a3216ccb3248bc7b47d84e908f1c64d031d7f227"
+        "candidate_sha256": "c4af6d38159be99f0650dbd1ddde9b880ab18d94e199939c4af7f42feab9a252"
       },
       {
         "source": "thm:faithful-pair-NS-PC-transfer",
@@ -808,13 +808,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer",
         "token": "PAIR-dual",
-        "id": "ddd4f5b6b711d22e878e54e3",
+        "id": "ec9550d77e0645bed3c70cbb",
         "source_sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989",
-        "source_claim_sha256": "f3c2053f51b258f1653507bdd0bfd41ef28360cc153903a4e6ac9cf3e60efe30",
+        "source_claim_sha256": "7605447f9f39c1ce8a0e21fcd46fbe03187a9b8450997198a777d4e29c9b7e28",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -831,12 +831,12 @@
             "claims": [
               "prop:first-mixed-band-pair-duality"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#pair-product-compatibility-dual",
+            "locator": "https://kbr.dev/noemesis/#pair-product-compatibility-dual",
             "sha256": "8046210316e205380f0977375f874ae5083ae5baa16db8fab089a07306e08bf4",
             "widened": false
           }
         ],
-        "candidate_sha256": "1dcdf858f68960c5e6077f68ef9909302864ab620fef64b1bd27014051b240f1"
+        "candidate_sha256": "352d31a8a9a8aef4a4fc35c732d295d953e1776f29ff7074148dbc0342909cf5"
       },
       {
         "source": "thm:faithful-pair-NS-PC-transfer",
@@ -844,13 +844,13 @@
           "prop:first-mixed-band-pair-duality"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer",
         "token": "#first-mixed-band-equations",
-        "id": "e2ce209f0bec289899413b34",
+        "id": "63c7277bb078832b50eed51a",
         "source_sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989",
-        "source_claim_sha256": "f3c2053f51b258f1653507bdd0bfd41ef28360cc153903a4e6ac9cf3e60efe30",
+        "source_claim_sha256": "7605447f9f39c1ce8a0e21fcd46fbe03187a9b8450997198a777d4e29c9b7e28",
         "target_claim_sha256": {
-          "prop:first-mixed-band-pair-duality": "d30de4d9ffa6f3dd57738ba6f1176de70fe21debb8bea290531e1e95e0b1dddf"
+          "prop:first-mixed-band-pair-duality": "b6cc08939170381a8f81e44329d987f19036d52ca7907fa5a907aa3a13e88c15"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -862,7 +862,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "3aecd1c8504138a6774acaf23e886282db56dfe233d702d3fe10266defb39111"
+        "candidate_sha256": "ade0398055ce1554f9657052f1da936aae9bea5c468599cfa9f34c395fff4035"
       },
       {
         "source": "thm:faithful-pair-NS-PC-transfer",
@@ -870,13 +870,13 @@
           "thm:pair-separated-NS-PC-transfer"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer",
         "token": "#pair-separated-NS-PC-transfer",
-        "id": "3307620b589faf4f657a2c48",
+        "id": "a2aaac48f54fc338815eaff1",
         "source_sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989",
-        "source_claim_sha256": "f3c2053f51b258f1653507bdd0bfd41ef28360cc153903a4e6ac9cf3e60efe30",
+        "source_claim_sha256": "7605447f9f39c1ce8a0e21fcd46fbe03187a9b8450997198a777d4e29c9b7e28",
         "target_claim_sha256": {
-          "thm:pair-separated-NS-PC-transfer": "c326a156968367021e393581e027f27b203c83462ce403ab1ffe2e64e1ba2c79"
+          "thm:pair-separated-NS-PC-transfer": "35031a97a2a6b7c1391f25ffad59c7fde36c054400e2f038cbde32ea0303b4d1"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -888,7 +888,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "ba8cd85b74aab12ff580b446ec8ed4b4c4e38a591f4c1301ab9dab8bc9c27eb9"
+        "candidate_sha256": "8ba1f50204195090b3c088c2560281e3f38c09280b7962e227101431d283914d"
       },
       {
         "source": "thm:faithful-pair-NS-PC-transfer",
@@ -896,13 +896,13 @@
           "cor:source-cofactor-pair-support"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer",
         "token": "#source-cofactor-pair-graph",
-        "id": "9011ec05cf272e2a29b6b6e9",
+        "id": "e878f79dde4fdce6dd08a716",
         "source_sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989",
-        "source_claim_sha256": "f3c2053f51b258f1653507bdd0bfd41ef28360cc153903a4e6ac9cf3e60efe30",
+        "source_claim_sha256": "7605447f9f39c1ce8a0e21fcd46fbe03187a9b8450997198a777d4e29c9b7e28",
         "target_claim_sha256": {
-          "cor:source-cofactor-pair-support": "96bd0900d4709286dec5612f964b05681bb6eb2bf776e65084d188e8f002640e"
+          "cor:source-cofactor-pair-support": "bceb4d41921604aa90f7705b370a1b82a961b65989effa3c7308f95da90d2309"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -914,7 +914,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "2f546236fb3e05a32a609c4e9852b4ddf5891dbb48b4b34164a4b8f10729739f"
+        "candidate_sha256": "8ab035fb405f55f454c993794c9160a142d3642c8c7191945aa5cc705908efe3"
       },
       {
         "source": "thm:faithful-pair-NS-PC-transfer",
@@ -922,13 +922,13 @@
           "thm:functional-PHP-stable-filtration"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer",
+        "locator": "https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer",
         "token": "#functional-PHP-stable-filtration",
-        "id": "72bf1ed3a04336ec0a357fb1",
+        "id": "39760e54f448aa9532236a9c",
         "source_sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989",
-        "source_claim_sha256": "f3c2053f51b258f1653507bdd0bfd41ef28360cc153903a4e6ac9cf3e60efe30",
+        "source_claim_sha256": "7605447f9f39c1ce8a0e21fcd46fbe03187a9b8450997198a777d4e29c9b7e28",
         "target_claim_sha256": {
-          "thm:functional-PHP-stable-filtration": "b92ca93128372008d758d6b39de1fe57431e7c7522ad69384d8954297e7f34df"
+          "thm:functional-PHP-stable-filtration": "2b2a5bb59950542951414bf427b2c44a4f1b482b8e06e9f55d591d16c5fed18b"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -940,7 +940,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "5b213e93524e89e1421af162f35fba63952b755c31659a20c494ec6746d5ceaf"
+        "candidate_sha256": "e339dfe0b97047d916b75336239b6dd4b5a00fd98eb61f5e60b45a1ceb8a8266"
       }
     ]
   },
@@ -958,13 +958,13 @@
       "references": [
         {
           "label": "Assumptions and proof",
-          "target": "https://kbr-.github.io/math-research/#affine-source-cofactor-transfer",
+          "target": "https://kbr-.github.io/noemesis/#affine-source-cofactor-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-source-cofactor-transfer",
+          "target": "https://kbr.dev/noemesis/#affine-source-cofactor-transfer",
           "source_sha256": "9f0133881f42c6a5f7ce13f6be05905f5f4665a98297301560597add97ce61a9",
           "widened": false,
           "excerpts": [
@@ -1003,13 +1003,13 @@
           "lem:faithful-affine-pair-kernel"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#affine-source-cofactor-transfer",
+        "locator": "https://kbr.dev/noemesis/#affine-source-cofactor-transfer",
         "token": "FAITH-pair",
-        "id": "d41c353dd74582d274ddce8f",
+        "id": "170e5e7e441a75e5a0785b74",
         "source_sha256": "9f0133881f42c6a5f7ce13f6be05905f5f4665a98297301560597add97ce61a9",
-        "source_claim_sha256": "f6efc0ee0a18bc464f1901fda0087f25a100615788fb8878b9abf906c31a572b",
+        "source_claim_sha256": "019b6ae50cc59416cf8afc845b5876e11bf2f91a8aed2c08ffc83eb4369ec30b",
         "target_claim_sha256": {
-          "lem:faithful-affine-pair-kernel": "8e03cb8472c4612d11683c25e7c235ae7f320d2884e074139298ea7409f3c797"
+          "lem:faithful-affine-pair-kernel": "af1f128237e4a891996cbe648c952739e3aa34d90b8d0f14e0ae7b13f336a281"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1026,12 +1026,12 @@
             "claims": [
               "lem:faithful-affine-pair-kernel"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#faithful-affine-pair-kernel",
+            "locator": "https://kbr.dev/noemesis/#faithful-affine-pair-kernel",
             "sha256": "9c0e2fec23198f3751e564d572ad1299248319f903ca24550038009c8bb87868",
             "widened": false
           }
         ],
-        "candidate_sha256": "77e813b23d7db8bf2431cfc84eae284ecc408db0942163b9a083d6bfdaba38cf"
+        "candidate_sha256": "620cd7f743c18105b70c79f2374d5d8d377067ab4cef22546246e8fff265615a"
       },
       {
         "source": "cor:affine-source-cofactor-transfer",
@@ -1039,13 +1039,13 @@
           "cor:source-cofactor-pair-support"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#affine-source-cofactor-transfer",
+        "locator": "https://kbr.dev/noemesis/#affine-source-cofactor-transfer",
         "token": "#source-cofactor-pair-graph",
-        "id": "2e07eaa5ae1d417be5583c4c",
+        "id": "d559398083ddac95bb742c2c",
         "source_sha256": "9f0133881f42c6a5f7ce13f6be05905f5f4665a98297301560597add97ce61a9",
-        "source_claim_sha256": "f6efc0ee0a18bc464f1901fda0087f25a100615788fb8878b9abf906c31a572b",
+        "source_claim_sha256": "019b6ae50cc59416cf8afc845b5876e11bf2f91a8aed2c08ffc83eb4369ec30b",
         "target_claim_sha256": {
-          "cor:source-cofactor-pair-support": "96bd0900d4709286dec5612f964b05681bb6eb2bf776e65084d188e8f002640e"
+          "cor:source-cofactor-pair-support": "bceb4d41921604aa90f7705b370a1b82a961b65989effa3c7308f95da90d2309"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1057,7 +1057,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "a39a044bae12ca946df970b14547d6d1e478d9288d9c1488d8c761c4ef1b1eb3"
+        "candidate_sha256": "63c47c48bc63634ac0fa09609f52a22c232559e48df9c15f46c717380b7a1181"
       }
     ]
   },
@@ -1075,14 +1075,14 @@
       "references": [
         {
           "label": "Application, shared-class proof, and root-test calibration",
-          "target": "https://kbr-.github.io/math-research/#translated-affine-family-application",
+          "target": "https://kbr-.github.io/noemesis/#translated-affine-family-application",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#translated-affine-family-application",
-          "source_sha256": "bfe2cb261a4ddb4c5fcedc862b6d7cb21ecbee158da748fcff7ede2f42111cb0",
+          "target": "https://kbr.dev/noemesis/#translated-affine-family-application",
+          "source_sha256": "22375194582124d7c706208867cca25b680b3ef5c46f4c40deb11fbfca98afcf",
           "widened": false,
           "excerpts": [
             {
@@ -1140,13 +1140,13 @@
           "thm:faithful-pair-NS-PC-transfer"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#translated-affine-family-application",
+        "locator": "https://kbr.dev/noemesis/#translated-affine-family-application",
         "token": "FAITH-transfer",
-        "id": "f8e631b814855d4032c62b5c",
-        "source_sha256": "bfe2cb261a4ddb4c5fcedc862b6d7cb21ecbee158da748fcff7ede2f42111cb0",
-        "source_claim_sha256": "01f9d59910ae63146c21f523fa36cbb688ca9b6257ba88aa38df3db65537f21a",
+        "id": "7e4e7360c148ee004a9a6a68",
+        "source_sha256": "22375194582124d7c706208867cca25b680b3ef5c46f4c40deb11fbfca98afcf",
+        "source_claim_sha256": "7038bb4504738673151333e765f5b26425742d951f3811e647e3e78b355d8be3",
         "target_claim_sha256": {
-          "thm:faithful-pair-NS-PC-transfer": "f3c2053f51b258f1653507bdd0bfd41ef28360cc153903a4e6ac9cf3e60efe30"
+          "thm:faithful-pair-NS-PC-transfer": "7605447f9f39c1ce8a0e21fcd46fbe03187a9b8450997198a777d4e29c9b7e28"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1163,12 +1163,12 @@
             "claims": [
               "thm:faithful-pair-NS-PC-transfer"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#faithful-pair-NS-PC-transfer",
+            "locator": "https://kbr.dev/noemesis/#faithful-pair-NS-PC-transfer",
             "sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989",
             "widened": false
           }
         ],
-        "candidate_sha256": "ac9e1d617a8e640c71c45c718aba0920bc29b5dd4123889ba3ea74a6d4d84f5b"
+        "candidate_sha256": "9067fd0d16f128324acc20cfa09f73ca741a5f93d6170b6119a1d6ed9165399f"
       },
       {
         "source": "ex:translated-affine-ENS-family",
@@ -1176,13 +1176,13 @@
           "ex:quadratic-relative-kernel-comparison"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#translated-affine-family-application",
+        "locator": "https://kbr.dev/noemesis/#translated-affine-family-application",
         "token": "#quadratic-relative-kernel-comparison",
-        "id": "5f2f9099546114e423ea2794",
-        "source_sha256": "bfe2cb261a4ddb4c5fcedc862b6d7cb21ecbee158da748fcff7ede2f42111cb0",
-        "source_claim_sha256": "01f9d59910ae63146c21f523fa36cbb688ca9b6257ba88aa38df3db65537f21a",
+        "id": "b618c4db1ad4f5ef8d8e2c36",
+        "source_sha256": "22375194582124d7c706208867cca25b680b3ef5c46f4c40deb11fbfca98afcf",
+        "source_claim_sha256": "7038bb4504738673151333e765f5b26425742d951f3811e647e3e78b355d8be3",
         "target_claim_sha256": {
-          "ex:quadratic-relative-kernel-comparison": "3f4edb2d75f01082cacbc9d51378d7d2bcfcf9c68b9a0625945b731f65afe204"
+          "ex:quadratic-relative-kernel-comparison": "ed24eb29d3901d66c0cda16935eae5abe66c6542317610738cea19a47906e84e"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1194,7 +1194,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "1860e20a371c34224b3f0596c880cc05752aabef685c8429e90717a6281f570e"
+        "candidate_sha256": "09d67c383f26441412214e1ef74004f52e7056a641f668b7bf806fbf61a76af5"
       },
       {
         "source": "ex:translated-affine-ENS-family",
@@ -1202,13 +1202,13 @@
           "lem:full-base-relative-learning"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#translated-affine-family-application",
+        "locator": "https://kbr.dev/noemesis/#translated-affine-family-application",
         "token": "#full-base-relative-learning",
-        "id": "b3aead56f62b09b9e3c90f19",
-        "source_sha256": "bfe2cb261a4ddb4c5fcedc862b6d7cb21ecbee158da748fcff7ede2f42111cb0",
-        "source_claim_sha256": "01f9d59910ae63146c21f523fa36cbb688ca9b6257ba88aa38df3db65537f21a",
+        "id": "c0dde3e2600a3eef9332c010",
+        "source_sha256": "22375194582124d7c706208867cca25b680b3ef5c46f4c40deb11fbfca98afcf",
+        "source_claim_sha256": "7038bb4504738673151333e765f5b26425742d951f3811e647e3e78b355d8be3",
         "target_claim_sha256": {
-          "lem:full-base-relative-learning": "e19a0d8ff743a040316dc6dd80e82753148f00b396d6589f760ab15c3a8c4082"
+          "lem:full-base-relative-learning": "139e1097fc6c6b6c7db601ef35fa65e75e282be2dae82d86629001fc88e054fc"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1220,7 +1220,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "d12f498227633c3e0ad76f9846f666c5b5be647dba1757269d8ddbfae28f8a21"
+        "candidate_sha256": "8b27407d718e8e095730a3eb3144a2aef078d6a622aeabaa2770acf42ca90cd3"
       }
     ]
   },
@@ -1238,14 +1238,14 @@
       "references": [
         {
           "label": "Controls and scope",
-          "target": "https://kbr-.github.io/math-research/#faithful-pair-exact-controls",
+          "target": "https://kbr-.github.io/noemesis/#faithful-pair-exact-controls",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#faithful-pair-exact-controls",
-          "source_sha256": "8d82ebaa874cc19e2ba42318fdae7938076a8d7c7831e1713355a3fca1e9e5c0",
+          "target": "https://kbr.dev/noemesis/#faithful-pair-exact-controls",
+          "source_sha256": "4116accdc245f0e045f00f4dad678811f7728c40b38ba399aa76adbb5b55de26",
           "widened": false,
           "excerpts": [
             {
@@ -1302,13 +1302,13 @@
       "references": [
         {
           "label": "Equations, proof, and faithful map",
-          "target": "https://kbr-.github.io/math-research/#quadratic-input-rectangle-constraints",
+          "target": "https://kbr-.github.io/noemesis/#quadratic-input-rectangle-constraints",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-input-rectangle-constraints",
+          "target": "https://kbr.dev/noemesis/#quadratic-input-rectangle-constraints",
           "source_sha256": "f7e10334175d732e9dab9d15e6b9e16a8820050390746cecab87efbb73b45adf",
           "widened": false,
           "excerpts": [
@@ -1342,13 +1342,13 @@
           "thm:functional-PHP-stable-filtration"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#quadratic-input-rectangle-constraints",
+        "locator": "https://kbr.dev/noemesis/#quadratic-input-rectangle-constraints",
         "token": "#functional-PHP-stable-filtration",
-        "id": "fa72289d42a2333002c8355f",
+        "id": "177bf73c48b51a9d5779ea7f",
         "source_sha256": "f7e10334175d732e9dab9d15e6b9e16a8820050390746cecab87efbb73b45adf",
-        "source_claim_sha256": "1f45981aec381ce944554733f9903bdeaf2a6c02eee64b27f943404bf3f15bdb",
+        "source_claim_sha256": "7e7481512bc4f2d6c841cb0237484d8006317f82a56695afa48047ea6d89ff39",
         "target_claim_sha256": {
-          "thm:functional-PHP-stable-filtration": "b92ca93128372008d758d6b39de1fe57431e7c7522ad69384d8954297e7f34df"
+          "thm:functional-PHP-stable-filtration": "2b2a5bb59950542951414bf427b2c44a4f1b482b8e06e9f55d591d16c5fed18b"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1360,7 +1360,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "c2daeb5c25a474dc5f0fc77fb8e08c39f57f68b686d4b33b8968982c0e28afdf"
+        "candidate_sha256": "6ed053251354381b672c1b29cf1b635ec20bc97664106dd99554a4b98f6a94c9"
       }
     ]
   }

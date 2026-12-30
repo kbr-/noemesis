@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/binary_restriction_architecture_20261008/claim-spec.json",
-      "bytes": 4611,
-      "sha256": "d53fa336a98720fc0744aee9720a7eecf5c1f226ac51f500207dfe6fe13c5577"
+      "bytes": 4601,
+      "sha256": "b8aaedabd831f916f398d1a9dd707f1861c6c1003d7766a1f3ad0951b5c5087a"
     },
     {
       "path": "research/results/binary_restriction_architecture_20261008/entry.html",
@@ -38,8 +38,8 @@
     },
     {
       "path": "research/results/binary_restriction_architecture_20261008/source-audit.json",
-      "bytes": 1222,
-      "sha256": "6706f1080e5a76513d9be29d0e205b71298fa348bdcb98c30f5c09945dc614a5"
+      "bytes": 1212,
+      "sha256": "607c437332e5722d1ba6dc6de2aeb395c54e551fe0428246b45a446e4a8cc26a"
     }
   ],
   "session": "binary_restriction_architecture_20261008"

@@ -1,6 +1,6 @@
 # Old row-linear targets over the first affine ENS level
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-affine-old-target-freedom)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-affine-old-target-freedom)
 extends the affine refutation argument to nonzero old row-linear targets.
 Leading-row avoidance prevents a Boolean zero divisor, and the signed cube
 functional detects the resulting row-linear top-degree monomial even when

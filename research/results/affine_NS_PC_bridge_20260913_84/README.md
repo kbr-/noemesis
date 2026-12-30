@@ -1,6 +1,6 @@
 # Common vanishing polynomials for affine ENS families
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-affine-common-vanishing)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-affine-common-vanishing)
 contains the complete proofs, original-degree accounting, parameter application,
 and remaining gap.
 

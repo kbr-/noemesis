@@ -18840,7 +18840,7 @@
       "priority": "covered",
       "math_delimiters": 2,
       "signals": [],
-      "section_sha256": "9197b246fc69f0f8f4fd8c8bc10e762d0e5900038c22865a018d4ca94a3385e6",
+      "section_sha256": "85f76dcb7e882326628ddb37583606b7264274512476efce80fb609fa3496f16",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker saves complete JSONL evidence , with commands and schema in the result note . All 2,047 nonzero affine weights on five two-bit rows, plus 128 seeded mixed row-linear weights, give 69,361 independent degree-at-most-two multiplier columns. Every weight, product, elimination trace, residual, and pivot is saved. There are 61,548 product-term occurrences using two bits in a row. These are Boolean-algebra checks, not small-board PHP quotient assertions. At \\(n=128,\\ \\ell=7,\\ K=8,\\"
@@ -19215,7 +19215,7 @@
       "priority": "covered",
       "math_delimiters": 4,
       "signals": [],
-      "section_sha256": "1fe7d239f88aca7b6e82053f823725d4c016b1b4021253d9bd7b19b374d6926c",
+      "section_sha256": "f22b19a3d6aeb1d889bc590d169d81e4ef0c8f6b20b89c2ba416a3d66276f206",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker uses three two-label functional rows, without column collisions. Its three blocks have evaluated tuple supports of sizes \\(2,3,3\\), with nonlinear later inputs and a common-zero state in every block. It assigns all coefficients directly as row-state interpolants of degree at most three. These test the general leveled ENS theorem; their input syntax is not asserted to be a literal retained Frege source instance. Over each of \\(\\mathbb F_2\\) and \\(\\mathbb F_3\\), the checker pr"
@@ -19402,7 +19402,7 @@
       "priority": "covered",
       "math_delimiters": 4,
       "signals": [],
-      "section_sha256": "46d5464181b5f06d460836af33767f38930c6f526e7c56ba6f3f5196bd8ffdcf",
+      "section_sha256": "4fcf6eb5e92a55cb245e80de3c4f794bf1fe8d4b3893f828df35b8656033c9eb",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker uses two four-label rows over \\(\\mathbb F_2\\), with \\(\\ell=2,\\ h=1\\). There are two local bottom blocks, two local second-level blocks, and a retained third-level parent whose inputs are affine in old bits, earlier selectors, and one compact equality term. Thus its input syntax matches the specific source profile tested here; no complete Frege proof is instantiated. The four local products become the unary label indicators \\(x_{0,0},x_{1,0},x_{0,2},x_{1,2}\\), with comparison"
@@ -19634,7 +19634,7 @@
       "priority": "covered",
       "math_delimiters": 8,
       "signals": [],
-      "section_sha256": "8dcf4109580c30c3a9dbca0914848d0f612aa2b557c700893378478b047bc148",
+      "section_sha256": "3f2ad15d25153da89d4017ad33e29c9beb33b077920f7fcdeedb641f602346a0",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker uses exact sparse polynomial arithmetic. For each of \\(p=2,3\\), a height-three MP tree has fifteen nodes and fourteen module targets, with two leaves sharing a target. Its fifteen factored contributions give a formal certificate on three old coordinates and fourteen placeholders. The old weights are \\(1,2,4\\); module costs are declared as their weighted target degrees plus two. These are formal test costs, not claimed concrete ENS witnesses. There are eighteen complete matri"
@@ -19798,7 +19798,7 @@
       "priority": "covered",
       "math_delimiters": 16,
       "signals": [],
-      "section_sha256": "542b1b90de485be47f42330e4225c5b5ba5a313ae5eeffed94cd7c6119040a59",
+      "section_sha256": "2ab6b5cdf26dad180307e4f023b2e88509397d96f17a55ce311ce3a86d143274",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker saves all of its evidence. For the rank-three matrix with columns the eight vectors of \\(\\mathbb F_2^3\\), it checks all seventy balanced coordinate cuts and all eight targets: 560 full evaluation matrices and corresponding multilinear coefficient matrices, with exact \\(\\mathbb F_2\\) ranks. A rank-four repeated-basis control has a half of rank two and cut rank one, violating the proposed \\(r-1\\) half-rank conclusion when the code-weight hypothesis is dropped. Three determinis"
@@ -19921,7 +19921,7 @@
       "priority": "covered",
       "math_delimiters": 3,
       "signals": [],
-      "section_sha256": "53a51466860f3e9a3bc3fb77e861a940bfddcd0fe7450afc4c69738484c20f22",
+      "section_sha256": "0cb827a1b259abd4d8da45daac2915abc51dcb18e4b83451ca18ca56177d2928",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The binary formal outer certificate had polynomial width because it treated local relations as costed module placeholders. Expanding these placeholders using the supplied proper-OR witnesses can produce every-order superpolynomial width at \\(h=\\Theta(\\log n)\\), even after collection, Boolean reduction, and the specified inexpensive child normalization. Thus the formal width theorem cannot be promoted to the same width bound for those fully expanded witnesses by this procedure. There is no claim "
@@ -20075,7 +20075,7 @@
       "priority": "covered",
       "math_delimiters": 7,
       "signals": [],
-      "section_sha256": "8c0a0a76c97c11d5fd108b39ca235a7f789db95e5c04bbb19404ad6c85de6c0d",
+      "section_sha256": "cfa086f8f21dd1c0872c5315a3996349464c7b1716a92db13baefedfb3986662",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker uses \\(h=2\\), five independent affine-side signals, four formal linear-form variables, and a free modifier. The folded union has cost eight within its original weight ten. A second partition of its seven inputs defines two retained genuine blocks \\(D,E\\), each of current cost six. The affected target \\(P_1q_z-P_DP_E\\) is nonzero. Its complete rebuilt witness fits \\(8+6+6=20\\), within the original source ceiling thirty. The test deliberately changes one affine-side prefix by "
@@ -20239,7 +20239,7 @@
       "priority": "covered",
       "math_delimiters": 17,
       "signals": [],
-      "section_sha256": "755687189937ab5d3733bd41a889017105d7e75f5a905f8ba57e8f63fbbfdfe3",
+      "section_sha256": "cc6e38c0e66420a27dcaf2c0fb3153822e7cc37b5c801fa2b201fb3984fbfbb9",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "A three-level ledger. At \\(h=3\\), start with two affine blocks, each with seven old affine inputs and weight six. Two second-level blocks each have seven affine inputs and two dependent inputs, using the two earlier values. Their original weights are \\(3(6+1)=21\\), while (SPARSE-value) costs \\(6+2\\cdot6=18\\). A third-level block with seven affine inputs and two inputs using those second-level values has original weight \\(3(21+1)=66\\) and new cost \\(6+2\\cdot18=42\\). The final family consists of f"
@@ -20403,7 +20403,7 @@
       "priority": "covered",
       "math_delimiters": 6,
       "signals": [],
-      "section_sha256": "23f38a0c6e146f8fb7046b958d5ec06fa2aae54863379b213502b1bc18a8ac7e",
+      "section_sha256": "54af30a752a37a99ef2b1ce72fe8152f11043ed3d721c149d4c52481768db7f7",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The concluding proof of BIKPRS Theorem 6.7(1) cites Krajíček's 1995 Lemma 8.4.8 for polynomial-size, logarithmic-height tree conversion with constant formula-depth overhead. We reread that passage and Definition 6.8. The passage supplies no selector-input count bound. Author and publisher links did not supply the full cited book proof; a targeted excerpt request was withdrawn once the PC compiler removed that dependency. A prefix conjunction \\(D_t=\\bigwedge_{j\\le t}C_j\\), under the recorded flat"
@@ -20635,7 +20635,7 @@
       "priority": "covered",
       "math_delimiters": 11,
       "signals": [],
-      "section_sha256": "1080af9b59d359595dbad882255ebb4b2eec16bbb8ca1ba5979522cb3df7d699",
+      "section_sha256": "92427b893b4b4a82a7c0a92ece5355a7dc6610cd983d4a2ada75d71a1742b9ba",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker uses the existing ordinary-PC kernel and replay verifier . Every saved inference is an axiom introduction, a two-term field-linear combination, or multiplication by one variable. Polynomial multiplication in the mathematical argument is expanded into these primitive steps. The initial run has ten complete traces at \\(h=1,2\\): resolution, proper semantic weakening, tautology handling, a two-row initial clause with \\(\\ell=2\\), and a composed two-hole refutation. The strengthen"
@@ -20822,7 +20822,7 @@
       "priority": "covered",
       "math_delimiters": 12,
       "signals": [],
-      "section_sha256": "6d03035955168fb27f049bf8d06f138aef57514d762e4a551cf5eb21a6488870",
+      "section_sha256": "cd42623c6d351e6e3a957071639c81956a750e356603bc7fcef891a1ddca2b85",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The independent compiled checker constructs (AUD-tensor) with residual design degree two. On the residual board choose distinct columns \\(q,a,b\\). Every first row moment is concentrated at \\(q\\); for each ordered pair of rows the only nonzero pair moments are at \\((q,a),(b,a),(b,q)\\). Their row/column sums are exactly the required first moments over \\(\\mathbb F_2\\). \\((n,\\ell,k,B)\\) Nonzero moments Stored marginal rows Basis axes checked \\((8,3,2,4)\\) 284 648 9 \\((32,5,6,8)\\) 69,184 299,136 15,6"
@@ -21146,7 +21146,7 @@
       "priority": "covered",
       "math_delimiters": 10,
       "signals": [],
-      "section_sha256": "ea3af00e58881fb37635c925a1955d998a44da75c1a17a89e994b89e3eebb6fc",
+      "section_sha256": "f8a55e6234e37fcf57acba794a08f992623c2bae7a0ef7a9b5d2b12c1361f724",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The moment checker now accepts an explicit prime while preserving its default binary output. The new \\(\\mathbb F_3\\) run uses endpoint signs \\((-1,+1)\\) and residual pair coefficients \\((1,-1,1)\\) on the earlier three-cell path. It verifies 69,468 nonzero moments and 299,784 potentially nonzero marginal rows over the two fixtures \\((n,k,B)=(8,2,4),(32,6,8)\\), including every selected bit-axis evaluation. Unlisted constraints have zero on both sides by complete sparse support construction. Removi"
@@ -21384,7 +21384,7 @@
       "priority": "covered",
       "math_delimiters": 23,
       "signals": [],
-      "section_sha256": "53a66203507bff1abd04bfb9adea30255a9acb8fddd8c8fa2fa48633409c99c1",
+      "section_sha256": "bc16d55a7a7fe7bf7ff81bc3c27d1167734be392965c901aa43d83fc76bf5847",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The new checker uses the existing exact ordinary-PC kernel. It generates and replays 31 full traces over \\(\\mathbb F_3,\\mathbb F_5\\), at \\(h=1,2\\). Each saved line is an axiom introduction, a two-term field-linear combination, or multiplication by one variable. Corrupting the final polynomial of every trace is rejected. Rule or initial value Verified degree ceiling \\(p\\)-way cut \\(4h+p-1\\) Affine-span weakening \\(4h\\) Tautological affine clause \\(2h+1\\) Each excluded Boolean residue \\(2h+2\\) Two"
@@ -21538,7 +21538,7 @@
       "priority": "covered",
       "math_delimiters": 3,
       "signals": [],
-      "section_sha256": "a209235d283c82cd241f5f06727187913e380bf57ecbb247085a3aea246b3166",
+      "section_sha256": "d031aac67a3140d1b0e360d12fc9e338d4705e36e9f65eb16d642313c975144a",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The exact compiled checker verifies three fixtures: \\(\\mathbb F_3,h=1\\); \\(\\mathbb F_3,h=2\\) with varied slopes and an input that vanishes only modulo old Booleanity; and \\(\\mathbb F_5,h=1\\). The shared probe is the sum of all old bits and includes every literal's variable, including a complemented literal. Every field residue occurs on the old Boolean cube. The retained output has 57 complete ordinary-NS certificates and 41 satisfying-model records. It includes every branch input, source and br"
@@ -21735,7 +21735,7 @@
       "priority": "covered",
       "math_delimiters": 12,
       "signals": [],
-      "section_sha256": "1c6db3b63f2ef310f6ace91998b6cfbde7087cde1812d2ec7e763090f35c0d7e",
+      "section_sha256": "65156f32fdf1f6f51e5975fd6ef952b6233908c1c82513209bfe42c3c4616495",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker uses two genuine old-affine bottom blocks \\(B_0,B_1\\) at \\(h=2\\), each on two old bits. Put \\(F=P_{B_0}+P_{B_1}\\), of original degree four, and take the parent tuple \\[ g_0=b_0,\\qquad g_i=b_i+F\\quad(1\\le i\\le4). \\] Four positions depend on selectors, but their coefficient matrix has rank one. Its full old-affine intersection has basis \\(g_0,g_2+g_1,g_3+g_1,g_4+g_1\\); the selected nonlinear basis input is \\(g_1\\). The complete rank, forward, and inverse matrices are saved. Th"
@@ -21932,7 +21932,7 @@
       "priority": "covered",
       "math_delimiters": 7,
       "signals": [],
-      "section_sha256": "1707af87d9e654f8ac73f3bd4a60ab4e447d48b66e9d93d5fcf4f0601c2a8ff8",
+      "section_sha256": "a6269efd47377219b5693e4092cb0a23545c8155ecde0d49cb849ff985b30c29",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker reads the already verified complete moment files from the binary audit and signed \\(\\mathbb F_3\\) audit . It does not rerun their marginal enumeration. New evaluations use the saved top matching moments, with powers and same-row products decoded by the functional row normal form. For each of the \\(n=8\\) and \\(n=32\\) fixtures, choose an old linear target whose leading coordinate is in row zero, whose other term uses a different bit in row one, and whose constant term is one. "
@@ -22086,7 +22086,7 @@
       "priority": "covered",
       "math_delimiters": 15,
       "signals": [],
-      "section_sha256": "6dc9855fc7715e0fccd3a069bd171becfdd80a52ca9dd77007cad8a9bd9fe8b8",
+      "section_sha256": "704876b2381e45fbdc7a56e3b9795ae727f4e1d263cc9262c0eefb8f8c0a2247",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The existing sparse matching checker now accepts --higher-cubes . It generalizes the selected rows to coordinate cubes and tests two new boards over both \\(\\mathbb F_2\\) and \\(\\mathbb F_3\\). These are new component checks, not reruns of the older edge-only fixtures. Board and degree Selected row cubes Nonzero moments Stored marginal equations Selected-row bit monomials checked \\(n=16,m=17,B=4\\) Axes \\(\\{0,1\\}\\), \\(\\{3\\}\\); six labels removed 2,648 5,466 64 through degree three \\(n=32,m=33,B=4\\) "
@@ -22250,7 +22250,7 @@
       "priority": "covered",
       "math_delimiters": 9,
       "signals": [],
-      "section_sha256": "403b3aa9d82cda4e2d16f0475631fd67f3aac10bfd87b2733297d6bb2439e50e",
+      "section_sha256": "b93de62a69e327b4c34908bb08211a237ebd346c4c9f8be91d93c83a40cdb447",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker verifies 50 complete ordinary NS certificates. Over \\(\\mathbb F_2\\) and \\(\\mathbb F_3\\), two affine tuples share the quadratic multiplier \\(f=x_0x_1+x_2x_3\\); all weighted zero equations, companions, and original coefficient-field images are certified. An old zero point has mapped product one and weighted value zero, showing that the weight cannot be discarded. The odd-prime map also has actual coefficient value two. A separate binary source fixture has \\(h=2\\), two bottom p"
@@ -22414,7 +22414,7 @@
       "priority": "covered",
       "math_delimiters": 9,
       "signals": [],
-      "section_sha256": "2d9dfd05bcb9302f375ad4fba5a3329f9aa281fd9f32e4a6fd5964f7315460be",
+      "section_sha256": "ee03af77a518e2f867b1587418a875a868e30d30e2137906eb993d541a961a00",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker uses \\(h=2\\), three bottom blocks, and two parents reading index sets \\(\\{0,1,2\\}\\) and \\(\\{1,2\\}\\). Each field run, over \\(\\mathbb F_2\\) or \\(\\mathbb F_3\\), certifies all 37 original axiom images: four old Boolean equations, six bottom companions, twelve bottom fields, five parent companions, and ten parent fields. Two product comparisons and two value-Booleanity witnesses bring the total to 41 certificates per field, 82 in all. Each source parent has original product degre"
@@ -22537,7 +22537,7 @@
       "priority": "covered",
       "math_delimiters": 4,
       "signals": [],
-      "section_sha256": "d8264f61f034e5736c9b6f0b5756cf25280afe3c6f6fbb9c766532aa05948135",
+      "section_sha256": "72c73727c38098229736c024d23a1ab34f5519bf114193924c16820e70b4e4f5",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The new checker uses the shared NS witness helper introduced after the preceding checkpoint. Its binary fixture has two shared-bit parents with different old probes, four actual pair-bottom blocks, two constrained affine star cores, and a third-level affine core on \\(b_0+x_0,b_1+x_1,b_2+x_0\\). Original star products have degree ten at \\(h=2\\). The third-level original inputs \\(b_i+P_s\\) therefore have degree ten and product weight 22. After the consistent bottom scalar map they have collected de"
@@ -22660,7 +22660,7 @@
       "priority": "covered",
       "math_delimiters": 10,
       "signals": [],
-      "section_sha256": "0cec605f4734b55a7f17b22dad21f429e502a46596dd1086cdd8274afadb6138",
+      "section_sha256": "a04a052d8a85537404231c59c8d659916ca7a496acd65ac17df2cf9bbdd893a9",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The binary checker uses \\(h=2\\), three star cores, five actual pair-bottom inputs, and two union cores. The star index sets are \\(\\{0,1\\}\\), \\(\\{0,2\\}\\), and \\(\\{3,4\\}\\): the first input is shared by stars with different probes. The two union tuples are \\(\\{0,1,2\\}\\) and \\(\\{0,1,2,3,4\\}\\). The original flattened union products both have degree ten, and every original input has degree four. The composed prefix bound \\(6h-2=10\\) is tight for this ledger. Thirteen complete NS certificates verify th"
@@ -22773,7 +22773,7 @@
       "priority": "covered",
       "math_delimiters": 3,
       "signals": [],
-      "section_sha256": "2a03fe68211078e9fb2d66724f9d24bf5a576b5adf1962b6e8a8055825b95c9f",
+      "section_sha256": "a910431e37c0d17faf878a3976b9c72a446aec713beb523ed527d648cb1a72b0",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Positive for preparing the notebook theorem. The claimed scope would address an open benchmark identified in the checked literature, and this internal pass found no gap in its sufficient dependency chain. It warrants an end-to-end theorem and proof as a publication candidate, retaining its working-proof status. It is not yet a claim of external correctness verification or an exhaustive novelty certification. The next cycle will state the usual CNF encoding, the unrestricted DAG-like proof system"
@@ -23306,7 +23306,7 @@
       "priority": "covered",
       "math_delimiters": 12,
       "signals": [],
-      "section_sha256": "20a26c867f28499a2d9cdb1ebb5d64da5c5996b059f16619ada8b17ded4a1100",
+      "section_sha256": "83da6a9de49a296994cd4797ec7fbf1751c9ab1088bc479b7048aac6c16153e1",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled exact checker uses ten old Boolean variables in five two-bit rows. Its multiplier is \\(f=(b_0-b_3)(b_1-b_2)\\), whose top terms include two bits in one row. Two high tuples have rank seven, exactly \\(2k+3\\) for \\(k=2\\), and a low tuple has rank six, exactly filling all packing bins at \\(h=2(p-1)\\). Over \\(\\mathbb F_2\\) and \\(\\mathbb F_3\\), respectively, the checker retains and reconstructs 70 and 110 complete ordinary NS certificates. They include all 20 companion images in each fiel"
@@ -23410,7 +23410,7 @@
       "priority": "covered",
       "math_delimiters": 5,
       "signals": [],
-      "section_sha256": "84b5d112f3ac9fc8f6da9553a4c6d3072b86dec84fb402a603b5f35c7bb892c3",
+      "section_sha256": "77778a7e15ae7a618666f81acf7a9d61a4eaa05d3437144e4141599928e78059",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The existing affine checker and source checker now accept --unit-accuracy . Their previous default outputs remain byte-identical to the archived outputs. The new runs use exact \\(\\mathbb F_2/\\mathbb F_3\\) arithmetic and the shared NS witness verifier, preserving all polynomials and cofactors. The affine fixture retains the degree-two kernel, two rank-seven high tuples, and fully packed rank-six low tuple from the preceding cycle. It verifies 100 weighted source-axiom certificates, including ever"
@@ -23574,7 +23574,7 @@
       "priority": "covered",
       "math_delimiters": 10,
       "signals": [],
-      "section_sha256": "8182cc732b7628ffb5839bdaaece56b8277300cab4283dea51f206e08324dc71",
+      "section_sha256": "d8736760cfa84e9a683faa02e6241ded8e07c62fb8cc944e57aa9f3d96117910",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled exact checker uses five old bits \\(a,b,c,d,e\\), products \\(ab,(a+c)(b+c),(a+d)(b+d),(a+e)(b+e)\\), and parents on product lists \\((0,1,2)\\) and \\((1,2,3)\\). Their selected coordinate pairs are \\((a,b)\\) and \\((a+c,b+c)\\). Each whole factor span has rank four, while each selected pair is maximal and every remaining quotient pair has rank at most one. Neither parent tuple has a common affine polynomial factor. At \\(h=1\\), the checker constructs the actual complete two-level source, all"
@@ -23738,7 +23738,7 @@
       "priority": "covered",
       "math_delimiters": 32,
       "signals": [],
-      "section_sha256": "e654cef8fbeb12e86e349813b8de23af7c10e6b2cda49afb7551471d8ccbe656",
+      "section_sha256": "6a139a9563362366acef87cbaf64eeeb5c920fe48fddc49021e8f4fb1b2dfe6d",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled exact checker treats three quadratic blocks together: a high-pair tuple, a low-pair tuple with a high-affine branch, and a low-pair tuple with a low-affine branch. The high inputs are \\((a+b)(a+c)\\) and \\((d+e)(d+f)\\). Their chosen homogeneous squarefree kernel is \\[ F=abd+acd+bcd+ade+adf+aef =d(a+b)(a+c)+a(d+e)(d+f) +d(a^2-a)+a(d^2-d). \\] Its ordinary restriction to \\(b=a,e=d\\) is \\(a^2d+ad^2\\ne0\\), although both selected products vanish there. This checks the necessary Boolean res"
@@ -23902,7 +23902,7 @@
       "priority": "covered",
       "math_delimiters": 32,
       "signals": [],
-      "section_sha256": "f96bdf704b169c90406e12bc4367583d95f54c75241ed0cd165d4862d05476d4",
+      "section_sha256": "992644f7ee5d8e85a921a13bae3bf382b767054e9e776460737f221ef067df82",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The existing combined-source checker now accepts --rank-three . The new mode preserves all systems, coefficient maps, targets, ordinary NS cofactors, and model assignments. Its default rank-two output remains byte-identical to the recorded cycle-139 output. Normalization and closure. Fifteen exact certificates cover every bottom companion and coefficient-domain image at \\(h=1\\) and \\(h=2\\), with degree factors two and one, respectively. Another 512 certificates check every ordered triple of affi"
@@ -24076,7 +24076,7 @@
       "priority": "covered",
       "math_delimiters": 21,
       "signals": [],
-      "section_sha256": "d346482d458681a76457288b54d14a861a2ed56983fde7430264b1028e285d3f",
+      "section_sha256": "3b7e2a2314a5d05c382332b63f5a363b1964c823e117fec9dab04edc245ea1aa",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled exact checker verifies the reduction for the actual nonfactorable generators \\(y_0y_1+y_2y_3\\) and \\(y_4y_5+y_6y_7\\). It reduces all 495 ordinary monomials through degree four in eight old variables after an invertible affine coordinate change, including a constant shift. Every certificate is pulled back to the old variables and reconstructed using old Booleanity and the two actual input polynomials, within the original monomial degree. The normal output space has 120 monomials. Its"
@@ -24240,7 +24240,7 @@
       "priority": "covered",
       "math_delimiters": 15,
       "signals": [],
-      "section_sha256": "a373c28fb84462f23d518459d02714218424f892e2fb41ff80477cdf36c22594",
+      "section_sha256": "89f5353ef6e4e62900cc3d141d34422408abef3850464edbaf09786b8462689e",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The evidence and reproduction note links the complete exact output . One twelve-bit cyclic-tail fixture, with three private heads and three shared tail pairs, was checked over \\(\\mathbb F_2,\\mathbb F_3,\\mathbb F_5\\). For each field, all 455 ordinary monomials through degree three were reduced with ordinary NS witnesses. The normal space has 266 monomials; this is not asserted to be the functional quotient dimension. The kernel \\(f=u_1g_0\\) has degree three and row cap two, and its extracted redu"
@@ -24404,7 +24404,7 @@
       "priority": "covered",
       "math_delimiters": 17,
       "signals": [],
-      "section_sha256": "498e7f941cb39cfeaa8e094273a8c3accd572375e05c2078f0d60dd114dac083",
+      "section_sha256": "d30fab307e14785b5cf13a8cf0c78b69d2a3ca8cc555f8ce8da02f5dd76cd3e0",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The reproduction note and complete exact output retain 80 ordinary NS certificates. Thirty certify every cross pair \\(x_i z_j\\) for fields of dimensions one through four, within degree \\(d+2\\). All multiplication tables and inverse-coordinate polynomials are saved. Twenty-six nonzero scalar-component combinations have full polar rank \\(2d\\), and all 56 field-product zeroes are retained. A two-dimensional countermodel has \\(C_0=0\\), \\(C_1=1\\), and \\(x_0z_0=1\\), showing why one cannot omit a produ"
@@ -24527,7 +24527,7 @@
       "priority": "covered",
       "math_delimiters": 2,
       "signals": [],
-      "section_sha256": "4f744ad98477f8ff177ea2ecf40fed590a35725d640d67edfb26c9a781204c21",
+      "section_sha256": "870d92a20dd27e43ca2a78f9155a97f5c6dbd8796b69774c2a02c74fabb69076",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The reproduction note and complete exact output retain four full degree-two evaluation matrices, their RREFs, pivots, and reconstructed kernel bases. For one, two, and three disjoint two-pair sums, the common zero sets have 10, 100, and 1,000 points. The degree-two feature spaces have 11, 37, and 79 columns, and their exact ranks are 10, 35, and 76. In every case the entire kernel is precisely the original input span. All eleven nonzero input combinations have the predicted polar ranks \\(4u\\). A"
@@ -24660,7 +24660,7 @@
       "priority": "covered",
       "math_delimiters": 10,
       "signals": [],
-      "section_sha256": "ca1f6e3c8e7398ae8641de57cec7f44f98040b8e6083fd9d85fac3459b2b94dd",
+      "section_sha256": "5be66209f87ab298340396652fd18fc6e98dc3f91648f4696bae188f2c0f504d",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The reproduction note links the main exact output and the focused unital-descent controls . Together they retain 941 ordinary NS certificates: 490 over the specified auxiliary binary fields and 451 over \\(\\mathbb F_2\\). The main run uses field dimensions one through four. It checks both directions of each conjugate-coordinate change, all 34 original-generator pullbacks, and every ordinary old monomial through degree three in 3, 5, 7, and 9 variables: 416 basis reductions, each with both an auxil"
@@ -24824,7 +24824,7 @@
       "priority": "covered",
       "math_delimiters": 12,
       "signals": [],
-      "section_sha256": "99403ac853ebe9dc913c10f6a3fcd38964f1be2dc3d10b9990db949df586a4d9",
+      "section_sha256": "448aa67ad5f46f03e0a1b0fc9bede8f523ad88f2e76435e60c91dc566aa36760",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The reproduction note and complete exact output retain 2,717 ordinary NS certificates and 1,600 complete conditional source models. The lengths are \\(t=2,3,4,6,8,10,12\\), with repeated-factor multiplicities \\(2,1,4,2,8,2,4\\), auxiliary field dimensions \\(1,2,1,2,1,4,2\\), and respectively \\(1,3,2,3,4,5,6\\) disjoint weighted leading pairs. Both operand-coordinate maps are inverted and checked in both directions. All original cyclic inputs, local products, coordinate matrices, roots, Frobenius perm"
@@ -25457,7 +25457,7 @@
       "priority": "covered",
       "math_delimiters": 14,
       "signals": [],
-      "section_sha256": "507e00fe048d64529f067332023c5a89956773bd458eac0df7da2600fa56e257",
+      "section_sha256": "2261b5f7d1ea2ae04c85a607bb8afeaa5654829624a6f085ec519428c82e69f7",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The reproduction note and complete exact output retain 2,897 ordinary NS certificates. A rank-two projection at length three includes nonbinary local coefficients, affine offsets, and a dependent input row. A proper rank-six projection at length eight retains six of eight cyclic outputs and yields three disjoint parity-selected heads. The full row-reduction matrices, original-row tracking, selected divisors, and original-generator pullbacks are saved. The checker reduces every ordinary monomial "
@@ -25570,7 +25570,7 @@
       "priority": "covered",
       "math_delimiters": 1,
       "signals": [],
-      "section_sha256": "73f8d451e94c48307d3c9580e2c174aff32ded3088ee48051f1fc65d414f4617",
+      "section_sha256": "67ecc5bf950c6c50237f34afa7a171d5322d20869612a3d8df2241ebad088147",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "No finite list of depths justifies generalization. A theorem with a closed recurrence, or a simultaneous construction for every fixed depth, is needed. We already have a depth-uniform source induction under a rank condition, and Section 2 extends its construction to every rank with an explicit inflation factor. The unresolved part is a sufficiently small budget on the actual general source, not the ability to write an induction symbol. The ordinary-to-bit reduction and original old-degree barrie"
@@ -25802,7 +25802,7 @@
       "priority": "covered",
       "math_delimiters": 1,
       "signals": [],
-      "section_sha256": "4b88d161a7aedc7f844fa1d31116ea38f0b3f703a8ce33d5c597b452f02d859a",
+      "section_sha256": "e889537fe32f16eafa6167c2bbf96d680e3d3e76b09e8c98b4a102b330bcbc67",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The reproduction note and complete exact output retain a fixed eight-bit depth-three circuit with eight DNFs, 1,231 terms each, sampled width nine, and seed 1490001. All 256 old assignments satisfy the required weight-two/weight-six conditions. Every term mask and every truth-table value is saved. For each of \\(\\mathbb F_2,\\mathbb F_3,\\mathbb F_5\\), the checker stores the two 37-by-37 evaluation matrices on the low and high Hamming balls, together with verified two-sided inverses. They certify t"
@@ -25934,7 +25934,7 @@
       "priority": "covered",
       "math_delimiters": 0,
       "signals": [],
-      "section_sha256": "59cba7cb4f3d2cb9c103f6e79f31dc4d68d8ad6a21157b7075ee6a234417ab0d",
+      "section_sha256": "7e4f54a1b4bcfaceb9915f61ef02e5ce4ff125b55d6855d66a3bc3311f7d1f8a",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "No new general compression was obtained. PHP-relative residuals were already allowed by the formal interfaces, and the positive column construction was already available. The new formal-input observation excludes a tempting old-ideal rewriting shortcut. The missing step is still a cheap interpretation or coupled witness construction that uses both the PHP base and the genuine earlier ENS relations, with enough control to apply to the full compiled source. The next cycle should test such coupling"
@@ -26330,7 +26330,7 @@
       "priority": "covered",
       "math_delimiters": 10,
       "signals": [],
-      "section_sha256": "43e85d15058dc050e65ae0d921e20bf5c34fcb885a42a233385ddc8119210427",
+      "section_sha256": "bac9a2dcac6ca77b9301dc2fdfa348f1a09f677e89c48f82736a3b8d07446153",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "At \\(r=2,N=3\\), the reduced cycle \\([(1,1)]-[(2,1)]\\) is filled by \\[ -[(1,1),(2,2)]+[(1,3),(2,2)]-[(1,3),(2,1)]. \\] Its boundary is the stated cycle, with both intermediate vertices cancelling. At \\(r=2,N=2\\), the complex consists of the two disjoint edges \\(\\{(1,1),(2,2)\\}\\) and \\(\\{(1,2),(2,1)\\}\\). The same vertex difference joins different components and is not a boundary. Summing coefficients in the first component gives a linear functional that is zero on every edge boundary but one on thi"
@@ -26394,7 +26394,7 @@
       "priority": "covered",
       "math_delimiters": 4,
       "signals": [],
-      "section_sha256": "9880bba5d5a9c47485b935ed2cf4fbcd0b90d5e9409b413db2abaa1575aa8978",
+      "section_sha256": "7399930ca6c9949a0c1b266b385e510b26cdc309123181de191377e9880f8ae7",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The recorded source refinement gives an ordinary identity \\[ 1=\\sum_\\alpha Q_\\alpha(u)H_\\alpha(u),\\qquad \\deg_w Q_\\alpha+\\nu_\\alpha\\le D, \\] where the \\(Q_\\alpha\\) are polynomially many sums of products of \\(O(\\log S_{\\rm proof})\\) affine forms, and \\(\\nu_\\alpha\\) is the supplied concrete witness ceiling. The resulting polynomial-width matrix program is real additional structure, but it lives over the old and formal selector coordinates. It has not been transferred to a certificate over the orig"
@@ -26578,7 +26578,7 @@
       "priority": "covered",
       "math_delimiters": 26,
       "signals": [],
-      "section_sha256": "0ce3bbd4889129b736ca4ee60b9e650b1905095606b604a8c4ccc186e0de9d32",
+      "section_sha256": "d7d5c521ca1a9d637c48b50ca532532c5cc81c1a41e302d0f5cf01c2252dbb36",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For a finite vertex type \\(V\\), let \\(K\\) be a downward-closed family of finite subsets containing the empty set. Over \\(\\mathbb F_2\\), write \\(C(K,k)\\) for coefficient functions on all subsets of \\(V\\) supported on \\(k\\)-element faces of \\(K\\). The cell count \\(k\\) corresponds to reduced simplicial degree \\(k-1\\). The ambient boundary is \\((\\partial c)(T)=\\sum_{v\\notin T}c(T\\cup\\{v\\})\\). It is linear, maps \\(C(K,k+1)\\) into \\(C(K,k)\\), and vanishes on \\(C(K,0)\\). In particular, on a vertex chai"
@@ -26620,7 +26620,7 @@
       "priority": "covered",
       "math_delimiters": 16,
       "signals": [],
-      "section_sha256": "8202d0cb5bf204dfa8de06a97dba39c37424d897d35559abd5a4d07807add074",
+      "section_sha256": "cc83dfb9a0b2d1c0b175dc6a1c81496845c43872b036625a9311573f099289a3",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For every finite vertex type \\(V\\) and every coefficient function \\(c\\) on finite subsets of \\(V\\) over \\(\\mathbb F_2\\), the insertion boundary from H01 satisfies \\(\\partial (\\partial c)=0\\). Consequently its restricted maps \\(C(K,k+2)\\longrightarrow C(K,k+1)\\longrightarrow C(K,k)\\) compose to zero for every downward-closed complex \\(K\\) and every \\(k\\ge 0\\). Proof. Fix a subset \\(T\\). Expanding the two boundary sums gives one term \\(c(T\\cup \\{v,w\\})\\) for each ordered pair of distinct vertices "
@@ -26662,7 +26662,7 @@
       "priority": "covered",
       "math_delimiters": 47,
       "signals": [],
-      "section_sha256": "174c1e2579afaec80ab875dc888fcdf76610b6b0f7adffd645a21d7df43de1d0",
+      "section_sha256": "9a193522acd8a5e214d02bafc06785ce4e0f43741eef20ed33aca7d1ca6caa0e",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Use the supported augmented coefficient spaces from H01 . Let \\(e:V\\longrightarrow W\\) be an injective map of finite vertex types. For an ambient coefficient function \\(c\\), define \\(e_*c(T)=c(e^{-1}T)\\) when every vertex of \\(T\\) belongs to the image of \\(e\\), and zero otherwise. This map is linear, injective, and commutes with the augmented boundary. If \\(e\\) sends every face of \\(K\\) to a face of \\(L\\), it restricts to a linear chain map \\(C(K,k)\\longrightarrow C(L,k)\\) in every cell count \\("
@@ -26708,13 +26708,13 @@
           "kind": "explicit_label",
           "value": "third-party:chessboard-parameter-arithmetic",
           "line": 16727,
-          "context": "orem is the nonempty-board case; \\(t=b\\) is deliberately excluded from the inductive homology application. Formal scope and checks. The new indexed claim third-party:chessboard-parameter-arithmetic is implemented in ChessboardParameterArithmetic.lean , importing only Lean's checked omega tactic. Its thirteen theorem declarations cover the complete statement above. The <a href=\"https://github.com/kbr-/math-research/blob/main/research/results/formal_h11_20260",
+          "context": "orem is the nonempty-board case; \\(t=b\\) is deliberately excluded from the inductive homology application. Formal scope and checks. The new indexed claim third-party:chessboard-parameter-arithmetic is implemented in ChessboardParameterArithmetic.lean , importing only Lean's checked omega tactic. Its thirteen theorem declarations cover the complete statement above. The <a href=\"https://github.com/kbr-/noemesis/blob/main/research/results/formal_h11_20260",
           "registered_label": true,
           "historical_label": false,
           "fragment_owners": []
         }
       ],
-      "section_sha256": "bc85ef6da52db76bf1b2fc20dc5a925446a7c3bc23b01880e1754909f287a34c",
+      "section_sha256": "fa8b57541cb01b7761d044971f5dc269eeab051b8e57a3b331795f53ced62fe9",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For natural numbers \\(a,b\\), let \\(\\nu(a,b)=\\min\\{a,b,\\lfloor(a+b+1)/3\\rfloor\\}\\). This parameter is symmetric, satisfies \\(\\nu\\le a,b\\) and \\(3\\nu\\le a+b+1\\), and is positive when both sides are positive. A zero side gives \\(\\nu=0\\); a one-row board with positive column count has \\(\\nu=1\\). For \\(2\\le a\\le b\\), \\[ \\nu(a,b)\\le b-1. \\] If also \\(2\\le t<b\\), put \\(\\mu=\\nu(a-1,b-t)\\). Then \\[ \\nu(a,b)+1\\le\\mu+t, \\qquad (\\nu(a,b)-2)-t+1\\le\\mu-2, \\] where the second formula is an integer inequality. "
@@ -26756,7 +26756,7 @@
       "priority": "covered",
       "math_delimiters": 47,
       "signals": [],
-      "section_sha256": "ae1b640ae98dd04dbbb85d1d8a5e2b386e4eaab56a93cbe38f5b2ff7a00a9e5f",
+      "section_sha256": "893f2146bd5ccd0ac5e428f2c802100be836d05095eea9f405ae0a89b430ffd4",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(K\\) be a downward-closed family of finite subsets of a finite vertex set \\(V\\), containing the empty face. Assume \\(v\\) is a cone vertex: \\(S\\cup \\{v\\}\\) belongs to \\(K\\) for every \\(S\\) in \\(K\\). Use the augmented supported chain spaces and insertion boundary from H01 . Then every supported \\(k\\)-cell cycle \\(c\\), for every \\(k\\ge 0\\), has a supported \\((k+1)\\)-cell filler. This includes the empty-face augmentation \\(k=0\\). A complex containing only the empty face has no cone vertex and i"
@@ -26801,7 +26801,7 @@
       "priority": "covered",
       "math_delimiters": 25,
       "signals": [],
-      "section_sha256": "d375ec7a6d2adca73db8b691d055b9e90ce23d197b22c56483dabfd30704e9a9",
+      "section_sha256": "cdf9a17e1f168cc5a0cb32cc7a313fb50e426b62465fca47c4fe92b830f13bbc",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For a downward-closed finite complex \\(K\\) containing the empty face and a vertex \\(v\\), the closed star consists of faces \\(S\\) for which \\(S\\cup \\{v\\}\\) is a face of \\(K\\). It is a subcomplex: \\(S\\subseteq S\\cup \\{v\\}\\), and adjoining \\(v\\) preserves inclusions. It is a cone with apex \\(v\\), because adjoining \\(v\\) twice gives the same face. These facts include the empty face. On an \\((a+1)\\)-by-\\(b\\) chessboard with \\(a+1\\le b\\), let \\(L_j\\) be the closed star of \\((0,j)\\). Every nonattacking"
@@ -26843,7 +26843,7 @@
       "priority": "covered",
       "math_delimiters": 29,
       "signals": [],
-      "section_sha256": "16bd44d248f3ebd6591ed643929312bcf241d20ea2edf4d9a3690bf3b11b647c",
+      "section_sha256": "d31c902be2e5e6d683f31b1f3928f1500f46a2fb8f6ce3a1b6138244e6ef954f",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(T\\) be a nonempty finite set of \\(b\\) vertices. The full simplex consists of all subsets of \\(T\\); its boundary consists of all proper subsets of \\(T\\). For every cell count \\(k\\) with \\(k+1\\lt b\\), every supported \\(k\\)-cell cycle on this boundary admits a supported \\((k+1)\\)-cell filler on the same boundary. Equivalently, the boundary is AcyclicThrough n whenever \\(n\\lt b\\). In reduced simplicial degrees this gives vanishing from \\(-1\\) through \\(b-3\\), and does not assert vanishing at t"
@@ -26885,7 +26885,7 @@
       "priority": "covered",
       "math_delimiters": 69,
       "signals": [],
-      "section_sha256": "1352347a6e4a93857c3e9ab92196764838f60477da6da505f6af4771816de561",
+      "section_sha256": "10303015fc631b17404d09949858839a5b7abfe505d5b085648ee0da3ae1835d",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(K\\) and \\(L_i\\) be finite augmented complexes on a finite vertex type \\(V\\), with finite cover-index type \\(I\\). Use the shared intersection, nerve, and cover definitions . A double coefficient \\(d(J,S)\\) has bidegree \\((a,b)\\) when it is zero unless \\(|J|=a\\), \\(|S|=b\\), \\(S\\in K\\), \\(S\\in L_i\\) for all \\(i\\in J\\), and \\(J\\) belongs to the nerve. Nerve membership means \\(J\\) is empty or its intersection has a vertex. Thus the \\(a=0\\) edge consists of \\(K\\) chains, while the \\(b=0\\) edge c"
@@ -26993,7 +26993,7 @@
       "priority": "covered",
       "math_delimiters": 20,
       "signals": [],
-      "section_sha256": "850d2f3f0e44b73d2e287916286f08b37643d1996a7289ac79d215dd56d957b5",
+      "section_sha256": "657188a8cdad4a14d713a77f0f69f9040d5bdfa5c4b0f135467de3332e60a031",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Assume \\(a\\ge 1\\) and \\(b\\ge 2\\), and consider the first-row stars of the \\((a+1)\\)-by-\\(b\\) board. Every proper column subset \\(J\\) has a common vertex. Choose a column \\(j\\) outside \\(J\\) and take the cell \\((1,j)\\). For every \\(i\\in J\\), its extension by \\((0,i)\\) has distinct rows and columns, hence is a matching. Thus the singleton \\(\\{(1,j)\\}\\) lies in every selected star. This argument includes an empty selected family. The intersection of all \\(b\\) stars has precisely the empty face. Ind"
@@ -27125,7 +27125,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "d5aa3209cd3466047754ec648308fba2b3328832d75fe250d3198ae7f93cfdca",
+      "section_sha256": "bbd0c6ba54417e6c363632b9f7ea5aeee0ba53027834dd3f2024061af46f43da",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For natural \\(a,b\\ge1\\), put \\(\\nu(a,b)=\\min\\{a,b,\\lfloor(a+b+1)/3\\rfloor\\}\\). Over \\(\\mathbb F_2\\), for every \\(0\\le k<\\nu(a,b)\\), each augmented \\(k\\)-cell cycle of \\(\\Delta_{a,b}\\) is the boundary of a \\((k+1)\\)-cell chain. Equivalently, the reduced homology vanishes in degrees \\(-1\\) through \\(\\nu(a,b)-2\\). Cell count zero is the empty-face augmentation coordinate. In Lean this is AcyclicThrough (chessboardComplex a b) (chessboardNu a b) , with the two explicit positive-size hypotheses. Augm"
@@ -27167,7 +27167,7 @@
       "priority": "covered",
       "math_delimiters": 27,
       "signals": [],
-      "section_sha256": "63d469774b4e73b0de588c5f6c080fec3126d6b36d5809804486b851e8d98a38",
+      "section_sha256": "52b259871fda3b48526df25d4f8b96e97d50499d88f809b2003d3a1d7f6cefcf",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For natural \\(s\\ge2\\) and \\(N\\ge2s-1\\), every augmented \\((s-1)\\)-cell chain \\(c\\) of the \\(s\\times N\\) chessboard over \\(\\mathbb F_2\\) with \\(\\partial c=0\\) has an \\(s\\)-cell filling: \\[ \\forall c\\in C_{s-1}(\\Delta_{s,N};\\mathbb F_2),\\quad \\partial c=0\\ \\Longrightarrow\\ \\exists b\\in C_s(\\Delta_{s,N};\\mathbb F_2):\\ \\partial b=c. \\] Here the subscripts count cells, as in the original H interface , so this is reduced homological degree \\(s-2\\). In particular \\(s=2\\) uses the vertex augmentation: o"
@@ -27290,7 +27290,7 @@
       "priority": "covered",
       "math_delimiters": 13,
       "signals": [],
-      "section_sha256": "0a48cf1a3ef76fe5869ce60b18ed6b36d27e70276457697770717a0e8ab54423",
+      "section_sha256": "72e03fb68937d2e0f61a3ac2454d7d7e38dcc6f72eb1ed48984b438e511f6804",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For the canonical affine presentation, take \\(L=2h\\) and a relation \\(H=Z_C-Z_AZ_B\\) with carried cost \\(6h\\). At \\(D=8h\\), the active cutoff is \\(E=6h\\), and the constraint \\(\\Lambda(Z_CH)=0\\) is included: its polynomial weight is \\(6h\\), while its supplied witness cost is \\(8h\\). The earlier degree-\\(6h\\) design with \\(\\Lambda(Z_C)=1\\) and distinct triple moment zero violates this equation. It is therefore not an active solution for cutoff \\(D=8h\\), even though it was legal for the smaller cos"
@@ -27354,7 +27354,7 @@
       "priority": "covered",
       "math_delimiters": 12,
       "signals": [],
-      "section_sha256": "11c047216db6007953269dc0b42a2a65aa68c54f74058bb751fa71ac38e3daa0",
+      "section_sha256": "5ac5e2a4fd17ac35e098ff8b7be791444761a9075757809afd0b2078d5398396",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Scalar specialization of all ENS coefficients already makes the source's queries and leaf factors old polynomials within the original degree \\(D\\). For polylogarithmic \\(H,D\\), the old PHP barrier supplies the much larger degree \\(K\\) above. Thus one can find a favorable design after each specialized tree is given. The actual averaging bridge requires a different order of choices. One probability distribution \\(\\nu\\) on old designs must satisfy \\[ \\Pr_{\\omega\\sim\\nu} [T\\text{ has no conflict on "
@@ -27433,7 +27433,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "9ba5c7b7cde333329a0c783bc3bef1f5a96ffe3ed2236c59f1142805f4eb39aa",
+      "section_sha256": "1979e3c813a6eb8469f7f80e94ad6d2e14804f5cb3099426d8db0376df6fd458",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question. After importing the manuscript, what refutation-dependent reduction is already justified, without assuming the missing global compression theorem? Status. Focused proof audit; elementary working pruning lemma local:zero-cofactor-pruning . This is a local clarification of the unused-block observation in Theorem 8.1 , not a novelty claim or the missing affordable theorem. No old claim is superseded. Objects and quantifiers. Fix any prime \\(p\\), any Boolean/field old base \\(F\\), and any f"
@@ -27961,7 +27961,7 @@
       "priority": "covered",
       "math_delimiters": 20,
       "signals": [],
-      "section_sha256": "e7098b67af775c679b83fc5bfc78dd01f276362c7ca4bd2024a090d46bd7aea8",
+      "section_sha256": "0f2b868334f12cc56956b94769743ba9acea9ffc3e9122231240f82c173de632",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The focused check uses a component with all four affine boundary-value types and a later two-input ENS block. The later inputs originally use two distinct component products \\(P_\\star,P_-\\): \\(g_1=P_\\star\\), \\(g_2=1-P_-\\). Interpolation sends \\(P_-\\) to \\(1-P_\\star\\), so both rebuilt inputs are \\(P_\\star\\). The formal nonlinear input rank drops from two to one. The later interface has Boolean child values \\(a=1-P_\\star\\), \\(b=P_-\\) (the non-OR syntax can be \\(\\neg A\\lor\\neg\\neg B\\)). Its origina"
@@ -28003,7 +28003,7 @@
       "priority": "covered",
       "math_delimiters": 18,
       "signals": [],
-      "section_sha256": "692f21404677e629e9d01f121012906edf61eb848006ace017c41e77282cea59",
+      "section_sha256": "438ceac16513d3a8389992c6c4501ba18dd5c8e2f23dffdf2212fd16953f99c9",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and stopping point. Supply the common ordinary-polynomial interface needed by the remaining bit-PHP route, before formalizing completed-line reuse, substitution, or matching reduction. The source is paper §2 , together with the functional base and compact base . Stop with a checked shared interface and a local checkpoint so independent workers can import it. Over a field \\(K\\), use the ordinary ring \\(K[V]\\). Applications have finite \\(V\\); the elementary interface also permits arbitrar"
@@ -28045,7 +28045,7 @@
       "priority": "covered",
       "math_delimiters": 23,
       "signals": [],
-      "section_sha256": "55e9ebf9fbac61fe7258bbada1006f1a96d015f36fc5d1bfc56b5325bce5a2e2",
+      "section_sha256": "c14ae8fe633968cea9bed6c1e8fcfef8f14441d84a71e6d295e8a512afae28bd",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. Formalize historical Lemma 1.3 and the elementary inclusion used in Lemma 1.2, using the primitive ordinary PC interface . The stopping point is a reusable checked multiplication interface for substitution and Boolean reduction; it is not an identification of all bounded PC consequences with NS certificates. Over any field, if \\(f\\in\\mathcal C_B(\\mathcal F)\\), then for every ordinary polynomial \\(q\\), \\[ qf\\in\\mathcal C_{\\max\\{B,\\deg q+\\deg f\\}}(\\mathcal F). \\qquad q\\mathcal "
@@ -28150,7 +28150,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "43e3e6f1109c8ddcce4f8032e4c25ea3268083c91f80e2a72f524ec749199f92",
+      "section_sha256": "f6ed835a7162c38b862b1108a80cca2e600467fdd676e4b55713f5aed611446c",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Claim lem:ordinary-restriction-dimension . For any field \\(K\\) and natural \\(d,k\\), the subspace \\(K[z_1,\\ldots,z_d]_{\\le k}\\) has dimension at most \\(\\binom{d+k}{k}\\). Let \\(U\\) be any subspace of ordinary source polynomials, all of degree at most \\(k\\), and substitute each source variable by an ordinary polynomial of degree at most one in these \\(d\\) variables. Then degree does not increase and \\[ \\dim_K\\operatorname{res}(U)\\le\\binom{d+k}{k}. \\] In particular this applies to \\(U=\\mathcal L_k\\)"
@@ -28192,7 +28192,7 @@
       "priority": "covered",
       "math_delimiters": 31,
       "signals": [],
-      "section_sha256": "02bbd78a6cc052a010c91dc33ad4a04e0c7f6d024a7d2ce9ff2f38db98973af2",
+      "section_sha256": "9e91c7e4ac1d0279e6c6f8a5a6fdac26ec9c41f95c9d170269ab7b85f8a248a9",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and stopping point. Formalize historical Lemma 1.4 , retaining the exact primitive multiplication budget needed by later affine removal. Stop at the general replay theorem; constructing the source-specific weighted axiom-image proofs is a downstream obligation. Let \\(\\phi:K[V]\\to K[W]\\) substitute \\(v\\mapsto g_v\\), with \\(\\deg g_v\\le T\\), over a field. If \\(\\mathcal F\\vdash_D f\\), then \\(\\phi(\\mathcal F)\\vdash_{TD}\\phi(f)\\). More generally, fix an ordinary polynomial \\(w\\) and a target "
@@ -28234,7 +28234,7 @@
       "priority": "covered",
       "math_delimiters": 15,
       "signals": [],
-      "section_sha256": "f7ff7a073b6782640c26cca8deb502fbd951a51f756874a215b020f4620cad17",
+      "section_sha256": "62fd98e498a1d3fb685068dc4465adf6f2fa9eafa3f0d21cb3c8eafb2f7c552f",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(V\\) be a finite variable set and work in the ordinary polynomial ring \\(\\mathbb F_2[X_i:i\\in V]\\). Put \\(\\mathrm{BOOL}=\\{X_i^2-X_i:i\\in V\\}\\), and let \\(\\mathcal I_d\\) charge the ordinary degree of every individual generator multiple. For an exponent vector \\(e\\), put \\(M_S=\\prod_{i\\in S}X_i\\) and define \\[ \\operatorname{red}(P)=\\sum_{e\\in\\operatorname{supp}(P)}[X^e]P\\,M_{\\operatorname{supp}(e)}. \\] The verified statement is that \\(\\operatorname{red}(P)\\) has individual degrees at most one"
@@ -28318,7 +28318,7 @@
       "priority": "covered",
       "math_delimiters": 32,
       "signals": [],
-      "section_sha256": "1dedbe01d772ab1b51af9cbd07f2fc01bd076edb2b4abef2b19e524ceac2ba92",
+      "section_sha256": "d544872b7dceef17af39e60a49bde0e041c4720c03a0bef9dff476189167c55e",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and stopping point. Complete historical Lemma 1.2 and provide the compatible-extension interface needed by matching moments. The general linear-algebra result below is standard, with basis extension supplied by pinned Mathlib; neither its statement nor a different implementation is claimed as project novelty. Stop before proving any matching-filtration or source-specific compatibility hypothesis. Let \\(M\\) be a vector space over a field \\(K\\), and \\(S\\le M\\). For \\(v\\in M\\), there exist"
@@ -28341,7 +28341,7 @@
       "priority": "covered",
       "math_delimiters": 14,
       "signals": [],
-      "section_sha256": "521b1af5d515deabed6bbe8677b60c609e7a1569858569e31d6893d8e9171c4e",
+      "section_sha256": "c831167ef1464ea027dea18ad637645b5736f5a38300b357238d6694344a17f1",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(P_B=K[V]_{\\le B}\\) be the ordinary polynomial subspace, with \\(\\deg0=0\\). The formal definition HasNormalizedFunctional(S,B) asks for \\(\\lambda:P_B\\to K\\), normalized by \\(\\lambda(1)=1\\), which annihilates every member of \\(S\\) lying in \\(P_B\\). Apply separation inside \\(P_B\\) to the inverse image of \\(S\\) under its subtype inclusion. The constant polynomial one belongs to \\(P_B\\), including when \\(B=0\\); its membership in that inverse image is exactly \\(1\\in S\\). Therefore \\[ \\exists\\text"
@@ -28383,7 +28383,7 @@
       "priority": "covered",
       "math_delimiters": 12,
       "signals": [],
-      "section_sha256": "4a7bfdd1ae719191d6a4178433ef910a060933997cc0968bef50331eac7a56af",
+      "section_sha256": "fc591aa1b6c40014419b9498b32841dcf8923d3c435dab8358c0757a3b9d8777",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(S\\) be a finite variable set, let \\(x,y\\in S\\) be distinct, and suppose the polynomial system \\(\\mathcal F\\) explicitly contains \\(X_xX_y\\). Over \\(\\mathbb F_2\\), write \\(M_S=\\prod_{i\\in S}X_i\\). Then \\[ M_S=M_{S\\setminus\\{x,y\\}}(X_xX_y) \\quad\\text{and}\\quad M_S\\in\\mathcal I_{|S|}(\\mathcal F). \\] For the identity, remove the factor \\(X_x\\) from the finite product. Because \\(x\\ne y\\), the remaining product still contains \\(X_y\\); remove that factor as well and commute the factors. The displ"
@@ -28488,7 +28488,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "5cf0071aa8ffbfd8505b1c22f37d6ce473228e2b639dc8a33324fc719c89fac6",
+      "section_sha256": "966799c0eaabc8f5c20dd3f1acbd282b1cdf25fc34288d79880e7a535bab1906",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Claim lem:affine-system-linear-algebra . Let \\(S\\) be a subspace of the coefficient space just defined, and let \\(u\\) denote the constant unit form. If \\(u\\notin S\\), there exists \\(x_0\\in K^n\\) with \\(E_a(x_0)=0\\) for every \\(a\\in S\\). If such an \\(x_0\\) exists and an affine form \\(f\\) vanishes at every common zero of \\(S\\), then \\(f\\in S\\). Consequently, for a finite input family \\((g_i)\\), a common zero together with vanishing of \\(f\\) on the common zero set gives constants \\((c_i)\\) such tha"
@@ -28530,7 +28530,7 @@
       "priority": "covered",
       "math_delimiters": 29,
       "signals": [],
-      "section_sha256": "d6177b0efbd8e91bd501509a612b0278a6ec43f2e53e3378b84b593b5d571b50",
+      "section_sha256": "5b14980d25e1b9ebdc13a0de498610bb6630836866a67a29a45626f25d20ac65",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. Formalize the indexed two-functional-row interpolation statement , needed for the compact decoder. Relabel its two distinct rows by \\(0,1\\), retaining the same \\(n\\) columns in each, and work over \\(\\mathbb F_2\\). The polynomial depends only on these two rows, exactly as in the indexed statement; no outside coefficient variables or unequal state domains are asserted. Let \\(U\\) contain their Booleanity equations, same-row exclusions, and \\(\\rho_r-1\\), with \\(\\rho_r=\\sum_jX_{rj"
@@ -28582,7 +28582,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "d720bb37094a0261b43368252023b14a6d27989e856831c29c095dfa82876ee1",
+      "section_sha256": "e580fe6c01059b253f180d7512dea9241580aedb383c3c086a82eae558b568dc",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(K\\) be a field and let \\((g_i)_{i\\in I}\\) be linearly independent affine forms on \\(K^n\\), with the constant one outside their span. There exist an injection \\(e:I\\hookrightarrow[n]\\) and an affine equivalence \\(E:K^n\\simeq K^n\\) satisfying \\[ (E(x))_{e(i)}=g_i(x)\\qquad(i\\in I,\\ x\\in K^n). \\] Write \\(J=[n]\\setminus e(I)\\), and let \\(z:K^J\\to K^n\\) extend coordinates by zero at all selected indices \\(e(i)\\). Then \\(P=E^{-1}\\circ z\\) is an injective affine map with \\[ P(K^J)=\\{x\\in K^n:g_i(x"
@@ -28626,7 +28626,7 @@
       "priority": "covered",
       "math_delimiters": 16,
       "signals": [],
-      "section_sha256": "98974e215c6f45adabacc050bd4bc6ec5889400b1b0cab6a11b805599d027ea7",
+      "section_sha256": "6f89b071a6d4774ab7b50add0bf5fca78a4c79cc408303edb9d161221ae09b12",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. Formalize the degree-preserving old-base transfer in paper §4 , using the decoder certificate proof and the ordinary coordinate argument . The coordinate map below is valid for all \\(m,\\ell\\ge0\\); transfer of compact collision axioms requires \\(\\ell\\ge2\\), as the source explicitly states. The known \\(\\ell=1\\) exception is not a new gap. Stop at arbitrary ordinary PC consequences, not the downstream transported-filtration or lower-bound claims. Fix a bijection between \\(\\{1,\\l"
@@ -28649,7 +28649,7 @@
       "priority": "covered",
       "math_delimiters": 36,
       "signals": [],
-      "section_sha256": "5dc44730ef62e861b8267f48e199e7d4e11841fd3a7ae8e0b12b89ca5f6df467",
+      "section_sha256": "dd96403a50debb98d9da3c1365afe33a9c865dc445e25c954a605bd621f11209",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For \\(\\ell\\ge2\\), let \\(\\mathcal Q\\) contain bit Booleanity and the compact collision polynomials \\(E_{ii'}=\\prod_t(1+b_{it}+b_{i't})\\), \\(i<i'\\). Let \\(\\mathcal F^{\\mathrm{fun}}\\) be the functional unary base on \\(m\\) rows and \\(2^\\ell\\) columns. The precise transfer is \\[ \\mathcal Q\\vdash_B P\\quad\\Longrightarrow\\quad \\mathcal F^{\\mathrm{fun}}\\vdash_B\\tau(P) \\qquad\\text{for every }B\\ge0. \\] There is no extra assumption \\(B\\ge\\ell\\). Every eligible source axiom is treated at its own original deg"
@@ -28800,7 +28800,7 @@
       "priority": "covered",
       "math_delimiters": 31,
       "signals": [],
-      "section_sha256": "012b95d746b9ae44bbd0f91c280003c0a59283ec57f7e3dd413792c17527aa01",
+      "section_sha256": "5734d5e747ded570973f91b9f265c9e95411c66491919a1c44213a25e3732f95",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(K\\) be any field, let \\((g_i)_{i\\in I}\\subseteq K[X_\\sigma]\\) be a finite input family with \\(\\deg g_i\\le1\\), and let \\(h\\ge0\\). Adjoin distinct new variables \\(r_{ui}\\), disjoint from all old variables, and define \\[ F_u=1-\\sum_i r_{ui}g_i,\\qquad P=\\prod_{u=1}^h F_u,\\qquad C_i=g_iP. \\] Always \\(\\deg F_u\\le2\\), \\(\\deg P\\le2h\\), and \\(\\deg C_i\\le2h+1\\). If some selected input \\(g_j\\) has actual degree one, then \\[ \\deg F_u=2,\\qquad \\deg P=2h,\\qquad \\deg C_j=2h+1. \\] The ordinary degree of a"
@@ -28852,7 +28852,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "f077bac8887c288388539b9418299671d3c98e3ab42377e718c7d114967fb144",
+      "section_sha256": "6d4263ea8bd2c82484a00358eeb39450d61a5146670ce8e328fc180e30a1c253",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(K\\) be a field, \\(F\\subseteq K[X_\\sigma]\\) any retained axiom set, and \\((g_i)\\) any finite old-polynomial family. The block has fresh variables \\(r_{ui}\\), product \\(P=\\prod_u(1-\\sum_i r_{ui}g_i)\\), and complete axiom set \\[ \\mathcal B=\\{g_iP:i\\in I\\}\\cup\\{r_{ui}^2-r_{ui}:u\\in[h],i\\in I\\}. \\] The product equation \\(P=0\\) is not an axiom. Let \\(s_c\\) fix every retained variable and replace the fresh coefficients by constants \\(c_{ui}\\). Suppose \\(c_{ui}^2=c_{ui}\\) for every slot and \\(s_c("
@@ -28896,7 +28896,7 @@
       "priority": "covered",
       "math_delimiters": 8,
       "signals": [],
-      "section_sha256": "5cb71fae7ebc31b27a15746de3781e9fd3f0649c506425ddf7f60dac47a28aa5",
+      "section_sha256": "471611dd23ada951b5eb3f629089179bc5d06800bf63b53e3b6e9465e2c47511",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. Formalize the fixed affine-clause PC system in a form shared by semantic clause rules and the actual bit-variable system. The existing affine-form interface uses coordinates \\(\\mathrm{Fin}(v)\\). Here we generalize only the coordinate index to an arbitrary finite type \\(\\sigma\\), so product types such as pigeon–bit pairs need no artificial flattening. This is the same elementary coefficient representation, not a novelty claim. For an affine map \\(f:K^\\sigma\\to K\\), over any fi"
@@ -28919,7 +28919,7 @@
       "priority": "covered",
       "math_delimiters": 19,
       "signals": [],
-      "section_sha256": "25edb381f0f1de83f4a3971c903adbcd3ea27d26198411a28cf615f54144dfb5",
+      "section_sha256": "75542e0c02482f71a10ccf08cd4f0d5480e5b0afffd2a420bd825d727373b2b5",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Fix a finite list of binary affine clauses \\((C_c)_{c<N}\\) on \\(\\mathbb F_2^\\sigma\\), an old polynomial system \\(\\mathcal F\\), and accuracy \\(h\\ge1\\). Each clause is a finite set of true-indicator affine maps. Use the ordinary polynomial ring with variable type \\[ \\sigma\\;\\sqcup\\;\\coprod_{c<N}\\bigl([h]\\times C_c\\bigr). \\] The left summand holds old variables. A right-summand variable \\((c,u,g)\\) is the fresh coefficient \\(r_{c,u,g}\\). Different clause identifiers have disjoint coefficient scopes"
@@ -28971,7 +28971,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "60ce4bd3b732f8635256cbae0597ef1a50795edff469d5c04e2497be828c40d5",
+      "section_sha256": "169d8cf3e67853efb3e1adbb14127b2092e927cc8c09597c3c42b080d71a0ce2",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\((g_i)_{i\\in I}\\) be a finite family of ordinary \\(\\mathbb F_2\\)-polynomials of degree at most one in finitely many variables. Put \\(r=\\dim\\operatorname{span}\\{g_i\\}\\), and suppose \\(r\\le h(k+1)\\), where \\(h,k\\ge0\\). There exist coefficient polynomials \\(\\beta_{ui}\\) and an ordinary polynomial \\(Z\\) such that \\[ \\deg\\beta_{ui}\\le k,\\qquad \\prod_{u=1}^h\\left(1-\\sum_i\\beta_{ui}g_i\\right)=Z, \\qquad \\deg Z\\le r. \\] At every Boolean point, \\(Z\\) equals one exactly when all inputs vanish, and equ"
@@ -29013,7 +29013,7 @@
       "priority": "covered",
       "math_delimiters": 44,
       "signals": [],
-      "section_sha256": "34732673ebeb4873c86707be30c4690d9bd7b85ca8e4954c4344bcd14922e852",
+      "section_sha256": "d8c753705ec783a332f5ab70d4e6d53ddeb2585c7523aa8e7194bd5f78841363",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. Formalize the complementary-parity resolution simulation in the actual fixed registry . The premises are \\(A\\lor(u=1)\\) and \\(B\\lor(1-u=1)\\), with old affine pivot \\(u\\), and the conclusion is \\(A\\lor B\\). Contexts may overlap, and the conclusion may be empty. Accuracy satisfies \\(h\\ge1\\). If both premise values already have primitive PC derivations through \\(K\\), the conclusion value has one through \\(\\max\\{K,4h+1\\}\\). Residual derivations. Write \\(P\\) for the conclusion val"
@@ -29057,7 +29057,7 @@
       "priority": "covered",
       "math_delimiters": 11,
       "signals": [],
-      "section_sha256": "b3f0385e7ca61edabd756a75e97f0b0783467160d3720ff7bc6db55bb267f84f",
+      "section_sha256": "067d64f004e90caa8d9eec9afa31c6dce317c9a684d20bce3bc437f71c9da2a9",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. Formalize the semantic-weakening PC simulation with actual registry inputs and all consistency cases. The registry accepts arbitrary finite old-coordinate types , so its affine linear-algebra dependency must do the same. The following is a coordinate generalization of the already checked affine-system witnesses, not a new mathematical principle. Let \\(g_i,f:K^\\sigma\\to K\\) be affine maps, where \\(\\sigma\\) and the input index set are finite. If the common zero set of the \\(g_i"
@@ -29080,7 +29080,7 @@
       "priority": "covered",
       "math_delimiters": 30,
       "signals": [],
-      "section_sha256": "98ef33ad294066a7f1f327ef76e3bdcd45a111cacf525a54722038fb8109c2dd",
+      "section_sha256": "9f95790d22963d8389e4c059462af3b054196e318de99265a7b79c020431d5b3",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Suppose registry clause \\(C\\) semantically entails \\(D\\), accuracy \\(h\\ge1\\), and \\(P_C\\) already has a primitive PC derivation through \\(K\\). If \\(Z(D)\\) is nonempty, then \\(Z(D)\\subseteq Z(C)\\): a point falsifying \\(D\\) cannot satisfy \\(C\\). Thus each input \\(g_{C,i}\\) vanishes on \\(Z(D)\\). The preceding coefficient theorem yields constants with \\(g_{C,i}=\\sum_j\\lambda_{ij}g_{D,j}\\), as actual affine-map and ordinary-polynomial identities. Multiply each identity by \\(P_D\\). The resulting \\(g_{"
@@ -29122,7 +29122,7 @@
       "priority": "covered",
       "math_delimiters": 70,
       "signals": [],
-      "section_sha256": "3d5ecb90434011f963af8b99f1f92ee66267483f4237af2c2766d438d7faa716",
+      "section_sha256": "e6dd4eef9d631c11b6304133b5c67c9da6d9541fdc035686f8fba07904801716",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Let \\(F\\) be an ordinary polynomial axiom set over \\(\\mathbb F_2\\) on finitely many old variables, containing their Boolean equations. For each block \\(b\\), take a finite old-polynomial family \\((g_{bi})\\) with \\(\\deg g_{bi}\\le1\\). Give all blocks disjoint fresh coefficients \\(r_{bui}\\), \\(u\\in[h]\\), and let \\(P_b=\\prod_u(1-\\sum_i r_{bui}g_{bi})\\). The complete source consists of the old axioms, all old and fresh Boolean variable equations, and all companions \\(g_{bi}P_b\\), with no product equat"
@@ -29312,7 +29312,7 @@
       "priority": "covered",
       "math_delimiters": 10,
       "signals": [],
-      "section_sha256": "c404272df3eb8e5239e2a191a7cf9df582e0d0d3446aa934cba3289268619396",
+      "section_sha256": "1cc63e7154643f84643ccc80bdc6343f9abb6a429dae66b3491bac50ea826c9b",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and stopping point. Supply the concrete initial-clause boundary in the publication transfer proof , before assembling the finite source DAG. The first reusable helper is an ordinary identity over any field: if \\(g_0,\\ldots,g_{n-1}\\) have degree at most one, there are polynomials \\(U_i\\) with \\[ 1-\\prod_{i<n}(1-g_i)=\\sum_{i<n}U_i g_i,\\qquad \\deg U_i\\le n-1. \\] Complete recursive proof. For an empty family the identity is \\(0=0\\), with no coefficient obligation. For a nonempty family, app"
@@ -29335,7 +29335,7 @@
       "priority": "covered",
       "math_delimiters": 28,
       "signals": [],
-      "section_sha256": "ab993da0db06cc502bf89ad6fd53c96ae854369a6d4ee2e7f3559ec5602ee8bf",
+      "section_sha256": "7141f9145433582358ab079769a1b997909fcb0d2c475017d04c354bee868cae",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Use bit variables \\(b_{it}\\). Define the compact pair clause \\(C_{ii'}\\) by the affine true-indicators \\(g_t=b_{it}+b_{i't}\\), and define the usual CNF clause for a label \\(z\\in\\mathbb F_2^\\ell\\) by all indicators \\(b_{it}+z_t\\) and \\(b_{i't}+z_t\\). The latter clause is false exactly when both bit rows equal \\(z\\); the compact clause is false exactly when the two rows agree. These two equivalences are explicitly checked, so the definitions retain the actual standard encoding. It follows that \\(C"
@@ -29377,7 +29377,7 @@
       "priority": "covered",
       "math_delimiters": 42,
       "signals": [],
-      "section_sha256": "a656e7e889ec185ff6ac9a25c792251f728e9f87c45e9ee5d731e8c7204ab72b",
+      "section_sha256": "e153d6814256c060380371b2e843971d0c56ed10a5c6bd615ecb324095a393ac",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. The complete source-clause registry may contain tautological affine clauses. For their unit-span input families, a degree-\\(k\\) target need not have the degree-\\(k-1\\) literal coefficient witnesses supplied for proper high blocks. Extend the verified simultaneous removal theorem by treating a unit-span high block separately. This is a composition requirement, not a counterexample to the earlier theorem under its stated hypotheses. Let \\(\\mathcal F\\) contain the old Boolean eq"
@@ -29419,7 +29419,7 @@
       "priority": "covered",
       "math_delimiters": 43,
       "signals": [],
-      "section_sha256": "f2a4106fdb45f2d962b33901488a176ae044211c39612ee67b800dd5e707e02a",
+      "section_sha256": "7d9222d10d1ad57b3672b79e43f41ffc9fe2bb5fd815e1adaa729405a11da626",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. Turn the checked local clause simulations into one finite fixed-registry construction. Represent a DAG by a topological list \\((C_i)_{i<S}\\), allowing any earlier node to be referenced repeatedly. The explicit source-step constructors are an initial clause, one-premise semantic weakening, complementary-parity resolution, and arbitrary two-premise semantic consequence. Thus both recorded proof-rule conventions are included. Let \\(I\\) be the source initial-clause set and let \\("
@@ -29618,7 +29618,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "f9580d9b546d12d34acd7dff44a85e74adf569ae8b7544f67cc3bec273f1a6d7",
+      "section_sha256": "93d201e24b134d0707efb01c6a38399548870a8f3aeeacec3e5e6947bbf02425",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Claim lem:ordinary-restriction-kernel-bound . Let \\(m\\ge1\\), \\(\\ell\\ge1\\), \\(M\\ge1\\), \\(0\\le k\\le m\\), \\(r_*=3\\ell(k+1)+1\\), and suppose \\(r_*\\le m\\ell\\). If \\(k^2\\ge m\\log(4M)\\), then \\[ M\\binom{m\\ell-r_*+k}{k} \\le\\frac14\\binom mk\\ell^k. \\] The original choice \\(k=\\lceil\\sqrt{m\\log(4M)}\\rceil\\) satisfies the square condition and is at least one. The square-condition form allows a uniform inventory upper bound; the original ceiling specialization is also checked. Full alternative estimate. More "
@@ -29804,7 +29804,7 @@
       "priority": "covered",
       "math_delimiters": 28,
       "signals": [],
-      "section_sha256": "6de8311986b948b0d86b80db339a616fd7a3790e619bc20b0097d31baa6c7a0b",
+      "section_sha256": "c1558d4098e7517a9b16050a144b58fbbc4c1f2299ca77b3f9682c9952b17b7f",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Question and scope. Discharge every remaining hypothesis of the generic DAG controller for the source in the publication's forward transfer theorem . Both concrete initial sets are formalized: compact pair-difference clauses and the actual usual bit-PHP CNF clauses indexed by a pair and a binary label. The source DAG syntax explicitly permits one-premise semantic weakening, ordinary complementary-parity resolution, and the stronger arbitrary binary semantic rule. Nodes may reuse any earlier pred"
@@ -29909,7 +29909,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "d6c6fc681abd7fb71652732f5fe2418eb1c5713d430f6997a35dfde2842ec61d",
+      "section_sha256": "e0e69049c7bf0abd8b7f87c225475bc474f39f6dd027f64b9657a9cff7ca0594",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Claim lem:common-affine-restriction-kernel . Let \\(m,\\ell,M\\ge1\\), \\(1\\le k\\le m\\), and \\(k^2\\ge m\\log(4M)\\). On the ordinary bit polynomial ring \\(\\mathbb F_2[x_{ij}]\\), consider an arbitrary finite family of finite affine input tuples \\(g_b\\), of polynomial-span ranks \\(r_b\\). Suppose at most \\(M\\) blocks are both proper (their span excludes one) and high, meaning \\(r_b>3\\ell(k+1)\\). Then there exists a nonzero \\(f\\in\\mathcal L_k\\), the row-linear polynomial space of degree at most \\(k\\), such"
@@ -29951,7 +29951,7 @@
       "priority": "covered",
       "math_delimiters": 32,
       "signals": [],
-      "section_sha256": "9482a6bc71fad213636630abdb0ec0a84b5a313168cda5217cdf200c2a8e1781",
+      "section_sha256": "3066da62d6d3514f803330cd1c69df761eb7c466df9b30ee9b18c7121fbdd900",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Statement and scope. Let \\(P\\in\\mathcal L_k\\) be an ordinary binary row-linear polynomial. Choose a row monomial \\(x\\), with selected row set \\(S\\), one bit direction \\(d_i\\) in each selected row, and \\(t=|S|\\), such that \\(\\deg P\\le t\\). Choose any base label \\(c_i\\) for each \\(i\\in S\\). For every binary choice \\(\\varepsilon:S\\to\\mathbb F_2\\), let \\(\\Phi_\\varepsilon\\) substitute old bit variables by ordinary polynomials in an arbitrary variable type \\(W\\). On selected rows require \\[ \\Phi_\\vare"
@@ -30112,7 +30112,7 @@
       "priority": "covered",
       "math_delimiters": 39,
       "signals": [],
-      "section_sha256": "2abbe7340f9bad9226a2eb7296b43bb32a9dc990d9d3477b250f068f1203eb84",
+      "section_sha256": "4e2b83942224241fe695bbba0685411a00c89c701b9d524bad980f501caa4c70",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The asymptotic proof uses a convenient larger parameter instead of repeating the exact ceiling-of-square-root-log argument. For fixed natural numbers \\(a,A,d\\), put \\(n=2^\\ell\\), \\(t=\\ell+1\\), \\(q=\\sqrt2\\), and \\(k=\\lceil tq^\\ell\\rceil\\). For sufficiently large \\(\\ell\\), this parameter has \\(1\\le k\\le n+1\\), satisfies the square condition for \\(M=A2^{a\\ell}+1\\), and leaves room for every \\(D\\le At^d\\): \\[ (n+1)\\log(4M)\\le k^2,\\qquad 4(k-1)<n,\\qquad 2k(At^d+1)-1\\le n. \\] Full parameter argument. "
@@ -30154,7 +30154,7 @@
       "priority": "covered",
       "math_delimiters": 22,
       "signals": [],
-      "section_sha256": "37246534c3f86233ae29608d29e27ad38f0ca0798b3bdd3b9d27fce52cbd5163",
+      "section_sha256": "949043a42d666582baac67fa1bb2d626ec850136bd17de7fb19c514cb0c65b0a",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For every real \\(K>0\\), there is a bit-length threshold \\(L\\) such that, for every \\(\\ell\\ge L\\), every refutation of the usual bit-PHP CNF with \\(n=2^\\ell\\) holes and \\(m=n+1\\) pigeons in the formal affine DAG calculus has more than \\(n^K\\) nodes. The actual initial clauses and empty final clause are part of the statement. The calculus includes both recorded rule conventions, retains DAG sharing, and imposes no height restriction. Full proof. Fix \\(K>0\\), and choose the natural exponent \\(a=\\ma"
@@ -30352,7 +30352,7 @@
       "priority": "covered",
       "math_delimiters": 0,
       "signals": [],
-      "section_sha256": "ab1c26ed37990ce7c64e4527a6fae9992a0abf2ee0844cee19801383084f944b",
+      "section_sha256": "1b03d24328e47618c076358b29912b6635d340b0c6d0a89a5cd007c4ae8e1081",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The preceding pure comparison interpolation chose a comparison character separately on each feasible boundary type. Mixed ports impose additional agreement with the current old input. Two old assignments with the same boundary type can require different internal values, as the explicit models show. They cannot be assigned one common character while preserving those ports. The isolation hypothesis correctly excludes this case; the new result does not retract it. A non-OR child is a Boolean parame"
@@ -30438,7 +30438,7 @@
       "priority": "covered",
       "math_delimiters": 1,
       "signals": [],
-      "section_sha256": "401f734f944f8a6a6fc895e1cc5652d881587779a2b81156e5db18f470d9548f",
+      "section_sha256": "f1ca1a6f9a6defd6297675d290044015c3fffc3322c3a8fd82f3d844286c3408",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The unweighted prefix obstruction remains valid. It does not cover cofactor-masked uses, as (MASK-mixed) illustrates. Conversely, one successful mask does not show that every essential mixed comparison in a hypothetical short PHP proof has such a mask, or that the same choices remain compatible across its occurrences, later inputs, and old boundary. Independent choices for individual summands do not preserve a polynomial identity: even the cancellation \\(Z-Z=0\\) is lost if its two occurrences ar"
@@ -30700,7 +30700,7 @@
       "priority": "covered",
       "math_delimiters": 0,
       "signals": [],
-      "section_sha256": "b2b4648390bb28e2ed62dc2bd1b809fbdc240e08f58976b1b68a1f8a3bc7c862",
+      "section_sha256": "e1c265136e76f82a72bb058386fe9e4b1bae9719f20fcd26dc377e06e8c77021",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled GF(4) checker verifies the three-bit illustration and the six-bit budget-eligible case. It preserves all six nonsingular Gram matrices, pivot data for the full matrices, both ideal projections, the corrected densities, and 72 complete source models. It checks the expected nonzero mixed-port errors and the density-squaring errors, as well as three one-bit field-size controls. All calculations use exact finite-field arithmetic. The complete JSONL evidence and reproduction note record "
@@ -30834,7 +30834,7 @@
       "priority": "covered",
       "math_delimiters": 0,
       "signals": [],
-      "section_sha256": "7506cde0225357064e731636c8638c39f213dde88f890791756df4f663511db1",
+      "section_sha256": "a9a842c0c79cb1f9dd588908f67d3774539f0638ed0083792c8ce873f2f4687d",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker passed 34 complete ordinary NS image certificates and all 64 local row-state checks. It preserves the original blocks and coefficient domains, the affine decoder and coefficient maps, the complete local row-axiom table, every NS cofactor, and the nonzero missing-query controls. All eleven source coefficient fields are checked. These local states are not satisfying assignments of the full PHP base; the global old design and full pairing are supplied by the mathematical existe"
@@ -30993,7 +30993,7 @@
       "priority": "covered",
       "math_delimiters": 1,
       "signals": [],
-      "section_sha256": "bdc3662f0f4351052ef9c36b0bce71dbd715610e861473655e443b41af7f47f3",
+      "section_sha256": "2260d297380c2ed74e6370d2e11e2ef8bfea514d414c8673688d5e7abbf3ad56",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "No functional for the actual cofactor family was constructed. A method that insists on a full degree-\\(D\\) old design cannot make its point support small merely because the certificate has few written terms. Likewise, a guarantee over all scalar coefficient choices can involve a large old specialization span even for one factor. A functional defined only on the actual required tests may avoid those hypotheses, but then its normalization, closure, and annihilation properties need their own proof;"
@@ -31455,7 +31455,7 @@
       "priority": "covered",
       "math_delimiters": 37,
       "signals": [],
-      "section_sha256": "f369e12da226997765b216e86328972c3ae4ace625a45a9ec778e337fc4767be",
+      "section_sha256": "29a4ca9733284df84a0be5a17981cdef6f195204b4f6d83bd89aff638f6eec08",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Transfer. Let \\(C_1,\\ldots,C_S\\) be a refutation DAG in the formal affine calculus (semantic weakening, complementary-parity resolution, and binary semantic inference, with reuse) from a set \\(I\\) of initial clauses, ending in the empty clause. Let \\(A_1,\\ldots,A_t\\) be clauses of width at most \\(w\\) such that every member of \\(I\\) is semantically entailed by some \\(A_j\\), and let the old base \\(\\mathcal F\\) contain every \\(F_{A_j}\\). For every \\(h\\ge1\\) there is one fixed complete registry with"
@@ -31551,7 +31551,7 @@
       "priority": "covered",
       "math_delimiters": 20,
       "signals": [],
-      "section_sha256": "9f3bc290fd69810ba4fc066256da037d2f7f123c4993bb79feb4fda16dbc3922",
+      "section_sha256": "af3da3e81a6857cd320314a6c9bd0c1744a0935a025c70479c99bc2d26291432",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Statement. Over any field: if a base \\(\\mathcal F\\) derives one through degree \\(d\\le B\\), then every polynomial of degree at most \\(B\\) is derivable from \\(\\mathcal F\\) through \\(B\\). If \\(\\mathcal F\\) contains \\(L\\) and \\(1-L\\) with \\(\\deg L\\le1\\), it derives one through degree one. Consequently, over such a base, a subspace \\(U\\) of polynomials of degree at most \\(k\\) that is separated at any \\(B\\ge\\max(1,k)\\) is zero. Proof. Multiply the derived line one by \\(f\\) with the verified reuse lemm"
@@ -31758,7 +31758,7 @@
       "priority": "covered",
       "math_delimiters": 0,
       "signals": [],
-      "section_sha256": "6b88afdd01e0c40963a779ad582452df9b180bde8950ccbfc8f2d96a7aab80e9",
+      "section_sha256": "7117bd7a70c44cd8eae8d5ed6d30789e2b46de07bd89da8fc94dedafa9dd5e05",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The compiled checker and its complete output record, per case and degree, the matrix sizes, both ranks, both interface quotient ranks, every gained interface relation, and every new consequence with its monomials, model check, and least base degree. The reproduction note gives the commands and encoding. Main-route assessment. The first obligation is unchanged in status but sharper in shape. Same-degree retained-interface preservation is false in general once the base has a second-level block, so"
@@ -31844,7 +31844,7 @@
       "priority": "covered",
       "math_delimiters": 1,
       "signals": [],
-      "section_sha256": "15f4fb6f0de25368b85e936d6d1ee0968738984bce460ad367294320a95ab18f",
+      "section_sha256": "f740023ddf57d1c818a4c61c21b0829b6990cb53826aca17d40ba4685df19a31",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The updated checker gains the suites cycle168 , cycle168-rank4 , and cycle168-witness . Outputs: helper-count, depth, and query runs , rank-four run , and the verified witness identity ; see the reproduction note . Two rank-three helpers at once and rank five were not run: the plain bit-matrix eliminator needs a sparser method for those sizes. Main-route assessment. The additive-constant claim is refuted: the fresh-block loss grows linearly with helper rank in these examples, so a same-level fam"
@@ -31934,7 +31934,7 @@
       "priority": "covered",
       "math_delimiters": 5,
       "signals": [],
-      "section_sha256": "6f741012844b1f3dd84f2c02c6f87f2c455c3ef1a8073d21510f77126fcce46d",
+      "section_sha256": "8dae87f2711ab322a7ebe19ce9bca6ba8f4d4979e1cc57e8d40ab0a0622bdad9",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "All rank-two cases of the previous cycle are instances of (R2), including the third-level base and three simultaneous helpers, which are covered by applying the statement block by block. As a control on an unsatisfiable base, the checker was run on the functional unary PHP base with \\(n=2,3\\) holes and one affine helper of rank two or three on distinct variable pairs: every degree from three to six is conservative for the full existing-variable algebra, and the NS refutation degree is unchanged,"
@@ -32642,7 +32642,7 @@
           "fragment_owners": []
         }
       ],
-      "section_sha256": "afae30aec703936cc1e306e4aedf9c927b492d8e42d82d950896128b222ad9c3",
+      "section_sha256": "a5867549fc3c4ffe68f4ed299192f3bafc4db24611a2ab3b37f6c1d6e573fd6c",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "Corollary. Let \\(M\\) readers be \\(r\\)-disjunctions on the board, \\(\\ell+1=\\lfloor(n/2)^{1/4}/(2.2\\,r^{1/4})\\rfloor\\ge s=\\lceil\\log_2(4M)\\rceil\\), and \\(n\\) large. Then \\(A\\le\\tfrac12\\) and \\((\\ell+1)\\sqrt A\\le\\tfrac12\\), so each reader has canonical tree height at least \\(s\\) with probability at most \\(2^{1-s}\\le1/(2M)\\), and some \\(\\mu\\in\\mathcal M^\\ell\\) gives every reader height below \\(s\\). On the residual \\((\\ell+1)\\times\\ell\\) board, with \\(\\ell=\\Theta(n^{1/4}r^{-1/4})\\), the image lemma t"
@@ -36848,7 +36848,7 @@
       "priority": "covered",
       "math_delimiters": 24,
       "signals": [],
-      "section_sha256": "37a97aad1dda65c7b2c1ba58e97c3096e87500d4bbe9ba02c5cad6ca25b2248e",
+      "section_sha256": "91a4403dc85fbc9c79b258501fc22599cdde1c58a00207db33f97025ed411cfa",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "research/tools/check_pair_space_encoding.py enumerates every pair on small boards, builds the restricted slack tree, encodes the lexicographically first path with at least \\(h\\) real queries, and decodes it. Its modes record the design's history ( records , all runs under ./compute.sh , \\(n=8\\), \\(N=4\\)): the first design (filling on any residual row, a per-node record, \\(G=\\{E(\\rho)\\cap X=\\varnothing\\}\\)) decoded every rich bad pair on \\(G\\) in twelve runs and failed off \\(G\\) on 895 of 4770, 6"
@@ -37068,7 +37068,7 @@
       "priority": "covered",
       "math_delimiters": 21,
       "signals": [],
-      "section_sha256": "494f77e8e57ccf61bff4779f575ca18491fb712ebf8117a427d6667f25aa7358",
+      "section_sha256": "54323f2474eebca0e6a7c9e93b30c9873ff381d87181ce7a5be39988abf3eb63",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "research/tools/check_pair_space_encoding.py --tree compact builds \\(\\mathcal T_c(F,\\rho')\\) for every pair on small boards, encodes the first path with at least \\(h\\) queries with the own-row rule ( --code-rule own ) and decodes it by simulating the compact tree from \\(\\rho^\\ast\\) and \\(\\sigma\\), exactly as in Lemma B ( records , all runs under ./compute.sh , \\(n=8\\), \\(N=4\\)). Eleven runs, six with every label pinned or three pinned labels and rows pinned to several labels each: no decoder fail"
@@ -37262,7 +37262,7 @@
       "priority": "medium",
       "math_delimiters": 15,
       "signals": [],
-      "section_sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+      "section_sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "research/tools/check_pair_space_encoding.py --tree compact --two-role --code-rule own-two-role draws tails from all rows, so a row may be pinned in one term and light in another, and excludes from a moved row's code labels its own pinned labels as well as the filling row's; --two-role-example is the recorded two-role counterexample of the mixed-term tool, the reader on which the first two-role encoding failed ( records , all under ./compute.sh , \\(n=8\\), \\(N=4\\)). Batch 6, 12 runs with both excl"
@@ -37469,7 +37469,7 @@
       "priority": "covered",
       "math_delimiters": 14,
       "signals": [],
-      "section_sha256": "84e94914e9f84faa6c72f597fe00390efe85bcec3367c9325f4e1982d6f40275",
+      "section_sha256": "ea6f113c8207ab2c81d1789a33d7282299b4dd0c6f8588525c92ec6925f59a27",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The checker ( check_pair_space_encoding.py ) gained the code rules current and current-two-role , which exclude the pin labels of the current terms of the nodes up to the move, and --reveal-slots , the decoder's assignment of a marked row once its move is decoded; a diagnostic splits the failures of a run by whether the code used a current term's pin label. Batch 7 ( runs, README, provenance ): the eleven role-separated configurations of batch 5 under current --reveal-slots decode every rich pai"
@@ -37621,7 +37621,7 @@
       "priority": "covered",
       "math_delimiters": 30,
       "signals": [],
-      "section_sha256": "0470943be1a398f38413a2e161c4bb32f123eafdc2094c7ffea83ebde87a9203",
+      "section_sha256": "81bbe6ff26a2ac238ad6e7ce6cb86c0f5a968d3d523d55bb37b4936767cfc19b",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The checker ( check_pair_space_encoding.py ) gained --wide-w W : tail rows with more than \\(W\\) literals are moved without a code label, their kind recorded in \\(\\beta\\). Batch 8 ( runs, README, provenance ): seven batch-5 configurations with every move unplaced ( --wide-w 0 ), four two-literal configurations with one-literal rows placed and two-literal rows unplaced ( --wide-w 1 ), and three two-role configurations with every move unplaced, all under the current-term rule with slot revelation: "
@@ -37970,7 +37970,7 @@
       "priority": "covered",
       "math_delimiters": 23,
       "signals": [],
-      "section_sha256": "d748d89907df2a25280fdf0298f083767f7e083322845d056a1c46db3f9a79d7",
+      "section_sha256": "ad53616692636b2eb1171f9ded135bd2571698b32591f8254ac169ddbaa3b2bd",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The checker (check_pair_space_encoding.py) gained the wide-round tree: --tree wide builds the wide graph and its canonical minimum vertex cover at the root, queries wide rows as Section 1 does, encodes with the current-term rule for light moves, one bit per node and the wide answers in \\(\\delta\\), and the decoder recomputes the cover from \\(\\rho^\\ast\\); --wide-rows K makes the last \\(K\\) rows of \\(B\\) wide, --wide-example builds the three readers of the wide-rows entry. Batch 9 ( runs , README ,"
@@ -38224,7 +38224,7 @@
       "priority": "covered",
       "math_delimiters": 23,
       "signals": [],
-      "section_sha256": "a165099e2fe9525ae7ba8f2542d46db18999826e699f67c171c33137c9dbf6a5",
+      "section_sha256": "b73db6d29c8efaab4cac42879ed31f4cdd4201d5222080dffa492cb8e55427c0",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "The checker (check_pair_space_encoding.py) gained --wide-order: wide-first, the default, is the reordered node of Section 1 (the encoder and the decoder process a node as a plan, wide rows, then the round if the term is still alive with an alive pin, then light rows), and round-first is the previous entry's order; the path search reports the largest number of rounds on a path. Batch 10 ( runs , README , provenance ) repeats batch 9 on the reordered tree: the three readers of the wide-rows entry "
@@ -38394,7 +38394,7 @@
       "priority": "covered",
       "math_delimiters": 28,
       "signals": [],
-      "section_sha256": "3264b22f9689b1c9bafee11c2a61328702568c5f3538f625366326844355c652",
+      "section_sha256": "2ef1d7f35b536caa478eb4f5626e92d1e271cea44e3cbc3e762d9a0ddc887cbb",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "For wide rows the open cases are, per reader, pinned terms with a wide row at sizes from \\(n^{2-2\\varepsilon}\\) on when the wide rows are many, whose route is Section 4 with the matched-mass concentration as the obligation, and terms with several wide rows, which need the alive wide graph; light rows enter through the exposed-row mechanism once these are done. The round bounds' own open cases and parity terms are as before. Checks. The census tool (wide_rows_tree_check.py) gained the reader all-"
@@ -43063,7 +43063,7 @@
       "priority": "medium",
       "math_delimiters": 15,
       "signals": [],
-      "section_sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+      "section_sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "research/tools/check_pair_space_encoding.py --tree compact --two-role --code-rule own-two-role draws tails from all rows, so a row may be pinned in one term and light in another, and excludes from a moved row's code labels its own pinned labels as well as the filling row's; --two-role-example is the recorded two-role counterexample of the mixed-term tool, the reader on which the first two-role encoding failed ( records , all under ./compute.sh , \\(n=8\\), \\(N=4\\)). Batch 6, 12 runs with both excl"
@@ -46902,7 +46902,7 @@
       "priority": "medium",
       "math_delimiters": 15,
       "signals": [],
-      "section_sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+      "section_sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
       "indexed_fragments": [],
       "tag": "h4",
       "short_evidence": "research/tools/check_pair_space_encoding.py --tree compact --two-role --code-rule own-two-role draws tails from all rows, so a row may be pinned in one term and light in another, and excludes from a moved row's code labels its own pinned labels as well as the filling row's; --two-role-example is the recorded two-role counterexample of the mixed-term tool, the reader on which the first two-role encoding failed ( records , all under ./compute.sh , \\(n=8\\), \\(N=4\\)). Batch 6, 12 runs with both excl"

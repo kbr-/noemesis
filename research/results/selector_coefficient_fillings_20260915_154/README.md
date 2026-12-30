@@ -1,6 +1,6 @@
 # Selector coefficients and conditioning-compatible filling
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-selector-coefficient-filling-obstruction)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-selector-coefficient-filling-obstruction)
 contains the exact coupled marginal equations, proof, and scope.
 
 The positive old filling theorem extends to a fixed vector coefficient space.

@@ -1,6 +1,6 @@
 # Normalizer output profiles and later packages
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-normalizer-output-profiles)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-normalizer-output-profiles)
 contains all claims, proofs, original-degree accounting, the selector control,
 and the strategic discussion prompted by the user. No new mathematical numerical
 run was needed.
@@ -20,11 +20,11 @@ a linear-size hard residual for qualifying later packages at fixed p.
 
 Exact proof dependencies read or retained:
 
-- [Column normalizer and degree ledger](https://kbr-.github.io/math-research/#column-state-normalizer).
-- [Full-input normal-form replacement](https://kbr-.github.io/math-research/#input-reduction-transfer).
-- [Orbit-sum recognition](https://kbr-.github.io/math-research/#partition-statistic-recognition).
-- [Common-partition transfer](https://kbr-.github.io/math-research/#partition-statistic-elimination).
-- [Previous affine inventory and label control](https://kbr-.github.io/math-research/#entry-2026-09-12-affine-inventory-profiles).
+- [Column normalizer and degree ledger](https://kbr-.github.io/noemesis/#column-state-normalizer).
+- [Full-input normal-form replacement](https://kbr-.github.io/noemesis/#input-reduction-transfer).
+- [Orbit-sum recognition](https://kbr-.github.io/noemesis/#partition-statistic-recognition).
+- [Common-partition transfer](https://kbr-.github.io/noemesis/#partition-statistic-elimination).
+- [Previous affine inventory and label control](https://kbr-.github.io/noemesis/#entry-2026-09-12-affine-inventory-profiles).
 - [Prior finite column evidence](../column_state_normalizers_20260912_46/checks-01.jsonl),
   not rerun here.
 

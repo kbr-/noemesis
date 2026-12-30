@@ -17,31 +17,31 @@
   {
     "original_path": "logs/r_parallel_assembly_review_20260915-d843a55e47.output.txt",
     "canonical_path": "results/r_parallel_assembly_review_20260915/finite-exclusion.txt",
-    "sha256": "0e04e45ae2b31bb4942bbcecf7ff5b458aafa2ad280ec5d674aaec7addcc13dd"
+    "sha256": "3840069edd50318d17d430e9ddb50362c865edb511616c65ab9f57b84bdbec50"
   },
   {
     "original_path": "logs/r_parallel_assembly_review_20260915-81e09408fa.output.txt",
     "canonical_path": "results/r_parallel_assembly_review_20260915/parameters-first.txt",
-    "sha256": "34e5fdbf05193b9bb0ed949d90f49db6b8d6844e01e1abfa456697148a49d4ed"
+    "sha256": "31fcb55558563009783f684804394b9d04369c52b1093f1b50e1418bf9c89f69"
   },
   {
     "original_path": "logs/r_parallel_assembly_review_20260915-cbf324e9ba.output.txt",
     "canonical_path": "results/r_parallel_assembly_review_20260915/parameters-retry.txt",
-    "sha256": "8c742701846f6d0dd1544f287b5c99c289af3b52840a2cdaf82773225b6f14be"
+    "sha256": "f205af90c59b9bba414d9408af95c2c8ddd7cc97340fe9427bc6b5a8b1c40b81"
   },
   {
     "original_path": "logs/r_parallel_assembly_review_20260915-f1b6b6b355.output.txt",
     "canonical_path": "results/r_parallel_assembly_review_20260915/exclusion-asymptotic.txt",
-    "sha256": "51724d76c4c052e0d34eb205b3a7c4732408a798328deb3b155d4e04d94b3b12"
+    "sha256": "da79829a32e4cc1573f64df3b0d727a2516dc8b78a1574ee513e7023fad32ee8"
   },
   {
     "original_path": "logs/r_parallel_assembly_review_20260915-d8da679e0b.output.txt",
     "canonical_path": "results/r_parallel_assembly_review_20260915/exclusion-final.txt",
-    "sha256": "7189324625305bef05eea5890960a656b30fc8b5fc7822f7047a7eb1fdc65e47"
+    "sha256": "dc03d7a215e31f253290366185ef2c751c7a506269c7036b7706142e3dd46431"
   },
   {
     "original_path": "logs/r_parallel_assembly_review_20260915-13874da066.output.txt",
     "canonical_path": "results/r_parallel_assembly_review_20260915/parameters-final.txt",
-    "sha256": "e0f70de95e0fbfc6de066d587da43a149db7b4f73b15c24907f302e1529327b8"
+    "sha256": "d07fbdfdbebfc56eafd0f2e869bd3cdf11cf56847ef12130dbcc60946b93a69d"
   }
 ]

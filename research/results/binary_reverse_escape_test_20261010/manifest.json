@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_reverse_escape_test_20261010/claim-spec.json",
-      "bytes": 2872,
-      "sha256": "98cbad514a82936b1ef50e07d2c48aa87ce735da546dbd773b251f05c359e22d"
+      "bytes": 2862,
+      "sha256": "7b7c8a818100aa0473bdf478bbafdc45bd932a0d23ef2a4dde5a108acbc91c34"
     },
     {
       "path": "research/results/binary_reverse_escape_test_20261010/entry.html",

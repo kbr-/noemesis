@@ -10,149 +10,149 @@
       "id": "prop:mixed-prefix-boundary-only-obstruction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-source-interfaces",
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-only-obstruction"
+        "https://kbr.dev/noemesis/#mixed-prefix-source-interfaces",
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-only-obstruction"
       ],
       "note": "Mixed template is the only imported mathematical interface; separating complete-model assignments prove the boundary-only obstruction. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "f30b327367f9faf4ec04e811809b0081f4534902f83b919a52e45d862a025451"
+      "source_fields_sha256": "37204ae943e6f3733fbd2ad75cbd2f44a60809c4bca1eb5afb9b4c26c4273dbd"
     },
     {
       "position": 699,
       "id": "prop:mixed-prefix-boundary-old-degree-tradeoff",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-old-degree-tradeoff",
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-audit-verdict"
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-old-degree-tradeoff",
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-audit-verdict"
       ],
       "note": "The fixed-coefficient cube and multilinear degree argument are local; comparison compression and support/product bounds are comparisons, not premises. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "256bc3131df1f46d81c77178448d0f47af0b4e280357b6a4806c323c99d96ee4"
+      "source_fields_sha256": "2378ba34712c9f4b978a39710771bce4fba77029716bfa1b7efbeb0525f64e27"
     },
     {
       "position": 700,
       "id": "audit:weighted-mixed-port-reuse",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-prefix-mask",
-        "https://kbr.is-a.dev/math-research/#weighted-mask-actual-frame-audit",
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-port-reuse-verdict"
+        "https://kbr.dev/noemesis/#weighted-mixed-prefix-mask",
+        "https://kbr.dev/noemesis/#weighted-mask-actual-frame-audit",
+        "https://kbr.dev/noemesis/#weighted-mixed-port-reuse-verdict"
       ],
       "note": "Reuse audit identifies an old application and separates exact masked identity from the unresolved global consistency obligation. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "8a4b731517de32d0d111fd2ab95f6bbe6d7a2bbd14e48c30acf904d3cfe8c5b2"
+      "source_fields_sha256": "1f13168443f6a1f4a3c1c8df72a3f296a076b497e75a480649ce8ff1e23274c3"
     },
     {
       "position": 701,
       "id": "obs:scalar-old-component-extension-obstruction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#literal-copy-source-moment-setup",
-        "https://kbr.is-a.dev/math-research/#scalar-old-component-extension-obstruction",
-        "https://kbr.is-a.dev/math-research/#correlated-literal-copy-extension"
+        "https://kbr.dev/noemesis/#literal-copy-source-moment-setup",
+        "https://kbr.dev/noemesis/#scalar-old-component-extension-obstruction",
+        "https://kbr.dev/noemesis/#correlated-literal-copy-extension"
       ],
       "note": "Literal-copy equations give the obstruction locally; filtration and decoder enter only to show the old-design premise is nonvacuous. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "bbee29821b4e7b96bcb6090fdb776f5f7b2fde409ea8d5ca91e11c6fa762223b"
+      "source_fields_sha256": "d2c146e7bea1863d5c3861fb8b989621f3f3d17792df7e2ef4cf441872849c0b"
     },
     {
       "position": 702,
       "id": "lem:nondegenerate-old-moment-pairing",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nondegenerate-old-moment-pairing",
-        "https://kbr.is-a.dev/math-research/#common-old-polynomial-densities"
+        "https://kbr.dev/noemesis/#nondegenerate-old-moment-pairing",
+        "https://kbr.dev/noemesis/#common-old-polynomial-densities"
       ],
       "note": "Stable filtration supplies the free functional values; determinant cancellation, finite-field specialization and density linear algebra are explicit locally. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "ff1008319dc9747c30cded8ed90a98670e560250303ff606ed3031a44cbe7519"
+      "source_fields_sha256": "0f9df757717c7db7a6eeb4249967cc66f0910480efea673a15f7a3310405c550"
     },
     {
       "position": 703,
       "id": "ex:orthogonal-density-mixed-port-failure",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure",
-        "https://kbr.is-a.dev/math-research/#density-values-and-products-are-different",
-        "https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap"
+        "https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure",
+        "https://kbr.dev/noemesis/#density-values-and-products-are-different",
+        "https://kbr.dev/noemesis/#moment-density-evidence-and-gap"
       ],
       "note": "Finite matrices/models and the actual mixed port provide the failure; the valid pairing lemma is context, not refuted. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "5faa0f0edcd435a0b05b3102d692873a52655a4552ace5c4eaeffe06a590dab8"
+      "source_fields_sha256": "cbaea796bd18446ed1f2db33093bba1f5440f25ee390761112b5c220d96926b6"
     },
     {
       "position": 704,
       "id": "lem:prescribed-row-moment-pairing",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing"
+        "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing"
       ],
       "note": "Read the prescribed-mass determinant proof and its row-ideal argument; old stability and the earlier determinant construction are the imported mechanisms. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "00b37ef0247b885f08681c45dffe040d1d4dba83bf45d8da7ed8251275bd2e15"
+      "source_fields_sha256": "fc9a630fcb36606e96c5fe6a2137b17e744609982871bfb6273f8f3ea1178121"
     },
     {
       "position": 705,
       "id": "audit:PHP-row-density-correction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-state-orthogonal-density-correction",
-        "https://kbr.is-a.dev/math-research/#complete-PHP-row-density-source",
-        "https://kbr.is-a.dev/math-research/#PHP-row-density-evidence-and-scope"
+        "https://kbr.dev/noemesis/#row-state-orthogonal-density-correction",
+        "https://kbr.dev/noemesis/#complete-PHP-row-density-source",
+        "https://kbr.dev/noemesis/#PHP-row-density-evidence-and-scope"
       ],
       "note": "Canonical row values, first-success coefficients, row-state certificates and prescribed pairing supply the concrete correction; multirow normalization is comparison. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "2ba2384fa1ad608cfbc7d78afa73c119e57731ec303acf92b8bd455ce61fb8c6"
+      "source_fields_sha256": "23704177e8786096a325e8cabe4e7a9ce4432f2cd6bdaf37b16296f129ae4cc5"
     },
     {
       "position": 706,
       "id": "lem:Boolean-design-point-support-lower-bound",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#Boolean-design-point-support-lower-bound",
-        "https://kbr.is-a.dev/math-research/#three-point-quadratic-PHP-design",
-        "https://kbr.is-a.dev/math-research/#pointwise-lift-support-budget-obstruction"
+        "https://kbr.dev/noemesis/#Boolean-design-point-support-lower-bound",
+        "https://kbr.dev/noemesis/#three-point-quadratic-PHP-design",
+        "https://kbr.dev/noemesis/#pointwise-lift-support-budget-obstruction"
       ],
       "note": "Read the full isolating-literal proof and binary refinement: self-contained beyond the NS design definition; application/comparison links do not become proof dependencies. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "fe9e7682ae366fc1f0a759060a21891ef4698a7b0a94a7b7c492294e63e455d8"
+      "source_fields_sha256": "59617bce92ea38250fb519bd9a48b628520e44bb67f00c28771fa93c92ef3b2d"
     },
     {
       "position": 707,
       "id": "prop:one-cofactor-large-specialization-span",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#one-cofactor-large-specialization-span",
-        "https://kbr.is-a.dev/math-research/#diagonal-cofactor-span-old-quotient",
-        "https://kbr.is-a.dev/math-research/#cofactor-point-support-audit-verdict"
+        "https://kbr.dev/noemesis/#one-cofactor-large-specialization-span",
+        "https://kbr.dev/noemesis/#diagonal-cofactor-span-old-quotient",
+        "https://kbr.dev/noemesis/#cofactor-point-support-audit-verdict"
       ],
       "note": "Specialization span is elementary; the quotient independence proof explicitly invokes the signed row-cube detector, and the source frame provides the genuine cofactor. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "e27d02a8227da2923b9cfc23d76945fd1b9b0d6520f556ff0b62305b95442e3d"
+      "source_fields_sha256": "d3406c064c027fb55737b5434e4ece243ac5491a8f419dcda32f55176b5dc0ca"
     },
     {
       "position": 708,
       "id": "ex:retained-interface-finite-preservation",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-interface-exact-source",
-        "https://kbr.is-a.dev/math-research/#retained-interface-finite-preservation",
-        "https://kbr.is-a.dev/math-research/#retained-interface-rank-and-dual-proof"
+        "https://kbr.dev/noemesis/#retained-interface-exact-source",
+        "https://kbr.dev/noemesis/#retained-interface-finite-preservation",
+        "https://kbr.dev/noemesis/#retained-interface-rank-and-dual-proof"
       ],
       "note": "Exact saved matrices certify the finite preservation; the prior degree-six proper-union identity is the separate upper-bound input. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "702b925ac8ddaed86589d34b8b522f8ef669c2606c4100018a6b2eb9ec5e0419"
+      "source_fields_sha256": "11e2a958d183230d08ddbdca7a1817d5e8f5b9fb6cdf70d20cef923fd6bd18e5"
     },
     {
       "position": 709,
       "id": "thm:fresh-block-conservativity-loss-bound",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound"
+        "https://kbr.dev/noemesis/#fresh-block-specialization-bound"
       ],
       "note": "Constant specialization, input annihilation and squaring prove the bound locally. Earlier learning ledger is a refinement comparison, not an imported proof step. Recorded direct-claim relationships inventoried; no new proof or novelty audit.",
       "next_action": null,
-      "source_fields_sha256": "37ac0ed1815569bcae31531429da247ddd99684bd2dc8d7776d4755a1a093ad2"
+      "source_fields_sha256": "b1d5618fcfae8ff0b9448d6a94e8fa6c8366b3df3f36db39f9168a699ad3bc50"
     }
   ],
   "relationships": [
@@ -170,8 +170,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-source-interfaces",
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-only-obstruction"
+        "https://kbr.dev/noemesis/#mixed-prefix-source-interfaces",
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-only-obstruction"
       ],
       "review_status": "reviewed",
       "scope": "The actual mixed OR template supplies the recurrence ports at the declared original witness cost; the semantic cube obstruction is then local.",
@@ -196,8 +196,8 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-old-degree-tradeoff",
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-audit-verdict"
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-old-degree-tradeoff",
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-audit-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Allows polynomial old-variable dependence and quantifies the required degree between retained boundaries in the same prefix family.",
@@ -222,8 +222,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-old-degree-tradeoff",
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-audit-verdict"
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-old-degree-tradeoff",
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-audit-verdict"
       ],
       "review_status": "reviewed",
       "scope": "The comparison is outside the pure isolated-component hypothesis, so the prior compression theorem is not retracted.",
@@ -248,8 +248,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-old-degree-tradeoff",
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-audit-verdict"
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-old-degree-tradeoff",
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-audit-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Compares with the narrower unchanged-comparison support obstruction.",
@@ -274,8 +274,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-old-degree-tradeoff",
-        "https://kbr.is-a.dev/math-research/#mixed-prefix-boundary-audit-verdict"
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-old-degree-tradeoff",
+        "https://kbr.dev/noemesis/#mixed-prefix-boundary-audit-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Compares with prescribed-product degree growth; the new cube proof permits arbitrary boundary replacements.",
@@ -300,9 +300,9 @@
       },
       "type": "rediscovers",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-prefix-mask",
-        "https://kbr.is-a.dev/math-research/#weighted-mask-actual-frame-audit",
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-port-reuse-verdict"
+        "https://kbr.dev/noemesis/#weighted-mixed-prefix-mask",
+        "https://kbr.dev/noemesis/#weighted-mask-actual-frame-audit",
+        "https://kbr.dev/noemesis/#weighted-mixed-port-reuse-verdict"
       ],
       "review_status": "reviewed",
       "scope": "The tautology-frame application was already covered; the new calculation only makes the mask explicit.",
@@ -327,9 +327,9 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-prefix-mask",
-        "https://kbr.is-a.dev/math-research/#weighted-mask-actual-frame-audit",
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-port-reuse-verdict"
+        "https://kbr.dev/noemesis/#weighted-mixed-prefix-mask",
+        "https://kbr.dev/noemesis/#weighted-mask-actual-frame-audit",
+        "https://kbr.dev/noemesis/#weighted-mixed-port-reuse-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Uses the genuine mixed prefix port as a masked example, outside the unweighted obstruction's conclusion.",
@@ -354,9 +354,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-prefix-mask",
-        "https://kbr.is-a.dev/math-research/#weighted-mask-actual-frame-audit",
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-port-reuse-verdict"
+        "https://kbr.dev/noemesis/#weighted-mixed-prefix-mask",
+        "https://kbr.dev/noemesis/#weighted-mask-actual-frame-audit",
+        "https://kbr.dev/noemesis/#weighted-mixed-port-reuse-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Existing NS frame provides selector-valued coefficients and original degree accounting.",
@@ -381,9 +381,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-prefix-mask",
-        "https://kbr.is-a.dev/math-research/#weighted-mask-actual-frame-audit",
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-port-reuse-verdict"
+        "https://kbr.dev/noemesis/#weighted-mixed-prefix-mask",
+        "https://kbr.dev/noemesis/#weighted-mask-actual-frame-audit",
+        "https://kbr.dev/noemesis/#weighted-mixed-port-reuse-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Proof-specific support refinement covers only its declared first mixed degree band.",
@@ -408,9 +408,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-prefix-mask",
-        "https://kbr.is-a.dev/math-research/#weighted-mask-actual-frame-audit",
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-port-reuse-verdict"
+        "https://kbr.dev/noemesis/#weighted-mixed-prefix-mask",
+        "https://kbr.dev/noemesis/#weighted-mask-actual-frame-audit",
+        "https://kbr.dev/noemesis/#weighted-mixed-port-reuse-verdict"
       ],
       "review_status": "reviewed",
       "scope": "PHP residual permission does not supply the missing simultaneous witnesses.",
@@ -435,9 +435,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-prefix-mask",
-        "https://kbr.is-a.dev/math-research/#weighted-mask-actual-frame-audit",
-        "https://kbr.is-a.dev/math-research/#weighted-mixed-port-reuse-verdict"
+        "https://kbr.dev/noemesis/#weighted-mixed-prefix-mask",
+        "https://kbr.dev/noemesis/#weighted-mask-actual-frame-audit",
+        "https://kbr.dev/noemesis/#weighted-mixed-port-reuse-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Names the unresolved joint-functional equations as the next obligation, not as a proven construction.",
@@ -462,9 +462,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#literal-copy-source-moment-setup",
-        "https://kbr.is-a.dev/math-research/#scalar-old-component-extension-obstruction",
-        "https://kbr.is-a.dev/math-research/#correlated-literal-copy-extension"
+        "https://kbr.dev/noemesis/#literal-copy-source-moment-setup",
+        "https://kbr.dev/noemesis/#scalar-old-component-extension-obstruction",
+        "https://kbr.dev/noemesis/#correlated-literal-copy-extension"
       ],
       "review_status": "reviewed",
       "scope": "Only for nonvacuity: normalized old designs exist in the stated stable range.",
@@ -489,9 +489,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#literal-copy-source-moment-setup",
-        "https://kbr.is-a.dev/math-research/#scalar-old-component-extension-obstruction",
-        "https://kbr.is-a.dev/math-research/#correlated-literal-copy-extension"
+        "https://kbr.dev/noemesis/#literal-copy-source-moment-setup",
+        "https://kbr.dev/noemesis/#scalar-old-component-extension-obstruction",
+        "https://kbr.dev/noemesis/#correlated-literal-copy-extension"
       ],
       "review_status": "reviewed",
       "scope": "Only for nonvacuity: transfers the old design existence with Boolean/collision witness costs preserved.",
@@ -516,9 +516,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#literal-copy-source-moment-setup",
-        "https://kbr.is-a.dev/math-research/#scalar-old-component-extension-obstruction",
-        "https://kbr.is-a.dev/math-research/#correlated-literal-copy-extension"
+        "https://kbr.dev/noemesis/#literal-copy-source-moment-setup",
+        "https://kbr.dev/noemesis/#scalar-old-component-extension-obstruction",
+        "https://kbr.dev/noemesis/#correlated-literal-copy-extension"
       ],
       "review_status": "reviewed",
       "scope": "The explicit correlated pullback agrees with the earlier distinction between zero mean and zero functional.",
@@ -543,8 +543,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nondegenerate-old-moment-pairing",
-        "https://kbr.is-a.dev/math-research/#common-old-polynomial-densities"
+        "https://kbr.dev/noemesis/#nondegenerate-old-moment-pairing",
+        "https://kbr.dev/noemesis/#common-old-polynomial-densities"
       ],
       "review_status": "reviewed",
       "scope": "Surjective restriction of old annihilators allows independent diagonal values before the local determinant argument.",
@@ -569,9 +569,9 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure",
-        "https://kbr.is-a.dev/math-research/#density-values-and-products-are-different",
-        "https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap"
+        "https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure",
+        "https://kbr.dev/noemesis/#density-values-and-products-are-different",
+        "https://kbr.dev/noemesis/#moment-density-evidence-and-gap"
       ],
       "review_status": "reviewed",
       "scope": "Uses its genuine mixed port and original NS ceiling as the finite projection test, not its boundary-retention conclusion.",
@@ -596,9 +596,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure",
-        "https://kbr.is-a.dev/math-research/#density-values-and-products-are-different",
-        "https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap"
+        "https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure",
+        "https://kbr.dev/noemesis/#density-values-and-products-are-different",
+        "https://kbr.dev/noemesis/#moment-density-evidence-and-gap"
       ],
       "review_status": "reviewed",
       "scope": "Nonsingular pairing motivates the failed projection recipe; the finite failure does not refute the pairing lemma.",
@@ -623,7 +623,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing"
+        "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing"
       ],
       "review_status": "reviewed",
       "scope": "Old stability keeps row cells independent and permits arbitrary remaining functional values.",
@@ -648,7 +648,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing"
+        "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing"
       ],
       "review_status": "reviewed",
       "scope": "Reuses the squarefree determinant argument with prescribed nonzero row masses.",
@@ -673,7 +673,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing"
+        "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing"
       ],
       "review_status": "reviewed",
       "scope": "Adds prescribed row masses and finitely many nonsingular predicate-ideal restrictions.",
@@ -698,9 +698,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-state-orthogonal-density-correction",
-        "https://kbr.is-a.dev/math-research/#complete-PHP-row-density-source",
-        "https://kbr.is-a.dev/math-research/#PHP-row-density-evidence-and-scope"
+        "https://kbr.dev/noemesis/#row-state-orthogonal-density-correction",
+        "https://kbr.dev/noemesis/#complete-PHP-row-density-source",
+        "https://kbr.dev/noemesis/#PHP-row-density-evidence-and-scope"
       ],
       "review_status": "reviewed",
       "scope": "Canonical row-state values and costed input replacement supply the corrected projection values.",
@@ -725,9 +725,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-state-orthogonal-density-correction",
-        "https://kbr.is-a.dev/math-research/#complete-PHP-row-density-source",
-        "https://kbr.is-a.dev/math-research/#PHP-row-density-evidence-and-scope"
+        "https://kbr.dev/noemesis/#row-state-orthogonal-density-correction",
+        "https://kbr.dev/noemesis/#complete-PHP-row-density-source",
+        "https://kbr.dev/noemesis/#PHP-row-density-evidence-and-scope"
       ],
       "review_status": "reviewed",
       "scope": "The complete coefficient map uses the existing first-success row profile.",
@@ -752,9 +752,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-state-orthogonal-density-correction",
-        "https://kbr.is-a.dev/math-research/#complete-PHP-row-density-source",
-        "https://kbr.is-a.dev/math-research/#PHP-row-density-evidence-and-scope"
+        "https://kbr.dev/noemesis/#row-state-orthogonal-density-correction",
+        "https://kbr.dev/noemesis/#complete-PHP-row-density-source",
+        "https://kbr.dev/noemesis/#PHP-row-density-evidence-and-scope"
       ],
       "review_status": "reviewed",
       "scope": "Certifies coefficient fields, companions, product agreement and the mixed-port image within the original budget.",
@@ -779,9 +779,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-state-orthogonal-density-correction",
-        "https://kbr.is-a.dev/math-research/#complete-PHP-row-density-source",
-        "https://kbr.is-a.dev/math-research/#PHP-row-density-evidence-and-scope"
+        "https://kbr.dev/noemesis/#row-state-orthogonal-density-correction",
+        "https://kbr.dev/noemesis/#complete-PHP-row-density-source",
+        "https://kbr.dev/noemesis/#PHP-row-density-evidence-and-scope"
       ],
       "review_status": "reviewed",
       "scope": "Ensures prescribed row masses and the nonsingular projection interpretation can coexist.",
@@ -806,9 +806,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-state-orthogonal-density-correction",
-        "https://kbr.is-a.dev/math-research/#complete-PHP-row-density-source",
-        "https://kbr.is-a.dev/math-research/#PHP-row-density-evidence-and-scope"
+        "https://kbr.dev/noemesis/#row-state-orthogonal-density-correction",
+        "https://kbr.dev/noemesis/#complete-PHP-row-density-source",
+        "https://kbr.dev/noemesis/#PHP-row-density-evidence-and-scope"
       ],
       "review_status": "reviewed",
       "scope": "The example does not extend the already available row-local normalization coverage.",
@@ -833,9 +833,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-state-orthogonal-density-correction",
-        "https://kbr.is-a.dev/math-research/#complete-PHP-row-density-source",
-        "https://kbr.is-a.dev/math-research/#PHP-row-density-evidence-and-scope"
+        "https://kbr.dev/noemesis/#row-state-orthogonal-density-correction",
+        "https://kbr.dev/noemesis/#complete-PHP-row-density-source",
+        "https://kbr.dev/noemesis/#PHP-row-density-evidence-and-scope"
       ],
       "review_status": "reviewed",
       "scope": "Retains the explicit unary-decoder/image scope instead of mixing incompatible degree guarantees.",
@@ -860,9 +860,9 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#Boolean-design-point-support-lower-bound",
-        "https://kbr.is-a.dev/math-research/#three-point-quadratic-PHP-design",
-        "https://kbr.is-a.dev/math-research/#pointwise-lift-support-budget-obstruction"
+        "https://kbr.dev/noemesis/#Boolean-design-point-support-lower-bound",
+        "https://kbr.dev/noemesis/#three-point-quadratic-PHP-design",
+        "https://kbr.dev/noemesis/#pointwise-lift-support-budget-obstruction"
       ],
       "review_status": "reviewed",
       "scope": "The elementary universal support bound quantifies why the support-only ENS union-bound guarantee is inactive.",
@@ -887,9 +887,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#Boolean-design-point-support-lower-bound",
-        "https://kbr.is-a.dev/math-research/#three-point-quadratic-PHP-design",
-        "https://kbr.is-a.dev/math-research/#pointwise-lift-support-budget-obstruction"
+        "https://kbr.dev/noemesis/#Boolean-design-point-support-lower-bound",
+        "https://kbr.dev/noemesis/#three-point-quadratic-PHP-design",
+        "https://kbr.dev/noemesis/#pointwise-lift-support-budget-obstruction"
       ],
       "review_status": "reviewed",
       "scope": "The literal-copy success shows that the support bound is not a universal impossibility of constant coefficient assignments.",
@@ -914,9 +914,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#one-cofactor-large-specialization-span",
-        "https://kbr.is-a.dev/math-research/#diagonal-cofactor-span-old-quotient",
-        "https://kbr.is-a.dev/math-research/#cofactor-point-support-audit-verdict"
+        "https://kbr.dev/noemesis/#one-cofactor-large-specialization-span",
+        "https://kbr.dev/noemesis/#diagonal-cofactor-span-old-quotient",
+        "https://kbr.dev/noemesis/#cofactor-point-support-audit-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Signed residual row cubes detect a maximal diagonal monomial, proving independence in the old matching quotient.",
@@ -941,9 +941,9 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#one-cofactor-large-specialization-span",
-        "https://kbr.is-a.dev/math-research/#diagonal-cofactor-span-old-quotient",
-        "https://kbr.is-a.dev/math-research/#cofactor-point-support-audit-verdict"
+        "https://kbr.dev/noemesis/#one-cofactor-large-specialization-span",
+        "https://kbr.dev/noemesis/#diagonal-cofactor-span-old-quotient",
+        "https://kbr.dev/noemesis/#cofactor-point-support-audit-verdict"
       ],
       "review_status": "reviewed",
       "scope": "The actual tautology frame supplies the cofactor 1-P_A, making the span example a genuine source-template occurrence.",
@@ -968,9 +968,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#one-cofactor-large-specialization-span",
-        "https://kbr.is-a.dev/math-research/#diagonal-cofactor-span-old-quotient",
-        "https://kbr.is-a.dev/math-research/#cofactor-point-support-audit-verdict"
+        "https://kbr.dev/noemesis/#one-cofactor-large-specialization-span",
+        "https://kbr.dev/noemesis/#diagonal-cofactor-span-old-quotient",
+        "https://kbr.dev/noemesis/#cofactor-point-support-audit-verdict"
       ],
       "review_status": "reviewed",
       "scope": "Symbolic density remains an available alternative and is not used to prove the span lower bound.",
@@ -995,9 +995,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#one-cofactor-large-specialization-span",
-        "https://kbr.is-a.dev/math-research/#diagonal-cofactor-span-old-quotient",
-        "https://kbr.is-a.dev/math-research/#cofactor-point-support-audit-verdict"
+        "https://kbr.dev/noemesis/#one-cofactor-large-specialization-span",
+        "https://kbr.dev/noemesis/#diagonal-cofactor-span-old-quotient",
+        "https://kbr.dev/noemesis/#cofactor-point-support-audit-verdict"
       ],
       "review_status": "reviewed",
       "scope": "The large-span example does not resolve the fixed-distribution quantifier problem.",
@@ -1022,9 +1022,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-interface-exact-source",
-        "https://kbr.is-a.dev/math-research/#retained-interface-finite-preservation",
-        "https://kbr.is-a.dev/math-research/#retained-interface-rank-and-dual-proof"
+        "https://kbr.dev/noemesis/#retained-interface-exact-source",
+        "https://kbr.dev/noemesis/#retained-interface-finite-preservation",
+        "https://kbr.dev/noemesis/#retained-interface-rank-and-dual-proof"
       ],
       "review_status": "reviewed",
       "scope": "The prior retained-companion certificate gives the matching degree-six upper bound; preservation at degree five comes from the exact finite matrices.",
@@ -1049,7 +1049,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound"
+        "https://kbr.dev/noemesis/#fresh-block-specialization-bound"
       ],
       "review_status": "reviewed",
       "scope": "The squaring bound has the learning-ledger shape but is rank-independent for one fresh block and permits inputs at any level.",

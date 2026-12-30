@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Relaxed positivity obstruction](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"],
+    "record": "[Relaxed positivity obstruction](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-relaxed-positivity-obstruction"],
     "label": "Positivity relaxed in a window with a count; an averaged weighted count of zeros"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

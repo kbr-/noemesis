@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/proper_comparison_family_incidence_20260913_95/README.md",
-      "bytes": 8486,
-      "sha256": "814470e53097d90cbe462163dfc1f79d8ed52d57a301d3d2f02ec3afc22b066a"
+      "bytes": 8481,
+      "sha256": "78c4dbbba1b77e4d2bbdb56cb271b246e0774313122ae3246760c51770e9edf4"
     },
     {
       "path": "research/results/proper_comparison_family_incidence_20260913_95/block-deletion-countermodels.jsonl",
@@ -24,7 +24,7 @@
     {
       "path": "research/results/proper_source_subspace_relations_20260913_94/provenance.json",
       "bytes": 1095,
-      "sha256": "2e86fa47b4189adfc232b51e8974a7f252720c88d77bffeb523f3554e9674c4f"
+      "sha256": "9119a97eb40d4e75baed4c1ce2cb4db13d8b1a83a348d0c6e4b004073d3771c1"
     },
     {
       "path": "research/tools/binary_php.hpp",

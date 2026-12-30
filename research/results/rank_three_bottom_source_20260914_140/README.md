@@ -1,6 +1,6 @@
 # Binary rank-three bottoms and nested affine branches
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-rank-three-bottom-source)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-rank-three-bottom-source)
 contains the working complete source theorem. Conditioning a flat indicator
 gives zero or a lower-rank flat indicator. A common kernel can therefore
 treat independent triples, independent pairs, and affine branches together.

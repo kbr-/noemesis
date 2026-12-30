@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/bmd-five-normality-review-20261005/claim-spec.json",
-      "bytes": 3828,
-      "sha256": "0ab95d6a4f8dc54d496ccc33ae8db6e092fb783b480c01266776040c9381ad18"
+      "bytes": 3808,
+      "sha256": "7e7414d8c93a505d9b36dea03b814548fe8e08c4c9f21b19c9e7d92237713e6b"
     },
     {
       "path": "research/results/bmd-five-normality-review-20261005/paired-control.txt",

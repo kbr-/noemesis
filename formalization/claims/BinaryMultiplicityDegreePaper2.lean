@@ -1,6 +1,6 @@
 /-
 Claim: publication aggregate for the binary multiplicity degree preprint, version 2
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-25-lean-per-order-value
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-25-lean-per-order-value
 Scope: Import-only module with no declarations of its own. It gathers the formal results cited by
 version 2 of the preprint (the per-order theorem with its construction and lower bound, the minimum over
 the origin order, the complete degree formula with its Schwartz–Zippel attainment criterion, and the

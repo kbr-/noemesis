@@ -1,6 +1,6 @@
 # Coverage of repeated costed source folds
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-sparse-selector-source-coverage)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-sparse-selector-source-coverage)
 contains the full compact virtual-clause boundary, sparse-selector source
 interpretation, one-level exclusion, and scope of the compiled-source condition.
 This is an analytic composition, not a fresh numerical experiment.

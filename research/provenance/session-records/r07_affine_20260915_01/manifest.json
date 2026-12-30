@@ -57,11 +57,11 @@
   {
     "original_path": "logs/r07_affine_20260915_01-b83e2deb86.output.txt",
     "canonical_path": "results/r07_affine_20260915_01/affine-form-verification.txt",
-    "sha256": "c591ebc121df881f226bca1844d9425dc85e8453aadd61b2a5aecc95ebeeacbb"
+    "sha256": "8797738ba2547a74c891ca99fd65ff87ce4c45d8699d22c010c27df7fdf3fe32"
   },
   {
     "original_path": "logs/r07_affine_20260915_01-d9469cd293.output.txt",
     "canonical_path": "results/r07_affine_20260915_01/affine-system-verification.txt",
-    "sha256": "bb538fc769bc0410a5425197d39ae0ebfec423c3f0d789132cfad128a6021b78"
+    "sha256": "c655e35ea3e2c9a67918563f4df51c2a9ee2ee34c75c92491d969a6ee713b426"
   }
 ]

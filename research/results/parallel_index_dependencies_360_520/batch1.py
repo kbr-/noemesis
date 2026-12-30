@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'tools'))
 from claim_registry import load,write_json
 from claim_reviews import Evidence,claim_digest
-p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);a=p.parse_args();d=load();cs=d['claims'];ids={c['id'] for c in cs};packets=json.loads((ROOT/'research/results/parallel_index_classify_360_520/packets.json').read_text())['packets'];REV='dc1d95b4cb6a463436256b830afd69029c1dc3ed';WEB='https://kbr.is-a.dev/math-research/#';e=Evidence();edges=[]
+p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);a=p.parse_args();d=load();cs=d['claims'];ids={c['id'] for c in cs};packets=json.loads((ROOT/'research/results/parallel_index_classify_360_520/packets.json').read_text())['packets'];REV='dc1d95b4cb6a463436256b830afd69029c1dc3ed';WEB='https://kbr.dev/noemesis/#';e=Evidence();edges=[]
 def add(pos,target,kind,scope,anchor=None):
  source=cs[pos]['id'];target=cs[target]['id'] if isinstance(target,int) else target;assert target in ids
  loc=WEB+anchor if anchor else packets[pos-360]['passages'][0]['target']

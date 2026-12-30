@@ -11,7 +11,7 @@
         "id": "lem:arithmetic-nuclear-rank",
         "summary": "For every rectangular integer matrix A, rank_F2(A mod2)<=||A||_*. The same holds for Eisenstein-integer matrices embedded in C and reduced mod2 to F4, since a nonzero minor has complex modulus>=1. Nuclear norm also >=sqrt(number of nonzero residue entries). A positive odd common denominator q costs q||A||_*. For an explicitly chosen integral representative Rtilde divisible by2^v of an aggregate residue matrix, rank(def_v R)<=2^-v||Rtilde||_*. If an exact real/complex factorization of that lift A=UV is given, ||A||_*<=||U||_F||V||_F.",
         "assessment": "Working elementary arithmetic-minor and singular-value inequality, checked by the same staged medium reviewer. Requires one explicit lattice lift and same domain/basis; real mass, normalized variance or a norm of a residue class alone is not such a lift. No source-sensitive contraction is supplied.",
-        "record": "[Arithmetic norm review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-certificate-goal-review)",
+        "record": "[Arithmetic norm review](https://kbr.dev/noemesis/#entry-2026-10-11-certificate-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "cor:selector-lift-norm-floor",
         "summary": "In the character basis of the full r-coordinate ternary label algebra over F4, r>=1, multiplication by the all-zero point indicator has matrix J_H, H=3^r, rank1. Every Eisenstein-integer lift has nuclear norm>=H from its H^2 nonzero residue entries; the integer J_H attains H. In the point-indicator basis it has a diagonal lift of nuclear norm1. This is a fixed-basis obstruction to equating small field rank with a small lift norm.",
         "assessment": "Working all-r exact norm optimum, medium reviewed. Full label algebra control only, not a global point model of the inconsistent charged quotient and not an obstruction to optimized legal coefficient choices or justified basis changes.",
-        "record": "[Arithmetic norm review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-certificate-goal-review)",
+        "record": "[Arithmetic norm review](https://kbr.dev/noemesis/#entry-2026-10-11-certificate-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,7 +159,7 @@
         "id": "cor:two-local-splitting-gap",
         "summary": "For every r>=1, real integral PSD matrices A=UU^T,B=VV^T with U=[I_r;I_r],V=[I_r;-I_r] have tr(AB)=0. Any complementary real orthogonal splitting with zero misplaced compression has uniquely P_1=1/2[[I,I],[I,I]],P_2=1/2[[I,-I],[-I,I]], hence cannot lie over Z_(2). Mod2 U=V and the prior radical-rank split pays the isotropic-image defect.",
         "assessment": "Working exact arithmetic projection obstruction, medium reviewed; it makes the existing sign/radical collapse explicit at the two-local lattice level. Does not refute real PSD smoothing or field-native rank splitting, or rule out other compatible lifts.",
-        "record": "[Arithmetic norm review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-certificate-goal-review)",
+        "record": "[Arithmetic norm review](https://kbr.dev/noemesis/#entry-2026-10-11-certificate-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -233,7 +233,7 @@
         "id": "lem:deflated-error-transfer",
         "summary": "For binary old errors E_a of degree<=e and common degree-K binary basis columns with K+e<=D in the charged character quotient, any finite rational full-label-cube expansion of their Boolean values yields the exact original F4 error matrix by clearing 2^v, Fourier compressing over A_(v+1), then deflating 2^v Q to Q modulo two. No precision multiplier enters the old degree bound. A factorization R=2^v UV implies rank<=inner dimension after reduction; that factorization is not supplied.",
         "assessment": "Working elementary linear-compression/deflation application of the free finite-ring class module. Individual expansion tests need not be low degree, but their actual categorical width/count still matter probabilistically. Includes paid bottom companion/field certificates for the specified two-level scalar interpretation. No small ring-proof/algorithm or source-wide rank saving is claimed; the earlier precision cost applies to full ring-PC replay, not this weaker matrix reconstruction.",
-        "record": "[Deflated error transfer](https://kbr.is-a.dev/math-research/#entry-2026-10-09-deflated-error-transfer)",
+        "record": "[Deflated error transfer](https://kbr.dev/noemesis/#entry-2026-10-09-deflated-error-transfer)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -307,7 +307,7 @@
         "id": "cor:proof-observation-rank",
         "summary": "For any-field degree-D pseudoideal, weight<=b and F-linear U<=V_K, a finite MP proof DAG with fixed occurrence falsity values<=L and final value1 has leaf/copy/MP observation kernel exactly ker(f->wf) if b+K+2L<=D; its rank is dim[wU], with no Booleanity needed. A complete PC source refuted through C after degree-T coefficient-preserving substitution has the same kernel at b+K+TC<=D when old weighted images lie in J_D and all included fresh generators fit C. Binary coefficient fields can be omitted only with their paid Boolean-image certificates. Thus both complete maps have equal full weighted rank in the common window, without precluding size-dependent upper-bound contradictions or partial savings.",
         "assessment": "Working exact kernel formulation of existing weighted replay, checked by the sole medium reviewer. Explicitly retains every actual leaf, copy discrepancies, one coherent interpretation, original substitution/replay degrees, and the F-linear domain. No source-size lower bound or new replay principle; the proposed unconditional full-map rank comparison ends in equality.",
-        "record": "[Complete proof observation rank](https://kbr.is-a.dev/math-research/#entry-2026-10-09-proof-observation-rank)",
+        "record": "[Complete proof observation rank](https://kbr.dev/noemesis/#entry-2026-10-09-proof-observation-rank)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -382,7 +382,7 @@
         "id": "lem:radical-rank-splitting",
         "summary": "For maps A_i:U_i->W, i=1..L, between finite-dimensional spaces with nondegenerate symmetric or Hermitian forms, let r_i=rank A_i, kappa_i=r_i-rank(A_i* A_i), and d_i=rank of vertically stacked A_j* A_i for j!=i. There are orthogonal selfadjoint projections P_s summingI with sum_(i,s!=i) rank(P_s A_i)<=(L-1)sum_i min(r_i,2d_i+kappa_i)<=(L-1)(2sum_(i!=j)rank(A_j* A_i)+sum_i kappa_i).",
         "assessment": "Working image-space construction: remove cross-pairing directions and each residual image radical, then extend their nondegenerate orthogonal sum. No positivity or spectral order used. Cross-overlap/radical estimates and graded source applications remain hypotheses to prove.",
-        "record": "[Radical rank splitting](https://kbr.is-a.dev/math-research/#entry-2026-10-08-radical-rank-splitting)",
+        "record": "[Radical rank splitting](https://kbr.dev/noemesis/#entry-2026-10-08-radical-rank-splitting)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -457,7 +457,7 @@
         "id": "prop:odd-channel-rank-gap",
         "summary": "For odd N>=5, X=M=F3, pi_y^m(x)=1/3+N^-1(1_(x=m+y)-1_(x=m+y+1)) is a positive real channel with uniform marginals and variance constant3/N^2 for every scalar function. Its odd-rational reduction in characteristic2 is the deterministic selector x=m+y+2; for g=1_(x=0), field deviation has rank1 with probability2/3. In the tested ternary-character tagged-stack variant, every frequency matrix and cross-Gram has rank3, zero image radical, and any identity-resolution branch split has total misplaced rank>=6.",
         "assessment": "Working exact rational and finite-field calculation. The real variance premise holds for the source binary Y choice; the ternary Fourier construction is an explicitly separate odd-character alternative. Does not refute the real PSD theorem or all field-native channels.",
-        "record": "[Radical rank splitting](https://kbr.is-a.dev/math-research/#entry-2026-10-08-radical-rank-splitting)",
+        "record": "[Radical rank splitting](https://kbr.dev/noemesis/#entry-2026-10-08-radical-rank-splitting)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

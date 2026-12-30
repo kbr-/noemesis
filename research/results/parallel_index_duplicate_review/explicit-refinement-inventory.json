@@ -5,7 +5,7 @@
       "assessment": "Working proof; sufficient accuracy refined from four to two",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#axiom-global-source",
+          "target": "https://kbr-.github.io/noemesis/#axiom-global-source",
           "links": [],
           "passages": [
             " Consequently all selected blocks disappear from the refutation system through total NS degree at most \\(LD\\). Their images are replaced by base or earlier-axiom certificates; only the unselected, specialized ENS blocks remain. ",
@@ -14,7 +14,7 @@
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#dist-weighted-prefix",
+          "target": "https://kbr-.github.io/noemesis/#dist-weighted-prefix",
           "links": [
             {
               "label": "source-template normalization theorem",
@@ -37,12 +37,12 @@
       "assessment": "Working proof; sufficient accuracy refined from three to two",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#mod-schema-blocks",
+          "target": "https://kbr-.github.io/noemesis/#mod-schema-blocks",
           "links": [],
           "passages": []
         },
         {
-          "target": "https://kbr-.github.io/math-research/#mod-two-six-gates",
+          "target": "https://kbr-.github.io/noemesis/#mod-two-six-gates",
           "links": [
             {
               "label": "recorded Boolean expansion",
@@ -66,7 +66,7 @@
       "assessment": "Working refinement of the existing recurrence",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#wide-ns-copy-refinement",
+          "target": "https://kbr-.github.io/noemesis/#wide-ns-copy-refinement",
           "links": [
             {
               "label": "(COPY-NS)",
@@ -87,7 +87,7 @@
       "assessment": "Rediscovery of DIST-H with a sharper ledger, not a separate new identity",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#axiom-distribution",
+          "target": "https://kbr-.github.io/noemesis/#axiom-distribution",
           "links": [],
           "passages": [
             " Write \\(a=A^{\\mathrm{ap}}\\), \\(b=B^{\\mathrm{ap}}\\). Let \\(f_k\\) be the complements of the maximal children of \\(C\\) if \\(C\\) begins with a disjunction, and the single input \\(1-C^{\\mathrm{ap}}\\) otherwise. The two negated implication subformulas supply earlier products ",
@@ -96,12 +96,12 @@
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#wide-directional-unit",
+          "target": "https://kbr-.github.io/noemesis/#wide-directional-unit",
           "links": [],
           "passages": []
         },
         {
-          "target": "https://kbr-.github.io/math-research/#dist-refined-local",
+          "target": "https://kbr-.github.io/noemesis/#dist-refined-local",
           "links": [
             {
               "label": "the original entry",
@@ -131,7 +131,7 @@
       "assessment": "Working refinement with exact admissible and inadmissible controls",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#dist-refined-local",
+          "target": "https://kbr-.github.io/noemesis/#dist-refined-local",
           "links": [
             {
               "label": "the original entry",
@@ -161,7 +161,7 @@
       "assessment": "Working one-time support refinement; not iterative elimination",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#source-highest-or-layer",
+          "target": "https://kbr-.github.io/noemesis/#source-highest-or-layer",
           "links": [
             {
               "label": "strict signed-OR input certificates",
@@ -180,7 +180,7 @@
       "assessment": "Working refinement with full polynomial certificates",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#mod-two-axiom-certificate",
+          "target": "https://kbr-.github.io/noemesis/#mod-two-axiom-certificate",
           "links": [],
           "passages": [
             "  Working degree refinement.  In the formal variables \\(t,a\\), this is an NS certificate from \\(t^p-t,a^2-a\\) through degree \\(4p-2\\). Indeed, \\(\\deg\\varepsilon\\le p-1\\), \\(\\deg m=p-1\\), and \\(\\deg S\\le2p-2\\). The \\(H_a\\) contribution fits \\(4p-2\\). The Booleanity of the MOD value \\(m\\) has a degree-nonincreasing domain certificate through \\(2p-2\\), so its contribution fits \\(3p-3\\). For \\(p=2\\), \\(\\varepsilon=0\\) and the displayed certificate fits the sharper bound five. ",
@@ -194,7 +194,7 @@
       "assessment": "Working ordinary-ring support refinement; arbitrary earlier-zero witnesses excluded",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#goal-portfolio-support",
+          "target": "https://kbr-.github.io/noemesis/#goal-portfolio-support",
           "links": [],
           "passages": [
             " There is a useful refinement within this portfolio. If a value image uses only variables at levels below \\(j\\ge1\\), its sharp Booleanity proof can be chosen over the old base and retained families below \\(j\\), even if its original expression came from a higher source level. ",
@@ -208,7 +208,7 @@
       "assessment": "Working conditional refinement of weighted refutation replay",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#small-probe-extraction",
+          "target": "https://kbr-.github.io/noemesis/#small-probe-extraction",
           "links": [
             {
               "label": "the earlier weighted-refutation lemma",
@@ -231,7 +231,7 @@
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#small-probe-realization",
+          "target": "https://kbr-.github.io/noemesis/#small-probe-realization",
           "links": [],
           "passages": []
         }
@@ -242,7 +242,7 @@
       "assessment": "Working refinement of the three-term OR proof",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#virtual-frame-gates",
+          "target": "https://kbr-.github.io/noemesis/#virtual-frame-gates",
           "links": [
             {
               "label": "three-term OR proof",
@@ -261,14 +261,14 @@
       "assessment": "Working conditional PC refinement of the earlier pure-root strict-support repair",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#virtual-strict-level-interface",
+          "target": "https://kbr-.github.io/noemesis/#virtual-strict-level-interface",
           "links": [],
           "passages": [
             " The inputs lie strictly below \\(s\\), while a genuine product and its prefix may contain its own level-\\(s\\) coefficients. Thus the condition permits genuine ENS values. A virtual zero with an input refutation over strictly earlier levels also meets it. An arbitrary image proof using temporary goals or higher-level ancestors does not meet it merely because its final polynomial has low-level support. "
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#virtual-strict-leaf-theorem",
+          "target": "https://kbr-.github.io/noemesis/#virtual-strict-leaf-theorem",
           "links": [
             {
               "label": "strict leaf repair",
@@ -289,14 +289,14 @@
       "assessment": "Explicit refinement of the recorded affine-bin extension",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#affine-basis-row-count",
+          "target": "https://kbr-.github.io/noemesis/#affine-basis-row-count",
           "links": [],
           "passages": [
             " Each basis member has a supplied strictly earlier NS Booleanity certificate through twice its degree. Let \\(r_{\\rm aff}\\) be the number of affine basis members. Nonzero constant basis members are absent because the span containing one was already handled. All basis degrees are positive, so the old rule that the degrees except for one largest member sum to at most one allows only a singleton or a pair whose first member is affine: "
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#affine-basis-image-ledger",
+          "target": "https://kbr-.github.io/noemesis/#affine-basis-image-ledger",
           "links": [],
           "passages": [
             " For an original tuple rather than the canonical basis, express each \\(b_j\\) as a constant linear combination of its inputs and compose those coefficients with the rows. This keeps every coefficient image affine in strictly earlier variables. The exact companion identity is "
@@ -309,7 +309,7 @@
       "assessment": "Working uniform refinement of earlier finite closure checks",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#affine-Booleanity-rigidity",
+          "target": "https://kbr-.github.io/noemesis/#affine-Booleanity-rigidity",
           "links": [],
           "passages": [
             " This is a uniform degree-two strengthening of the earlier finite closure checks and the linked affine-rigidity applications. It also holds with arbitrarily many additional free variables; row equations may be multiplied by them. "
@@ -322,7 +322,7 @@
       "assessment": "Working same-degree refinement with a strict improvement example",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#affine-Booleanity-binary-packing",
+          "target": "https://kbr-.github.io/noemesis/#affine-Booleanity-binary-packing",
           "links": [],
           "passages": [
             " Let \\(V\\) be the literal input span, with \\(1\\notin V\\), and set \\(a=\\dim(V\\cap\\mathcal P_{\\le1})\\), \\(r=\\dim V\\). Choose a basis of this affine intersection, then extend it by processing the actual input union in nondecreasing degree. Every chosen affine vector is nonconstant and sharply Boolean. Every listed input of degree \\(d_i\\) is expressed using basis vectors of degree at most \\(d_i\\), by the same greedy argument as the earlier basis theorem. Therefore the affine-bin proof now applies with the intrinsic count \\(a\\): "
@@ -335,7 +335,7 @@
       "assessment": "Working refinement of the existing companion identity; NS and PC transfer conditions differ",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#nonsharp-packing-setup",
+          "target": "https://kbr-.github.io/noemesis/#nonsharp-packing-setup",
           "links": [
             {
               "label": "existing affine-bin rule",
@@ -351,7 +351,7 @@
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#nonsharp-packing-NS-ledger",
+          "target": "https://kbr-.github.io/noemesis/#nonsharp-packing-NS-ledger",
           "links": [],
           "passages": []
         }
@@ -362,7 +362,7 @@
       "assessment": "Working refinement of the earlier ideal-cover theorem; decompositions still required",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#uniform-PC-ideal-cover",
+          "target": "https://kbr-.github.io/noemesis/#uniform-PC-ideal-cover",
           "links": [
             {
               "label": "ideal-cover certificate",
@@ -385,7 +385,7 @@
       "assessment": "Working refinement of the earlier affine companion criterion",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#stable-ideal-affine-system",
+          "target": "https://kbr-.github.io/noemesis/#stable-ideal-affine-system",
           "links": [
             {
               "label": "companion linear-feasibility criterion",
@@ -407,7 +407,7 @@
       "assessment": "Working quantitative matching refinement; designated witnesses are base-only single-column inputs",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#dense-column-witness-setup",
+          "target": "https://kbr-.github.io/noemesis/#dense-column-witness-setup",
           "links": [
             {
               "label": "matching normalization proposition",
@@ -423,7 +423,7 @@
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#dense-column-occupied",
+          "target": "https://kbr-.github.io/noemesis/#dense-column-occupied",
           "links": [],
           "passages": []
         }
@@ -434,7 +434,7 @@
       "assessment": "3939 base images, 444 NS certificates, 63 local statistics, 126 zero ENS/field images, three discrete refinements",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#column-copy-checks",
+          "target": "https://kbr-.github.io/noemesis/#column-copy-checks",
           "links": [],
           "passages": [
             " All 3,939 original base images passed their original-degree checks, with 444 nonzero NS certificates and explicit zero-image records for the rest. All 36 whole-column occupancies and all 63 local class statistics are verified as literal constants. The three global refinements have respectively 9, 13, and 17 singleton classes. "
@@ -447,12 +447,12 @@
       "assessment": "Working refinement of the earlier common-partition label control; polynomial family, any positive accuracies",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#affine-inventory-label-control",
+          "target": "https://kbr-.github.io/noemesis/#affine-inventory-label-control",
           "links": [],
           "passages": []
         },
         {
-          "target": "https://kbr-.github.io/math-research/#affine-inventory-normalizable-control",
+          "target": "https://kbr-.github.io/noemesis/#affine-inventory-normalizable-control",
           "links": [
             {
               "label": "single-column normalizer",
@@ -474,7 +474,7 @@
       "assessment": "Working refinement of the earlier resistant-family template; includes a complete finite matrix witness",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#affine-residual-robust-family",
+          "target": "https://kbr-.github.io/noemesis/#affine-residual-robust-family",
           "links": [],
           "passages": [
             "  Working refinement.  If ",
@@ -482,7 +482,7 @@
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#affine-residual-finite-witness",
+          "target": "https://kbr-.github.io/noemesis/#affine-residual-finite-witness",
           "links": [],
           "passages": [
             "  Process assessment.  The claim-index check identified the existing resistance template, so the new work was limited to the previously uncovered residual regime and its exact application; no additional workflow rule is warranted. "
@@ -495,12 +495,12 @@
       "assessment": "Working design-valued extension and explicit refinement; the earlier pointwise mechanism in Byramji–Impagliazzo 2025 was identified in the dated source audit",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#one-collision-linear-query-attack",
+          "target": "https://kbr-.github.io/noemesis/#one-collision-linear-query-attack",
           "links": [],
           "passages": []
         },
         {
-          "target": "https://kbr-.github.io/math-research/#low-covariance-prototype-verdict",
+          "target": "https://kbr-.github.io/noemesis/#low-covariance-prototype-verdict",
           "links": [
             {
               "label": "ENS sufficient rate",
@@ -513,7 +513,7 @@
           "passages": []
         },
         {
-          "target": "https://kbr-.github.io/math-research/#pointwise-parity-attack-attribution",
+          "target": "https://kbr-.github.io/noemesis/#pointwise-parity-attack-attribution",
           "links": [
             {
               "label": "earlier design-valued attack",
@@ -534,7 +534,7 @@
       "assessment": "Working representation refinement using explicit local witnesses; retains the polylogarithmic degree majorant, without a monomial-count or constant-depth cofactor claim",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#compact-source-NS-circuits",
+          "target": "https://kbr-.github.io/noemesis/#compact-source-NS-circuits",
           "links": [
             {
               "label": "working direct simulation",
@@ -570,7 +570,7 @@
       "assessment": "Working refinement of the direct NS simulation; ordinary degree remains polylogarithmic and fan-in is unbounded",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#polynomial-accuracy-OR-comparison",
+          "target": "https://kbr-.github.io/noemesis/#polynomial-accuracy-OR-comparison",
           "links": [
             {
               "label": "existing telescoping coefficients",
@@ -583,7 +583,7 @@
           "passages": []
         },
         {
-          "target": "https://kbr-.github.io/math-research/#shallow-source-cofactor-representation",
+          "target": "https://kbr-.github.io/noemesis/#shallow-source-cofactor-representation",
           "links": [
             {
               "label": "preceding source audit",
@@ -619,7 +619,7 @@
       "assessment": "Working refinement of the residual-rank union bound, uniform in the chosen residual size; coarse source syntax only",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#multiscale-affine-rank-family",
+          "target": "https://kbr-.github.io/noemesis/#multiscale-affine-rank-family",
           "links": [
             {
               "label": "the residual-rank construction",
@@ -641,7 +641,7 @@
       "assessment": "Working full-stack refinement of the resistance construction; no essential source-proof occurrence asserted",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#joint-residual-affine-family",
+          "target": "https://kbr-.github.io/noemesis/#joint-residual-affine-family",
           "links": [
             {
               "label": "the dyadic pair-rank inventory",
@@ -664,7 +664,7 @@
       "assessment": "Working certificate-specific refinement in the same degree band, retaining original cofactor budgets",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#source-cofactor-pair-graph",
+          "target": "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph",
           "links": [],
           "passages": [
             "  Certificate-support refinement.  Form a graph whose edge \\(ab\\) is present when some cofactor of a block-\\(b\\) companion contains a monomial \\(q(Y)R_{a,j}\\), or conversely, after the fresh Boolean reduction. It is sufficient to require (PAIR-separation) only on these edges to obtain an old degree-\\(D\\) PC derivation of that certificate's old target. "
@@ -677,7 +677,7 @@
       "assessment": "Exact refinement of the existing source OR-comparison certificate; no essential global-support assertion",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#proper-OR-union-complete-support",
+          "target": "https://kbr-.github.io/noemesis/#proper-OR-union-complete-support",
           "links": [
             {
               "label": "OR comparison",
@@ -703,7 +703,7 @@
       "assessment": "Working source-stage refinement; before optional packing, with constant products removed",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#binary-affine-selector-source-stage",
+          "target": "https://kbr-.github.io/noemesis/#binary-affine-selector-source-stage",
           "links": [
             {
               "label": "recorded selector-dependency claim",
@@ -733,7 +733,7 @@
       "assessment": "Working refinement of the earlier exponential assignment-tree control; exact weak base, explicit local witnesses, no polynomial-family claim",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#matching-tree-module-source-family",
+          "target": "https://kbr-.github.io/noemesis/#matching-tree-module-source-family",
           "links": [
             {
               "label": "earlier exhaustive Boolean assignment tree",
@@ -750,12 +750,12 @@
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#matching-tree-local-module-witnesses",
+          "target": "https://kbr-.github.io/noemesis/#matching-tree-local-module-witnesses",
           "links": [],
           "passages": []
         },
         {
-          "target": "https://kbr-.github.io/math-research/#matching-tree-weighted-old-refutation",
+          "target": "https://kbr-.github.io/noemesis/#matching-tree-weighted-old-refutation",
           "links": [],
           "passages": []
         }
@@ -766,7 +766,7 @@
       "assessment": "Degree-preserving refinement for a rank scale already covered by bounded-degree packing; no new asymptotic coverage",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#flat-module-four-h-rank-corollary",
+          "target": "https://kbr-.github.io/noemesis/#flat-module-four-h-rank-corollary",
           "links": [
             {
               "label": "existing factor-bin construction",
@@ -785,14 +785,14 @@
       "assessment": "Application and pruning refinement of the existing assignment-tree theorem; factorial inventory, not a small Frege proof",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#compact-bit-tree-leaf-certificate",
+          "target": "https://kbr-.github.io/noemesis/#compact-bit-tree-leaf-certificate",
           "links": [],
           "passages": [
             " Stop a branch when a completed row first repeats an earlier label. If rows \\(i,i'\\) repeat, both labels are fixed by the prefix, and "
           ]
         },
         {
-          "target": "https://kbr-.github.io/math-research/#compact-bit-pruned-assignment-tree",
+          "target": "https://kbr-.github.io/noemesis/#compact-bit-pruned-assignment-tree",
           "links": [
             {
               "label": "assignment-tree splitting certificate",
@@ -826,7 +826,7 @@
       "assessment": "Explicit telescoping refinement of state interpolation; weak rows excluded",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#label-decoder-interpolation-certificate",
+          "target": "https://kbr-.github.io/noemesis/#label-decoder-interpolation-certificate",
           "links": [
             {
               "label": "functional-row interpolation",
@@ -847,7 +847,7 @@
       "assessment": "Working structural refinement before optional hybrid maps; not an arbitrary degree-ell old polynomial",
       "source_evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#compact-source-affine-old-part",
+          "target": "https://kbr-.github.io/noemesis/#compact-source-affine-old-part",
           "links": [
             {
               "label": "structural source proof",
@@ -876,7 +876,7 @@
       "assessment": "Working refinement of the earlier path expansion after row-local preprocessing; carried module costs retained",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-outer-linear-factor-normal-form",
+          "target": "https://kbr.dev/noemesis/#source-outer-linear-factor-normal-form",
           "links": [
             {
               "label": "row-local-first pass",
@@ -911,7 +911,7 @@
       "assessment": "Refinement of the existing label-parent embedding; a compiler-preservation counterexample, not a short PHP proof",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#label-substitution-selector-count-failure",
+          "target": "https://kbr.dev/noemesis/#label-substitution-selector-count-failure",
           "links": [
             {
               "label": "existing label-parent construction",
@@ -932,7 +932,7 @@
       "assessment": "Refinement of sparse positions using old basis/profile tools; source-specific modular reconstruction or logical-DAG compilation",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dependent-rank-source-collapse",
+          "target": "https://kbr.dev/noemesis/#dependent-rank-source-collapse",
           "links": [
             {
               "label": "costed modular NS reconstruction",
@@ -967,7 +967,7 @@
       "assessment": "Finite-parameter refinement of ordinary restriction kernels; logarithmic accuracy is not required",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#accuracy-dependent-affine-exclusion",
+          "target": "https://kbr.dev/noemesis/#accuracy-dependent-affine-exclusion",
           "links": [
             {
               "label": "ordinary-restriction argument",
@@ -988,7 +988,7 @@
       "assessment": "Working all-prime refinement using separate coefficient degree and Booleanized multiplier; no new target or clamping claim",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion",
           "links": [
             {
               "label": "compact base \\(\\mathcal Q_{n,p}\\)",
@@ -1044,7 +1044,7 @@
       "assessment": "Ideal-level refinement of the earlier span obstruction; universal pair extraction is false",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal",
+          "target": "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal",
           "links": [
             {
               "label": "earlier input-span obstruction",
@@ -1066,7 +1066,7 @@
       "assessment": "Working finite-extension refinement in the old stable range; no numerical construction of the full global Gram matrix",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing",
+          "target": "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing",
           "links": [
             {
               "label": "same characteristic-two determinant argument",
@@ -1088,7 +1088,7 @@
       "assessment": "Working proof by constant specialization, input annihilation and squaring; refines the weighted-specialization learning ledger; too expensive under composition",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound",
+          "target": "https://kbr.dev/noemesis/#fresh-block-specialization-bound",
           "links": [
             {
               "label": "weighted-specialization learning ledger",
@@ -1104,7 +1104,7 @@
           ]
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#fresh-block-gain-criterion",
+          "target": "https://kbr.dev/noemesis/#fresh-block-gain-criterion",
           "links": [
             {
               "label": "weighted-specialization learning ledger",
@@ -1126,7 +1126,7 @@
       "assessment": "Rediscovery of the top-level case of `lem:rank-two-bottom-quadratic-transfer` (substitution r=(1,1+g_1)); second proof from the coefficient criterion; rank three fails by `ex:rank-dependent-fresh-block-loss`",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
+          "target": "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
           "links": [
             {
               "label": "rank-two bottom normalization lemma",
@@ -1148,7 +1148,7 @@
           ]
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls",
+          "target": "https://kbr.dev/noemesis/#rank-two-conservativity-controls",
           "links": [
             {
               "label": "previous cycle",
@@ -1169,7 +1169,7 @@
       "assessment": "Working proof using only representation, refinement, and the old axioms; holds verbatim for bipartite trees on the PHP board",
       "source_evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#switched-parent-old-image",
+          "target": "https://kbr.dev/noemesis/#switched-parent-old-image",
           "links": [
             {
               "label": "frontier statement",

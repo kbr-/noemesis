@@ -1,6 +1,6 @@
 /-
 Claim: third-party:simplex-boundary-acyclicity
-Source: https://kbr.is-a.dev/math-research/#lean-simplex-boundary-acyclicity
+Source: https://kbr.dev/noemesis/#lean-simplex-boundary-acyclicity
 Scope: The boundary of a nonempty finite simplex is augmented F₂-exact in cell count k whenever k+1 is strictly less than the number of vertices, excluding its top reduced homology.
 Declarations: MathResearch.ThirdParty.Augmented.simplex_cone MathResearch.ThirdParty.Augmented.simplexBoundary_exact MathResearch.ThirdParty.Augmented.simplexBoundary_acyclic
 -/

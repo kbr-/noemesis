@@ -1,6 +1,6 @@
 # Subcube switching lemma: encoding round-trip test
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-subcube-switching-lemma)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-subcube-switching-lemma)
 states and proves the lemma for the slack subcube family Phi_e. `roundtrip.jsonl` records eight
 exact runs of `research/tools/check_subcube_switching_encoding.py`: labels are `0..n-1` with
 `n = 2^L`, the residual subcube is `0..N-1` with `N = 2^L2`, and every restriction of Phi_e

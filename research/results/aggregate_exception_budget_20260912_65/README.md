@@ -1,6 +1,6 @@
 # A total exception budget and a hard residual
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-total-exception-budget)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-total-exception-budget)
 contains the complete trimming proof, finite size conditions, degree ledger,
 and analytic controls. This record preserves its dependencies and measurement
 scope; it is not a separate live mathematical summary.
@@ -10,11 +10,11 @@ marked sets covers all pigeons and columns whose exception degree exceeds B.
 Each set has size at most floor(E/(B+1)). The remaining profile has both absolute
 exception bounds at most B. The notebook composes this with:
 
-- [Bounded-exception layouts](https://kbr-.github.io/math-research/#bounded-exception-elimination)
+- [Bounded-exception layouts](https://kbr-.github.io/noemesis/#bounded-exception-elimination)
   and the degree-sum matching proof at equality.
-- [Majority-profile layouts](https://kbr-.github.io/math-research/#majority-profile-elimination)
+- [Majority-profile layouts](https://kbr-.github.io/noemesis/#majority-profile-elimination)
   and their exact size, probability, and characteristic conditions.
-- [Local-statistic package transfer](https://kbr-.github.io/math-research/#column-dependent-package-elimination)
+- [Local-statistic package transfer](https://kbr-.github.io/noemesis/#column-dependent-package-elimination)
   preserving original NS/PC degree and existing witness ceilings.
 
 The deterministic asymptotic conditions are ED=o(n^2) and pD=o(n), with D>=1.

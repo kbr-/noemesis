@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_defect_slice_lift_20261008/claim-spec.json",
-      "bytes": 4030,
-      "sha256": "4e12ffdc01ae3d59bd3f4348305c955dffa23bb8038a0461c0f974e80779e630"
+      "bytes": 4020,
+      "sha256": "edfb9f1a60164661a734cd83249ecf3eddb0c636a2125d4ae28b2dc33bff8a4a"
     },
     {
       "path": "research/results/binary_defect_slice_lift_20261008/entry.html",

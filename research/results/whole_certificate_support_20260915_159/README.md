@@ -1,6 +1,6 @@
 # Comparison-component boundary compression
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-comparison-boundary-compression)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-comparison-boundary-compression)
 contains the full statements, ordinary NS proofs, interface conditions, and
 remaining source-coverage obligation.
 

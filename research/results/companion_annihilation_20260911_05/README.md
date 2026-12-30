@@ -2,7 +2,7 @@
 
 11 September 2026. Timing session: `companion_annihilation_20260911_05`.
 Full statements and proofs:
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-companion-annihilation).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-companion-annihilation).
 
 ## Accepted results
 

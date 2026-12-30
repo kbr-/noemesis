@@ -1,6 +1,6 @@
 /-
 Claim: lem:per-order-all-dimension-minimum (part (ii))
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-all-dimension-minimum
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-all-dimension-minimum
 Scope: For n ≥ 1 and k ≥ 1, the minimum over 0 ≤ ℓ < k of Φ(n,k,ℓ) = n + 2ℓ + Σ_{j<n} ⌊(k−ℓ−1)/2^j⌋
 is D(n,k) = 2k + n − 2 − ⌊log₂ k⌋ for k < 2^(n−1) and 2k − ⌊k/2^(n−1)⌋ for k ≥ 2^(n−1): every Φ(n,k,ℓ)
 is at least D(n,k), and some ℓ < k attains it. Deduced from the per-order theorem and the complete

@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Frobenius family repair](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-frobenius-family-repair)",
+    "record": "[Frobenius family repair](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-frobenius-family-repair)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-frobenius-family-repair",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-frobenius-family-repair",
       "results/bmd-elliptic-repair-20261005/tate-coefficient.txt",
       "tools/bmd_tate_repair_20261005.sing"
     ],

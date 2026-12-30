@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_pullback_iteration_20261009/claim-spec.json",
-      "bytes": 6611,
-      "sha256": "6ffce39bff04ec0f56696de03a32962d127ce19afd70e7c66fb073d0a06e0d4e"
+      "bytes": 6601,
+      "sha256": "a2044d01a796761a01fb738b23c7fef5db5869061288e43c0baa9215572e12fd"
     },
     {
       "path": "research/results/binary_pullback_iteration_20261009/entry.html",

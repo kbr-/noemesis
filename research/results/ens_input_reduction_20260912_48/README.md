@@ -1,6 +1,6 @@
 # ENS input reduction and reduced-product Booleanity
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-ens-input-reduction)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-ens-input-reduction)
 contains the full original-degree replacement theorem and the exact generic PC/NS gap.
 This directory preserves complete finite evidence over consistent local systems.
 

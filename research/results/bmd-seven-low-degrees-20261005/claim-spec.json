@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Complete dimension-seven normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-degrees)",
+    "record": "[Complete dimension-seven normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-degrees)",
     "label": "Complete dimension-seven normality",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-degrees",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-degrees",
       "tools/bmd_seven_low_degree_certificates_20261005.gp",
       "results/bmd-seven-low-degrees-20261005/certificates.txt",
       "results/bmd-20261009-ab/coface.txt",

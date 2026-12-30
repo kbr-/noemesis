@@ -11,7 +11,7 @@
         "id": "prop:product-tail-rank",
         "summary": "For every1<=m<=N, over F16 with conjugation z->z^4, take normalized v=(1,0),w=(zeta,zeta²), zeta order15, P=(vv*)^tensor m tensor I and Q=(ww*)^tensor m tensor I. External integer Hamming tails H>=r on those m factors satisfy rank(H>=r QP)=rankP=2^(N-m) for every1<=r<=m. At r=m, A=zeta^(6m)|1^m><0^m| tensor I and AA*=H>=m, so rank has no Gram defect. Refutes unrestricted finite-field input-relative-rank analogue of depth-zero product-projection localization, not the complex norm theorem or an actual binary compiler class.",
         "assessment": "Working elementary tensor-product refinement of prior backward-rank controls; exact GAP checks12 tail ranks and6 defect-free extreme tails through16x16. Scope excludes an asserted PC-source realization.",
-        "record": "[Adjoint scope review](https://kbr.is-a.dev/math-research/#entry-2026-10-10-adjoint-scope-review)",
+        "record": "[Adjoint scope review](https://kbr.dev/noemesis/#entry-2026-10-10-adjoint-scope-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "prop:adjoint-kernel-gap",
         "summary": "For every finite characteristic-two extension L and normalized nonsingular one-bit Boolean moment mu, a=mu(x) is outside{0,1}. The common moment adjoint of T:L1->L[x]/(x²-x) is Tdagger f=mu(f)1; TdaggerT=I and rank(TTdagger)=rankT=1, but q=x+a is in kerTdagger and Tdagger(xq)=(a+a²)1 nonzero. This is legal multiplication through degree2, fits common-moment-adjoint with s0,e2,L2,D>=4, and concerns the analysis-field kernel, not necessarily its binary intersection. The reverse projection is not automatically an actual multiplication-error map.",
         "assessment": "Working universal one-bit scope control for every permissible normalized nonsingular moment; GAP exhausts16 such moments over F4,F16 and checks both ranks and closure failure. No contradiction to the common adjoint theorem.",
-        "record": "[Adjoint scope review](https://kbr.is-a.dev/math-research/#entry-2026-10-10-adjoint-scope-review)",
+        "record": "[Adjoint scope review](https://kbr.dev/noemesis/#entry-2026-10-10-adjoint-scope-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "lem:backward-rank-defect",
         "summary": "For nondegenerate symmetric/Hermitian forms, rank A=rank(AA*)+kappa(A), kappa=dim(im A* intersect ker A). For self-adjoint idempotents H,P,Q, A=HQP and complementary cutoffs E0,E1 commuting with Q-F, rank A<=rank(HFP)+rank((Q-F)E0)+rank(E1PQ)+kappa. Over F4 explicit unitary-conjugated projections give rank A=r but AA*=0 for every r>=1 by direct sums; fixed projection identities prevent repairing that defect by changing only the form.",
         "assessment": "Working exact rank decomposition and all-size algebraic control, medium-reviewed. Native GAP exhausts 256 small matrices and checks the explicit unitary. It is a finite-field rank-interface test, not a counterexample to the complex theorem or the actual PC source. Extra idempotence assumptions retained for projection scope are identified.",
-        "record": "[Backward rank interface](https://kbr.is-a.dev/math-research/#entry-2026-10-08-backward-rank-interface)",
+        "record": "[Backward rank interface](https://kbr.dev/noemesis/#entry-2026-10-08-backward-rank-interface)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -236,7 +236,7 @@
         "id": "lem:common-moment-adjoint",
         "summary": "For proper binary Boolean degree-D pseudoideal J, nonzero binary S<=Q_s, actual fixed binary errors E_i of degree<=e>=1, L=s+e and 2L<=D, T:S->Q_L^r, f->([E_i f]), admits one normalized old annihilator mu over a finite extension, nonsingular on Q_L,S,kerT. The shared input/output moment pairing gives Tdagger y=Pi_S(sum E_i y_i), with Pi determined by mu(f Pi v)=mu(fv), all tested products through2L. Thus Tdagger returns degree<=s and rank(T Tdagger)=rankT. A field larger than1+dimQ_L+dimS+dimkerT suffices. For S=[wU], w degree b and U binary linear through k, reserve2(b+k+e)<=D recovers each nonzero adjoint output as wq, q in extended U of degree<=k. Spaces/map are fixed before mu; no contraction, inverse-source theorem, uniformity for mu-dependent maps, or legal coefficient-map claim.",
         "assessment": "Working explicit composition of the scalar finite-family pairing theorem with actual multiplier tuples and old-weight recovery. Reviewed after clarifying linear U and fixed-before-mu data. Native GAP verifies64 one-bit tuple maps,16 nonzero kernel restrictions, and opposite-Gram/singular-moment controls.",
-        "record": "[Common error adjoint](https://kbr.is-a.dev/math-research/#entry-2026-10-10-common-error-adjoint)",
+        "record": "[Common error adjoint](https://kbr.dev/noemesis/#entry-2026-10-10-common-error-adjoint)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -312,7 +312,7 @@
         "id": "lem:observation-horizon-closure",
         "summary": "For Lambda:V_D->W with Lambda(1) nonzero, let N_b={p in V_b:Lambda(pq)=0 for all q in V_(D-b)}. Inclusion and variable multiplication descend to V_b/N_b. The terminal kernel is PC-closed iff N_b=ker(Lambda) intersect V_b for all b, equivalently all inclusion-induced maps are injective. Adding source-generator annihilation gives a proper pseudoideal; every proper pseudoideal admits this representation.",
         "assessment": "Elementary all-field proof using actual degrees and all legal suffixes. It is an exact bookkeeping criterion, not a construction of a small output map or a new source lower bound. Full pseudoideal closure remains stronger than the proof-local endpoint. Exact Boolean four-variable kernel-basis checks verify 70 transition conditions and the explicit loss control.",
-        "record": "[Observation horizons](https://kbr.is-a.dev/math-research/#entry-2026-10-09-observation-horizons)",
+        "record": "[Observation horizons](https://kbr.dev/noemesis/#entry-2026-10-09-observation-horizons)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -387,7 +387,7 @@
         "id": "prop:adjoint-degree-loss",
         "summary": "For every N>=1, full Boolean function algebra admits normalized nonzero F4 point weights, nonsingular moment pairing and nonsingular restriction to ker(S), where Sf=f(0)1. Rank SS*=rank S=1, yet S*1=m_0^-1 product_j(1-x_j) has exact multilinear degree N. A Hermitian version over F16 fixes the F4 weights.",
         "assessment": "Working explicit all-dimensional degree-loss control, medium-reviewed, applying the existing localization support-cost argument. The forward evaluation preserves degree and the rank repair succeeds; a cheap reverse map still does not follow. Satisfiable full-cube control, not a hard-family or universal-adjoint impossibility theorem.",
-        "record": "[Backward rank interface](https://kbr.is-a.dev/math-research/#entry-2026-10-08-backward-rank-interface)",
+        "record": "[Backward rank interface](https://kbr.dev/noemesis/#entry-2026-10-08-backward-rank-interface)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

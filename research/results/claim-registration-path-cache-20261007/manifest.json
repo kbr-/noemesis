@@ -28,8 +28,8 @@
     },
     {
       "path": "tools/tests/test_claim_registration.py",
-      "bytes": 5771,
-      "sha256": "b214421e16e07e1b0c3083abc51e2da7168196aa7dbd6ffd1d9f2964fd3311e6"
+      "bytes": 5746,
+      "sha256": "f2b83724d1488fcb20b7738163a413be51a6b2b517861740adcc01fa02b704d4"
     }
   ],
   "session": "bmd-exception-cartier-descent-20261007"

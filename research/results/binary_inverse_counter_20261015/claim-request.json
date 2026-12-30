@@ -11,7 +11,7 @@
         "id": "thm:inverse-counter-transfer",
         "summary": "Over F2 with all Boolean generators, R_(m,n) has A:m by n,B:n by m,AB+I_m,m>n>=1. For square U,V:n by n,H=UV+I_n,E=VU+I_n, counter T_(n,i,j) retains H,all fields,Gij=1+Eij. A size-S depth-d general or Hilbert-like IPS certificate of R_(n+1,n), actual formal jointdegree D, gives one for every T_(n,i,j) with O(S+n²) size,depth<=d+4,jointdegree<=3D. Use Atilde=[U;row_i E],Btilde=[V,col_j E], full generator and field witnesses. Conversely T_(m,1,1) projects to every R_(m,n),m>n, without size/depth/jointdegree increase: Ubar=[0|A|0],Vbar=[0;B;0], H->F,G11=(VU)11->0; placeholders map to matching original labels or0. Polynomial-size fixed-depth existence for one-surplus rank and fixed-diagonal counter families is equivalent for general IPS and Hilbert-like IPS separately, with index shift in the projection. For a Hilbert-like counter C11=C0+cW in the same inner dimension n, D11=E11 C0+c K_E11 specializes to E11 from H+fields. Binary permutations/shears UQ,Q^-1 V retain H and transport linear field witnesses to derive all Eij consequences. This gives every R_(m,n) a Hilbert-like certificate of size O(n²S+n³),depth<=d+10,jointdegree<=D+4 (d+8 from a supplied full counter collection). Full Boolean-placeholder residual correction for P=product_(r,s)(1+F_rs) has size O(n²S+n³+m^4+m²n),depth<=d+16 (d+14 for full collection),jointdegree<=D+4+2m². Starting with Hilbert-like T_m projection instead gives O(S+m^4+m²n),d+6,D+2m². No reverse transfer from R_(2n,n) alone, new CNF theorem, PC-degree claim, all-certificate hardness or goal advance. Equation families are polynomial-description, fixed independently of proof exponent.",
         "assessment": "Working proof passed the sole fresh-context medium reviewer and same-reviewer correction checks. Review corrected an unsupported single-counter insufficiency sentence: the full basis transport and simpler square-completion projection now prove the weaker sufficient input. Native checks: base 120 assertions/10 omission controls; basis 542/19; completion 278/15. Symbolic proofs, not finite checks, support every parameter. No hardness or goal advance is claimed.",
-        "record": "[Inverse counter transfer](https://kbr.is-a.dev/math-research/#entry-2026-10-15-inverse-counter-transfer)",
+        "record": "[Inverse counter transfer](https://kbr.dev/noemesis/#entry-2026-10-15-inverse-counter-transfer)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "lem:prime-field-residual-normalization",
         "summary": "For fixed prime p, input circuits F_i over F_p of total size s/depth Delta, and Boolean B_j=x_j^2-x_j, put A=product_i(1-F_i^(p-1)). A general IPS certificate of size S/depth d yields a circuit Q(x,Z), linear in Z, with Q(x,0)=0 and Q(x,B)=A, at polynomial size in S+s+n+m and depth O(d+Delta+1). Conversely Q yields a full certificate with input coefficients F_i^(p-2) product_(l<i)(1-F_l^(p-1)). The forward proof explicitly linearizes general IPS by gate telescoping and constructs small Frobenius Boolean-defect certificates. No PC-degree, multilinearity-in-x or extension-field preservation is claimed.",
         "assessment": "Working complete formal transformation, passed by the sole fresh medium reviewer. This composes the earlier clause-normalization scaling with standard circuit telescoping and prime-field Frobenius certificates. It gives an equivalent residual-certificate task, not a lower bound or a cheap correction circuit. The older all-field literal-CNF theorem keeps its separate field and sharper-depth scope.",
-        "record": "[Algebraic transfer test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-algebraic-transfer-test)",
+        "record": "[Algebraic transfer test](https://kbr.dev/noemesis/#entry-2026-10-11-algebraic-transfer-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "imp:binary-algebraic-CNF-IPS-transfer",
         "summary": "F2 specialization of Elbaz-Govindasamy-Lu-Tzameret Theorem64/Corollary65: constant-depth arithmetic circuit equations of total description size s, with Boolean axioms, have a polynomial-size CNF encoding whose size-S depth-t general IPS refutation transfers to the equations with size poly(S,s) and depth O(t+Delta). General constant-depth IPS hardness for such fixed input families therefore transfers to CNFs.",
         "assessment": "Attributed established import, exact F2 gate/substitution and field-equation proof scope read and reviewed. This is general degree-unrestricted IPS: no preservation of PC degree, multilinearity or Hilbert-likeness is asserted. Constant input depth, polynomial description and Boolean domains matter. No extension-field interpretation of the unary-bit notation is imported, and the restricted multilinear/ROABP lower bounds do not supply the required premise.",
-        "record": "[Realization goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-realization-goal-review)",
+        "record": "[Realization goal review](https://kbr.dev/noemesis/#entry-2026-10-09-realization-goal-review)",
         "mathematical_status": "established",
         "formalization": {
           "status": "not_started",
@@ -236,7 +236,7 @@
         "id": "thm:shared-pivot-certificate",
         "summary": "Over F2, for every m>n>=0, the Boolean rank equations AB=I_m admit an explicit Hilbert-like IPS certificate built with one shared child of shape (m-1,n-1), first-nonzero pivot selectors and all Boolean mux/field corrections. Size obeys S(m,n)<=S(m-1,n-1)+poly(m,n), and depth O(n); joint placeholder degree is at most 3^n(n+1)!. Normalization gives a full residual certificate of polynomial size and depth O(n), with no constant-depth guarantee or original-PC-degree preservation. A seven-fixture native Singular checker verifies all local matrix/field maps and negative controls.",
         "assessment": "Working explicit shared recurrence and complete Boolean certificate ledger passed by the sole medium reviewer. Direct Hilbert-like normalization additionally lies in the (m-1)-st power of the matrix-B ideal, so fixed-order B jets at B=0 vanish for large m; this is not a statement about arbitrary residual representatives. No new general rank-principle IPS upper-bound novelty claimed.",
-        "record": "[Pivot certificate test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-pivot-certificate-test)",
+        "record": "[Pivot certificate test](https://kbr.dev/noemesis/#entry-2026-10-11-pivot-certificate-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -311,7 +311,7 @@
         "id": "cor:rectangular-inverse-degree-transfer",
         "summary": "Over F2, any ordinary-PC degree-D refutation of Boolean A B=I for A of size (n+1) by n and B of size n by (n+1) yields functional unary PHP degree max(D,2); impossible for D>=2 and n>=2D-1.",
         "assessment": "Known rank-principle/PHP reduction, explicitly verified in ordinary PC: identify A_ij and B_ji with X_ij, derive diagonals using Booleanity and row sums, and off-diagonals from column collisions. Bounded exact matrix controls pass. Does not instantiate a complete Frege/ENS compiler or meet a near-half-variable target.",
-        "record": "[The nonlinear replay obligation needs more than symmetry](https://kbr.is-a.dev/math-research/#entry-2026-10-08-after-symmetry-review)",
+        "record": "[The nonlinear replay obligation needs more than symmetry](https://kbr.dev/noemesis/#entry-2026-10-08-after-symmetry-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -384,7 +384,7 @@
         "id": "lem:matrix-affine-rigidity",
         "summary": "For binary Boolean matrix system Gamma_mq: AB=I_m, m>=3,q>=1,b>=2, if degree-b PC closure is proper then its affine part is zero. In particular this holds for m>q,q>=2b-1.",
         "assessment": "Working symmetry proof: outer/inner binary GL actions preserve degree-b closure; double outer transvections isolate an A-linear form, then inner GL and permutations derive all A entries and1. No assertion about nonlinear consequences or a retained base augmented by other blocks.",
-        "record": "[Mixed column core test](https://kbr.is-a.dev/math-research/#entry-2026-10-09-mixed-column-core-test)",
+        "record": "[Mixed column core test](https://kbr.dev/noemesis/#entry-2026-10-09-mixed-column-core-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

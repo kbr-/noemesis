@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Conic Frobenius family](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-conic-frobenius-family)",
+    "record": "[Conic Frobenius family](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-conic-frobenius-family)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-conic-frobenius-family",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-conic-frobenius-family",
       "results/bmd-tame-marked-20261005/quartic-controls.txt",
       "tools/bmd_conic_quartic_20261005.gp"
     ],

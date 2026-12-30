@@ -1,6 +1,6 @@
 # Profiles for covered mixed auxiliary OR unions
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-mixed-star-union-profile)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-mixed-star-union-profile)
 uses one affine core on the old truth bits of selected shared-bit subgroups.
 Composed prefixes have cost 6h-2, within the original flattened union weight
 h(2h+1), with no degree factor for the number of grouped bottom literals.

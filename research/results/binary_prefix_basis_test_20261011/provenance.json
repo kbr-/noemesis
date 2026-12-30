@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_prefix_basis_test_20261011/draft.html",
-      "bytes": 12219,
-      "sha256": "ef6e4a022d83ecf1785f4f60bcf7a2864defae8c687a108c7a5f8a89d277b2d4"
+      "bytes": 12214,
+      "sha256": "94e1c2b9be0239e2f31f58a273725ec7daf8e4203565166f64130b6cd5cbb626"
     },
     {
       "path": "research/results/binary_prefix_basis_test_20261011/local-feature-dependency.html",
@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/binary_prefix_basis_test_20261011/next.html",
-      "bytes": 988,
-      "sha256": "716a837351ebc4d179e6b7b6faa96e24428324e223295534d08eb613635bdd1b"
+      "bytes": 978,
+      "sha256": "3bf1ca83db3592cb5baf2288a3908cd6a8301cc4604920a70c478b6859b5aab4"
     },
     {
       "path": "research/results/binary_prefix_basis_test_20261011/puncturing-dependency.html",

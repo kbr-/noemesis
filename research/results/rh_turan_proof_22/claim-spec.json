@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Turan implication loss](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-turan-implication-loss)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-turan-implication-loss"],
+    "record": "[Turan implication loss](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-turan-implication-loss)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-turan-implication-loss"],
     "label": "Turan's local implication from prime exponential sums to a zero-free segment, for a class of Dirichlet series"
   },
   "reviewer": "Claude Code reading of a published source; fresh medium reviewer",

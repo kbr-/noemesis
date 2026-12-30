@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_masked_pfaffian_20261015/claim-spec.json",
-      "bytes": 4606,
-      "sha256": "558ecde782c6a749c4811289b93a2ac566e725129e52cca7b3ee87e76dab501a"
+      "bytes": 4596,
+      "sha256": "1ddb44d004dc1c5c6ac68085e3bf0b3ec19b2c2a20e925d836a01acf678c1dd1"
     },
     {
       "path": "research/results/binary_masked_pfaffian_20261015/native-provenance.json",

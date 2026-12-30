@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT/'tools'))
 from claim_registry import load,validate,write_json,REGISTRY
 from claim_reviews import make_review,Evidence
 p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);args=p.parse_args()
-data=load();claims={c['id']:c for c in data['claims']};WEB='https://kbr.is-a.dev/math-research/#'
+data=load();claims={c['id']:c for c in data['claims']};WEB='https://kbr.dev/noemesis/#'
 REV='9d54a66';import subprocess
 REV=subprocess.check_output(['git','rev-parse',REV],cwd=ROOT,text=True).strip()
 packets=json.loads((Path(__file__).parent/'packets-reviewed.json').read_text())['packets']

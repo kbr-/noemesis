@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Dimension-six paired criterion](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-paired-review)",
+    "record": "[Dimension-six paired criterion](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-paired-review)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-paired-review",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-paired-review",
       "results/bmd-five-normality-review-20261005/paired-control.txt",
       "tools/bmd_six_paired_criterion_20261005.gp"
     ],

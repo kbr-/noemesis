@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/compressed_bit_base_audit_20260913_100/README.md",
-      "bytes": 4882,
-      "sha256": "b291fd5b07c1a37981bfcf1b22b1b1750a9b967680d6bf41250717687f27687e"
+      "bytes": 4877,
+      "sha256": "f5baf5c8d984e3e60cd3bd2a4fa3ac847ad7dea218dfe214287c25252acc9940"
     },
     {
       "path": "research/results/compressed_bit_base_audit_20260913_100/compact-bit-base-certificates.jsonl",

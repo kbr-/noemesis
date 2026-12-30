@@ -17,16 +17,16 @@
   {
     "original_path": "logs/r23_semantic_weakening_20260915-b79c2d63b8.output.txt",
     "canonical_path": "results/r23_semantic_weakening_20260915/lean-verification.txt",
-    "sha256": "29945e65bac699fd7b075859a87ff82b84f1bcd433d094b969463589916c9547"
+    "sha256": "d453d0b868ad9755c1d611a7acfbcdd96b9036983ed002f8a24e6ee230791ea8"
   },
   {
     "original_path": "logs/r23_semantic_weakening_20260915-343804be35.output.txt",
     "canonical_path": "results/r23_semantic_weakening_20260915/lean-verification-final.txt",
-    "sha256": "794ccc29c97388695946fa34b4ccf13dad9c75934f06b5ddb1c745cb3b9a9dde"
+    "sha256": "041bf6a1517094b9a0c147b1493874873e111b9669dfbb3027d9e5f0a060ffdc"
   },
   {
     "original_path": "logs/r23_semantic_weakening_20260915-f984ecb2cb.output.txt",
     "canonical_path": "results/r23_semantic_weakening_20260915/affine-span-verification.txt",
-    "sha256": "921d761316d3e039b934cfb5879c27b9ffe7c07383291c3815c7d81c03d6f5fd"
+    "sha256": "927428763e1112b3f30818a3993c9e127f1418ff8efb1ca1b50af48cff2c225e"
   }
 ]

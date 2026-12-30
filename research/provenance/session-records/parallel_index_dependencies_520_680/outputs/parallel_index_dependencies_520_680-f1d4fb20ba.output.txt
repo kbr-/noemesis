@@ -19,9 +19,9 @@ ordinary-restriction argument -> audit:ordinary-restriction-affine-family
 ordinary-to-compact label conversion -> obs:label-substitution-selector-count-failure
 
  521 ex:selector-span-profile-exact-checks
-compiled checker -> https://github.com/kbr-/math-research/blob/main/research/tools/check_selector_span_profiles.cpp
-polynomials, matrices, NS cofactors, all models, and dimension counts -> https://github.com/kbr-/math-research/blob/main/research/results/binary_selector_span_branching_20260914_125/NS-basis-profiles.jsonl
-reproduction commands -> https://github.com/kbr-/math-research/blob/main/research/results/binary_selector_span_branching_20260914_125/README.md
+compiled checker -> https://github.com/kbr-/noemesis/blob/main/research/tools/check_selector_span_profiles.cpp
+polynomials, matrices, NS cofactors, all models, and dimension counts -> https://github.com/kbr-/noemesis/blob/main/research/results/binary_selector_span_branching_20260914_125/NS-basis-profiles.jsonl
+reproduction commands -> https://github.com/kbr-/noemesis/blob/main/research/results/binary_selector_span_branching_20260914_125/README.md
 
  522 lem:top-row-linear-monomial-detector
 affine bit decoder -> lem:all-prime-compact-bit-decoder
@@ -42,12 +42,12 @@ shared-probe -> thm:shared-probe-original-degree-images
 initial/weakening witness -> lem:prime-disequality-initial-PC-values
 
  527 ex:affine-old-target-exact-checks
-compiled checker -> https://github.com/kbr-/math-research/blob/main/research/tools/check_affine_old_targets.cpp
+compiled checker -> https://github.com/kbr-/noemesis/blob/main/research/tools/check_affine_old_targets.cpp
 binary audit -> ex:cube-dual-complete-marginal-checks
 signed \(\mathbb F_3\) audit -> ex:odd-prime-affine-complete-checks
-binary output -> https://github.com/kbr-/math-research/blob/main/research/results/affine_old_target_freedom_20260914_126/target-controls-F2.jsonl
-signed output -> https://github.com/kbr-/math-research/blob/main/research/results/affine_old_target_freedom_20260914_126/target-controls-F3.jsonl
-commands and source-data references -> https://github.com/kbr-/math-research/blob/main/research/results/affine_old_target_freedom_20260914_126/README.md
+binary output -> https://github.com/kbr-/noemesis/blob/main/research/results/affine_old_target_freedom_20260914_126/target-controls-F2.jsonl
+signed output -> https://github.com/kbr-/noemesis/blob/main/research/results/affine_old_target_freedom_20260914_126/target-controls-F3.jsonl
+commands and source-data references -> https://github.com/kbr-/noemesis/blob/main/research/results/affine_old_target_freedom_20260914_126/README.md
 
  528 lem:multi-axis-cube-residual-detector
 all-field matching-extension theorem -> thm:all-field-matching-filtration

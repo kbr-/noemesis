@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Rightmost point window criterion](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-rightmost-point-window-criterion)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-rightmost-point-window-criterion"],
+    "record": "[Rightmost point window criterion](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-rightmost-point-window-criterion)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-rightmost-point-window-criterion"],
     "label": "In a model of prime sums at one height: a point rightmost in the whole configuration shows on a window of lengths unless the other points near its height carry a weighted count of at least its multiplicity; a progression that hides; the link to weighted prime sums"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

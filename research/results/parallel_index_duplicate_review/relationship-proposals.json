@@ -17,7 +17,7 @@
       "type": "refines",
       "scope": "Extends J2 Boolean rigidity at ell>=3 to every d<ell; original quadratic proof remains its historical record.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#transported-bit-low-degree-rigidity"
+        "https://kbr-.github.io/noemesis/#transported-bit-low-degree-rigidity"
       ],
       "review_status": "reviewed",
       "review": {
@@ -42,9 +42,9 @@
       "type": "refines",
       "scope": "Heavy-round class coverage extends the all-dense bipartite case to dense-plus-sparse classes, with changed tree/constants and later rank-step correction. Original switching conclusion remains conditional.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-        "https://kbr.is-a.dev/math-research/#two-tier-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#two-tier-theorem",
+        "https://kbr.dev/noemesis/#two-tier-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -69,7 +69,7 @@
       "type": "refines",
       "scope": "Extends source coverage from lengths2^s-1 to arbitrary lengths with repeated factors and independent affine operands; finite quantitative ledgers differ.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -94,8 +94,8 @@
       "type": "supersedes",
       "scope": "Replaces the unavailable wide-move bound by wide-round-tree matching-number control. New composition retains its own explicit probability hypotheses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-        "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+        "https://kbr.dev/noemesis/#wide-rounds-composition",
+        "https://kbr.dev/noemesis/#wide-rounds-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -120,7 +120,7 @@
       "type": "refines",
       "scope": "Strengthens pairwise residual independence to full-stack joint independence; does not assert essential proof occurrence.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#joint-residual-affine-family"
+        "https://kbr-.github.io/noemesis/#joint-residual-affine-family"
       ],
       "review_status": "reviewed",
       "review": {
@@ -145,7 +145,7 @@
       "type": "refines",
       "scope": "Fills the missing accuracy-one case with a distinct complete affine bottom map; earlier h>=2 scalar-map theorem is retained.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -170,7 +170,7 @@
       "type": "refines",
       "scope": "Tightens the same NS copy recurrence using actual OR product degrees.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#wide-ns-copy-refinement"
+        "https://kbr-.github.io/noemesis/#wide-ns-copy-refinement"
       ],
       "review_status": "reviewed",
       "review": {
@@ -195,9 +195,9 @@
       "type": "rediscovers",
       "scope": "Rediscovered DIST-H identity with sharper prefix/degree accounting; not a separately new polynomial identity.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#axiom-distribution",
-        "https://kbr-.github.io/math-research/#wide-directional-unit",
-        "https://kbr-.github.io/math-research/#dist-refined-local"
+        "https://kbr-.github.io/noemesis/#axiom-distribution",
+        "https://kbr-.github.io/noemesis/#wide-directional-unit",
+        "https://kbr-.github.io/noemesis/#dist-refined-local"
       ],
       "review_status": "reviewed",
       "review": {
@@ -222,7 +222,7 @@
       "type": "refines",
       "scope": "Adds support-locality within the recorded portfolio; does not cover arbitrary earlier-zero witnesses.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#goal-portfolio-support"
+        "https://kbr-.github.io/noemesis/#goal-portfolio-support"
       ],
       "review_status": "reviewed",
       "review": {
@@ -247,8 +247,8 @@
       "type": "refines",
       "scope": "Conditional small-probe image certificates refine the existing weighted replay mechanism.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#small-probe-extraction",
-        "https://kbr-.github.io/math-research/#small-probe-realization"
+        "https://kbr-.github.io/noemesis/#small-probe-extraction",
+        "https://kbr-.github.io/noemesis/#small-probe-realization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -273,7 +273,7 @@
       "type": "refines",
       "scope": "Separates the unit and annihilator ceilings in the three-term OR proof.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#virtual-frame-gates"
+        "https://kbr-.github.io/noemesis/#virtual-frame-gates"
       ],
       "review_status": "reviewed",
       "review": {
@@ -298,8 +298,8 @@
       "type": "refines",
       "scope": "Replaces strict source-leaf NS/prefix steps by supplied PC interfaces and reuse; no same-degree NS conclusion.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#virtual-strict-level-interface",
-        "https://kbr-.github.io/math-research/#virtual-strict-leaf-theorem"
+        "https://kbr-.github.io/noemesis/#virtual-strict-level-interface",
+        "https://kbr-.github.io/noemesis/#virtual-strict-leaf-theorem"
       ],
       "review_status": "reviewed",
       "review": {
@@ -324,7 +324,7 @@
       "type": "refines",
       "scope": "Uses full affine intersection before degree-ordered basis extension, preserving original input budgets.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#affine-Booleanity-binary-packing"
+        "https://kbr-.github.io/noemesis/#affine-Booleanity-binary-packing"
       ],
       "review_status": "reviewed",
       "review": {
@@ -349,8 +349,8 @@
       "type": "refines",
       "scope": "Retains nonsharp supplied Booleanity costs; NS and PC transfer conditions differ.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#nonsharp-packing-setup",
-        "https://kbr-.github.io/math-research/#nonsharp-packing-NS-ledger"
+        "https://kbr-.github.io/noemesis/#nonsharp-packing-setup",
+        "https://kbr-.github.io/noemesis/#nonsharp-packing-NS-ledger"
       ],
       "review_status": "reviewed",
       "review": {
@@ -375,7 +375,7 @@
       "type": "refines",
       "scope": "Keeps uniform PC Booleanity ceiling in the earlier ideal-cover certificate; decompositions still required.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#uniform-PC-ideal-cover"
+        "https://kbr-.github.io/noemesis/#uniform-PC-ideal-cover"
       ],
       "review_status": "reviewed",
       "review": {
@@ -400,7 +400,7 @@
       "type": "refines",
       "scope": "Tests companion images relative to the stable old ideal rather than only zero images.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#stable-ideal-affine-system"
+        "https://kbr-.github.io/noemesis/#stable-ideal-affine-system"
       ],
       "review_status": "reviewed",
       "review": {
@@ -425,8 +425,8 @@
       "type": "refines",
       "scope": "Quantifies matching restrictions that normalize designated column-local input packages.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#dense-column-witness-setup",
-        "https://kbr-.github.io/math-research/#dense-column-occupied"
+        "https://kbr-.github.io/noemesis/#dense-column-witness-setup",
+        "https://kbr-.github.io/noemesis/#dense-column-occupied"
       ],
       "review_status": "reviewed",
       "review": {
@@ -451,8 +451,8 @@
       "type": "refines",
       "scope": "Sharp Boolean bit-probe inventory gives explicit maximal freezing gap while whole-block normalization still works.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#affine-inventory-label-control",
-        "https://kbr-.github.io/math-research/#affine-inventory-normalizable-control"
+        "https://kbr-.github.io/noemesis/#affine-inventory-label-control",
+        "https://kbr-.github.io/noemesis/#affine-inventory-normalizable-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -477,8 +477,8 @@
       "type": "refines",
       "scope": "Refines resistant-family construction in the stated previously uncovered residual-rank regime.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#affine-residual-robust-family",
-        "https://kbr-.github.io/math-research/#affine-residual-finite-witness"
+        "https://kbr-.github.io/noemesis/#affine-residual-robust-family",
+        "https://kbr-.github.io/noemesis/#affine-residual-finite-witness"
       ],
       "review_status": "reviewed",
       "review": {
@@ -503,7 +503,7 @@
       "type": "refines",
       "scope": "Supplies polynomial shared-circuit representation for the recorded direct source, without monomial sparsity or constant arithmetic depth.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#compact-source-NS-circuits"
+        "https://kbr-.github.io/noemesis/#compact-source-NS-circuits"
       ],
       "review_status": "reviewed",
       "review": {
@@ -528,8 +528,8 @@
       "type": "refines",
       "scope": "Refines source cofactor representation to bounded arithmetic-depth formulas with the stated ordinary-degree ledger.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#polynomial-accuracy-OR-comparison",
-        "https://kbr-.github.io/math-research/#shallow-source-cofactor-representation"
+        "https://kbr-.github.io/noemesis/#polynomial-accuracy-OR-comparison",
+        "https://kbr-.github.io/noemesis/#shallow-source-cofactor-representation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -554,7 +554,7 @@
       "type": "refines",
       "scope": "Makes the resistance inventory uniform across dyadic residual scales.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#multiscale-affine-rank-family"
+        "https://kbr-.github.io/noemesis/#multiscale-affine-rank-family"
       ],
       "review_status": "reviewed",
       "review": {
@@ -579,7 +579,7 @@
       "type": "refines",
       "scope": "Requires separation only on pairs present in the given source certificate, retaining actual cofactor costs.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#source-cofactor-pair-graph"
+        "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph"
       ],
       "review_status": "reviewed",
       "review": {
@@ -604,7 +604,7 @@
       "type": "refines",
       "scope": "Extracts exact collected companion support in the supplied proper OR witness; no global-support necessity.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#proper-OR-union-complete-support"
+        "https://kbr-.github.io/noemesis/#proper-OR-union-complete-support"
       ],
       "review_status": "reviewed",
       "review": {
@@ -629,7 +629,7 @@
       "type": "refines",
       "scope": "Specializes the actual binary source grammar to old-affine plus earlier-selector inputs before optional packing.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#binary-affine-selector-source-stage"
+        "https://kbr-.github.io/noemesis/#binary-affine-selector-source-stage"
       ],
       "review_status": "reviewed",
       "review": {
@@ -654,9 +654,9 @@
       "type": "refines",
       "scope": "Branches on one hole per pigeon and expresses the exhaustive control using current weighted modules; still nonpolynomial inventory.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#matching-tree-module-source-family",
-        "https://kbr-.github.io/math-research/#matching-tree-local-module-witnesses",
-        "https://kbr-.github.io/math-research/#matching-tree-weighted-old-refutation"
+        "https://kbr-.github.io/noemesis/#matching-tree-module-source-family",
+        "https://kbr-.github.io/noemesis/#matching-tree-local-module-witnesses",
+        "https://kbr-.github.io/noemesis/#matching-tree-weighted-old-refutation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -681,8 +681,8 @@
       "type": "refines",
       "scope": "Prunes repeated-label branches and uses compact pair-leaf witnesses; no small Frege proof follows.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#compact-bit-tree-leaf-certificate",
-        "https://kbr-.github.io/math-research/#compact-bit-pruned-assignment-tree"
+        "https://kbr-.github.io/noemesis/#compact-bit-tree-leaf-certificate",
+        "https://kbr-.github.io/noemesis/#compact-bit-pruned-assignment-tree"
       ],
       "review_status": "reviewed",
       "review": {
@@ -707,7 +707,7 @@
       "type": "refines",
       "scope": "Explicit telescoping gives the decoder image certificate in the functional-row setting, excluding weak rows.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#label-decoder-interpolation-certificate"
+        "https://kbr-.github.io/noemesis/#label-decoder-interpolation-certificate"
       ],
       "review_status": "reviewed",
       "review": {
@@ -732,7 +732,7 @@
       "type": "refines",
       "scope": "Identifies old-affine forms after the chosen source/boundary construction, not arbitrary degree-ell old polynomials.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#compact-source-affine-old-part"
+        "https://kbr-.github.io/noemesis/#compact-source-affine-old-part"
       ],
       "review_status": "reviewed",
       "review": {
@@ -757,7 +757,7 @@
       "type": "refines",
       "scope": "Counts actual nonlinear selector directions under literal substitution; does not construct a short PHP proof.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-substitution-selector-count-failure"
+        "https://kbr.dev/noemesis/#label-substitution-selector-count-failure"
       ],
       "review_status": "reviewed",
       "review": {
@@ -782,7 +782,7 @@
       "type": "refines",
       "scope": "Replaces number of dependent positions by independent selector rank using adapted basis and original cost profiles.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dependent-rank-source-collapse"
+        "https://kbr.dev/noemesis/#dependent-rank-source-collapse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -807,7 +807,7 @@
       "type": "refines",
       "scope": "Makes accuracy/rank tradeoff explicit in the ordinary restriction argument.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#accuracy-dependent-affine-exclusion"
+        "https://kbr.dev/noemesis/#accuracy-dependent-affine-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -832,7 +832,7 @@
       "type": "refines",
       "scope": "Lowers accuracy to one with separate coefficient/weight degrees; only refutation exclusion is asserted.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -857,7 +857,7 @@
       "type": "refines",
       "scope": "Upgrades the same disjoint-sum obstruction from constant span to degree-two consequences of the full Boolean ideal.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal"
+        "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -882,7 +882,7 @@
       "type": "refines",
       "scope": "Adds prescribed first moments under finite extension while retaining the determinant nondegeneracy mechanism.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing"
+        "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing"
       ],
       "review_status": "reviewed",
       "review": {
@@ -907,8 +907,8 @@
       "type": "refines",
       "scope": "Refines weighted-specialization learning loss for a fresh block; does not supply affordable arbitrary composition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound",
-        "https://kbr.is-a.dev/math-research/#fresh-block-gain-criterion"
+        "https://kbr.dev/noemesis/#fresh-block-specialization-bound",
+        "https://kbr.dev/noemesis/#fresh-block-gain-criterion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -933,8 +933,8 @@
       "type": "rediscovers",
       "scope": "Top-level accuracy-one affine rank-two conservativity is the earlier complete normalization special case; a second proof is recorded, not a new mathematical result.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-        "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+        "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+        "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
       ],
       "review_status": "reviewed",
       "review": {

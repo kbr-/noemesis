@@ -8,8 +8,8 @@
     },
     {
       "path": "formalization/third-party-claims/ChessboardFillingProof.lean",
-      "bytes": 1359,
-      "sha256": "504277576229550c1f4aba83aa473e9382899d8f31fc3bd9893a6f12ab1558ab"
+      "bytes": 1349,
+      "sha256": "07fd3d8e57318fbb80ff4b942429f08e09e10a4a84e98e990a2760c1a80d8d2f"
     },
     {
       "path": "research/results/h13_chessboard_filling_20260915/scope.md",

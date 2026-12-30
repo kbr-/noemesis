@@ -11,7 +11,7 @@
         "id": "prop:boolean-cover-cost-gap",
         "summary": "For every n>=4 over F2, cutoff D=3 and source only the Boolean equations x_i²+x_i, let lambda sum evaluations on T={0,e1,e2,e3,e4,e1+e2,e3+e4}, pinning extra coordinates to zero. Lambda is normalized and kills C3. Horizon dimensions are (1,5,5,1), inclusion ranks (1,5,1), so the minimum inclusion-only terminal cover dimension is5; the minimum source-compatible cover dimension satisfies6<=M<=7. Thus birth-minimal source-action lifting is not automatic even for Boolean sources. No exact minimum or unsatisfiable-source lower bound is claimed.",
         "assessment": "Working symbolic Boolean cost obstruction, extending to all ambient n by zero-pinned observations. Uses the recorded cover criterion and standard simultaneous-idempotent mechanism; no numerical extrapolation or independent literature novelty claim. The source is satisfiable and does not supply a Frege lower bound or source-specific affordability obstruction.",
-        "record": "[Boolean operator cost review](https://kbr.is-a.dev/math-research/#entry-2026-10-13-operator-cost-goal-review)",
+        "record": "[Boolean operator cost review](https://kbr.dev/noemesis/#entry-2026-10-13-operator-cost-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "lem:source-compatible-cover",
         "summary": "Over any field, a fixed normalized vector observation Lambda on V_D admits an inclusion-injective finite horizon cover with compatible paid variable actions, a marked unit and vanishing supplied source generators iff Lambda annihilates C_D. Every cover restricts to a cyclic cover. Minimum terminal dimension is min dim(V_D/I) over degree-D pseudoideals containing the source and contained in ker Lambda; it is between the horizon birth sum and dim(V_D/C_D).",
         "assessment": "Elementary quotient characterization applying the recorded horizon and PC closure results. Hidden states avoid requiring ker Lambda itself to be PC-closed. No small source-dependent cover or qualifying observation is constructed. The normalized Boolean-only control attains the exponential birth bound; the degree-two path NS design admits no compatible cover of any dimension.",
-        "record": "[Source-compatible covers](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-compatible-covers)",
+        "record": "[Source-compatible covers](https://kbr.dev/noemesis/#entry-2026-10-09-source-compatible-covers)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "lem:projective-cover-cost",
         "summary": "For a finite diagram S_0->...->S_D over any field, the minimum terminal dimension of a componentwise-surjective cover E_0->...->E_D with injective structure maps is sum_b beta_b=dim(S_D)+sum_b dim ker(a_b), where beta_0=dim(S_0), beta_b=dim(S_b)-rank(a_(b-1)). The complement construction attains every prefix bound simultaneously.",
         "assessment": "Standard finite persistence/projective-cover linear algebra, proved in full and checked by the staged medium reviewer. Only inclusion maps and projections are supplied; Boolean multiplication and source relations need independent lifts. The normalized horizon control costs 2^n-1. Exact checks cover all 256 binary two-arrow diagrams on dimension-two spaces, 1280 conditions.",
-        "record": "[Realization goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-realization-goal-review)",
+        "record": "[Realization goal review](https://kbr.dev/noemesis/#entry-2026-10-09-realization-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -236,13 +236,13 @@
         "id": "prop:commuting-selector-gluing",
         "summary": "Over every field, exact local idempotent bit selectors on the full compatible coefficient space can commute globally if and only if that space is spanned by restriction families of genuine global solutions.",
         "assessment": "Working simultaneous-idempotent proof without moment-surjectivity assumptions. An unsatisfiable mass-one compatible space has no such full completion; partial degree-bounded actions remain outside the obstruction.",
-        "record": "[Statement and proof](https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors)",
+        "record": "[Statement and proof](https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
           ],
           "artifacts": []
         },
@@ -257,7 +257,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
           ],
           "next_action": null
         }
@@ -267,7 +267,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
           ],
           "next_action": null
         },
@@ -275,7 +275,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
           ],
           "next_action": null
         },
@@ -283,7 +283,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
           ],
           "next_action": null
         },
@@ -291,7 +291,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
           ],
           "next_action": null
         },
@@ -299,7 +299,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Boolean operator cost review: new relationship with prop:boolean-cover-cost-gap.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-global-selectors"
           ],
           "next_action": null
         }
@@ -310,13 +310,13 @@
         "id": "thm:truncated-kernel-dimension",
         "summary": "Over every field, a proper subspace J of the Boolean degree-D space, D>=2, containing all inputs of an unsatisfiable system and closed under variable multiplication of all its degree-at-most-D-1 elements, has a standard monomial of degree at least D-1. There is a (D-1)-coordinate Boolean algebra injecting linearly into the quotient, whose degree-j layer has dimension at least binom(D-1,j); total dimension is at least 2^(D-1).",
         "assessment": "Working two-slack stabilization and standard-divisor proof, including inputs of degree D. Linear freeness is not a full algebra representation or a hardness conclusion.",
-        "record": "[Statement and proof](https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension)",
+        "record": "[Statement and proof](https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
           ],
           "artifacts": []
         },
@@ -331,7 +331,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
           ],
           "next_action": null
         }
@@ -341,7 +341,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
           ],
           "next_action": null
         },
@@ -349,7 +349,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
           ],
           "next_action": null
         },
@@ -357,7 +357,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
           ],
           "next_action": null
         },
@@ -365,7 +365,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
           ],
           "next_action": null
         },
@@ -373,7 +373,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Coefficient fibre obstruction: new relationship with thm:coefficient-fibre-barrier. Filtered specification refinement: new relationship with thm:filtered-shattering-ceiling. Free-dimension normalization entry: new relationship with lem:point-count-thinness. Shattered dimension bound entry: new relationship with prop:shattered-dimension-bound. Truncated Buchberger entry: new relationship with lem:truncated-buchberger-closure. Plateau between cubes entry: new relationship with lem:derived-affine-dimension. Injection span entry: new relationship with cor:standard-pair-clique-ceiling. Parity basis item entry: new relationship with lem:basis-row-ceiling. Group relaxation counts entry: new relationship with lem:group-relaxation-level-count. Selector union levels entry: new relationship with cor:selector-tree-level-count. Boolean operator cost review: new relationship with prop:boolean-cover-cost-gap.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-dimension"
           ],
           "next_action": null
         }

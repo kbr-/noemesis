@@ -11,7 +11,7 @@
         "id": "thm:violation-digit-degree",
         "summary": "For binary polynomials F_i of degree<=w and integer count V=c+sum lambda_i F_i on Boolean points, c,lambda_i>=0, coefficient extraction from (1+t)^c product_i(1+F_i((1+t)^lambda_i-1)) yields bit j with degree<=2^j w. The divisibility-by-2^s selector has degree<=R_s=w(2^s-1), sharp on disjoint width-w clauses with 2^s-1 violations. For c=0,lambda_i=1, a degree-b weight W supported only where V>0 and 2^s does not divide V has an ordinary NS certificate from F_i and Booleanity through b+R_s. Thus a surviving old class cannot have that support in this paid window. This computes higher count bits, not a linear-cost low-bit finite-ring lift.",
         "assessment": "Working elementary generating-function and Boolean-certificate proof with an all-parameter sharpness construction, passed by medium review.",
-        "record": "[Violation digit test](https://kbr.is-a.dev/math-research/#entry-2026-10-12-violation-digit-test)",
+        "record": "[Violation digit test](https://kbr.dev/noemesis/#entry-2026-10-12-violation-digit-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "prop:reverse-count-width-gap",
         "summary": "Path normalizer width gap: for every b0,s>=1, the irredundant CNF C_i=(OR of b0 shared z variables) OR t_i, 0<=i<=2^s-1, at the all-live restriction and target width b0, has a compatible one-step path selecting C_0 with c_1=1 and residual count w_1=sum_(i>=1)(1-t_i). The forward path-fraction denominator a_U1=c_1+w_1 ranges from1 to2^s, and its divisibility-by-2^s indicator on the path cylinder has exact degree2^s-1. The backward recurrence denominator c_U1=|V_R1| is one here. Clause width alone controls neither the forward pointwise valuation nor selector degree independently of clause count. This does not refute the real expectation bound, certify occurrence under a hard restriction, or lower-bound optimally aggregated precision.",
         "assessment": "Working exact forward source-path construction at the read Restriction-bound definitions, passed by medium review after separating the backward denominator; duplicates and subsumption are absent.",
-        "record": "[Violation digit test](https://kbr.is-a.dev/math-research/#entry-2026-10-12-violation-digit-test)",
+        "record": "[Violation digit test](https://kbr.dev/noemesis/#entry-2026-10-12-violation-digit-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,13 +159,13 @@
         "id": "lem:fixed-occupancy-prime-power-certificate",
         "summary": "Functional matching equations with m rows and all column occupancies fixed to q ones, m>q, have an NS and PC refutation through p^v_p(m-q) in characteristic p.",
         "assessment": "Working elementary symmetric-count certificate, preserving original degrees and avoiding division by factorials. Upper bound only; smaller PC refutations can exist. Non-Boolean fixed occupancies refute through degree two.",
-        "record": "[Statement and proof](https://kbr.is-a.dev/math-research/#fixed-occupancy-prime-power-certificate)",
+        "record": "[Statement and proof](https://kbr.dev/noemesis/#fixed-occupancy-prime-power-certificate)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Complete human algebraic proof; no formalization assignment or Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#fixed-occupancy-prime-power-certificate"
+            "https://kbr.dev/noemesis/#fixed-occupancy-prime-power-certificate"
           ],
           "artifacts": []
         },
@@ -181,7 +181,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#fixed-occupancy-prime-power-certificate"
+            "https://kbr.dev/noemesis/#fixed-occupancy-prime-power-certificate"
           ],
           "next_action": null
         }
@@ -191,7 +191,7 @@
           "state": "reviewed",
           "note": "Working elementary symmetric-count certificate, preserving original degrees and avoiding division by factorials. Upper bound only; smaller PC refutations can exist. Non-Boolean fixed occupancies refute through degree two.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-occupancy-functional-transfer"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-occupancy-functional-transfer"
           ],
           "next_action": null
         },
@@ -199,7 +199,7 @@
           "state": "reviewed",
           "note": "Complete human algebraic proof; no formalization assignment or Lean verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-occupancy-functional-transfer"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-occupancy-functional-transfer"
           ],
           "next_action": null
         },
@@ -207,7 +207,7 @@
           "state": "reviewed",
           "note": "Finite-characteristic matching counts, explicit NS degrees and affine proof transfer.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-occupancy-functional-transfer"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-occupancy-functional-transfer"
           ],
           "next_action": null
         },
@@ -215,7 +215,7 @@
           "state": "reviewed",
           "note": "Elementary all-prime counting certificate tests chosen occupancy values and separates integer imbalance from a field-sum constraint; no novelty claim.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-occupancy-functional-transfer"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-occupancy-functional-transfer"
           ],
           "next_action": null
         },
@@ -223,7 +223,7 @@
           "state": "reviewed",
           "note": "Reviewed the explicit certificate, original-degree substitution and scoped controls; no blanket chosen-value hardness or HW refutation claimed. Violation digit test: new relationship with thm:violation-digit-degree.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-occupancy-functional-transfer"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-occupancy-functional-transfer"
           ],
           "next_action": null
         }
@@ -234,7 +234,7 @@
         "id": "lem:finite-precision-replay",
         "summary": "An actual binary PC derivation of degree B>=2 under one global old polynomial interpretation of degree T>=1 lifts over Z/2^s via the truncated elementary-symmetric parity polynomial through degree 2sTB, independently of line count and sharing. Weighted replay costs b+2sTB from all required weighted lifted axioms. Newton idempotent correction gives the alternative 2KTB, K=3^ceil(log2 s), from its own lifted presentation.",
         "assessment": "Working elementary parity/Boolean-certificate application. No additive field embedding, ring-proof size bound or free replacement of source axioms is asserted. Sharp s-dependence is only full-cube semantic lifting on disjoint squarefree monomials, not a relative hard-quotient obstruction.",
-        "record": "[Finite precision replay](https://kbr.is-a.dev/math-research/#entry-2026-10-09-finite-precision-replay)",
+        "record": "[Finite precision replay](https://kbr.dev/noemesis/#entry-2026-10-09-finite-precision-replay)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -308,7 +308,7 @@
         "id": "lem:marker-valuation",
         "summary": "For N narrow clauses and c>=1 markers, grouping a size-j prefix subset and the reciprocal path factor gives lambda=j!*(N+c-j-1)!/(N+c)!=1/((N+c)*binom(N+c-1,j)). If N+c<=M, its even denominator exponent is <=floor(log2 M). A length-ell path pays at most ell*floor(log2 M), and finite aggregation cannot worsen that bound.",
         "assessment": "Working elementary integral expansion applied to the recorded categorical marker identity. The resulting worst-case precision allowance is too expensive in the growing-degree power regime, even with linear-s replay. This failure of a sufficient bound is not a lower bound on actual aggregate precision or a refutation of the route.",
-        "record": "[Finite precision replay](https://kbr.is-a.dev/math-research/#entry-2026-10-09-finite-precision-replay)",
+        "record": "[Finite precision replay](https://kbr.dev/noemesis/#entry-2026-10-09-finite-precision-replay)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

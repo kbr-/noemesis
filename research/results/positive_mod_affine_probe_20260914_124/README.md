@@ -1,6 +1,6 @@
 # Complete shared-probe transfer for positive MOD inputs
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-positive-MOD-affine-probe)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-positive-MOD-affine-probe)
 handles inputs 1-(a_i*t+q_i+c_i)^(p-1), with one shared old affine probe t and
 individual old Boolean literals q_i. The probe may involve those same literal
 variables. Residue selection maps the entire coefficient system to at most p

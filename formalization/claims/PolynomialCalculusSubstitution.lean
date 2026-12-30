@@ -1,6 +1,6 @@
 /-
 Claim: lem:substitution
-Source: https://kbr.is-a.dev/math-research/#lean-pc-degree-substitution
+Source: https://kbr.dev/noemesis/#lean-pc-degree-substitution
 Scope: Ordinary PC substitution and fixed-weight replay from supplied weighted axiom-image proofs, with ceiling T*D+degree(weight), over any field. Variable images have total degree at most T; T=0 and zero predecessors are included.
 Declarations: MathResearch.PolynomialCalculus.substitution_degree MathResearch.PolynomialCalculus.Derives.substitute_weighted MathResearch.PolynomialCalculus.Derives.substitute
 -/

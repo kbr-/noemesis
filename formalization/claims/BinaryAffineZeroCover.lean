@@ -1,6 +1,6 @@
 /-
 Claim: lem:binary-affine-zero-cover
-Source: https://kbr.is-a.dev/math-research/#lean-binary-affine-zero-cover
+Source: https://kbr.dev/noemesis/#lean-binary-affine-zero-cover
 Scope: Separator already in the first clause for a nontrivial binary semantic cover; both restricted zero sets are exactly its 0 and 1 fibers, with witnesses for both values. No finite-dimensional hypothesis is needed.
 Declarations: MathResearch.binary_affine_zero_cover MathResearch.binary_affine_halves_translate
 -/

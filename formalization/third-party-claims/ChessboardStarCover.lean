@@ -1,6 +1,6 @@
 /-
 Claim: third-party:chessboard-star-cover
-Source: https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover
+Source: https://kbr.dev/noemesis/#lean-chessboard-star-cover
 Scope: Closed first-row stars are subcomplexes, have the cone closure property, and cover rectangular boards with at least as many columns as rows.
 Declarations: MathResearch.ThirdParty.Augmented.closedStar MathResearch.ThirdParty.Augmented.closedStar_subcomplex MathResearch.ThirdParty.Augmented.closedStar_cone MathResearch.ThirdParty.Augmented.firstRowStars_cover MathResearch.ThirdParty.Augmented.extend_matching
 -/

@@ -41,10 +41,10 @@
     {
       "id": "lem:independent-probe-monomial-reduction",
       "position": 581,
-      "claim_sha256": "04e60769e9e89e163c9913b1dd8bb3ad7c135bbf4ab9c7dc02923b7749b42ebd",
+      "claim_sha256": "994f349242c0f60b4a0bc6769c33eb60c54539d44978b38cab6b5886ba0c4ebb",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-probe-monomial-reduction"
+        "https://kbr.dev/noemesis/#independent-probe-monomial-reduction"
       ],
       "note": "Degree-compatible recursive reduction and actual-generator Boolean correction are constructed here; no Groebner-basis or exact quotient assertion is assumed.",
       "next_action": null
@@ -52,10 +52,10 @@
     {
       "id": "thm:bounded-affine-probe-source-exclusion",
       "position": 582,
-      "claim_sha256": "676decd52cc88f067cccc959cedb35bd968f281ba9b66780e9ed85b1dadbf397",
+      "claim_sha256": "32316aca98116b3ed53fcf72c4a822d1c65373b278a3a5178c916b794d77c945",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-affine-probe-source-exclusion"
+        "https://kbr.dev/noemesis/#bounded-affine-probe-source-exclusion"
       ],
       "note": "Probe-dimension branching, selector interpolation, weighted images and asymptotic recurrence are explicit. The missing arbitrary-growing-probe bound is not treated as a dependency theorem.",
       "next_action": null
@@ -63,10 +63,10 @@
     {
       "id": "cor:bounded-indicator-sum-source-transfer",
       "position": 583,
-      "claim_sha256": "dd4ecc97528eaa94670ab7f2fa8d983a09f682d7b1b9818b4ac867fb2e376d85",
+      "claim_sha256": "e07f00decebe273ed2fcd1be7ae1626272522521d63349b885646b3057530938",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-indicator-sum-source-transfer"
+        "https://kbr.dev/noemesis/#bounded-indicator-sum-source-transfer"
       ],
       "note": "Bottom basis telescoping and original axiom-image ledger are supplied directly, preserving actual sums and all coefficient domains.",
       "next_action": null
@@ -74,10 +74,10 @@
     {
       "id": "ex:bounded-probe-source-checks",
       "position": 584,
-      "claim_sha256": "1f32be9cf18acd6335005c07f712bf2052671bed61b4eee6841cde2795f92eae",
+      "claim_sha256": "5e8290fa6bf2b62a351907984e33c4e90fd6e1382274116d90cb24d6bd69ad66",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-probe-source-checks"
+        "https://kbr.dev/noemesis/#bounded-probe-source-checks"
       ],
       "note": "New exact reductions, matrices and models are direct finite evidence; proposed coefficient splitting is refuted only for the specific tested map.",
       "next_action": null
@@ -85,10 +85,10 @@
     {
       "id": "obs:balanced-bilinear-arity-control",
       "position": 585,
-      "claim_sha256": "95c60f93be71801a56c06dbe4b18dbff87c685fe4f6e898bac35e01045154c3e",
+      "claim_sha256": "e1367c5ffe2eec7e017389cfaca6ef040327700185bf1739b9f51715d9857db4",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#balanced-bilinear-arity-control"
+        "https://kbr.dev/noemesis/#balanced-bilinear-arity-control"
       ],
       "note": "Explicit full-field telescoping coefficients and old Boolean image ledger give this arity control directly. It is recorded reuse, not a new lower-bound theorem or hidden external interface.",
       "next_action": null
@@ -96,10 +96,10 @@
     {
       "id": "lem:quadratic-leading-pair-kernel-map",
       "position": 586,
-      "claim_sha256": "2445bdf7aab1daad9c8ceb36bbb20ed55e966251d3879f7bed3d9bc438a6e3da",
+      "claim_sha256": "d071b4f829dcbfe5bd4576da9d204bbd5fb4521b17f9b44b155cf74a23705dde",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-leading-pair-kernel-map"
+        "https://kbr.dev/noemesis/#quadratic-leading-pair-kernel-map"
       ],
       "note": "All quadratic generator pullbacks preserve degree; odd-prime affine coordinate changes are deliberately excluded.",
       "next_action": null
@@ -107,10 +107,10 @@
     {
       "id": "thm:all-prime-leading-pair-source-exclusion",
       "position": 587,
-      "claim_sha256": "565aaa46d95cc18efbf7981fac6a3ccb37b560a07404b5d7e9bc3dbd14b6b6f1",
+      "claim_sha256": "0bda7766d34b8a45b40a0d944745dd7d7dedbf7210762ddec12f38a68f72d520",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-prime-leading-pair-source-exclusion"
+        "https://kbr.dev/noemesis/#all-prime-leading-pair-source-exclusion"
       ],
       "note": "Simultaneous image sum and original field-domain ledger are supplied here; no exact quotient dimension is used.",
       "next_action": null
@@ -118,10 +118,10 @@
     {
       "id": "cor:shared-tail-unbounded-sum-source",
       "position": 588,
-      "claim_sha256": "e0aaabe13961aabc93e5bb79fb0006138c354bad12b9704bb02b8fd936624a00",
+      "claim_sha256": "0a6af217df22254a15e38ed3cd5926d63db9bf0a020cc712549bf902bd8ae06b",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-tail-unbounded-sum-source"
+        "https://kbr.dev/noemesis/#shared-tail-unbounded-sum-source"
       ],
       "note": "Actual-source bottom normalization and leading-head variable order are explicit; growing tails are preserved, not split into stronger inputs.",
       "next_action": null
@@ -129,10 +129,10 @@
     {
       "id": "ex:leading-pair-source-exact-checks",
       "position": 589,
-      "claim_sha256": "51cccde2c6fda817532b0692172b9b560c9b1ebbe1828b8c98c65c22f6f87ff3",
+      "claim_sha256": "c42a2c2091eae1a20d886043ee2ea7713e9e7d45fedb6c21c9d4c12cccef76a4",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leading-pair-source-exact-checks"
+        "https://kbr.dev/noemesis/#leading-pair-source-exact-checks"
       ],
       "note": "Finite conditional models are separated from large symbolic parameter controls; no finite PHP instance is claimed.",
       "next_action": null
@@ -140,10 +140,10 @@
     {
       "id": "lem:costed-Boolean-pair-kernel",
       "position": 590,
-      "claim_sha256": "39aed51f832c25baaa30ca3c01e141db4b210a09d00d248b9b8308e067a67677",
+      "claim_sha256": "dbec47de67dc947cd6d1caa41ad53bc3b3e835e4184b4560218b20aad330b812",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-Boolean-pair-kernel"
+        "https://kbr.dev/noemesis/#costed-Boolean-pair-kernel"
       ],
       "note": "Certificate substitution and affine binary Boolean pullbacks are explicit; supplied pair witnesses are premises, not equations added to PHP.",
       "next_action": null
@@ -151,10 +151,10 @@
     {
       "id": "lem:field-product-Boolean-pair-certificates",
       "position": 591,
-      "claim_sha256": "61e10e5a136c8a99d541d10d0ab23e7a5c9e5099cfc03e2e19df31ddfc8922b5",
+      "claim_sha256": "7276d58484ad489cd5332b5621de61763c4c281487bd5c2ab407c4a71487b84d",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#field-product-Boolean-pair-certificates"
+        "https://kbr.dev/noemesis/#field-product-Boolean-pair-certificates"
       ],
       "note": "Finite-field inverse polynomial, coordinate projection, Boolean division and polar-rank nonspan argument are written out. No claim that pair certificates come from constant combinations.",
       "next_action": null
@@ -162,10 +162,10 @@
     {
       "id": "lem:binary-cyclic-sum-field-decomposition",
       "position": 592,
-      "claim_sha256": "53a1d51fe11eb2d690872cbffa5b4939e1edf007330925bb731dbbb3b3d0cf20",
+      "claim_sha256": "43128aec2877dcf21742a83d241d733e99b6fee4e93e210bf7b5cafd69ef60ce",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-field-decomposition"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-field-decomposition"
       ],
       "note": "Binary CRT coordinate transport is explicit; standard finite-field factor and Chinese-remainder facts are separately attributed below.",
       "next_action": null
@@ -173,10 +173,10 @@
     {
       "id": "thm:binary-cyclic-sum-complete-source-exclusion",
       "position": 593,
-      "claim_sha256": "0d18e3af0c5adbd2de06442ee6f1fc55d16c2e01578f667f6b925eadc6b07a1f",
+      "claim_sha256": "a41bd3d1823b5d37ca3cd2ade170eb068466f319afe6b8655729f3f9713d6b9d",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion"
       ],
       "note": "Generic finite costed-pair theorem and specialized small-field cyclic corollary have separate dependencies; none changes ENS coefficient domains.",
       "next_action": null
@@ -184,10 +184,10 @@
     {
       "id": "ex:cyclic-source-exact-controls",
       "position": 594,
-      "claim_sha256": "3cb9e96ec7fa5f7e6f68b925494a3302f2f4519684619e885ea83596c8fe0465",
+      "claim_sha256": "f9ab95d0b538119fb2e71a047c3e85d4542a8466ae7b13e15ffb4dd8735049bd",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cyclic-source-exact-controls"
+        "https://kbr.dev/noemesis/#cyclic-source-exact-controls"
       ],
       "note": "Complete finite output is direct evidence; large parameter checks do not enumerate large fields or PHP models.",
       "next_action": null
@@ -195,10 +195,10 @@
     {
       "id": "obs:disjoint-sums-quadratic-vanishing-ideal",
       "position": 595,
-      "claim_sha256": "e4788589bd2577c8f12924184f477a98c0b880285d986d16064c0fe50c628bb2",
+      "claim_sha256": "66ac36abb925ea55e45a08b3ce5482952a42207f8edf3cdf9d183c251a246b75",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal"
+        "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal"
       ],
       "note": "All coefficients are eliminated by explicit zero-set assignments; polar rank rules out any affine-pair ideal consequence independently of certificate degree.",
       "next_action": null
@@ -206,10 +206,10 @@
     {
       "id": "obs:pair-consequence-obstruction-does-not-block-reduction",
       "position": 596,
-      "claim_sha256": "b04cdcef14f332060de68052efdd936d6d5713a13cf474f3e83d25e071ca3c88",
+      "claim_sha256": "d0b6b32b076f77d07ce4e22f583666bcca6f216d011682061d0f86e89a62d6c5",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-consequence-obstruction-does-not-block-reduction"
+        "https://kbr.dev/noemesis/#pair-consequence-obstruction-does-not-block-reduction"
       ],
       "note": "The explicit cubic identity is independent local algebra; this is reuse/scope control, not a new lower bound.",
       "next_action": null
@@ -217,10 +217,10 @@
     {
       "id": "criterion:quadratic-kernel-compression-obligation",
       "position": 597,
-      "claim_sha256": "84d23d3ffa6fcb78e6ea715f000aa093ac406f35a9ab060f98141d6fe2d82bc4",
+      "claim_sha256": "c1835456896196138a64a7ccba0f9438485a25b53300edaa3444d3f60f7e7cbc",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-kernel-compression-obligation"
+        "https://kbr.dev/noemesis/#quadratic-kernel-compression-obligation"
       ],
       "note": "The common-subspace codimension inequality is an explicit open antecedent, not a completed general compression result.",
       "next_action": null
@@ -228,10 +228,10 @@
     {
       "id": "ex:quadratic-pair-interface-exact-checks",
       "position": 598,
-      "claim_sha256": "9bebe517a3acbcd6f673dd4c79f82ed63cf1c53d22e7ab068d6162e890dd48c3",
+      "claim_sha256": "cedb866c3d7df2dba13f554e03023331902096527b24b0bd968a83baa8b02d00",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-pair-interface-exact-checks"
+        "https://kbr.dev/noemesis/#quadratic-pair-interface-exact-checks"
       ],
       "note": "Complete matrices, ranks, polar controls and exact local certificates are finite evidence only.",
       "next_action": null
@@ -239,10 +239,10 @@
     {
       "id": "lem:conjugate-coordinates-twisted-Boolean-relations",
       "position": 599,
-      "claim_sha256": "7cfacbdd0945f60ca8de7e2c59d9427d9e6f7a89ff31754f3f7b7f2e3cd0ad1e",
+      "claim_sha256": "85cd989db22a49391954d95152999ce4913af51e6eac072caff9c1eb75e87257",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conjugate-coordinates-twisted-Boolean-relations"
+        "https://kbr.dev/noemesis/#conjugate-coordinates-twisted-Boolean-relations"
       ],
       "note": "Conjugate coordinate invertibility follows from the explicit linearized-polynomial root argument. Product and twisted-domain identities are computed directly; auxiliary coordinates are never assumed Boolean.",
       "next_action": null
@@ -250,10 +250,10 @@
     {
       "id": "lem:large-field-reduction-and-binary-descent",
       "position": 600,
-      "claim_sha256": "31c1bead43296af04cdcbcc2f746106579b65213e5e53ef08e9b105405c898f5",
+      "claim_sha256": "6c5ef2b43e0b4e614741e7ab8e36b0dc76231b40f95cf0959ea338387a7450ff",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-field-reduction-and-binary-descent"
+        "https://kbr.dev/noemesis/#large-field-reduction-and-binary-descent"
       ],
       "note": "Unital binary coefficient descent is proved directly after original-generator pullback; no multiplicativity or naive trace premise.",
       "next_action": null
@@ -261,10 +261,10 @@
     {
       "id": "thm:large-binary-field-product-source-exclusion",
       "position": 601,
-      "claim_sha256": "17159ecbd6b98108559b8a2f97eef8b78e0ecfa7b6a3495df16949fcf62fe2e8",
+      "claim_sha256": "cae4cc30cb64782b3554ac8dae292226c774e4fd23242e6d3236de7e5a2b2b9b",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-binary-field-product-source-exclusion"
+        "https://kbr.dev/noemesis/#large-binary-field-product-source-exclusion"
       ],
       "note": "Extension degree is charged in image dimension, not field cardinality. No arbitrary tensor diagonalization is assumed.",
       "next_action": null
@@ -272,10 +272,10 @@
     {
       "id": "ex:large-field-source-exact-checks",
       "position": 602,
-      "claim_sha256": "b5cfc1128d5d47a0d2e940463fce23830150398e7fe2b68ba24291d182395898",
+      "claim_sha256": "e660ed05c14b4499c8e1e8bf5832f4647b7c216bdc133b59ff5a7949d90e4a6b",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-field-source-exact-checks"
+        "https://kbr.dev/noemesis/#large-field-source-exact-checks"
       ],
       "note": "Kernel matrices, strict remainder controls and focused descent tests are new direct evidence; prior main suite was not rerun for the focused control.",
       "next_action": null
@@ -283,10 +283,10 @@
     {
       "id": "lem:cyclic-local-Taylor-coordinate-map",
       "position": 603,
-      "claim_sha256": "ebdbb89108f64a8a36fefb05cae666507cfdbc7de7480f012cf5dbcaf85e652f",
+      "claim_sha256": "56bd8ba9864afb9357d37fbe513ac21d21ed300dcc194dca19ce785386318347",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cyclic-local-Taylor-coordinate-map"
+        "https://kbr.dev/noemesis/#cyclic-local-Taylor-coordinate-map"
       ],
       "note": "Root multiplicity, Taylor coefficient injectivity and truncated convolution are proved directly from polynomial divisibility and equal dimensions. Ordinary derivatives/factorial division are not used.",
       "next_action": null
@@ -294,10 +294,10 @@
     {
       "id": "lem:cyclic-local-domain-and-weighted-heads",
       "position": 604,
-      "claim_sha256": "98ef8931af3162e2856e118895f7de6ce243118adb3fbfaeedd741ed2dab5deb",
+      "claim_sha256": "40e5fcda32495a0975076da27e83efc837b0b7c458190324419db0ecae583521",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cyclic-local-domain-and-weighted-heads"
+        "https://kbr.dev/noemesis/#cyclic-local-domain-and-weighted-heads"
       ],
       "note": "Frobenius coefficient domains and minus-index-squared head order are proved explicitly. Weights order terms but do not change ordinary degree.",
       "next_action": null
@@ -305,10 +305,10 @@
     {
       "id": "lem:arbitrary-cyclic-binary-kernel-descent",
       "position": 605,
-      "claim_sha256": "2d023bf9af828dfee2391764595b490d6c51638859397f8746ed1f0497aa4e06",
+      "claim_sha256": "09400ce3dfc164eca7ccb2a37a583db339fdcf4872df283ac12a70cb2e384025",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-binary-kernel-descent"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-binary-kernel-descent"
       ],
       "note": "Independent binary affine probe extension is used for reduction only; PHP and multiplier geometry stay in original bits.",
       "next_action": null
@@ -316,10 +316,10 @@
     {
       "id": "thm:arbitrary-cyclic-complete-source-exclusion",
       "position": 606,
-      "claim_sha256": "ca1665152aaf0f2dbf137880006c522ae6061c696e9f3fdb675b1103498615e9",
+      "claim_sha256": "d6891b9d3fb7c24d734c005eec2566e6c0a59b8f8f11438b54f61fe2a5e16406",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion"
       ],
       "note": "Actual pair count and extension-degree factor are charged; remaining arithmetic and affine maps follow the recorded large-field proof.",
       "next_action": null
@@ -327,10 +327,10 @@
     {
       "id": "ex:arbitrary-cyclic-source-exact-checks",
       "position": 607,
-      "claim_sha256": "986baa76802cc6c08f5a0b6bbc4a46959eb6f8a68ee26fecfc0c47dd60ae88c9",
+      "claim_sha256": "667d8cc4c50d3fd59c01482a399c4972559a44960d642ec69177559bb20cb320",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-source-exact-checks"
       ],
       "note": "Finite complete certificates and original-source models distinguish coefficient extraction from ordinary derivatives; large field cardinalities remain symbolic.",
       "next_action": null
@@ -338,10 +338,10 @@
     {
       "id": "lem:projected-cyclic-original-input-space",
       "position": 608,
-      "claim_sha256": "ed799e9a73a5cf3c3d470493584fbe8dbab6aff0003ab4689f6caf4297378acc",
+      "claim_sha256": "c7b3a580a5609b931d71e87a511ac286d615b1d5fc6dddf3fc7db9e5ca14fe60",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-original-input-space"
+        "https://kbr.dev/noemesis/#projected-cyclic-original-input-space"
       ],
       "note": "Cyclic monomial supports prove quadratic independence, then elementary span/intersection linear algebra gives r and rho. Zero/unit constant maps are explicit and keep all original input positions.",
       "next_action": null
@@ -349,10 +349,10 @@
     {
       "id": "lem:projected-cyclic-parity-leading-matching",
       "position": 609,
-      "claim_sha256": "58ac0c18cefa2a0d1224d915ca40744dd9721c05609585fa3228a7171e8d2661",
+      "claim_sha256": "faff4f94d6b5256e49dc04add209cb21b8a8de951c973e66bf916a7ac85ecebd",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-parity-leading-matching"
+        "https://kbr.dev/noemesis/#projected-cyclic-parity-leading-matching"
       ],
       "note": "Parity-separated leading heads and pivot selection are proved explicitly for actual projected inputs; discarded outputs are not adjoined.",
       "next_action": null
@@ -360,10 +360,10 @@
     {
       "id": "lem:projected-cyclic-low-rank-complete-map",
       "position": 610,
-      "claim_sha256": "31623bdac56b0eb3f61ac41fa602e7b07eec1162edcba9d1a00521e5021e96e9",
+      "claim_sha256": "76379315898fb166d2884b4cdcb800911890707247791ae3c5da431748bc9c69",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map"
+        "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map"
       ],
       "note": "Low total rank is handled by explicit basis-prefix coefficients; high affine original-generator cost k+1 is retained. Exact literal affine witness provenance is the same remaining attribution question as555.",
       "next_action": "Resolve the earlier affine-coordinate literal ideal-witness source used for the high-affine branch (same attribution question as555); retain explicit original generator cost k+1."
@@ -371,10 +371,10 @@
     {
       "id": "thm:projected-cyclic-complete-source-exclusion",
       "position": 611,
-      "claim_sha256": "50355cb99162a0020eec022b5b907d52f6ec0ecc4ff50063e2e856bb3a89ed23",
+      "claim_sha256": "ac78ab747247b1cca7e5ef885d7bb782e36260d95871567fb2fb0f721e1eb084",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#projected-cyclic-complete-source-exclusion"
       ],
       "note": "Joint image sum, complete weighted source ledger and arbitrary-accuracy bottom maps are explicit; cyclic tensor structure remains a genuine hypothesis.",
       "next_action": null
@@ -382,10 +382,10 @@
     {
       "id": "ex:affine-intersection-original-degree-gap",
       "position": 612,
-      "claim_sha256": "e4a29602d9fab5796aa660a83b495383fc93b0deed5d788d5c8506f44acf00fa",
+      "claim_sha256": "b322b2b6215ee920388c20871ecf577f41ee8a2e0a796c0d604bd7626e5e55b4",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-intersection-original-degree-gap"
+        "https://kbr.dev/noemesis/#affine-intersection-original-degree-gap"
       ],
       "note": "Displayed NS degree-four identity, coefficient separator for all degree-three multiples and direct degree-three PC derivation establish this local control without a previous theorem premise.",
       "next_action": null
@@ -393,10 +393,10 @@
     {
       "id": "ex:projected-cyclic-source-exact-checks",
       "position": 613,
-      "claim_sha256": "0d5672aa6cd3f309e38bb8101b2428bbeba37c23e153030c51ddc58863950a18",
+      "claim_sha256": "995866f2b26984ed26548f6494bd04518785203d31163f0e7c815a757264fbe9",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#projected-cyclic-source-exact-checks"
       ],
       "note": "All matrices, NS images, restricted test-domain models and finite parameters are direct evidence; the test domain is not claimed exhaustive on every old point.",
       "next_action": null
@@ -404,10 +404,10 @@
     {
       "id": "prop:source-profile-rank-inflation",
       "position": 614,
-      "claim_sha256": "c5a247994190a178445f90a7031ee84ce90e142cddc830f4c8807e748114c8e6",
+      "claim_sha256": "7fe269994fbf5d94bcdcec140c4910f9e847f6f1f5bd20815f7b1804817824d8",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-profile-rank-inflation"
+        "https://kbr.dev/noemesis/#source-profile-rank-inflation"
       ],
       "note": "Path-product recurrence and complete original-input cost accounting are proved locally; no assertion that arbitrary-source inflation is small.",
       "next_action": null
@@ -429,7 +429,7 @@
       "type": "depends_on",
       "scope": "Reuses the generating-function/binomial-mode dimension estimate for disjoint leading supports.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-probe-monomial-reduction"
+        "https://kbr.dev/noemesis/#independent-probe-monomial-reduction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -454,7 +454,7 @@
       "type": "depends_on",
       "scope": "Supplies high-node linear reduction and degree-controlled kernel witnesses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-affine-probe-source-exclusion"
+        "https://kbr.dev/noemesis/#bounded-affine-probe-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -479,7 +479,7 @@
       "type": "depends_on",
       "scope": "Supplies common multiplier dimension and old-consequence separation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-affine-probe-source-exclusion"
+        "https://kbr.dev/noemesis/#bounded-affine-probe-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -504,7 +504,7 @@
       "type": "depends_on",
       "scope": "Applies fixed-probe theorem with r=bc and s=b after complete normalization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-indicator-sum-source-transfer"
+        "https://kbr.dev/noemesis/#bounded-indicator-sum-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -529,7 +529,7 @@
       "type": "applies",
       "scope": "Tests reductions of actual nonfactorable generators and nonquotient remainder controls.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-probe-source-checks"
+        "https://kbr.dev/noemesis/#bounded-probe-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -554,7 +554,7 @@
       "type": "applies",
       "scope": "Checks complete bounded-sum source map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-probe-source-checks"
+        "https://kbr.dev/noemesis/#bounded-probe-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -579,7 +579,7 @@
       "type": "applies",
       "scope": "Finite span/polar-rank controls test its obstruction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-probe-source-checks"
+        "https://kbr.dev/noemesis/#bounded-probe-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -604,7 +604,7 @@
       "type": "depends_on",
       "scope": "Uses fixed monomial-reduction construction with original-variable disjoint leading supports.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-leading-pair-kernel-map"
+        "https://kbr.dev/noemesis/#quadratic-leading-pair-kernel-map"
       ],
       "review_status": "reviewed",
       "review": {
@@ -629,7 +629,7 @@
       "type": "depends_on",
       "scope": "Uses binomial-mode estimate for the normal monomial count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-leading-pair-kernel-map"
+        "https://kbr.dev/noemesis/#quadratic-leading-pair-kernel-map"
       ],
       "review_status": "reviewed",
       "review": {
@@ -654,7 +654,7 @@
       "type": "depends_on",
       "scope": "Supplies quadratic kernel image bound and degree-controlled input witnesses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-prime-leading-pair-source-exclusion"
+        "https://kbr.dev/noemesis/#all-prime-leading-pair-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -679,7 +679,7 @@
       "type": "depends_on",
       "scope": "Supplies row-cap-two/power-multiplier domain, affine cases and final old separator.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-prime-leading-pair-source-exclusion"
+        "https://kbr.dev/noemesis/#all-prime-leading-pair-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -704,7 +704,7 @@
       "type": "applies",
       "scope": "Private leading heads supply R=Theta(v) in the all-prime leading-pair theorem.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-tail-unbounded-sum-source"
+        "https://kbr.dev/noemesis/#shared-tail-unbounded-sum-source"
       ],
       "review_status": "reviewed",
       "review": {
@@ -729,7 +729,7 @@
       "type": "applies",
       "scope": "Checks complete ordinary reductions in three fields.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leading-pair-source-exact-checks"
+        "https://kbr.dev/noemesis/#leading-pair-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -754,7 +754,7 @@
       "type": "applies",
       "scope": "Checks simultaneous weighted source images, field domains and integer parameters.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leading-pair-source-exact-checks"
+        "https://kbr.dev/noemesis/#leading-pair-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -779,7 +779,7 @@
       "type": "applies",
       "scope": "Actual fixture realizes a shared-tail source with reused bottoms.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leading-pair-source-exact-checks"
+        "https://kbr.dev/noemesis/#leading-pair-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -804,7 +804,7 @@
       "type": "depends_on",
       "scope": "Uses its normal-monomial image count J(v,R,k), replacing literal leading pairs by supplied Boolean certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-Boolean-pair-kernel"
+        "https://kbr.dev/noemesis/#costed-Boolean-pair-kernel"
       ],
       "review_status": "reviewed",
       "review": {
@@ -829,7 +829,7 @@
       "type": "depends_on",
       "scope": "Component field-product certificates supply diagonal pairs at degree d+2.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-field-decomposition"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-field-decomposition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -854,7 +854,7 @@
       "type": "depends_on",
       "scope": "Supplies costed-pair kernel image and cofactor budgets.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -879,7 +879,7 @@
       "type": "depends_on",
       "scope": "Reuses simultaneous row-cap-two/high-affine image sum argument.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -904,7 +904,7 @@
       "type": "depends_on",
       "scope": "Supplies final row-cap power-detector separation and affine maps.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -929,7 +929,7 @@
       "type": "depends_on",
       "scope": "Actual cyclic corollary gets R=t and c=s+2.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -954,7 +954,7 @@
       "type": "depends_on",
       "scope": "Actual source uses its complete sum-preserving bottom map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -979,7 +979,7 @@
       "type": "applies",
       "scope": "Checks actual pair certificates and nonzero Boolean corrections.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cyclic-source-exact-controls"
+        "https://kbr.dev/noemesis/#cyclic-source-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1004,7 +1004,7 @@
       "type": "applies",
       "scope": "Checks binary CRT factorization and coordinate identities.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cyclic-source-exact-controls"
+        "https://kbr.dev/noemesis/#cyclic-source-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1029,7 +1029,7 @@
       "type": "applies",
       "scope": "Checks complete cyclic source and finite parameter interfaces.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cyclic-source-exact-controls"
+        "https://kbr.dev/noemesis/#cyclic-source-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1054,7 +1054,7 @@
       "type": "refines",
       "scope": "Strengthens the disjoint-sum span obstruction to full Boolean ideal consequences of degree two.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal"
+        "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1079,7 +1079,7 @@
       "type": "depends_on",
       "scope": "Identifies the same obstructing family and scope of missing quadratic pair consequences.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-consequence-obstruction-does-not-block-reduction"
+        "https://kbr.dev/noemesis/#pair-consequence-obstruction-does-not-block-reduction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1104,7 +1104,7 @@
       "type": "applies",
       "scope": "Its actual polynomials still have disjoint leading heads.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-consequence-obstruction-does-not-block-reduction"
+        "https://kbr.dev/noemesis/#pair-consequence-obstruction-does-not-block-reduction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1129,7 +1129,7 @@
       "type": "applies",
       "scope": "Existing leading-pair exclusion covers the dense family.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-consequence-obstruction-does-not-block-reduction"
+        "https://kbr.dev/noemesis/#pair-consequence-obstruction-does-not-block-reduction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1154,7 +1154,7 @@
       "type": "depends_on",
       "scope": "Reuses complete original-degree weighted replay ledger.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-kernel-compression-obligation"
+        "https://kbr.dev/noemesis/#quadratic-kernel-compression-obligation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1179,7 +1179,7 @@
       "type": "depends_on",
       "scope": "Supplies row-cap-two old separation after the asserted codimension bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-kernel-compression-obligation"
+        "https://kbr.dev/noemesis/#quadratic-kernel-compression-obligation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1204,7 +1204,7 @@
       "type": "cites",
       "scope": "Shows literal pair extraction is not necessary for all valid compression maps.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-kernel-compression-obligation"
+        "https://kbr.dev/noemesis/#quadratic-kernel-compression-obligation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1229,7 +1229,7 @@
       "type": "cites",
       "scope": "Costed pairs are one possible sufficient codimension estimate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-kernel-compression-obligation"
+        "https://kbr.dev/noemesis/#quadratic-kernel-compression-obligation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1254,7 +1254,7 @@
       "type": "cites",
       "scope": "Leading-monomial maps are another sufficient estimate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-kernel-compression-obligation"
+        "https://kbr.dev/noemesis/#quadratic-kernel-compression-obligation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1279,7 +1279,7 @@
       "type": "applies",
       "scope": "Exact degree-two evaluation kernels test ideal obstruction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-pair-interface-exact-checks"
+        "https://kbr.dev/noemesis/#quadratic-pair-interface-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1304,7 +1304,7 @@
       "type": "applies",
       "scope": "Cubic witnesses and single-product control test its scope.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-pair-interface-exact-checks"
+        "https://kbr.dev/noemesis/#quadratic-pair-interface-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1329,7 +1329,7 @@
       "type": "depends_on",
       "scope": "Supplies exact conjugate product/domain pullbacks.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-field-reduction-and-binary-descent"
+        "https://kbr.dev/noemesis/#large-field-reduction-and-binary-descent"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1354,7 +1354,7 @@
       "type": "depends_on",
       "scope": "Supplies fixed linear degree-preserving monomial reduction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-field-reduction-and-binary-descent"
+        "https://kbr.dev/noemesis/#large-field-reduction-and-binary-descent"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1379,7 +1379,7 @@
       "type": "depends_on",
       "scope": "Supplies binary kernel image bound and descended witnesses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-binary-field-product-source-exclusion"
+        "https://kbr.dev/noemesis/#large-binary-field-product-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1404,7 +1404,7 @@
       "type": "depends_on",
       "scope": "Supplies binomial normal-image estimate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-binary-field-product-source-exclusion"
+        "https://kbr.dev/noemesis/#large-binary-field-product-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1429,7 +1429,7 @@
       "type": "depends_on",
       "scope": "Supplies affine maps and row-cap-two separation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-binary-field-product-source-exclusion"
+        "https://kbr.dev/noemesis/#large-binary-field-product-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1454,7 +1454,7 @@
       "type": "depends_on",
       "scope": "Supplies general complete original-degree weighted replay.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-binary-field-product-source-exclusion"
+        "https://kbr.dev/noemesis/#large-binary-field-product-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1479,7 +1479,7 @@
       "type": "depends_on",
       "scope": "Actual-source corollary uses complete sum-preserving bottom normalization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-binary-field-product-source-exclusion"
+        "https://kbr.dev/noemesis/#large-binary-field-product-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1504,7 +1504,7 @@
       "type": "applies",
       "scope": "Checks coordinate/domain/product pullbacks.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-field-source-exact-checks"
+        "https://kbr.dev/noemesis/#large-field-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1529,7 +1529,7 @@
       "type": "applies",
       "scope": "Tests nonbinary auxiliary witnesses and unital descent against failed even-degree trace.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-field-source-exact-checks"
+        "https://kbr.dev/noemesis/#large-field-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1554,7 +1554,7 @@
       "type": "applies",
       "scope": "Checks complete source images and finite parameters.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#large-field-source-exact-checks"
+        "https://kbr.dev/noemesis/#large-field-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1579,7 +1579,7 @@
       "type": "depends_on",
       "scope": "Uses local coefficient coordinates and product convolution.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cyclic-local-domain-and-weighted-heads"
+        "https://kbr.dev/noemesis/#cyclic-local-domain-and-weighted-heads"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1604,7 +1604,7 @@
       "type": "depends_on",
       "scope": "Uses degree-preserving monomial reduction and disjoint-pair image bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cyclic-local-domain-and-weighted-heads"
+        "https://kbr.dev/noemesis/#cyclic-local-domain-and-weighted-heads"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1629,7 +1629,7 @@
       "type": "depends_on",
       "scope": "Supplies invertible local operand maps.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-binary-kernel-descent"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-binary-kernel-descent"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1654,7 +1654,7 @@
       "type": "depends_on",
       "scope": "Supplies degree-two domain pullbacks and leading-pair reduction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-binary-kernel-descent"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-binary-kernel-descent"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1679,7 +1679,7 @@
       "type": "depends_on",
       "scope": "Supplies unital binary descent after original-generator pullback.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-binary-kernel-descent"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-binary-kernel-descent"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1704,7 +1704,7 @@
       "type": "depends_on",
       "scope": "Supplies actual cyclic binary kernel witnesses and image dimensions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1729,7 +1729,7 @@
       "type": "depends_on",
       "scope": "Reuses simultaneous affine/auxiliary-field kernel dimension argument.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1754,7 +1754,7 @@
       "type": "depends_on",
       "scope": "Supplies complete original-degree weighted replay.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1779,7 +1779,7 @@
       "type": "applies",
       "scope": "Checks local decompositions including repeated factors.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1804,7 +1804,7 @@
       "type": "applies",
       "scope": "Checks weighted heads and correct Frobenius domains.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1829,7 +1829,7 @@
       "type": "applies",
       "scope": "Checks all original-generator pullbacks and binary descents.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1854,7 +1854,7 @@
       "type": "applies",
       "scope": "Checks complete affine-operand source maps and parameters.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#arbitrary-cyclic-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1879,7 +1879,7 @@
       "type": "depends_on",
       "scope": "Supplies local cyclic product coordinates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-parity-leading-matching"
+        "https://kbr.dev/noemesis/#projected-cyclic-parity-leading-matching"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1904,7 +1904,7 @@
       "type": "depends_on",
       "scope": "Supplies actual Frobenius domains and weighted head framework.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-parity-leading-matching"
+        "https://kbr.dev/noemesis/#projected-cyclic-parity-leading-matching"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1929,7 +1929,7 @@
       "type": "depends_on",
       "scope": "Supplies ordinary pullback and unital descent for selected projected generators.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-parity-leading-matching"
+        "https://kbr.dev/noemesis/#projected-cyclic-parity-leading-matching"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1954,7 +1954,7 @@
       "type": "depends_on",
       "scope": "Supplies actual input space and its affine/quadratic basis.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map"
+        "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1979,7 +1979,7 @@
       "type": "depends_on",
       "scope": "Uses ordinary high-affine restriction image estimate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map"
+        "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2004,7 +2004,7 @@
       "type": "depends_on",
       "scope": "Supplies projected high-quadratic image maps.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#projected-cyclic-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2029,7 +2029,7 @@
       "type": "depends_on",
       "scope": "Supplies high-affine kernel or unconditional low-rank coefficient map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#projected-cyclic-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2054,7 +2054,7 @@
       "type": "depends_on",
       "scope": "Supplies common cube-volume dimension and final old separation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#projected-cyclic-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2079,7 +2079,7 @@
       "type": "applies",
       "scope": "Checks pivot/leading-pair maps of actual projections.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#projected-cyclic-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2104,7 +2104,7 @@
       "type": "applies",
       "scope": "Tests high-affine, low and unit regimes with original-generator costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#projected-cyclic-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2129,7 +2129,7 @@
       "type": "applies",
       "scope": "Checks complete original-degree projected source including mixed accuracies.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#projected-cyclic-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2154,7 +2154,7 @@
       "type": "applies",
       "scope": "Retains exact local NS/PC degree-gap certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-source-exact-checks"
+        "https://kbr.dev/noemesis/#projected-cyclic-source-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2179,7 +2179,7 @@
       "type": "refines",
       "scope": "Exposes multiplicative rank-to-accuracy inflation instead of assuming each rank below accuracy.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-profile-rank-inflation"
+        "https://kbr.dev/noemesis/#source-profile-rank-inflation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2204,7 +2204,7 @@
       "type": "depends_on",
       "scope": "Supplies original input degree-ordered basis and prefix pullback.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-profile-rank-inflation"
+        "https://kbr.dev/noemesis/#source-profile-rank-inflation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2229,7 +2229,7 @@
       "type": "depends_on",
       "scope": "Uses exact formal input-space and weighted-reflection setup.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-profile-rank-inflation"
+        "https://kbr.dev/noemesis/#source-profile-rank-inflation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2254,7 +2254,7 @@
       "type": "depends_on",
       "scope": "Supplies core-times-nonlinear-tail value profiles.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-profile-rank-inflation"
+        "https://kbr.dev/noemesis/#source-profile-rank-inflation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2279,7 +2279,7 @@
       "type": "depends_on",
       "scope": "Supplies common-system logical PC compilation with inflated majorant.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-profile-rank-inflation"
+        "https://kbr.dev/noemesis/#source-profile-rank-inflation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2304,7 +2304,7 @@
       "type": "depends_on",
       "scope": "Irreducible factor degrees of X^(2^s)-X divide s.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-field-decomposition"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-field-decomposition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2329,7 +2329,7 @@
       "type": "depends_on",
       "scope": "Decomposes the squarefree cyclic algebra into component finite fields.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-field-decomposition"
+        "https://kbr.dev/noemesis/#binary-cyclic-sum-field-decomposition"
       ],
       "review_status": "reviewed",
       "review": {

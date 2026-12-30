@@ -1,7 +1,7 @@
 # Index curation foundations
 
 Baseline revision: `c289a353136c262e04fe754846ef063144f9acf9`.
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-19-index-curation-foundations)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-19-index-curation-foundations)
 records this bounded checkpoint, not completion of the full curation plan.
 
 - `baseline.json`: population counts before enrichment (866 claims, all new fields empty).

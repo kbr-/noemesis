@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/certified_repair_import_20261016/dependencies.txt",
-      "bytes": 4741,
-      "sha256": "3f16ecbecf2408be4a74dc896e028cc780073b8007d58c6f47eff259eaa4198f"
+      "bytes": 4701,
+      "sha256": "3db7eceba6146bb5c2d207aea85e79a7e77dc437b66c76b6122444ba00b410b1"
     },
     {
       "path": "research/results/certified_repair_import_20261016/reviewer.txt",
@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/common_multiplier_repair_20261015/claim-spec.json",
-      "bytes": 6943,
-      "sha256": "7f1122b7ca6a2e97d3b896f0a37990ebb115d708a89b4807ec9d0bf949895fbb"
+      "bytes": 6933,
+      "sha256": "e19aeccc564ef7f7ef2a7ab9249f428281f8e1335dfe33c80972f68e70aaa8b8"
     },
     {
       "path": "research/results/common_multiplier_repair_20261015/entry.html",

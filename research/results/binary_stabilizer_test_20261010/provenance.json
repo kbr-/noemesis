@@ -18,18 +18,18 @@
     },
     {
       "path": "research/results/binary_stabilizer_test_20261010/claim-report.json",
-      "bytes": 5048,
-      "sha256": "d6f7cf9b04206a734e12fc9b47aa69698841bc72fe8d158fe29bff981f56c84a"
+      "bytes": 5043,
+      "sha256": "7a955bef0027fe2cc143546b70d4e20384a67ac31a74d9c7b09b17c74249156d"
     },
     {
       "path": "research/results/binary_stabilizer_test_20261010/claim-request.json",
-      "bytes": 13854,
-      "sha256": "d00f70e2309c628a8f4c9db33c5a38bbefdf4d57cd2b1c68bd861e2bd66d2faa"
+      "bytes": 13824,
+      "sha256": "0ce8faa4c0280040ae8ff4e77da4cf11820778231b21d751e7a99c9cc459e79a"
     },
     {
       "path": "research/results/binary_stabilizer_test_20261010/claim-spec.json",
-      "bytes": 2571,
-      "sha256": "d7c59375b9df55ce193aa2e7c4ae8e7ca56f8c49b8610a929e761706decc6fb0"
+      "bytes": 2561,
+      "sha256": "f8f5587d7ec19e393f53169866a8f0b64e94a08157aa4a777140d9870c1daedf"
     },
     {
       "path": "research/results/binary_stabilizer_test_20261010/entry.html",

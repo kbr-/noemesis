@@ -33,8 +33,8 @@
     },
     {
       "path": "research/results/index_metadata_batch5_20260919/packets.json",
-      "bytes": 204924,
-      "sha256": "64f8a9c78ea95424348c497330f2e82b42ebb5c5634b3f53787930dee58c28d7"
+      "bytes": 203544,
+      "sha256": "27d8b4de53eb4a28ad0cfc2490366dac9f7dce69db80189c24816193dc73662d"
     },
     {
       "path": "research/results/index_metadata_batch5_20260919/validation.json",

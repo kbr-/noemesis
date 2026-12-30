@@ -1,6 +1,6 @@
 # Joint high-selector zeroes and source profiles
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-joint-high-selector-zero-profiles)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-joint-high-selector-zero-profiles)
 extends the old-target theorem after adding zero equations for all eligible
 high-affine-rank first-level products. Their weighted images cost pk.
 

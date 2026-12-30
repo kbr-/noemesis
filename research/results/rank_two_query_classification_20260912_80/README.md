@@ -1,6 +1,6 @@
 # Moment-rank growth obstructs the unrestricted pseudo-solution rate
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-moment-rank-query-obstruction)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-moment-rank-query-obstruction)
 contains the full proofs, source comparison, parameter accounting, and scope.
 
 For an unsatisfiable Boolean system with generators of degree at most two,

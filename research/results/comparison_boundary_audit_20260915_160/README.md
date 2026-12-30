@@ -1,6 +1,6 @@
 # Mixed-prefix boundary audit
 
-The [full notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-mixed-prefix-boundary-audit)
+The [full notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-mixed-prefix-boundary-audit)
 contains the source family, complete ordinary NS identities, parameterized
 models, degree tradeoff, and exact limitations.
 

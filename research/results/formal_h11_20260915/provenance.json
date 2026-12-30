@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "formalization/third-party-claims/ChessboardParameterArithmetic.lean",
-      "bytes": 3637,
-      "sha256": "144799276ca694576bfa6fa76c633cf0772b9f695d875409bad55219230c0b89"
+      "bytes": 3627,
+      "sha256": "2f82e8fde3a232188a8d0fe95953d3f0c57062779ee59960215c873a7595de58"
     },
     {
       "path": "research/results/formal_h11_20260915/lean-verification.txt",
-      "bytes": 19197,
-      "sha256": "9f6c6f41634d8b9eb11edc5d189f1ce6457f4d688c9fc89e564fdeabfd61136b"
+      "bytes": 19127,
+      "sha256": "1e557cd9fc61ec45f2a46bc0f4426fa34bc1c14c7274c3bc4a5202797229923e"
     },
     {
       "path": "research/results/formal_h11_20260915/scope.md",

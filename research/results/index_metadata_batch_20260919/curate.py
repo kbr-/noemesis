@@ -8,7 +8,7 @@ sys.path.insert(0,str(ROOT/'tools'))
 from claim_registry import load, validate, write_json, REGISTRY
 from claim_reviews import make_review, Evidence
 parser=argparse.ArgumentParser();parser.add_argument('--out',type=Path,required=True);args=parser.parse_args()
-data=load();claims={c['id']:c for c in data['claims']};WEB='https://kbr.is-a.dev/math-research/#'
+data=load();claims={c['id']:c for c in data['claims']};WEB='https://kbr.dev/noemesis/#'
 REV='f9782de127b6c23ea41d0d3a0bd20b02ce0f53df'
 topics=[
  ('polynomial-calculus','Polynomial calculus','PC derivations, closure spaces, proof transformations and final-line reuse.'),
@@ -68,7 +68,7 @@ historical=[
  ('thm:target-annihilator-batch','lem:nestedquotient','08_batching.md#lem-nestedquotient','overlap-target-batch','The source identifies t=1 with the nested quotient bound; does not assert a separately reread historical dependency.')]
 for source,target,path,anchor,scope in historical:
  key=source+'::cites::historical:'+target
- edge={'id':key,'source':{'namespace':'current','id':source,'locator':None},'target':{'namespace':'historical','id':target,'locator':'https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/'+path},'type':'cites','evidence':[WEB+anchor],'review_status':'reviewed','scope':scope,'review':{'revision':REV,'date':'2026-09-19','reviewer':'Codex GPT-6 Astra','note':'Citation role verified in the local source passage; no new audit of the historical theorem.'}}
+ edge={'id':key,'source':{'namespace':'current','id':source,'locator':None},'target':{'namespace':'historical','id':target,'locator':'https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/'+path},'type':'cites','evidence':[WEB+anchor],'review_status':'reviewed','scope':scope,'review':{'revision':REV,'date':'2026-09-19','reviewer':'Codex GPT-6 Astra','note':'Citation role verified in the local source passage; no new audit of the historical theorem.'}}
  prior=next((e for e in data['relationships'] if e['id']==key),None)
  if prior:assert prior==edge
  else:data['relationships'].append(edge);added.append(key)

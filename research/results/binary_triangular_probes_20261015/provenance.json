@@ -3,23 +3,23 @@
   "files": [
     {
       "path": "research/results/binary_triangular_probes_20261015/claim-check.json",
-      "bytes": 6194,
-      "sha256": "8b42e2118f98f7ed8271969974047879252c0138b8a2a453abd49aaeb0e14d20"
+      "bytes": 6189,
+      "sha256": "d28fb78b0b5a98c28d32e0384bff04811a00bc2921a8b60ecf54ced63e803a01"
     },
     {
       "path": "research/results/binary_triangular_probes_20261015/claim-refresh.json",
-      "bytes": 1136,
-      "sha256": "83fa6115264b87fa3412c8d8e704446a169dd6c2d7cda46bc66dd2430cc09bf5"
+      "bytes": 1126,
+      "sha256": "4baa550849647c07e6cf62715334d1266754188d4a689af90b9d36ee8c34b0ba"
     },
     {
       "path": "research/results/binary_triangular_probes_20261015/claim-request.json",
-      "bytes": 21538,
-      "sha256": "fa0e357aeb8ca554207e214250c93839d2b3696ff25a6cc68e16016da60fe0ee"
+      "bytes": 21498,
+      "sha256": "929583251e17e61c2a1e7e6d0e5925d326da75d16cb79c70a991fc69ca7d1cbb"
     },
     {
       "path": "research/results/binary_triangular_probes_20261015/claim-spec.json",
-      "bytes": 4069,
-      "sha256": "6ee04c0ab663078117733de403f86c4e0d88ee36bb25a701f97a81c69a199204"
+      "bytes": 4059,
+      "sha256": "ca13d6ab7138719907ac623b9a0fa872e32a61bf653a575eadde0c19e06a53ad"
     },
     {
       "path": "research/results/binary_triangular_probes_20261015/dependency-component.html",
@@ -43,13 +43,13 @@
     },
     {
       "path": "research/results/binary_triangular_probes_20261015/refresh-check.json",
-      "bytes": 5195,
-      "sha256": "e8f00e56bc96ec2089057eed0d345b8d1a24b9515c913abf765be5f19647480c"
+      "bytes": 5190,
+      "sha256": "c496e8fb6c896db0b95693025cac3e25ad1306e64be4b82d96aafaa2a0f99eb1"
     },
     {
       "path": "research/results/binary_triangular_probes_20261015/refresh-request.json",
-      "bytes": 18766,
-      "sha256": "ac2996db49b9eaa8e495a2bde5868179aee13d883d3aae42920badd41ac49b60"
+      "bytes": 18726,
+      "sha256": "38383cb2cf69b0497b7ef72caa11ff82709197f950b1b17aeda3e8acb6014632"
     },
     {
       "path": "research/results/binary_triangular_probes_20261015/review-brief.txt",

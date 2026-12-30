@@ -11,7 +11,7 @@
         "id": "cor:paid-affine-helper-completion",
         "summary": "In any degree-D binary Boolean pseudoideal, a surviving weight w0 of degree b admits simultaneous normalization of M prescribed old-affine complete helpers: if 1<=K<=v, t>=1, b+K+t+1<=D and M(1-eta)^t<1 for eta=N_v(K-1)/(2N_v(K)), there are constant binary rows and f of degree<=K with w0 f surviving and all weighted helper companions zero; accuracies may be zero-padded beyond t. Earlier w0 E memberships persist when deg(w0 E)+K<=D.",
         "assessment": "Recovered single-branch removal application, not same-degree mixed-interface conservativity. Polynomial affine helper inventories cost logarithmic rows at linear cutoff with reserve; original replay and non-affine helpers remain separate.",
-        "record": "[Paid helper completion](https://kbr.is-a.dev/math-research/#entry-2026-10-09-pencil-completion-cost)",
+        "record": "[Paid helper completion](https://kbr.dev/noemesis/#entry-2026-10-09-pencil-completion-cost)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "prop:pencil-image-enlargement",
         "summary": "Over the binary Boolean algebra with r core and m>=2 free coordinates, weight PH, unit tuple, U=V_K, 0<=K<m, the length-one image of the core feature alone has dimension N_m(K). Adding its x1,x2,x1+x2 pencil extensions raises this to N_m(K)+binom(m-1,K)+binom(m-2,K), although their sum is PH. The comparison embeds in a proper hard Boolean degree-D quotient with active unsatisfiable width u when D>=max(u,4(r+m+1)), on a selected coordinate multiplier subspace.",
         "assessment": "Exact all-parameter monomial count and restriction-cube embedding. Unit tuple is a calibration, not a hard ENS parent. Does not exclude a sharper upper bound from a completed representation.",
-        "record": "[Paid helper completion](https://kbr.is-a.dev/math-research/#entry-2026-10-09-pencil-completion-cost)",
+        "record": "[Paid helper completion](https://kbr.dev/noemesis/#entry-2026-10-09-pencil-completion-cost)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "lem:surviving-branch-removal",
         "summary": "Over F2 in a Boolean degree-D pseudoideal, finitely many degree-b weights with nonvanishing sum and weighted agreements of M actual degree-delta tuples with branch reference tuples of degree r admit one surviving branch, legal constant t-row choices and a degree-K multiplier when b+K+(t+1)delta<=D and M(1-eta)^t<1, eta=N_v(K-r)/(2N_v(K)). Branch count is absent; only one branch is selected.",
         "assessment": "Working composition of pseudoideal weighted contraction and explicit indexed-input telescoping, passed by the sole medium reviewer. Branch idempotence/orthogonality and large branch dimension are unnecessary. Actual degree remains charged in the comparison buffer; this is not a coefficient choice valid on every branch.",
-        "record": "[Weighted chain branches](https://kbr.is-a.dev/math-research/#entry-2026-10-08-weighted-chain-branches)",
+        "record": "[Weighted chain branches](https://kbr.dev/noemesis/#entry-2026-10-08-weighted-chain-branches)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -235,7 +235,7 @@
         "id": "lem:paid-binary-pencils",
         "summary": "In a binary Boolean degree-D pseudoideal, suppose degree-delta products P0,P1,P2,P3 have literal affine prefixes of cofactor degree <=delta-1 for H, H+<a>, H+<b>, H+<a+b>, and w Pj Lj vanish, deg w<=b0. At b0+2delta+1<=D, w(P1+P2+P3-P0) vanishes. For actual tuple/prefix/multiplier degrees delta,p0,K and h feature factors, b0+p0+K+(h+2)delta+1<=D lets the supplied core feature P0 be deleted from the quotient feature-word image while retaining the three extensions.",
         "assessment": "Complete bounded-absorption and Boolean certificate; equality is in the quotient modulo J_D, not raw polynomial spans. No properness/independence or closure under missing pencil members is assumed. Analogous geometry to the earlier ternary top-form pencil, with different field, full products and degree ledger.",
-        "record": "[Paid core pencils](https://kbr.is-a.dev/math-research/#entry-2026-10-09-paid-core-pencils)",
+        "record": "[Paid core pencils](https://kbr.dev/noemesis/#entry-2026-10-09-paid-core-pencils)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -310,7 +310,7 @@
         "id": "prop:coordinate-word-saturation",
         "summary": "For v Boolean variables, U=V_K and s coordinate features, the length-h feature-word space has basis x_R with |R|<=K+h and |R minus E|<=K. Its dimension is sum_(j<=min(K,v-s)) binom(v-s,j) sum_(i<=min(s,K+h-j)) binom(s,i). Adding one feature for h>=1 increases dimension by binom(v-s-1,K) sum_(i<=min(s,h-1))binom(s,i), zero once v-s<=K.",
         "assessment": "All-parameter exact Boolean monomial count, including cutoff saturation. Independent feature matroid elements can add no dimension because the multiplier space already supplies them. This is a filtration calibration, not a hard-source or lower-bound obstruction.",
-        "record": "[Filtered word deletion](https://kbr.is-a.dev/math-research/#entry-2026-10-09-filtered-word-deletion)",
+        "record": "[Filtered word deletion](https://kbr.dev/noemesis/#entry-2026-10-09-filtered-word-deletion)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -384,7 +384,7 @@
         "id": "cor:weighted-restriction-cube",
         "summary": "Over any field, for a degree-D Boolean pseudoideal containing an unsatisfiable multilinear old family Gamma, surviving degree-b weight w and R=D-b>=u=max(2,max degree Gamma), some R-1 old coordinates have all their monomials linearly independent after multiplication by w. Hence h_w(k)>=sum_{j<=k} binom(R-1,j) through k<=R-1. Every pin on t selected coordinates survives as w times its indicator; if t<=R-u, the restricted family has no ordinary PC refutation through R-t. Unreduced product ceilings and original width are paid.",
         "assessment": "Reviewed weighted application of the near-half source-owned truncated-kernel theorem at caf21f9d4, with full source excerpt preserved and ownership not duplicated. The selected coordinate set depends on w and J_D. All pins survive at the charged cutoff, but no random-coordinate distribution, source simplification or unrestricted full Boolean module is supplied. Ordinary NS exclusion follows by same-degree PC simulation.",
-        "record": "[Source-choice review and weighted restriction cube](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-choice-review)",
+        "record": "[Source-choice review and weighted restriction cube](https://kbr.dev/noemesis/#entry-2026-10-09-source-choice-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

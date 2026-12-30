@@ -14,7 +14,7 @@
         "title": "Supporting claim: support-exhaustive relabeling",
         "line": 16855
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/third-party-claims/ChessboardStarIntersections.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/third-party-claims/ChessboardStarIntersections.lean",
       "text": "ChessboardStarIntersections.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -39,7 +39,7 @@
         "title": "Supporting claim: support-exhaustive relabeling",
         "line": 16855
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/formalization/claims/AugmentedSubcomplexRelabeling.lean",
+      "target": "https://github.com/kbr-/noemesis/blob/main/formalization/claims/AugmentedSubcomplexRelabeling.lean",
       "text": "AugmentedSubcomplexRelabeling.lean",
       "source_ownership": "unowned",
       "source_claim_candidates": [],
@@ -64,7 +64,7 @@
         "title": "Supporting claim: support-exhaustive relabeling",
         "line": 16855
       },
-      "target": "https://github.com/kbr-/math-research/blob/main/research/results/h_chessboard_20260915_02",
+      "target": "https://github.com/kbr-/noemesis/blob/main/research/results/h_chessboard_20260915_02",
       "text": "Dependency map, exact theorem types, axiom audit and provenance",
       "source_ownership": "unowned",
       "source_claim_candidates": [],

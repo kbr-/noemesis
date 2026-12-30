@@ -4,12 +4,12 @@
     {
       "path": "research/results/affine_extension_audit_20260912_68/provenance.json",
       "bytes": 817,
-      "sha256": "6b29d04ae01c9f46f1d2d363b27aa2007d58e5826b063106ded02271a23bd0a4"
+      "sha256": "48f744284e94f90a1d04cd165ef35ab6c525aae9081db76eeb363624fa40043a"
     },
     {
       "path": "research/results/extension_field_counting_20260912_69/README.md",
-      "bytes": 2026,
-      "sha256": "5e68791528499d2a6a8524bc29763a09ec4d4d4cc6546c3eff5bf08d83dc3244"
+      "bytes": 2021,
+      "sha256": "d06880a8d229f31480a10047aa6a3866587ce05aafc8e1a34f4996d4b9bbcd73"
     }
   ],
   "session": "extension_field_counting_20260912_69"

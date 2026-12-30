@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Neck Pade reduction](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-neck-pade)",
+    "record": "[Neck Pade reduction](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-neck-pade)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-neck-pade",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20260929-f/provenance.json"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-neck-pade",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20260929-f/provenance.json"
     ],
     "label": "Neck Pade reduction"
   },

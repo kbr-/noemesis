@@ -1,6 +1,6 @@
 /-
 Claim: thm:binary-multiplicity-degree-complete
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-complete-degree
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-complete-degree
 Scope: For all n ≥ 1 and k ≥ 1, the minimum degree D(n,k) of a k-admissible polynomial over F_2 in n
 variables is 2k + n − 2 − ⌊log₂ k⌋ when k < 2^(n−1) and 2k − ⌊k/2^(n−1)⌋ when k ≥ 2^(n−1); an
 admissible polynomial of exactly this degree exists. The Schwartz–Zippel bound 2k − ⌊k/2^(n−1)⌋ is

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_midpoint_budget_20261008/claims-spec.json",
-      "bytes": 3502,
-      "sha256": "5adadcd77ff251d288520770cc60e4d7a68f62293c9d90819b4f1a31a4c60ede"
+      "bytes": 3482,
+      "sha256": "c73f82118e7966adc51dbfc52138645980f96aec1273179c0f82ddc22abbb488"
     },
     {
       "path": "research/results/binary_midpoint_budget_20261008/entry.html",

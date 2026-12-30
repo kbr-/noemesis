@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "formalization/claims/ModInterpolation.lean",
-      "bytes": 4092,
-      "sha256": "dbc29826c2aa12f734e3dd86e71cce47e05b1ed9b76e5e0256c31c7dca55f447"
+      "bytes": 4082,
+      "sha256": "fb853d37a4b71c04bfab7f9ca8fe8fa96ed7fe4ca83a9a19fdd6d5c6ac88a8ec"
     },
     {
       "path": "formalization/lake-manifest.json",
@@ -38,13 +38,13 @@
     },
     {
       "path": "research/results/lean_mod_interpolation_20260914_01/lean-verification-final.txt",
-      "bytes": 1618,
-      "sha256": "8a1f652de25d216f9248e918168d791eb109572e49d64f29112dfdead96d81e4"
+      "bytes": 1608,
+      "sha256": "d42b0fb7477eeae1384b186a0deadc94b228447a766d86a610d4103d40bf5ea1"
     },
     {
       "path": "research/results/lean_mod_interpolation_20260914_01/lean-verification.txt",
-      "bytes": 2989,
-      "sha256": "2b7d7381ac3dc47e7331a4838c64c1c9674e9e0f15dd5ee249de02dec531321f"
+      "bytes": 2979,
+      "sha256": "5c33fb1d5c5ada01191eb68b3b1fd7bef9b324c8b0bf40f180496a88b0c35a4b"
     }
   ],
   "session": "lean_mod_interpolation_20260914_01"

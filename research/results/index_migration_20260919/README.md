@@ -1,7 +1,7 @@
 # Claim-index migration evidence
 
 Baseline: `21603c76b82afcc8d91014fa752e61e5cab690ac`.
-The [notebook record](https://kbr.is-a.dev/math-research/#entry-2026-09-19-structured-index-migration)
+The [notebook record](https://kbr.dev/noemesis/#entry-2026-09-19-structured-index-migration)
 describes the completed framework cycle; the [registry guide](../../claims/README.md)
 documents schema, editing, commands, and reproduction of the original import.
 

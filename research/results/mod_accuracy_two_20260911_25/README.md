@@ -1,7 +1,7 @@
 # MOD recursion at accuracy two
 
 Recorded 11 September 2026. Full statements and proofs are in
-[the notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-mod-accuracy-two).
+[the notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-mod-accuracy-two).
 The earlier MOD interpolation identity is reused, not claimed as new. The new
 results are the earlier-zero mode, simultaneous six-gate removal at accuracy
 two, and the smaller complete-axiom certificate for this specialization.

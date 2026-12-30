@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Survivor digits and large-prime normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-large-primes)",
+    "record": "[Survivor digits and large-prime normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-large-primes)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-large-primes",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-large-primes",
       "tools/bmd_seven_rational_profiles_20261005.gp",
       "tools/bmd_seven_large_prime_matrices_20261005.py",
       "tools/bmd_seven_large_prime_contents_20261005.gp",

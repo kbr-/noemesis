@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Dimension-eight elliptic criterion](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source)",
+    "record": "[Dimension-eight elliptic criterion](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source)",
     "label": "Dimension-eight elliptic criterion",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
       "results/bmd-eight-unshifted-source-20261006/control.txt",
       "results/bmd-eight-unshifted-source-20261006/review.txt"
     ]
@@ -57,7 +57,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-moving",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-complete-moving",
           "results/bmd-eight-remaining-windows-20261006/matrices.txt",
           "results/bmd-eight-remaining-windows-20261006/source-control.txt",
           "results/bmd-eight-remaining-windows-20261006/flint-audit.txt",

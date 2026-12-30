@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/bmd-six-moving-coefficient-20261005/claim-spec.json",
-      "bytes": 5144,
-      "sha256": "3acdd5a1e07d8eba395dad8f7de0cc4708d211dbcb2c84de2183cf33d40fd8bd"
+      "bytes": 5124,
+      "sha256": "a11ce364246d940b873e43514242100c47629e69575511727ad0f22f12abbfd8"
     },
     {
       "path": "research/results/bmd-six-moving-coefficient-20261005/direct-control.txt",

@@ -11,7 +11,7 @@
         "id": "lem:subset-feature-inventory",
         "summary": "For the selected-subset PHP base Gamma_I on mn variables, n+1 distinct r-subsets and2r<=D<=floor((n-2)/2), the span of1 and all features t_(a,j)=product_(u in I_a)x_(u,j) modulo C_D has dimension n². Thus any affine representation of all features at holes j<n using free old affine coordinates and R arbitrary polynomial features, with errors in C_D, requires R>=n²-mn-1. For m=O(log n) this exceeds the fixed subquadratic sparse-extension inventory allowance; every one-bit-per-XOR-pair logical restriction preserves the control.",
         "assessment": "Working all-parameter consequence of the explicitly checked subset projection and recovered functional affine-consequence rigidity. Arbitrary feature polynomials are allowed but their use is affine with constant coefficients. Does not obstruct nonlinear/proof-specific transformations or arbitrary instance-changing restrictions. Tiny checks verify encoding only, not the asymptotic rigidity window.",
-        "record": "[Column source collapse](https://kbr.is-a.dev/math-research/#entry-2026-10-09-column-source-collapse)",
+        "record": "[Column source collapse](https://kbr.dev/noemesis/#entry-2026-10-09-column-source-collapse)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "thm:column-source-collapse",
         "summary": "Over binary selected-subset PHP Gamma_I, a finite complete precursor DAG whose inputs use one assigned column's old variables and earlier coefficients from that column, followed by a terminal level affine in old/precursor variables and whole precursor products, transfers a degree-B PC or ordinary NS refutation (B>=2r) at the same degree to functional unary PHP plus one complete old-affine terminal level. All global coefficient maps are affine and every original companion/field cost is retained. For r and B polylog(n) and polynomial terminal inventory, the stored unary-affine endpoint excludes such refutations; m need not be polylog for this positive conclusion.",
         "assessment": "Working explicit composition of the subset projection, existing degree-complete column-state selectors, terminal input replacement and unary-affine endpoint. Shared overlapping column features and arbitrary positive accuracies are allowed; cross-column polynomial precursor dependence and terminal-to-terminal dependence are not. No sparse monomial-size transfer, new local normalizer, unrestricted compiler coverage or full Frege bound is asserted.",
-        "record": "[Column source collapse](https://kbr.is-a.dev/math-research/#entry-2026-10-09-column-source-collapse)",
+        "record": "[Column source collapse](https://kbr.dev/noemesis/#entry-2026-10-09-column-source-collapse)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

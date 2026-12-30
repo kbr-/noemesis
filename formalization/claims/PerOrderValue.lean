@@ -1,6 +1,6 @@
 /-
 Claim: thm:per-order-value-all-dimensions
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-value-all-dimensions
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-value-all-dimensions
 Scope: For all n ≥ 1 and 0 ≤ ℓ < k, the least total degree of P ∈ F_2[x_1,…,x_n] with Hasse
 multiplicity ≥ k at every nonzero point of F_2^n and multiplicity exactly ℓ at the origin is
 Φ(n,k,ℓ) = n + 2ℓ + Σ_{j<n} ⌊(k−ℓ−1)/2^j⌋: such a P of total degree exactly Φ exists, and every such P

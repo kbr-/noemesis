@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Frobenius smoothing and septenary kernel](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-septenary-smoothing)",
+    "record": "[Frobenius smoothing and septenary kernel](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-septenary-smoothing)",
     "label": "Frobenius smoothing and septenary kernel",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-septenary-smoothing",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-septenary-smoothing",
       "tools/bmd_frobenius_smoothing_basis_control_20261005.gp",
       "tools/bmd_seven_septenary_boundary_kernel_20261005.sing",
       "tools/bmd_seven_septenary_smoothing_20261005.gp",

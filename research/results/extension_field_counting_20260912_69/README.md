@@ -1,6 +1,6 @@
 # Multiplicative-order counting and prime-field coordinate degree
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-extension-field-counting)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-extension-field-counting)
 contains the full injection proof, exact function-degree argument, coordinate
 bound, source equation ledger, and proper-domain scope control.
 

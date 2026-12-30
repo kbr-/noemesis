@@ -11,7 +11,7 @@ Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Scope: claims.GenericAffineSubspaceConsequence
 Claim file: claims/GenericAffineSubspaceConsequence.lean
 Claim: thm:generic-affine-subspace-consequence-transfer
-Source: https://kbr.is-a.dev/math-research/#generic-affine-subspace-consequence-transfer
+Source: https://kbr.dev/noemesis/#generic-affine-subspace-consequence-transfer
 Scope: Full indexed theorem over the binary field, for an arbitrary finite variable type, an arbitrary old base containing the Boolean equations, a finite complete one-level affine ENS family of accuracy h ≥ 1, and an arbitrary linear subspace U of polynomials of total degree at most k. The dimension inequality is stated without natural subtraction as dim U ≤ dim(U ⊓ pcSpace F (k(D+1))) + R, where R sums the ordinary restriction bounds over blocks whose input span omits one and has rank above h(k+1). Includes the kernel membership statement, the nonzero-consequence and exclusion corollaries, the uniform rank-threshold bound on R, and emptiness of the high index when h(k+1)+1 exceeds the number of variables. The CNF initial-value bridge and the short-proof control of the source entry are separate remarks and are not covered.
 Declarations: MathResearch.GenericProperHighIndex MathResearch.generic_affine_subspace_consequence MathResearch.generic_affine_subspace_nonzero_consequence MathResearch.generic_affine_subspace_exclusion MathResearch.generic_proper_high_restriction_sum_le MathResearch.generic_proper_high_isEmpty
 $ lake --wfail build claims.GenericAffineSubspaceConsequence

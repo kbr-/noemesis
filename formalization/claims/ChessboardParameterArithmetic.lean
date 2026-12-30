@@ -1,6 +1,6 @@
 /-
 Claim: third-party:chessboard-parameter-arithmetic
-Source: https://kbr.is-a.dev/math-research/#chessboard-parameter-arithmetic
+Source: https://kbr.dev/noemesis/#chessboard-parameter-arithmetic
 Scope: Complete H11 parameter arithmetic for the classical chessboard star-cover proof, including integer degree and empty/one-side boundaries. No homology theorem is asserted.
 Declarations: MathResearch.ThirdParty.chessboardNu_symm MathResearch.ThirdParty.chessboardNu_bounds MathResearch.ThirdParty.chessboardNu_pos MathResearch.ThirdParty.chessboardNu_zero MathResearch.ThirdParty.chessboardNu_one MathResearch.ThirdParty.chessboardNu_ordered_bound MathResearch.ThirdParty.chessboardNu_intersection MathResearch.ThirdParty.chessboardNu_intersection_degree MathResearch.ThirdParty.chessboard_induction_decrease MathResearch.ThirdParty.chessboardNu_stable_range MathResearch.ThirdParty.chessboard_cell_degree_iff MathResearch.ThirdParty.chessboard_degree_vacuous MathResearch.ThirdParty.chessboardNu_base_degree
 -/

@@ -1,6 +1,6 @@
 # Majority profiles and compatible copy layouts
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-majority-profile-layouts)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-majority-profile-layouts)
 contains the full sampling proof, matching algorithm, parameter ledger, and
 conditional NS/PC elimination theorem. The profile hypothesis is not established
 for every source family.
@@ -51,7 +51,7 @@ unmatched ordinary cells are zero. The distinguished row maps to
 `q_j=1-sum_a y_a,j` across column group j+1. The prefix has its standard matching
 images and group-zero columns are zero. The saved matching arrays specify every pi.
 
-The [universal copy theorem](https://kbr-.github.io/math-research/#column-copy-map)
+The [universal copy theorem](https://kbr-.github.io/noemesis/#column-copy-map)
 provides all original-degree base certificates for this combinatorial layout.
 The program does not expand or enumerate the enormous original axiom system.
 Likewise, local statistic images follow from the verified active-row membership

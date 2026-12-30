@@ -1,6 +1,6 @@
 /-
 Claim: third-party:catalan-two-adic-valuation
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#catalan-two-adic-valuation
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#catalan-two-adic-valuation
 Scope: Classical (Alter–Kubota 1973; stated as Theorem 2.1 of Deutsch–Sagan, arXiv:math/0407326):
 the 2-adic valuation of the Catalan number C_n (Mathlib's `catalan`) is s₂(n+1) − 1, i.e.
 v₂(C_n) + 1 = s₂(n+1); hence C_n is odd iff n + 1 is a power of two. Proved here from Kummer's theorem

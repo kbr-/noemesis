@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/common_multiplier_small_inventory_20261016/claim-spec.json",
-      "bytes": 3698,
-      "sha256": "2a74eab2c59040b4c3f2a6f68627433bcb03fa29e8d6b09d55f1c163e3420504"
+      "bytes": 3688,
+      "sha256": "5488033ccacb4259f5a84a1f656c21de74ae199faa8871a74652f772def39dd8"
     },
     {
       "path": "research/results/common_multiplier_small_inventory_20261016/degree_range.json",

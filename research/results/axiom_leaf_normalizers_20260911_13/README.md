@@ -1,6 +1,6 @@
 # Positive-leaf witnesses and triangular PC pruning
 
-11 September 2026. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-axiom-leaf-normalizers)
+11 September 2026. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-axiom-leaf-normalizers)
 contains the complete extraction, transfer proof, and ordinary-PHP accounting.
 The resulting family excludes recognized axiom-boundary proper copies of either
 sign. General proper arguments and interior schema blocks still remain.
@@ -82,6 +82,6 @@ is under `research/provenance/session-records/axiom_leaf_normalizers_20260911_13
 The upper two-input fixture uses the substituted projection argument `not not A0`.
 Its approximation is still a0, but the wrapper prevents flattening the conclusion
 into the outer disjunction. A bare OR argument A0 requires the wider input tuple
-handled in [the following entry](https://kbr-.github.io/math-research/#ports-syntax-clarification).
+handled in [the following entry](https://kbr-.github.io/noemesis/#ports-syntax-clarification).
 The saved polynomial certificates and degree bounds are unchanged; the preceding
 description had left the wrapper unspecified.

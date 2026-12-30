@@ -10,7 +10,7 @@ from claim_reviews import make_review, Evidence
 
 REVISION = 'c289a353136c262e04fe754846ef063144f9acf9'
 DATE = '2026-09-19'
-WEB = 'https://kbr.is-a.dev/math-research/#'
+WEB = 'https://kbr.dev/noemesis/#'
 data = load()
 assert data['schema_version'] == 2
 claims = {c['id']: c for c in data['claims']}

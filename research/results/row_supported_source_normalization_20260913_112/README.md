@@ -1,7 +1,7 @@
 # Direct multilevel row-profile certificates
 
 Full statements and proofs are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-row-supported-source-normalization).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-row-supported-source-normalization).
 The fixture tests the simultaneous profile map and exact ordinary-degree
 certificates. It does not establish a support bound for the full source family.
 

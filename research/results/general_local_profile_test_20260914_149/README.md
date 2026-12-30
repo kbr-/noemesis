@@ -1,6 +1,6 @@
 # A genuine obstruction to universal Boolean-domain normalization
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-Boolean-domain-profile-obstruction)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-Boolean-domain-profile-obstruction)
 contains the full argument. Approximate majority has no nonzero certifying
 polynomial of degree at most its Hamming-ball radius, over any field. A
 polynomial-size three-level evaluation source for that function therefore rules

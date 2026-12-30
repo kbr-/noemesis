@@ -12,20 +12,20 @@
       "note": "Separates total source size from per-reader union convention; proposed pair-space encoding in following analysis is not an established ingredient.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
+          "target": "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
           "sha256": "25d09b02f2946696dbf7be7ca479461e8ea70aa6d9cad64787ae4a08a824d920"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition",
+          "target": "https://kbr.dev/noemesis/#dichotomy-restores-composition",
           "sha256": "eaa0b798b4296e99654822e625b02e5710f4b63a6367bca7bc79e9e8ea1470d8"
         }
       ],
-      "source_fields_sha256": "bd21913a8d45ec9b7659c2d8d3e7d90de17ddbc9d37f42f5fe9e7c5239355dfc"
+      "source_fields_sha256": "4bd8e3aee1d5c5a0ef8c0391bb3d2b963df347ea6117fbca9113a8461d86aff8"
     },
     {
       "position": 781,
@@ -34,15 +34,15 @@
       "note": "Pair-space bijection and A0 averaging bound proved directly; role separation fixes filling rows outside tails.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-setting"
+        "https://kbr.dev/noemesis/#pair-space-setting"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-setting",
+          "target": "https://kbr.dev/noemesis/#pair-space-setting",
           "sha256": "280fe5805478c1a0302007affa2e0af596f01bc03b1963d659c8bebd5a5db28f"
         }
       ],
-      "source_fields_sha256": "01354cdf28af043704d39b3894abceb6a01773836c16d5947b894c4cc96241f5"
+      "source_fields_sha256": "216221867b3a8381ac39992db7d85a741bd6fef466ab56703c26d0a39c59f5f8"
     },
     {
       "position": 782,
@@ -51,20 +51,20 @@
       "note": "Decoder and enumerated family ratio distinguish compact residual rows from slack rows; sparse pinning essential.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#pair-space-tool"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#pair-space-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-encoding",
+          "target": "https://kbr.dev/noemesis/#pair-space-encoding",
           "sha256": "1496e95978e33e6ed442b9f7d0dbbbb1166903e85c640387fd87602e7787901f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-tool",
-          "sha256": "37a97aad1dda65c7b2c1ba58e97c3096e87500d4bbe9ba02c5cad6ca25b2248e"
+          "target": "https://kbr.dev/noemesis/#pair-space-tool",
+          "sha256": "91a4403dc85fbc9c79b258501fc22599cdde1c58a00207db33f97025ed411cfa"
         }
       ],
-      "source_fields_sha256": "3f6c056a5214e6a68cab3a25492d1c634d16b91d856e9cc75157da7b10374830"
+      "source_fields_sha256": "bf4204a52cbe9c5e1fdd28ff03b09c9882a0897a92ca3e85e8d9f235f7eb8fba"
     },
     {
       "position": 783,
@@ -73,15 +73,15 @@
       "note": "Dependency roles established, but H1 exponential avoidance premise is explicitly flagged for coordinator mathematical audit; review does not certify its validity.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-round-bound",
+          "target": "https://kbr.dev/noemesis/#pair-space-round-bound",
           "sha256": "6127a1f418e2b4920c14bfb393c5887d1cee20c094f15b00bbd1745114f97b32"
         }
       ],
-      "source_fields_sha256": "251ba2e06d81fdc5598b4a5fbdf9862df8bc8c06ff1be8c7d4ee050d75bb0c7a"
+      "source_fields_sha256": "5ef8b1dfb4455bdb2260813daa25db37d834c1b9c0afee0a3428a52c5ebd00d1"
     },
     {
       "position": 784,
@@ -90,15 +90,15 @@
       "note": "Shared source owns both conditional composition D and instantiated switching F; flagged H1 affects F via round premise, not automatically D.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-round-bound",
+          "target": "https://kbr.dev/noemesis/#pair-space-round-bound",
           "sha256": "6127a1f418e2b4920c14bfb393c5887d1cee20c094f15b00bbd1745114f97b32"
         }
       ],
-      "source_fields_sha256": "6079a664111a83a4cbdfcd7f018f501f3d6c155a78ba5bbe42a0c9c4c104f9af"
+      "source_fields_sha256": "926d2f4dcf0c1e980ecd43e578446e608843b4f80b7da17c1b3b293cacab1452"
     },
     {
       "position": 785,
@@ -107,15 +107,15 @@
       "note": "Explicit decoder ambiguity/cost analysis identifies missing dense-pinning and two-role coverage; it does not refute conditional sparse theorem.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-obstruction"
+        "https://kbr.dev/noemesis/#pair-space-obstruction"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-obstruction",
+          "target": "https://kbr.dev/noemesis/#pair-space-obstruction",
           "sha256": "8463bae1c72316f01ae50d9cd5dd72b5ad74df9b3785eee1b25bbac432aa047e"
         }
       ],
-      "source_fields_sha256": "c0b57de10c2d69a70e0fb4d887f3eafad435c869eff3cd8f32eb44d088549d88"
+      "source_fields_sha256": "7f565959adcdcf46451c3eccbb54482cf3399391af7f7694eae3b5cf1b7079ca"
     },
     {
       "position": 786,
@@ -124,20 +124,20 @@
       "note": "Own-filling-row pin exclusion preserves matched-pin preference in compact decoder; previous decoder proof is replaced, count retained.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-code",
-        "https://kbr.is-a.dev/math-research/#compact-composition-tool"
+        "https://kbr.dev/noemesis/#compact-composition-code",
+        "https://kbr.dev/noemesis/#compact-composition-tool"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-code",
+          "target": "https://kbr.dev/noemesis/#compact-composition-code",
           "sha256": "b51ed72e0ac381868a2b0c88c33b5b156e148cfb533ada13c28db8fad8dcd5ed"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-tool",
-          "sha256": "494f77e8e57ccf61bff4779f575ca18491fb712ebf8117a427d6667f25aa7358"
+          "target": "https://kbr.dev/noemesis/#compact-composition-tool",
+          "sha256": "54323f2474eebca0e6a7c9e93b30c9873ff381d87181ce7a5be39988abf3eb63"
         }
       ],
-      "source_fields_sha256": "441d4c90a14e38f9032cb177f7f285a72ec5302a3553169905d6a8818ce40cef"
+      "source_fields_sha256": "ad6222e803ba74a9449175b3fc08f976655b1db4e5ab186722f1e638568ddef0"
     },
     {
       "position": 787,
@@ -146,15 +146,15 @@
       "note": "Hypergeometric bounds plus sequential filling exposure with conditional probability at most1/8 prove richness; no blanket permutation-indicator negative-association assertion used.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-richness"
+        "https://kbr.dev/noemesis/#compact-composition-richness"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-richness",
+          "target": "https://kbr.dev/noemesis/#compact-composition-richness",
           "sha256": "6efc9dbc3d2c84592983aab1fc1ad97fc0bf54fe45896a017ab47867087f9e03"
         }
       ],
-      "source_fields_sha256": "51ac794500226e71520d41111f2259b0aee91c611b405aa2f41e2dacd69ec4c9"
+      "source_fields_sha256": "4fbbcb2011a5707d7bfbad9429185654a9fa259549642896dcb10079199930b6"
     },
     {
       "position": 788,
@@ -163,20 +163,20 @@
       "note": "Main theorem is conditional on p_R; restoration clauses import specific recorded bounds and inherit any unresolved premise in those bounds.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
+          "target": "https://kbr.dev/noemesis/#compact-composition-theorem",
           "sha256": "67eff10ecd701b18142d5ebfeef4d5e8fb74c48bf841a882729730a116239757"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-remaining",
+          "target": "https://kbr.dev/noemesis/#compact-composition-remaining",
           "sha256": "aae7c5b00199a1e35eb95f9c4631b131db1482ea0a3b0c52d2d100cc65868ded"
         }
       ],
-      "source_fields_sha256": "744c4941c7e8d7c815a31b84d231b586a367dc861728ab48b8b6a8dd411fef0f"
+      "source_fields_sha256": "e0e2f88aa43e1b32d6933c708d498d0f62e8c1e8feefda84823903159bfa43dc"
     },
     {
       "position": 789,
@@ -185,15 +185,15 @@
       "note": "Analytic dense-cube and two-role code-status obstructions delimit own-row rule, without disproving alternative trees.",
       "next_action": null,
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "evidence_hashes": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-remaining",
+          "target": "https://kbr.dev/noemesis/#compact-composition-remaining",
           "sha256": "aae7c5b00199a1e35eb95f9c4631b131db1482ea0a3b0c52d2d100cc65868ded"
         }
       ],
-      "source_fields_sha256": "9473c948783f5f90b34616a49e7313bd0968ea0b8420c69c33a4e08c8de155a3"
+      "source_fields_sha256": "79a100af5121bc363d5a6c7558d703f817a2aad8eaf134880fd6c10588b40057"
     }
   ],
   "relationships": [
@@ -212,8 +212,8 @@
       "type": "depends_on",
       "scope": "Uses heavy-term dichotomy proof with single-label heavy rows and pin-free light lemma; not an out-of-range invocation of its literal width statement.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -238,8 +238,8 @@
       "type": "cites",
       "scope": "Explains why existing per-reader switching restoration still needs composition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -264,8 +264,8 @@
       "type": "cites",
       "scope": "Same per-reader versus total-size limitation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -290,8 +290,8 @@
       "type": "cites",
       "scope": "Window comparison only.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-lemma",
-        "https://kbr.is-a.dev/math-research/#dichotomy-restores-composition"
+        "https://kbr.dev/noemesis/#dichotomy-restores-lemma",
+        "https://kbr.dev/noemesis/#dichotomy-restores-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -316,7 +316,7 @@
       "type": "depends_on",
       "scope": "Supplies complete-term rule and disjoint trigger pairs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-setting"
+        "https://kbr.dev/noemesis/#pair-space-setting"
       ],
       "review_status": "reviewed",
       "review": {
@@ -341,7 +341,7 @@
       "type": "depends_on",
       "scope": "Supplies admissibility/functional annihilation at hole-query and dead nodes.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-setting"
+        "https://kbr.dev/noemesis/#pair-space-setting"
       ],
       "review_status": "reviewed",
       "review": {
@@ -366,7 +366,7 @@
       "type": "cites",
       "scope": "Uses reader setting only, not its probabilistic round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-setting"
+        "https://kbr.dev/noemesis/#pair-space-setting"
       ],
       "review_status": "reviewed",
       "review": {
@@ -391,8 +391,8 @@
       "type": "depends_on",
       "scope": "Uses fixed-S pair space and compact residual-row count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#pair-space-tool"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#pair-space-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -417,8 +417,8 @@
       "type": "depends_on",
       "scope": "Reuses sparse pinned-label richness argument with global excluded set.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#pair-space-tool"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#pair-space-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -443,8 +443,8 @@
       "type": "refines",
       "scope": "Narrows extension-encoding limitation to encodings that move arbitrary slack residual rows.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#pair-space-tool"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#pair-space-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -469,7 +469,7 @@
       "type": "depends_on",
       "scope": "Transfers H1\u2013H3 proof to pair space, including its heavy-host avoidance premise.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -494,7 +494,7 @@
       "type": "depends_on",
       "scope": "Disjoint trigger-pair argument converts matching counts into rounds.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -519,7 +519,7 @@
       "type": "depends_on",
       "scope": "Uses activated union matching-tail count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -544,7 +544,7 @@
       "type": "depends_on",
       "scope": "A0 transfers averaged pair-space event to uniform compact restriction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -569,7 +569,7 @@
       "type": "depends_on",
       "scope": "Supplies injective encoding and count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -594,7 +594,7 @@
       "type": "depends_on",
       "scope": "Supplies p_R for unconditional Theorem F only; Theorem D accepts an independently supplied round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-round-bound"
+        "https://kbr.dev/noemesis/#pair-space-round-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -619,7 +619,7 @@
       "type": "obstructs",
       "scope": "Dense pinned cubes make code label occupancy ambiguous.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-obstruction"
+        "https://kbr.dev/noemesis/#pair-space-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -644,7 +644,7 @@
       "type": "cites",
       "scope": "Total-size dichotomy remains a separate fallback.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-obstruction"
+        "https://kbr.dev/noemesis/#pair-space-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -669,7 +669,7 @@
       "type": "cites",
       "scope": "Two-role own-pin exclusion device is mentioned as an untransferred repair.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-obstruction"
+        "https://kbr.dev/noemesis/#pair-space-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -694,8 +694,8 @@
       "type": "depends_on",
       "scope": "Uses same pair space and A0 setting.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-code",
-        "https://kbr.is-a.dev/math-research/#compact-composition-tool"
+        "https://kbr.dev/noemesis/#compact-composition-code",
+        "https://kbr.dev/noemesis/#compact-composition-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -720,8 +720,8 @@
       "type": "depends_on",
       "scope": "Reuses exact family-ratio counting, replacing slack decoder by compact tree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-code",
-        "https://kbr.is-a.dev/math-research/#compact-composition-tool"
+        "https://kbr.dev/noemesis/#compact-composition-code",
+        "https://kbr.dev/noemesis/#compact-composition-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -746,8 +746,8 @@
       "type": "refines",
       "scope": "Changes encoded tree and valid-code rule.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-code",
-        "https://kbr.is-a.dev/math-research/#compact-composition-tool"
+        "https://kbr.dev/noemesis/#compact-composition-code",
+        "https://kbr.dev/noemesis/#compact-composition-tool"
       ],
       "review_status": "reviewed",
       "review": {
@@ -772,7 +772,7 @@
       "type": "applies",
       "scope": "Supplies enough valid own-row code labels for that decoder.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-richness"
+        "https://kbr.dev/noemesis/#compact-composition-richness"
       ],
       "review_status": "reviewed",
       "review": {
@@ -797,8 +797,8 @@
       "type": "depends_on",
       "scope": "A0 averaging transfers compact-event bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -823,8 +823,8 @@
       "type": "depends_on",
       "scope": "Compact injective code/count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -849,8 +849,8 @@
       "type": "depends_on",
       "scope": "Own-row richness.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -875,8 +875,8 @@
       "type": "depends_on",
       "scope": "Instantiates p_R for size corollary, conditional on round bound validity.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -901,8 +901,8 @@
       "type": "depends_on",
       "scope": "Instantiates crowded-reader round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -927,8 +927,8 @@
       "type": "depends_on",
       "scope": "Instantiates few-light-row round bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -953,8 +953,8 @@
       "type": "depends_on",
       "scope": "Transfers round bounds to complete-term tree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -979,8 +979,8 @@
       "type": "supersedes",
       "scope": "Compact tree removes need for earlier slack-tree round transfer; conditional pair-space technique retained.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-theorem",
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-theorem",
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1005,7 +1005,7 @@
       "type": "obstructs",
       "scope": "Dense cube leaves no valid labels under own-row condition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1030,7 +1030,7 @@
       "type": "obstructs",
       "scope": "Two-role moved rows can alter own-pin status.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-composition-remaining"
+        "https://kbr.dev/noemesis/#compact-composition-remaining"
       ],
       "review_status": "reviewed",
       "review": {

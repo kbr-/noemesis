@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/affine_mixed_moment_interface_20260913_88/README.md",
-      "bytes": 6720,
-      "sha256": "38c7af0349b886575b9a3bcb4940796f8d234f8fd50289a92f09ac6158cefe1b"
+      "bytes": 6715,
+      "sha256": "3cf66900d072cee1d81de4a1801e49fcec1334dd2ae1df152bd05d1751df6a66"
     },
     {
       "path": "research/results/affine_mixed_moment_interface_20260913_88/square-pairs-N11.jsonl",
@@ -29,7 +29,7 @@
     {
       "path": "research/results/quadratic_relative_kernel_20260913_87/provenance.json",
       "bytes": 1263,
-      "sha256": "c2fe987914c1cddac4f8f088bb7cc9adfbde191f3f6a152ed8f9ca368364cae8"
+      "sha256": "552c7a11858f890d96aea856034e34252a2f918aa9332d20b2765e192cdcc40a"
     },
     {
       "path": "research/tools/binary_php.hpp",

@@ -1,7 +1,7 @@
 # Addendum: the generic avoidance bound fails at arbitrarily large sizes
 
 Status: exact analytic refutation of the generic bound in
-[pinned-class-reduction](https://kbr.is-a.dev/math-research/#pinned-class-reduction),
+[pinned-class-reduction](https://kbr.dev/noemesis/#pinned-class-reduction),
 compatible with the recorded random-flat parameters. This strengthens the
 small fixture in `AUDIT.md`; it does not change its dense-label verdict.
 
@@ -28,7 +28,7 @@ an exact inequality, without an asymptotic error term.
 
 ## Compatibility with the actual restriction family
 
-The [random-flat definition](https://kbr.is-a.dev/math-research/#random-flat-preservation)
+The [random-flat definition](https://kbr.dev/noemesis/#random-flat-preservation)
 has `n=2^ell` labels, an affine flat Q of size `N=2^ell_2`, `N+1` residual rows,
 and a uniform bijection of the `n-N` remaining rows onto the labels outside Q.
 Whenever `1<=ell_2<ell`, both n and N are even and
@@ -38,7 +38,7 @@ Whenever `1<=ell_2<ell`, both n and N are even and
 is a positive even integer. The counterexample therefore applies for every such
 parameter pair. In particular it applies along arbitrarily large n with N a
 power-of-two polylogarithmic parameter, as allowed by the surrounding
-[window-height discussion](https://kbr.is-a.dev/math-research/#window-height-budget).
+[window-height discussion](https://kbr.dev/noemesis/#window-height-budget).
 No small-n exception is needed.
 
 Fix one admissible Q_0 and one residual row set R'_0 before drawing the matching.

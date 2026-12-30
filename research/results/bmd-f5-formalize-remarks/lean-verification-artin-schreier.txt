@@ -11,7 +11,7 @@ Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Scope: claims.ArtinSchreierSeries
 Claim file: claims/ArtinSchreierSeries.lean
 Claim: lem:artin-schreier-additive-root
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#artin-schreier-additive-root
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#artin-schreier-additive-root
 Scope: Over F_2 = ZMod 2, the power series A = Σ_{s≥0} Y^(2^s) (coefficient 1 exactly at the powers of
 two) solves the Artin–Schreier equation A² + A = Y in F_2[[Y]], and its truncation below degree 2^K is
 the partial sum x̂_K(Y) = Σ_{s<K} Y^(2^s), which satisfies x̂_K² + x̂_K = Y + Y^(2^K).

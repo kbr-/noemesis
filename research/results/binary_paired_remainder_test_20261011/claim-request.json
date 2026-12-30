@@ -11,7 +11,7 @@
         "id": "lem:paired-row-residual-kernel",
         "summary": "Over a binary Boolean degree-D pseudoideal, let q_i be affine, g_i=Hq_i+r_i, g'_i=(1+H)q_i+r_i, deg H+1<=delta and deg r_i<=delta. For deg w<=b, U<=V_K and W=wq_1, if b+K+2delta+2<=D, the stacked actual errors after selecting input position one in each block have the same kernel and rank as f -> ([Wf(r_i+q_i r_1)])_i. Both maps factor through [WU]. Taking q_1=1,r_1=0,q_i=0 embeds an arbitrary residual tuple, including source-shaped tuples at their supplied encoding cost. Even unit-free parents (x,z),(1+x,z), with w=z, have full selected-row rank but zero error after choosing position two. No contraction or impossibility of optimized row choices follows.",
         "assessment": "Working paid Boolean-identity and bounded-closure proof, passed by one fresh medium reviewer including the unit-free optimized-choice control. The exact residual description is not a source-size estimate. Original arity, encoding, accuracy, earlier maps and proof replay remain charged separately.",
-        "record": "[Paired remainder test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-paired-remainder-test)",
+        "record": "[Paired remainder test](https://kbr.dev/noemesis/#entry-2026-10-11-paired-remainder-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "cor:complementary-parent-target-collapse",
         "summary": "For any old binary Boolean system Gamma, r>=1 and h>=2, retain complete accuracy-h bottom blocks on (1+y_i,1+x) and (1+y_i,x), with genuine products P_i,R_i and retained base Gamma_0. For the parent tuples G_+=(y_i+P_i) and G_-=(y_i+R_i), any old Q in both degree-C NS consequence spaces of Gamma_0+G_+ and Gamma_0+G_-, C>=2h+1, is an old Gamma consequence through C+1; likewise for PC. A coherent constant bottom map sends the products to y_i x and y_i(1+x), and selector multiplication glues the two proofs. Nevertheless selecting input one in both parents gives weighted companion normalization with W=y_1 through degree five, conditional on old survival, and full original replay at D>=B+1, B>=max(old width,2h^2+3h). The universal common-target demand fails; no general companion-normalization impossibility or Frege lower bound is asserted.",
         "assessment": "Working application of the recorded selector case split with an explicit genuine two-level source realization. The sole medium reviewer passed the complete degrees, positive control, nonvacuity and title scope. The displayed C threshold is conservative. The result does not claim every small proof contains this fragment or exclude proof-specific common targets.",
-        "record": "[Pivot mixture test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-pivot-mixture-test)",
+        "record": "[Pivot mixture test](https://kbr.dev/noemesis/#entry-2026-10-11-pivot-mixture-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,7 +159,7 @@
         "id": "cor:paired-parent-normalization",
         "summary": "Binary proper old Boolean J_D with unsatisfiable Gamma including old Boolean axioms, degree<=u>=2 and surviving w0 degree<=b0: for delta>=1,h>=delta,k>=0,B>=max(u,2h^2+3h),b0+delta*B+2delta<=D, select two disjoint delta-coordinate literal bottoms from the w0-free cube and any 2k further literal bottoms of width<=delta with arbitrary outside support. Complete accuracy-h parents on V+MU, U=(Pa,Ps,Pt),V=(Pb,Pt,Ps), for any finite family of binary alternating matrices M, have one degree-delta old-only coefficient map and surviving weight w0ab, transferring original degree-B PC/NS old targets through b0+delta*B+2delta. Thus no degree-B refutation; parent count is absent.",
         "assessment": "Working application of the semantic common-weight replay with literal alternating cancellation, full original field/companion certificates and weighted free-coordinate survival. Exact Singular controls cover all1024 alternating5x5 matrices at delta=h=4,k=2 with11291 checks and two negative controls. A source-shaped special family, not arbitrary compiler coverage, and no new general transfer principle or independent novelty claim.",
-        "record": "[Paired parent normalization](https://kbr.is-a.dev/math-research/#entry-2026-10-09-paired-parent-normalization)",
+        "record": "[Paired parent normalization](https://kbr.dev/noemesis/#entry-2026-10-09-paired-parent-normalization)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -234,7 +234,7 @@
         "id": "cor:factored-batch-removal",
         "summary": "In a binary Boolean degree-D pseudoideal with surviving degree-b w, M old tuples g_ai=H_a q_ai literally, deg H_a<=a0>=0, deg q_ai<=d>=1, d<=K<=v and t>=1, let eta=N_v(K-d)/(2N_v(K)). If M(1-eta)^t<1, b+K+(t+1)(a0+d)<=D and original accuracies>=t, one common f of degree<=K survives after w and constant rows at original positions kill all weighted actual companions and fields. Factor survival is unnecessary. Full original replay also requires b+K+B<=D and old-base inclusion or all earlier weighted generator memberships, including old axioms, with their preservation costs.",
         "assessment": "Recovered complete composition of single-branch weighted approximation on residual tuples with the previously proved factored-prefix identity. Residual degree governs rate; original factor/input degrees stay in comparison and source replay. Literal binary factorization is a supplied hypothesis, not automatic for arbitrary mixtures.",
-        "record": "[Factored batch rate](https://kbr.is-a.dev/math-research/#entry-2026-10-09-factored-batch-rate)",
+        "record": "[Factored batch rate](https://kbr.dev/noemesis/#entry-2026-10-09-factored-batch-rate)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

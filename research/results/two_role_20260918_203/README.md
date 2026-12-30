@@ -1,6 +1,6 @@
 # Complete-term rule: round-trip checks with two-role rows
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-complete-term-rule) records the
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-complete-term-rule) records the
 results. Exact enumeration of the slack family (10080 restrictions per run, `--L 3 --L2 1 --e 3`) with
 `research/tools/check_mixed_term_encoding.py`, which gained `--rule complete`: the heavy round (pigeon,
 then hole unless the pigeon took it) comes first and the current term's uncovered tail rows are queried

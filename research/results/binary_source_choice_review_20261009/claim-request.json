@@ -11,7 +11,7 @@
         "id": "cor:weighted-restriction-cube",
         "summary": "Over any field, for a degree-D Boolean pseudoideal containing an unsatisfiable multilinear old family Gamma, surviving degree-b weight w and R=D-b>=u=max(2,max degree Gamma), some R-1 old coordinates have all their monomials linearly independent after multiplication by w. Hence h_w(k)>=sum_{j<=k} binom(R-1,j) through k<=R-1. Every pin on t selected coordinates survives as w times its indicator; if t<=R-u, the restricted family has no ordinary PC refutation through R-t. Unreduced product ceilings and original width are paid.",
         "assessment": "Reviewed weighted application of the near-half source-owned truncated-kernel theorem at caf21f9d4, with full source excerpt preserved and ownership not duplicated. The selected coordinate set depends on w and J_D. All pins survive at the charged cutoff, but no random-coordinate distribution, source simplification or unrestricted full Boolean module is supplied. Ordinary NS exclusion follows by same-degree PC simulation.",
-        "record": "[Source-choice review and weighted restriction cube](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-choice-review)",
+        "record": "[Source-choice review and weighted restriction cube](https://kbr.dev/noemesis/#entry-2026-10-09-source-choice-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -104,7 +104,7 @@
       },
       "scope": "Applies the source-owned near-half theorem at pinned caf21f9d4 to the weighted kernel through R=D-b; the external endpoint avoids duplicating claim ownership in this isolated checkout.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-choice-review"
+        "https://kbr.dev/noemesis/#entry-2026-10-09-source-choice-review"
       ],
       "review_status": "reviewed",
       "review": {

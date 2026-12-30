@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/chessboard_marginal_extension_20260912_78/README.md",
-      "bytes": 3058,
-      "sha256": "612f82add3d75ff43d0e77a5873e917875fe3a91c8e99805da525a6daccf7ced"
+      "bytes": 3053,
+      "sha256": "6d9c083b6cf82123ff184fcac79cf6c75d7fe895a9e019c1117f7a9ff0213007"
     },
     {
       "path": "research/results/chessboard_marginal_extension_20260912_78/sources.json",
@@ -29,7 +29,7 @@
     {
       "path": "research/results/residual_covariance_designs_20260912_77/provenance.json",
       "bytes": 1069,
-      "sha256": "98f1acf5f3393375ed0fb4df8cbdfe8e29b4dcb49b753abe8943cd68bd18291f"
+      "sha256": "964484e0e727a0142787453c15c7755e4c785f249538c5a28b1efc95a6fe9ed3"
     }
   ],
   "session": "chessboard_marginal_extension_20260912_78"

@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "research/results/binary_leaf_cleanup_20261015/claim-report.json",
-      "bytes": 7218,
-      "sha256": "fb805c1adb6d9e74759be4a66c5e5dce74bafa6bc9e9a68dac9ad5a238519f56"
+      "bytes": 7213,
+      "sha256": "b5e459ef6a3e0f04d0c20d13e22c6fcace5d8a16f01c8f26e03b978181e7187a"
     },
     {
       "path": "research/results/binary_leaf_cleanup_20261015/claim-request.json",
-      "bytes": 40517,
-      "sha256": "b01d0a87f085e8d8de1e479cd2bfb0381d80086d1c3303fbd15866d63aeba969"
+      "bytes": 40317,
+      "sha256": "1f93a8d5d6f192305d85a7c66e2086c2c770c45dabecff203cc0910ae7518601"
     },
     {
       "path": "research/results/binary_leaf_cleanup_20261015/claim-spec.json",
-      "bytes": 5483,
-      "sha256": "5657c127ac5f20d2ae5ff0820a72f1d49c15ee5f79642274ff9bc5adc01e420e"
+      "bytes": 5473,
+      "sha256": "0f093e983c78305eb8653f89c7e035dc976f3429062e3a5b6b2079afb706ed24"
     },
     {
       "path": "research/results/binary_leaf_cleanup_20261015/comparison-excerpts.txt",
@@ -38,8 +38,8 @@
     },
     {
       "path": "research/results/binary_leaf_cleanup_20261015/dependency-statements.html",
-      "bytes": 7777,
-      "sha256": "de4025d72ab94a8142eafe88d65b7a8e600c904147f662b875aabfb023377217"
+      "bytes": 7737,
+      "sha256": "9b432d11342455c0e08b1e57c3aca0cd7870c4585114e78bd7d5c86636c9a1da"
     },
     {
       "path": "research/results/binary_leaf_cleanup_20261015/dependency-tree.html",

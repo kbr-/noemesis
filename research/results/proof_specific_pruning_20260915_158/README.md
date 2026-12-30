@@ -1,6 +1,6 @@
 # Pruning reuse and matrix normalization controls
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-pruning-reuse-and-matrix-control)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-pruning-reuse-and-matrix-control)
 records the audit and full matrix arguments.
 
 ## Reused pruning results

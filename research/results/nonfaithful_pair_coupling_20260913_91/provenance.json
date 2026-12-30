@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/nonfaithful_pair_coupling_20260913_91/README.md",
-      "bytes": 6129,
-      "sha256": "ce5db5863964707233ed364271b75b9b91d9fe045cd87ef8b65cbfa8227f56f9"
+      "bytes": 6124,
+      "sha256": "ae5e0d522b3fe1f21b95f9ed7ba3ffc4a50721cabc9fbfaa4f2f2ab3ca949a4d"
     },
     {
       "path": "research/results/nonfaithful_pair_coupling_20260913_91/column-family-checks.jsonl",
@@ -19,7 +19,7 @@
     {
       "path": "research/results/quadratic_source_relations_20260913_90/provenance.json",
       "bytes": 1703,
-      "sha256": "854ba394a1e94d8df9ee0bb381bcb3c54f70522e3bf840c6ad2ec05d870c4538"
+      "sha256": "e12cff2de3a1b7996e6bd2414958a398e2056606d2ae84eacfec0b0b6b7177d5"
     },
     {
       "path": "research/results/quadratic_source_relations_20260913_90/rectangle-checks.jsonl",

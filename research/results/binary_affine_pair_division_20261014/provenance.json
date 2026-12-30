@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_affine_pair_division_20261014/claim-spec.json",
-      "bytes": 5334,
-      "sha256": "91289fd71a2a2affb282d2278a8dfee82e14abf69d8ccef5865107302e1cbb62"
+      "bytes": 5324,
+      "sha256": "a6b367f407a8e73bb2834b895e45f275a1738c64a1a4ed9e1248726fe127f13a"
     },
     {
       "path": "research/results/binary_affine_pair_division_20261014/entry.html",
@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/binary_affine_pair_division_20261014/registry-report.json",
-      "bytes": 7688,
-      "sha256": "3f3353205aa62f5b797447ef6f087e4779ffca65dcba8932dea0491c222eba0a"
+      "bytes": 7683,
+      "sha256": "13f9e3c7d2ead1e5aab47cd35aeceee386eb7d222118ef739264e5cca20430ea"
     },
     {
       "path": "research/results/binary_affine_pair_division_20261014/review.txt",

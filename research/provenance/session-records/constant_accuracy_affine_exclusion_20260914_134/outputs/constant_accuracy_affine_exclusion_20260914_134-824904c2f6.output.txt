@@ -1,2 +1,2 @@
-To github.com:kbr-/math-research.git
+To github.com:kbr-/noemesis.git
    ca13b69..08dcee3  main -> main

@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Neck window theorem](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-neck-window-theorem)",
+    "record": "[Neck window theorem](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-neck-window-theorem)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-neck-window-theorem",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20260929-g/provenance.json"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-neck-window-theorem",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20260929-g/provenance.json"
     ],
     "label": "Neck window theorem"
   },

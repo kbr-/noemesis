@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_prefix_persistence_20261014/claim-spec.json",
-      "bytes": 3458,
-      "sha256": "05815bd58a7996ec863c81c702e0882b385c63de66744ea5e02deb22f0cb4660"
+      "bytes": 3448,
+      "sha256": "2a510cbf2ab28ac89e705764d5f475c316ba642dd638008aad53bb6cf8a9d21a"
     },
     {
       "path": "research/results/binary_prefix_persistence_20261014/review.txt",

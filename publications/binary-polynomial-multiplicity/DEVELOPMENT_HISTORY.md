@@ -5,7 +5,7 @@ polynomial multiplicities](whitepaper.pdf), including the role of AI assistance.
 background rather than mathematical prerequisites.
 
 The note arose within **Noemesis**, my research project on lower bounds in
-proof complexity. The project maintains a public [research notebook](https://kbr.is-a.dev/math-research/):
+proof complexity. The project maintains a public [research notebook](https://kbr.dev/noemesis/):
 a dated working record of arguments, literature comparisons, unsuccessful
 approaches and reviews. It also contains a summary of the project's current
 mathematical position. Notebook entries are working research records, not
@@ -24,7 +24,7 @@ multiplicity Schwartz–Zippel lemma of Dvir, Kopparty, Saraf and Sudan.
 
 This deduction is independent of the project's earlier results: it uses only
 the published question and the standard lemma. The notebook's
-[full deduction and source-version comparison](https://kbr.is-a.dev/math-research/#binary-multiplicity-cover-question)
+[full deduction and source-version comparison](https://kbr.dev/noemesis/#binary-multiplicity-cover-question)
 records the observation and its scope. A subsequent bounded web search found
 no public correction or acknowledgement of this particular implication; that
 search does not establish priority or exclude prior knowledge.

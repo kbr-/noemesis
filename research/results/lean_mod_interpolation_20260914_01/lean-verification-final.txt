@@ -10,7 +10,7 @@ Dependency: batteries 3b4ce082a2051785ac99f899a50c55d43b6d9c28
 Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Claim file: claims/ModInterpolation.lean
 Claim: lem:mod-interpolation
-Source: https://kbr.is-a.dev/math-research/#mod-pruned-polynomial
+Source: https://kbr.dev/noemesis/#mod-pruned-polynomial
 Scope: Full interpolation identity, zero case p = 2, and joint total-degree bound p - 3 for p ≥ 3; generalized to every nontrivial commutative coefficient ring and every natural number p ≥ 3. Does not formalize the surrounding MOD axiom certificate or source substitution.
 Declarations: MathResearch.mod_interpolation MathResearch.mod_interpolation_two
 $ lake --wfail build

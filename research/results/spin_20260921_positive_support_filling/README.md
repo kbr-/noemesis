@@ -2,7 +2,7 @@
 
 These are exact F2 computations on a satisfiable Boolean-domain system, not PHP.
 The full symbolic proof is in notebook entry
-[heterogeneous-helper-review](https://kbr.is-a.dev/math-research/#entry-2026-09-21-heterogeneous-helper-review).
+[heterogeneous-helper-review](https://kbr.dev/noemesis/#entry-2026-09-21-heterogeneous-helper-review).
 
 Two independent accuracy-two blocks P,Q have inputs x_1,...,x_r and all
 companions x_i P,x_i Q. Their original companion degree is five. Every variable

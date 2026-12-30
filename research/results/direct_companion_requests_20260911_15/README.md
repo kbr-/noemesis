@@ -1,6 +1,6 @@
 # Direct companion requests and the cost of normalizers
 
-11 September 2026. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-direct-companion-requests)
+11 September 2026. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-direct-companion-requests)
 contains the general NS normalization obstruction, its pebbling consequence,
 and all proofs of the small path tradeoff. These are controls on a proposed
 normalization inference; they do not prove a lower bound for our PHP problem.

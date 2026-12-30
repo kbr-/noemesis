@@ -4,7 +4,7 @@
   "status_reviews": [
     {
       "id": "thm:bipartite-full-column-switching",
-      "source_fields_sha256": "c2fd8c135c7688fc9c74978f486ce254f91ea2a3724c8ad3e3a7c120d1ff9821",
+      "source_fields_sha256": "62111a59d658d1c781f94936778e75e3133b27a4a6f5fe04fb9291ea967496b7",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -13,23 +13,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bipartite-theorem",
+          "target": "https://kbr.dev/noemesis/#bipartite-theorem",
           "sha256": "b18107b61b4463ad5ee4a9508c9179695b95f0518b3f3549e08df3c955f3c5af"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -37,7 +37,7 @@
     },
     {
       "id": "thm:two-tier-column-switching",
-      "source_fields_sha256": "ae2625db04150dc02dffef60086239649eebb2b654bcdc010777ff30381c327e",
+      "source_fields_sha256": "62f53258ed78071df3a6e751e54a13c7b73a80630ba5f517ad1af6ed20e23e9a",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -46,23 +46,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-tier-theorem",
+          "target": "https://kbr.dev/noemesis/#two-tier-theorem",
           "sha256": "fece624ab0ecbd46b1bd6a97cbc4b87e73c89c9110b84680de2535e313e2e300"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -70,7 +70,7 @@
     },
     {
       "id": "thm:activation-bounded-column-switching",
-      "source_fields_sha256": "22644e185ba0feec86596e874c4cf0c16ba90da6482f12017cc1cfe35ee9153a",
+      "source_fields_sha256": "39629e3cc67c05760a7b09c585e09677053c789b967d0bc32c5bb3f777a9deb6",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -79,23 +79,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#activation-bounded-theorem",
+          "target": "https://kbr.dev/noemesis/#activation-bounded-theorem",
           "sha256": "f7cf1955fddaf5b0f0f924a48427c1ef78206b6a0fc240192d50d3224e8450bd"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -103,7 +103,7 @@
     },
     {
       "id": "thm:row-spread-column-switching",
-      "source_fields_sha256": "9ff7d84f8a5e83b6cb8f6983c0c8d9b7c28b38ca15cc7bd1743931f4e2243c35",
+      "source_fields_sha256": "f5c25c48915b7d742f8fc8c8e94b61510f1053937406848c47c521ed00002b50",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -112,23 +112,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-spread-theorem",
+          "target": "https://kbr.dev/noemesis/#row-spread-theorem",
           "sha256": "3ee85d838a69f8ce63f0b58c39a7c55404ff805117abaa0c9f05c2389529a7d2"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -145,27 +145,27 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#srf-theorem",
+          "target": "https://kbr.dev/noemesis/#srf-theorem",
           "sha256": "83fae863898053b0500cffcdafc9e5cdfa4523fe2b9e300af76a3e4d7fe50147"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
+          "target": "https://kbr.dev/noemesis/#adaptive-rule-gap",
           "sha256": "4c7a4c631c8a1c59e05e9b17f49088182ef40d4bc78c596f472f54e05a53d678"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
+          "target": "https://kbr.dev/noemesis/#both-endpoints-rule",
           "sha256": "21e7d08a82096e05e4f2124e966cd689fe97da4abcb71c9825ec89f408f59570"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -173,7 +173,7 @@
     },
     {
       "id": "thm:pattern-bounded-switching",
-      "source_fields_sha256": "48bea7787d8372810a1e023300d0fe86663065bea6552ba6e8431b71c63befc4",
+      "source_fields_sha256": "12f31e817d6e28a01dc661627768d37f22dbd98f073a5202a0d186008fb7d319",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -182,19 +182,19 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
+          "target": "https://kbr.dev/noemesis/#pattern-bounded-theorem",
           "sha256": "44a5b9747176bde39b8ab954b17558cd3fc38fe2a98a6a4a651c72df933bf478"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -202,7 +202,7 @@
     },
     {
       "id": "thm:multirow-mass-switching",
-      "source_fields_sha256": "4802b5a70969007f34249d6ce53af5bb204a658b8d9240a80cca205539cea7ca",
+      "source_fields_sha256": "8c7d0e7d51a9af4175c6964bbbeeb14e90334709189024db534aa0df3245b853",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -211,23 +211,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
+          "target": "https://kbr.dev/noemesis/#multirow-mass-theorem",
           "sha256": "7d6227f68e0d060206e5eae440e211a766cbe6e3cc56d8eedaca43c535d492bd"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -235,7 +235,7 @@
     },
     {
       "id": "cor:multirow-size-switching",
-      "source_fields_sha256": "33ba4bd9af539a7ec7ffe9b03df5d00797034892125e0fd2d0706b71d8f2cc42",
+      "source_fields_sha256": "d95537f57edf1ccb1c62c6b73040824292db8a6547b1d83d1b5b09128914fe0e",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -244,27 +244,27 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#multirow-size-corollary",
+          "target": "https://kbr.dev/noemesis/#multirow-size-corollary",
           "sha256": "8f1b408df428b0dc568805eb2504fbe56ea2a14618dcac2cf2caadf99c3177b2"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
+          "target": "https://kbr.dev/noemesis/#multirow-mass-theorem",
           "sha256": "7d6227f68e0d060206e5eae440e211a766cbe6e3cc56d8eedaca43c535d492bd"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -272,7 +272,7 @@
     },
     {
       "id": "thm:few-light-rows-switching",
-      "source_fields_sha256": "547f5051720547ba1aec02bb96a862213f4d0838a0d25162aa5bd7d9cd37c77d",
+      "source_fields_sha256": "fc6f56784ddf9e65a7d7878f6c4b2f2f74b2e6800f4a228c6c38ed4993642856",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -281,23 +281,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#few-rows-theorem",
+          "target": "https://kbr.dev/noemesis/#few-rows-theorem",
           "sha256": "b718d9c8cbf155112d786ff0d56eddc80ca0d72cca43b314e21b86d5252d1629"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -305,7 +305,7 @@
     },
     {
       "id": "thm:crowded-rows-exposed-switching",
-      "source_fields_sha256": "f55fdebfde99beb6d5e99314cdd3fb231fcf341a85f67dd5fecdf1d02e4b4f2f",
+      "source_fields_sha256": "74fbd45250d2946311a01f39e996c54b9b4aab0651b75bbd5786f720a61792d1",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -314,23 +314,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#crowded-theorem",
+          "target": "https://kbr.dev/noemesis/#crowded-theorem",
           "sha256": "1086096b40c1cf53f43ca616eaa5c4a1d91f83bad2a0e24727c2a4a25b14069d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -338,7 +338,7 @@
     },
     {
       "id": "cor:crowded-size-switching",
-      "source_fields_sha256": "25adde6ba121b9cb8089e42594ff913bf35d114bed2cb7bc8ed26da44f72d297",
+      "source_fields_sha256": "53c100186fd1e39296a289e84baa705cd7fbb96c6e736b69f34ee0cd47354468",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -347,27 +347,27 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#crowded-size-corollary",
+          "target": "https://kbr.dev/noemesis/#crowded-size-corollary",
           "sha256": "a79d7999c5cda160a5cf0c462020f623946d20062eaad381a06cf4b837b1ec2f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#crowded-theorem",
+          "target": "https://kbr.dev/noemesis/#crowded-theorem",
           "sha256": "1086096b40c1cf53f43ca616eaa5c4a1d91f83bad2a0e24727c2a4a25b14069d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -375,7 +375,7 @@
     },
     {
       "id": "thm:two-role-few-rows-switching",
-      "source_fields_sha256": "94e9abf073f2a938eaafd48ce739c39e02004a5e54a660627d85de4655320ecb",
+      "source_fields_sha256": "b418a88eb7fb140754c8f3fc60c957eaef685cf4c6cf82369cc8acf17e74d55b",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -384,23 +384,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
+          "target": "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
           "sha256": "362512e145c1c217d6bd9756c58401d256dcfa279f5408f184868af5cd822ef6"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -408,7 +408,7 @@
     },
     {
       "id": "thm:two-role-exposed-switching",
-      "source_fields_sha256": "15250e593ae0263125ca848dc46e4316a87e10e8ed62a73762ea93d5e08ae76c",
+      "source_fields_sha256": "69fa90a7ca220f892a8fd9f234736a3bfc22b68a773ee7a2e3314c40916c55c9",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -417,23 +417,23 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
+          "target": "https://kbr.dev/noemesis/#two-role-many-theorem",
           "sha256": "5c209636bfc76a6ea5dbafd3603a7d534b3aa2e142203e2f97d8d754cf230185"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -441,7 +441,7 @@
     },
     {
       "id": "cor:two-role-size-switching",
-      "source_fields_sha256": "f783c2cb313d38d9e71c9771fc16218ca2d93edff75618d3ef451ac9bcd8be90",
+      "source_fields_sha256": "ab5fd4abf320e092287dafed0a4007072b34b994d3addba3ad7e9333f6101829",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -450,31 +450,31 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-corollary",
+          "target": "https://kbr.dev/noemesis/#two-role-many-corollary",
           "sha256": "e0dbd62a226dd17b67a6c56a511f9e757b33382fa769d5a77923cddfdd033cf5"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
+          "target": "https://kbr.dev/noemesis/#multirow-mass-theorem",
           "sha256": "7d6227f68e0d060206e5eae440e211a766cbe6e3cc56d8eedaca43c535d492bd"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
+          "target": "https://kbr.dev/noemesis/#two-role-many-theorem",
           "sha256": "5c209636bfc76a6ea5dbafd3603a7d534b3aa2e142203e2f97d8d754cf230185"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],
@@ -482,7 +482,7 @@
     },
     {
       "id": "thm:pair-space-composition",
-      "source_fields_sha256": "6079a664111a83a4cbdfcd7f018f501f3d6c155a78ba5bbe42a0c9c4c104f9af",
+      "source_fields_sha256": "926d2f4dcf0c1e980ecd43e578446e608843b4f80b7da17c1b3b293cacab1452",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -491,19 +491,19 @@
       "open_mathematical_obligation": "Supply a valid probability estimate for the specified avoidance/satisfaction step under its actual hypotheses before using the unconditional round/switching bound. This metadata review does not attempt that repair.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-round-bound",
+          "target": "https://kbr.dev/noemesis/#pair-space-round-bound",
           "sha256": "6127a1f418e2b4920c14bfb393c5887d1cee20c094f15b00bbd1745114f97b32"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-scope",
-          "sha256": "c40d7bc9ae805e485aad4e09d0860f848d32d458f15f364efe0801af3f4735d3"
+          "target": "https://kbr.dev/noemesis/#permutation-audit-scope",
+          "sha256": "2fac50d4659d2994ef92a073bc851cd83829825d0917c8d6b9c5bcf9426113ac"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#permutation-audit-additional-scope",
+          "target": "https://kbr.dev/noemesis/#permutation-audit-additional-scope",
           "sha256": "49fd9986c48a1d1d72c23312149580df45777b56fabfc721b9c6cac03714576c"
         }
       ],

@@ -11,7 +11,7 @@
         "id": "prop:affine-collision-budget",
         "summary": "For the canonical charged graph window with fixed epsilon>2 and maximum degree Delta, let C(K) be the better of the no-collision and collision denominator majorants. For every local affine pivot pattern removing r<=m variables, the certified bound U=min(1,C(K) B_pattern(K)/B_m(K)) is at least exp(-C_epsilon,Delta*(r^(epsilon/2)/m)^(1/(epsilon/2-1))), uniformly in every allowed K and pivot pattern. Thus r=o(m^(2/epsilon)), including any fixed polylogarithmic r, prevents this certificate from yielding a fixed contraction or a two-image summed-rank deficit.",
         "assessment": "Working all-parameter numerical limitation using sequential pivot avoidance and continuous optimization. Uses exact local profiles and the stronger available denominator rather than the earlier factor-two relaxation. It is a lower bound on a certified UPPER estimate, not on actual affine-flat multiplication ranks; no counterexample to a stronger canonical relative theorem or Frege bound is asserted.",
-        "record": "[Affine collision budget](https://kbr.is-a.dev/math-research/#entry-2026-10-09-affine-collision-budget)",
+        "record": "[Affine collision budget](https://kbr.dev/noemesis/#entry-2026-10-09-affine-collision-budget)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "lem:three-state-flat-image",
         "summary": "Any field, m Boolean-exclusive pairs, degree-D pseudoideal, K>=1, tuple degree<=a with a+K<=D, and common affine annihilator L. If 1 in L the image vanishes; otherwise r=dim L gives tuple rank <= dim V_K/((J_D intersect V_K)+L V_(K-1)) <= B_m,r(K), the cumulative coefficients of (1+2z)^(m-r)_+ (1+z)^min(r,2m-r). For K<=m/3 this is <=2 exp(-min(r,m)K/(2m)) B_m(K). Literal F_i=wA_i gives the relative quotient [wV_K]/[wL V_(K-1)] with actual or explicit charged absorption ceiling.",
         "assessment": "Working direct input-kernel count; no moment pairing or literal flat replacement. Weighted denominator cannot be replaced by ambient dimension.",
-        "record": "[Affine annihilator image](https://kbr.is-a.dev/math-research/#entry-2026-10-09-affine-annihilator-image)",
+        "record": "[Affine annihilator image](https://kbr.dev/noemesis/#entry-2026-10-09-affine-annihilator-image)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,7 +160,7 @@
         "id": "lem:cut-ball-occupancy",
         "summary": "In the charged ternary graph window max(4,2Delta)<=D<epsilon n/8, for 1<=K<=D, beta=2sqrt(K/m)<1 and eta=(1+2beta^epsilon)^n-1, actual cut-code quotient dimension h(K)>=(1-eta)sum_(j<=K)2^j binom(m,j). If beta^epsilon<=1/(8n), h(K)>B_m(K)/2.",
         "assessment": "Working union bound and distinct good-character injection using small cut representatives. Useful only for positive right side; no later weighted survival conclusion.",
-        "record": "[Affine annihilator image](https://kbr.is-a.dev/math-research/#entry-2026-10-09-affine-annihilator-image)",
+        "record": "[Affine annihilator image](https://kbr.dev/noemesis/#entry-2026-10-09-affine-annihilator-image)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -234,7 +234,7 @@
         "id": "lem:cut-collision-bound",
         "summary": "In the charged ternary quotient window, for 1<=K<=D, beta=2sqrt(K/m)<1 and eta=(1+2beta^epsilon)^n-1, the actual quotient rank h(K) is at least B_m(K)/(1+2eta), B_m(K)=sum_{j<=K}2^j binomial(m,j). Count ordered same-coset pairs in a nonincreasing-support orientation, then use Cauchy-Schwarz. The earlier no-collision lower bound remains and may be better for small eta.",
         "assessment": "Elementary second-moment extension of the existing small-cut occupancy argument. Orientation is essential; ball membership alone does not force half-boundary overlap at a smaller shell. The estimate remains positive when the old union-bound lower bound is nonpositive. No weighted-rank lower bound is asserted without further data.",
-        "record": "[Three-state coded batches](https://kbr.is-a.dev/math-research/#entry-2026-10-09-three-state-coded-batches)",
+        "record": "[Three-state coded batches](https://kbr.dev/noemesis/#entry-2026-10-09-three-state-coded-batches)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -309,7 +309,7 @@
         "id": "prop:flat-shadow-limits",
         "summary": "In a three-state Boolean degree-D pseudoideal, a degree-e error tuple with e+K<=D and r independent common affine annihilators not spanning 1 has exact input-degree level j at most the coefficient of z^j in (1+2z)^((m-r)+)(1+z)^min(r,2m-r). For K<m/4 and r<=m, these caps cannot certify the intrinsic shadow sufficient harmonic regime rho<=1+1/delta. For r>m and q=2m-r>=K a certifying X in that regime exists exactly when q<=2K-delta+1+(K-delta+1)/delta. Complementary Boolean hyperplanes in every dimension show separate image level counts cannot generally be added for their sum.",
         "assessment": "Elementary exact-level refinement of the existing flat-image proof, followed by a bound on its particular sufficient shadow criterion. The actual error standard family may be smaller; no universal contraction impossibility or source hardness is asserted. The complementary-flat family has a perfect legal parent row and is only a grading control.",
-        "record": "[Flat shadow test](https://kbr.is-a.dev/math-research/#entry-2026-10-09-flat-shadow-budget)",
+        "record": "[Flat shadow test](https://kbr.dev/noemesis/#entry-2026-10-09-flat-shadow-budget)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

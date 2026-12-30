@@ -11,7 +11,7 @@ Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Scope: claims.AffineRestrictionIdeal
 Claim file: claims/AffineRestrictionIdeal.lean
 Claim: lem:ordinary-affine-restriction-ideal
-Source: https://kbr.is-a.dev/math-research/#lean-ordinary-affine-restriction-ideal
+Source: https://kbr.dev/noemesis/#lean-ordinary-affine-restriction-ideal
 Scope: Binary ordinary affine coordinate pullbacks and inverse identities; zero ordinary free-coordinate restriction gives literal degree-(k-1) affine-generator coefficients.
 Declarations: MathResearch.polynomialPullback_degree MathResearch.polynomialPullback_eval MathResearch.polynomialPullback_comp MathResearch.polynomialPullback_id MathResearch.polynomialPullback_inverse MathResearch.affine_restriction_coefficients MathResearch.coordinateRestriction_degree MathResearch.affineRestriction_degree MathResearch.coordinateFreeIndex_card MathResearch.affineRestriction_image_finrank_le
 $ lake --wfail build claims.AffineRestrictionIdeal

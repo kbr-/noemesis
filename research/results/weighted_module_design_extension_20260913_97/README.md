@@ -1,6 +1,6 @@
 # Old local targets and a complete matching-tree module certificate
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-weighted-module-design-extension)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-weighted-module-design-extension)
 applies the existing old-consequence theorem to purely old source-local targets.
 With the explicit functional PHP strengthening, L>=4, and N>=12L-1, a target H
 of degree at most four has a base NS certificate through its own degree.

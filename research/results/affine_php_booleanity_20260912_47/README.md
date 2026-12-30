@@ -1,6 +1,6 @@
 # Sharp affine Booleanity in weak PHP
 
-The notebook entry [Classify sharp affine Booleanity](https://kbr-.github.io/math-research/#entry-2026-09-12-affine-php-Booleanity)
+The notebook entry [Classify sharp affine Booleanity](https://kbr-.github.io/noemesis/#entry-2026-09-12-affine-php-Booleanity)
 contains the general proofs, the exact retained-extension hypothesis, and the
 characteristic-two packing consequence. This directory preserves its finite checks.
 

@@ -2,7 +2,7 @@
 
 Research cycle `goal_nonzero_witness_20260911_33`, 11 September 2026.
 The local normalizer bound, opposite-sign source criterion, integration proof,
-and scope are in the [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-goal-nonzero-witness).
+and scope are in the [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-goal-nonzero-witness).
 This extends the existing constant-coefficient specialization of the polynomial
 normalizer argument to goal-relative witnesses and specialized retained ancestors.
 

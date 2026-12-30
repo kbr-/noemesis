@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/common_multiplier_kernel_closed_form_20261016/claim-spec.json",
-      "bytes": 3346,
-      "sha256": "eb4158c9ab334b7baa4ac500b062cbadc0a631ad5190b49428050f4d4cc42339"
+      "bytes": 3336,
+      "sha256": "edcc82071b3dbde6bccdcb2092369ace5d3b8f54a11dbe8e7d895789fa511018"
     },
     {
       "path": "research/results/common_multiplier_kernel_closed_form_20261016/entry.html",

@@ -1,6 +1,6 @@
 /-
 Claim: lem:affine-system-linear-algebra
-Source: https://kbr.is-a.dev/math-research/#lean-affine-system-linear-algebra
+Source: https://kbr.dev/noemesis/#lean-affine-system-linear-algebra
 Scope: Finite affine coefficient systems: proper-span consistency, zero-flat vanishing witnesses, unit certificates, and independent linear parts. Polynomial/AffineMap bridges retain ordinary semantics.
 Declarations: MathResearch.affine_proper_common_zero MathResearch.affine_vanishing_mem_span MathResearch.affine_vanishing_coefficients MathResearch.affine_inconsistent_unit_coefficients MathResearch.affineLinearPart_injOn_proper MathResearch.affine_independent_linearParts MathResearch.affine_proper_linearPart_finrank MathResearch.affine_proper_nonzero_degree_one
 -/

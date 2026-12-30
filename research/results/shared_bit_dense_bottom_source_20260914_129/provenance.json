@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/shared_bit_dense_bottom_source_20260914_129/README.md",
-      "bytes": 2349,
-      "sha256": "8c1d02e4714eb921d7d74fe2d1b0c36cf1a41521124f699fb8e4740ca7506305"
+      "bytes": 2339,
+      "sha256": "3abc5e09257c27aa540a28434b3225a3f0af05a2bdb957cba966f917de5ecd75"
     },
     {
       "path": "research/tools/check_shared_bit_source.cpp",

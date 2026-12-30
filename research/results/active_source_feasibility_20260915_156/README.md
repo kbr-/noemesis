@@ -1,6 +1,6 @@
 # Adaptive old-query attempt
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-adaptive-query-attempt)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-adaptive-query-attempt)
 records the unsuccessful attempt and its exact old-query degree budget.
 
 The case-split argument combines refutations of q=a over all a in F_p by

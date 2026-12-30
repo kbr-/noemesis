@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/binary_weighted_map_descent_20261008/claim-spec.json",
-      "bytes": 3455,
-      "sha256": "5f15ddaf5b7ea7c9db5ccd4195273538552cc13f3aecad070a96a275b716263d"
+      "bytes": 3445,
+      "sha256": "0eee36c28cbb94f8cf11cca3aed713a9655d1f861e7b0e60a0865513c7709434"
     },
     {
       "path": "research/results/binary_weighted_map_descent_20261008/control-output.txt",

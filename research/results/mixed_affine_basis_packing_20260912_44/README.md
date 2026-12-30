@@ -1,6 +1,6 @@
 # Explicit affine-bin rank criterion and merge-first packing
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-affine-basis-packing)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-affine-basis-packing)
 states the result and proof. The affine-bin extension already existed. This cycle
 makes its row count explicit and applies it after equal-span grouping, before
 the final packing decision. It does not claim a new universal optimal normalizer.

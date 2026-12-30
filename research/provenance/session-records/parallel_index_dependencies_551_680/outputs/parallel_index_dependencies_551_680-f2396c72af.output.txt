@@ -9,9 +9,9 @@ space \(\mathcal S_k\) -> lem:cube-volume-multiplier-space
  583 cor:bounded-indicator-sum-source-transfer
 
  584 ex:bounded-probe-source-checks
-compiled exact checker -> https://github.com/kbr-/math-research/blob/main/research/tools/check_bounded_probe_source.cpp
-Complete polynomials, certificates, and matrices -> https://github.com/kbr-/math-research/blob/main/research/results/quadratic_sum_source_audit_20260914_141/bounded-probe-source-checks.jsonl
-reproduction and scope -> https://github.com/kbr-/math-research/blob/main/research/results/quadratic_sum_source_audit_20260914_141/README.md
+compiled exact checker -> https://github.com/kbr-/noemesis/blob/main/research/tools/check_bounded_probe_source.cpp
+Complete polynomials, certificates, and matrices -> https://github.com/kbr-/noemesis/blob/main/research/results/quadratic_sum_source_audit_20260914_141/bounded-probe-source-checks.jsonl
+reproduction and scope -> https://github.com/kbr-/noemesis/blob/main/research/results/quadratic_sum_source_audit_20260914_141/README.md
 
  585 obs:balanced-bilinear-arity-control
 
@@ -26,8 +26,8 @@ accuracy-one theorem -> thm:unit-accuracy-affine-family-exclusion
  588 cor:shared-tail-unbounded-sum-source
 
  589 ex:leading-pair-source-exact-checks
-evidence and reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/bilinear_unbounded_sum_source_20260914_142/README.md
-exact output -> https://github.com/kbr-/math-research/blob/main/research/results/bilinear_unbounded_sum_source_20260914_142/leading-pair-source-checks.jsonl
+evidence and reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/bilinear_unbounded_sum_source_20260914_142/README.md
+exact output -> https://github.com/kbr-/noemesis/blob/main/research/results/bilinear_unbounded_sum_source_20260914_142/leading-pair-source-checks.jsonl
 
  590 lem:costed-Boolean-pair-kernel
 leading-pair lemma -> lem:quadratic-leading-pair-kernel-map
@@ -44,8 +44,8 @@ power-detector theorem -> thm:unit-accuracy-affine-family-exclusion
 preceding complete bottom map -> cor:shared-tail-unbounded-sum-source
 
  594 ex:cyclic-source-exact-controls
-reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/cyclic_dense_tail_source_20260914_143/README.md
-complete exact output -> https://github.com/kbr-/math-research/blob/main/research/results/cyclic_dense_tail_source_20260914_143/cyclic-field-source-checks.jsonl
+reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/cyclic_dense_tail_source_20260914_143/README.md
+complete exact output -> https://github.com/kbr-/noemesis/blob/main/research/results/cyclic_dense_tail_source_20260914_143/cyclic-field-source-checks.jsonl
 
  595 obs:disjoint-sums-quadratic-vanishing-ideal
 earlier input-span obstruction -> obs:quadratic-sum-flat-span-obstruction
@@ -58,8 +58,8 @@ leading-pair theorem -> thm:all-prime-leading-pair-source-exclusion
 preceding ledger -> thm:binary-cyclic-sum-complete-source-exclusion
 
  598 ex:quadratic-pair-interface-exact-checks
-reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/quadratic_interface_obstruction_20260914_144/README.md
-complete exact output -> https://github.com/kbr-/math-research/blob/main/research/results/quadratic_interface_obstruction_20260914_144/quadratic-pair-obstruction.jsonl
+reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/quadratic_interface_obstruction_20260914_144/README.md
+complete exact output -> https://github.com/kbr-/noemesis/blob/main/research/results/quadratic_interface_obstruction_20260914_144/quadratic-pair-obstruction.jsonl
 
  599 lem:conjugate-coordinates-twisted-Boolean-relations
 
@@ -73,9 +73,9 @@ complete weighted replay -> criterion:quadratic-kernel-compression-obligation
 complete degree-preserving bottom map -> cor:shared-tail-unbounded-sum-source
 
  602 ex:large-field-source-exact-checks
-reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/large_field_quadratic_source_20260914_145/README.md
-main exact output -> https://github.com/kbr-/math-research/blob/main/research/results/large_field_quadratic_source_20260914_145/conjugate-field-source-checks.jsonl
-focused unital-descent controls -> https://github.com/kbr-/math-research/blob/main/research/results/large_field_quadratic_source_20260914_145/unital-descent-controls.jsonl
+reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/large_field_quadratic_source_20260914_145/README.md
+main exact output -> https://github.com/kbr-/noemesis/blob/main/research/results/large_field_quadratic_source_20260914_145/conjugate-field-source-checks.jsonl
+focused unital-descent controls -> https://github.com/kbr-/noemesis/blob/main/research/results/large_field_quadratic_source_20260914_145/unital-descent-controls.jsonl
 
  603 lem:cyclic-local-Taylor-coordinate-map
 
@@ -90,8 +90,8 @@ large-field theorem -> thm:large-binary-field-product-source-exclusion
 original-degree replay -> criterion:quadratic-kernel-compression-obligation
 
  607 ex:arbitrary-cyclic-source-exact-checks
-reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/cyclic_truncated_source_20260914_146/README.md
-complete exact output -> https://github.com/kbr-/math-research/blob/main/research/results/cyclic_truncated_source_20260914_146/truncated-cyclic-source-checks.jsonl
+reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/cyclic_truncated_source_20260914_146/README.md
+complete exact output -> https://github.com/kbr-/noemesis/blob/main/research/results/cyclic_truncated_source_20260914_146/truncated-cyclic-source-checks.jsonl
 
  608 lem:projected-cyclic-original-input-space
 
@@ -108,8 +108,8 @@ cube-volume separation lemma -> lem:cube-volume-multiplier-space
  612 ex:affine-intersection-original-degree-gap
 
  613 ex:projected-cyclic-source-exact-checks
-reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/projected_cyclic_source_20260914_147/README.md
-complete exact output -> https://github.com/kbr-/math-research/blob/main/research/results/projected_cyclic_source_20260914_147/projected-cyclic-source-checks.jsonl
+reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/projected_cyclic_source_20260914_147/README.md
+complete exact output -> https://github.com/kbr-/noemesis/blob/main/research/results/projected_cyclic_source_20260914_147/projected-cyclic-source-checks.jsonl
 
  614 prop:source-profile-rank-inflation
 rank-below-accuracy theorem -> thm:dependent-rank-source-collapse

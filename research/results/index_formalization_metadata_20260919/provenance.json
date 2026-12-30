@@ -33,13 +33,13 @@
     },
     {
       "path": "research/results/index_formalization_metadata_20260919/dependency-candidates-initial.json",
-      "bytes": 2946889,
-      "sha256": "b3fc89b91e163e6766c7d65150af7f08a8be3315d37fd5f73e3831e4782ab186"
+      "bytes": 2932749,
+      "sha256": "c08af8cad6f2374c0dd28de66a27b3129c0159f49abbbea3ae7f3a5b8c44cbb7"
     },
     {
       "path": "research/results/index_formalization_metadata_20260919/dependency-candidates.json",
-      "bytes": 3625301,
-      "sha256": "4b7bbf081224d11616ad09ead71c64b95f6351fd5e51d08bf77b5c47af5a646c"
+      "bytes": 3601691,
+      "sha256": "411d9c924a1c879e7b9a623e6e99e49e36945cf9ebd7c79eeaf44e7f018cd5d4"
     },
     {
       "path": "research/results/index_formalization_metadata_20260919/formalization-curation-audited.json",
@@ -63,8 +63,8 @@
     },
     {
       "path": "research/results/index_formalization_metadata_20260919/inventory.json",
-      "bytes": 157400,
-      "sha256": "3a6edf94db5538b6c07c6abf0bf682de28906b74e9dccc0f61c351cbcc247c83"
+      "bytes": 156640,
+      "sha256": "d25dbed4cbd711da7f574911cb513ff8b1138d4bc9269d4f89e50837fdabd339"
     },
     {
       "path": "research/results/index_formalization_metadata_20260919/inventory.py",

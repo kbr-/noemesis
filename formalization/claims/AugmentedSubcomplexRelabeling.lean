@@ -1,6 +1,6 @@
 /-
 Claim: lem:augmented-subcomplex-relabeling
-Source: https://kbr.is-a.dev/math-research/#lean-chessboard-star-intersections
+Source: https://kbr.dev/noemesis/#lean-chessboard-star-intersections
 Scope: An injective vertex map exhausting exactly a subcomplex gives an all-degree augmented chain equivalence commuting with differential.
 Declarations: MathResearch.ThirdParty.Augmented.subcomplexChainEquiv MathResearch.ThirdParty.Augmented.differential_subcomplexChainEquiv MathResearch.ThirdParty.Augmented.exactAt_subcomplex
 -/

@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/binary_certificate_route_review_20261015/blind-results.html",
-      "bytes": 8134,
-      "sha256": "6b5f5236417b11bbc540a84e0fb5f8b9bf3934429dfe0088e541ead71dec6fa5"
+      "bytes": 8074,
+      "sha256": "5d737cce89ea78b23711cee21fc7838907a1b758168c01e7e26b1613bd1d3ed9"
     },
     {
       "path": "research/results/binary_certificate_route_review_20261015/controller-counts.txt",
@@ -18,8 +18,8 @@
     },
     {
       "path": "research/results/binary_certificate_route_review_20261015/dependency-sequent.html",
-      "bytes": 21480,
-      "sha256": "82b8f6d5466578ebcd18a42dfae3afb351e8252a7988d9662c362b3878bac8a3"
+      "bytes": 21475,
+      "sha256": "2f164268b62b1b26671439ad126aeef9f1e9fc8d1d5a17a306a9a8c0cc5b5431"
     },
     {
       "path": "research/results/binary_certificate_route_review_20261015/dependency-used-image.html",
@@ -48,8 +48,8 @@
     },
     {
       "path": "research/results/binary_certificate_route_review_20261015/review-statements.html",
-      "bytes": 14033,
-      "sha256": "89379d3ee2f8dac9d880ba381f0a50e2d1a433db1f3d55fa1b91a00e0951f73a"
+      "bytes": 13953,
+      "sha256": "5a1c593aef99aaf673412f406bbb8fc660737f75013f11cfa018637592b0b4d6"
     },
     {
       "path": "research/results/binary_certificate_route_review_20261015/reviewer.txt",

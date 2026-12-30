@@ -3,7 +3,7 @@
   "events": [
     {
       "claim": "thm:odd-affine-Booleanity-classification",
-      "fingerprint": "e13773c8e2a82231ef2d16bcb89e5beb9742499b5d84eff8e895c71b8832dbd8",
+      "fingerprint": "622a74e27c400beac57769fafb256c6a24cf37d6cc96c8feeead92783af6879e",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -11,7 +11,7 @@
     },
     {
       "claim": "thm:reduced-product-Booleanity-PC-NS-gap",
-      "fingerprint": "cf902b91f3593d5e063c219cdc6610ba155e95b3e252fa01e9231b0f8d96e6c9",
+      "fingerprint": "8ace382ff8426139a863d53911d338f88d287b7d4dfafc3d10a846911c567f99",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -19,7 +19,7 @@
     },
     {
       "claim": "thm:PHP-reduced-product-Booleanity-gap",
-      "fingerprint": "76cb6482cea4b67c632fbe8e1ea33256938d51bc0a3cc10bedde07a87db10803",
+      "fingerprint": "155018a520aed81fe6eb57030bda1ff410d2b33b64a2d1da86fa21662d809f10",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -27,7 +27,7 @@
     },
     {
       "claim": "thm:ternary-coefficient-degree-frontier",
-      "fingerprint": "2868748702398070ad07b961fda5da5cb29063d9d20be6ce9e6350ba9d4e2909",
+      "fingerprint": "400b4ec66f84c527d069defe3cd549bebdfb0560f99a56a6b2d35a4eda1bc249",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -35,7 +35,7 @@
     },
     {
       "claim": "thm:heterogeneous-scalar-profile-frontier",
-      "fingerprint": "4cdbc53ee0ca5ac2bcec38e35ecdf96d42a860c374a6ec392251b6647bc71174",
+      "fingerprint": "5d5895eacb0d28be65ea11fbbcde3fc32ecf8e2bd319e036019568cec1a39668",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -43,7 +43,7 @@
     },
     {
       "claim": "thm:universal-ENS-pseudosolution-rate-obstruction",
-      "fingerprint": "e6bd025c66ab5a958ed94f59f88fbd26f48d563ec17d1f6f2025bf679ee8ed26",
+      "fingerprint": "1a90e011aeeb114f69758c78d2c315705ed856c40e28d94d3a83ca6cb55ad12d",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -51,7 +51,7 @@
     },
     {
       "claim": "thm:depth-four-ENS-query-obstruction",
-      "fingerprint": "c1689e5093d344e964a9e20c0c9e073f6caa4cca412f1b72bd25279766d66fc1",
+      "fingerprint": "60558576f99c0fccb326b0a68d54a470739cdee2902020419e3845091355a0fb",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -59,7 +59,7 @@
     },
     {
       "claim": "thm:working-Res-parity-bit-PHP-size-lower-bound",
-      "fingerprint": "5a1160ead57c5cf112ab202999d885ce3f4951407b1b15975768ca131c02c7b4",
+      "fingerprint": "e98ca2043bed79b8842b040a5fc8caa448ba6bf944c7a952e399b14c96ba6d13",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -67,7 +67,7 @@
     },
     {
       "claim": "thm:prime-disequality-bit-PHP-size-bound",
-      "fingerprint": "4aca9e5228cb9d876c655fe734897a5df822f944b3a1a96a8e385f61aa9d8c06",
+      "fingerprint": "a8603dca8dcc124acdc687353be4150c617d13c48940bd335533ddffe35b0d69",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -75,7 +75,7 @@
     },
     {
       "claim": "thm:publication-Res-parity-bit-PHP",
-      "fingerprint": "182821f9e81fe01158e342bfa7fe88d1a98890be141876aa7996df7169ac28e9",
+      "fingerprint": "c0322b55d6c97d68f15abd6b88b1ad676e236ba547b45f371beff32e3a96d571",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -83,7 +83,7 @@
     },
     {
       "claim": "cor:bit-PHP-exponential-parameter-bound",
-      "fingerprint": "ed7f800ecfcf5cd7ccdf862196f5b383c77408c03cc1535b5fc4aecf8c40e21b",
+      "fingerprint": "49965a022c1607f3554f86919a1730ec3012f6525746eeaf63522f946a20b8a8",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -91,7 +91,7 @@
     },
     {
       "claim": "audit:bit-PHP-preprint-revision-2",
-      "fingerprint": "ab73ea64cdb60d3e4d9a58d2f5be53e30462d3808bc5ca4f147b7135456a0834",
+      "fingerprint": "4ff65f06b9839f01d04546ec7485ddde3c61253f9c0bf57a768acc2d60d38e43",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -99,7 +99,7 @@
     },
     {
       "claim": "thm:heterogeneous-scalar-profile-frontier",
-      "fingerprint": "4cdbc53ee0ca5ac2bcec38e35ecdf96d42a860c374a6ec392251b6647bc71174",
+      "fingerprint": "5d5895eacb0d28be65ea11fbbcde3fc32ecf8e2bd319e036019568cec1a39668",
       "state": "pending",
       "note": "Fossick 20 September: read the full lower/upper proofs and encoding comparison; retain as a focused independent candidate. Rechecked the classical finite-grid boundary in Bishnoi–Clark–Potukuchi–Schmitt, Theorems 1.1–1.2. Positive-T encoded-coordinate novelty remains unknown; seek expert comparison before promotion. See notebook entry entry-2026-09-20-fossick-profile-frontiers.",
       "actor": "agent",
@@ -107,7 +107,7 @@
     },
     {
       "claim": "thm:universal-ENS-pseudosolution-rate-obstruction",
-      "fingerprint": "e6bd025c66ab5a958ed94f59f88fbd26f48d563ec17d1f6f2025bf679ee8ed26",
+      "fingerprint": "1a90e011aeeb114f69758c78d2c315705ed856c40e28d94d3a83ca6cb55ad12d",
       "state": "pending",
       "note": "Fossick 20 September: reviewed the full claim summaries, flatness/operator proof and existing targeted priority audit. Retain one joint method-barrier candidate with the depth-four refinement; rank-growth and small-bias ingredients have close prior art. Isolate the additional quantitative survival-rate conclusion for expert review. No novelty or correctness certification. See entry-2026-09-20-fossick-query-obstructions.",
       "actor": "agent",
@@ -115,7 +115,7 @@
     },
     {
       "claim": "thm:depth-four-ENS-query-obstruction",
-      "fingerprint": "c1689e5093d344e964a9e20c0c9e073f6caa4cca412f1b72bd25279766d66fc1",
+      "fingerprint": "60558576f99c0fccb326b0a68d54a470739cdee2902020419e3845091355a0fb",
       "state": "pending",
       "note": "Fossick 20 September: read the degree-mixture sampler and explicit depth-four parameter argument. Assess jointly with the universal rate obstruction, not as a second independent discovery. The claim does not settle the weaker diagonal question or constrain exact proof-specific source queries. See entry-2026-09-20-fossick-query-obstructions.",
       "actor": "agent",
@@ -123,7 +123,7 @@
     },
     {
       "claim": "audit:roabp-PHP-field-scope",
-      "fingerprint": "327042075b612dc1d27775a5c9641f799e8c52a3b84480d0f912253161e78e71",
+      "fingerprint": "b870c5b582aec54578e69a62e730bf6528fc709a09d9ed460172b412a16594af",
       "state": "pending",
       "note": "Fossick 20 September: rechecked arXiv 2605.04544 submission history (only v1 listed) and Proposition 21. The displayed Boolean subset-sum intermediate system is satisfiable in characteristic p<=n+1. Consider an author-facing scope clarification after review; this does not refute the FPHP upper-bound conclusion or main CNF theorem. No contact has been made. See entry-2026-09-20-fossick-publication-scope.",
       "actor": "agent",
@@ -131,7 +131,7 @@
     },
     {
       "claim": "thm:working-Res-parity-bit-PHP-size-lower-bound",
-      "fingerprint": "5a1160ead57c5cf112ab202999d885ce3f4951407b1b15975768ca131c02c7b4",
+      "fingerprint": "e98ca2043bed79b8842b040a5fc8caa448ba6bf944c7a952e399b14c96ba6d13",
       "state": "reviewed",
       "note": "Fossick: predecessor formulation is consolidated into thm:publication-Res-parity-bit-PHP, whose separate attention item remains pending. Do not count this as another publication candidate or as user approval.",
       "actor": "agent",
@@ -139,7 +139,7 @@
     },
     {
       "claim": "thm:prime-disequality-bit-PHP-size-bound",
-      "fingerprint": "4aca9e5228cb9d876c655fe734897a5df822f944b3a1a96a8e385f61aa9d8c06",
+      "fingerprint": "a8603dca8dcc124acdc687353be4150c617d13c48940bd335533ddffe35b0d69",
       "state": "pending",
       "note": "Fossick 20 September: rechecked the exact full-field disequality calculus, usual-domain clauses and exponential same-coordinate equation-clause conversion example. Part–Tzameret TR18-117 confirms the equation-clause terminology. Retain the working all-prime side result with unknown novelty; no general odd-prime Res(lin) or unary-PHP consequence. See entry-2026-09-20-fossick-publication-scope.",
       "actor": "agent",
@@ -147,7 +147,7 @@
     },
     {
       "claim": "thm:publication-Res-parity-bit-PHP",
-      "fingerprint": "182821f9e81fe01158e342bfa7fe88d1a98890be141876aa7996df7169ac28e9",
+      "fingerprint": "c0322b55d6c97d68f15abd6b88b1ad676e236ba547b45f371beff32e3a96d571",
       "state": "pending",
       "note": "Fossick 20 September: read the exact usual-CNF encoding, both rule conventions, theorem and linked end-to-end proof. This is the canonical publication item; predecessor formulations and later quantitative refinements belong to the same branch. Recorded Lean verification is not independent expert review or renewed novelty certification. See entry-2026-09-20-fossick-publication-review.",
       "actor": "agent",
@@ -155,7 +155,7 @@
     },
     {
       "claim": "third-party:BLVZ-chessboard-filling",
-      "fingerprint": "7f04157ec85f9c49f4830d4e4e3bd25cbda852bf1c8d78dc8fbc5e3d1685ac5a",
+      "fingerprint": "20430cd50de9d29c7627154a259f47856f9295c4283f46226285b6348365fefb",
       "state": "pending",
       "note": "Fossick 20 September: potential reusable formalization artifact, not a new BLVZ theorem. The recorded binary augmented filling proof includes its finite homological-cover and chain-map dependencies. Evaluate packaging or upstream/library reuse with exact F2 scope and attribution; no claim of first formalization, new theorem, fresh kernel replay or publication readiness. See entry-2026-09-20-fossick-formalization-artifacts.",
       "actor": "agent",
@@ -163,7 +163,7 @@
     },
     {
       "claim": "audit:matching-extension-arbitrary-row-count",
-      "fingerprint": "e96c5d6afe00f11ff24b2d9c106f516642d80da9c5ecfce814ea257f0aeea4d8",
+      "fingerprint": "3b286092d1c95c1a6bbdce0625fe2f1fee025806c6932d67ae15f8b32a7972d5",
       "state": "pending",
       "note": "Fossick formalization revisit, 20 September: the verified binary statement drops m>=B, allows every row count, and extends arbitrary prescribed bounded annihilators while preserving all values. Assess the generalized matching-ideal interface, not only the original PHP instance; this does not extend to arbitrary augmented ENS systems or certify independent novelty. See entry-2026-09-20-fossick-formalization-generalizations.",
       "actor": "agent",
@@ -171,7 +171,7 @@
     },
     {
       "claim": "thm:generic-CNF-affine-DAG-subspace-criterion",
-      "fingerprint": "a56ce9f141503a7ab465fdf35d1afad49ec82cd171d579718e3057ab9aad8187",
+      "fingerprint": "a1ab3c22bcb73b9cb976aa3b8d0a9e0b783b0b4bc5956debb7a90085685c6465",
       "state": "pending",
       "note": "Fossick 20 September: substantive generalization beyond bit PHP to arbitrary binary old bases and separated polynomial subspaces, with a verified generic CNF bridge. Evaluate as a reusable sufficient lower-bound criterion; finding a large separated U remains the difficult hypothesis. Not a size-degree or size-width relation. The satisfiable-base prose slip is corrected separately, without changing the formal theorem. See entry-2026-09-20-fossick-generic-criterion.",
       "actor": "agent",
@@ -187,7 +187,7 @@
     },
     {
       "claim": "thm:uniform-parity-degree-two",
-      "fingerprint": "94a7e12473f1ad7bedb830b559189cfafc4b1f4355b0d874c0ac905438525c54",
+      "fingerprint": "848f39bd8ce5b6d8998223af5f612e616baae11f2344b4882db145acc0acffc3",
       "state": "pending",
       "note": "Fossick final batch: possible independently useful degree-two robustness/relative-rank result for random affine constraints on functional PHP. Read Theorems T2 and U: sufficient no-fall condition, explicit probability bounds, and a forced fall-or-extra-relation count. This is not a sharp refutation threshold, a degree-three result, or the general HW claim. Assess novelty and broader utility before promotion; no new literature audit performed. See entry-2026-09-20-fossick-completion.",
       "actor": "agent",
@@ -195,7 +195,7 @@
     },
     {
       "claim": "audit:bit-PHP-preprint-revision-2",
-      "fingerprint": "ab73ea64cdb60d3e4d9a58d2f5be53e30462d3808bc5ca4f147b7135456a0834",
+      "fingerprint": "4ff65f06b9839f01d04546ec7485ddde3c61253f9c0bf57a768acc2d60d38e43",
       "state": "reviewed",
       "note": "Fossick: editorial revision and verification-map record, covered by the canonical publication theorem and exponential corollary attention items. Preserve it as provenance rather than a separate mathematical candidate; no user approval or external review is inferred.",
       "actor": "agent",
@@ -203,7 +203,7 @@
     },
     {
       "claim": "lem:matching-avoidance-with-slack",
-      "fingerprint": "5cf5c4727f3199b7fd2afe940f0319d4c26d96a76bda5b9da9ddda476eb70dd4",
+      "fingerprint": "1665364d433004448c14d1b37b6c2d6b21508df2dd1d0c439ba21cdb58fc857b",
       "state": "pending",
       "note": "A valid universal matching-avoidance estimate replaces the false constant-one premise; one dense-label threshold is repaired. Further affected reader proofs need separate conditioning and constant audits. No novelty claim.",
       "actor": "agent",
@@ -211,7 +211,7 @@
     },
     {
       "claim": "thm:unary-reader-hole-query-switching",
-      "fingerprint": "1b7c7bbb93ec13254a90edbf9f7129b854076ccfc18d6775a8b70948f51334c3",
+      "fingerprint": "99c891bf35636ab9d708046f3de39da60a56adae1a7924eb14a74156b11da546",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -227,7 +227,7 @@
     },
     {
       "claim": "lem:low-factor-rank-exterior-kernel-criterion",
-      "fingerprint": "3e83d7ac069ffff29205734db6fab28ac6690681d4ed287c462ea487bc2218f4",
+      "fingerprint": "c67245772bc34f50170b3718a845c35b9c01f0c4461834d6bbb8bb88b02f6528",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -235,7 +235,7 @@
     },
     {
       "claim": "thm:compact-PHP-quotient-cut-rank",
-      "fingerprint": "5afcce58f73ca2d8a08ec9ba2fa2cbd119041ece3b38737083e1f93af301b172",
+      "fingerprint": "1e901cbf948f2a62167e3527e25db5797b23c30f103185cfeb875bfa402114a5",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -251,7 +251,7 @@
     },
     {
       "claim": "thm:quadratic-space-structural-dichotomy",
-      "fingerprint": "5cac512818de58580f800a6dd73c04cf3689e63f171c664f701e098d391141f2",
+      "fingerprint": "acd77941295e5ad1da41f578e47e1e0523de5ef318a38d5c9d5cd4f13296a94c",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -259,7 +259,7 @@
     },
     {
       "claim": "thm:general-binary-quadratic-source-exclusion",
-      "fingerprint": "1de76459cd8aa05166b75dc962e0d2432fb62fd967bc273081295b21044f5787",
+      "fingerprint": "85999c315fa89a5643ad3931b5ec2e4ac5cfd307d9058d32c34e03ff3eb29c2d",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -267,7 +267,7 @@
     },
     {
       "claim": "thm:ordering-affine-source-refutation",
-      "fingerprint": "7a799cd72d5018d9cc0acb01c43a6151025c416597292a79507889bb7a96b5da",
+      "fingerprint": "96ff19dbfb64e31064170723fe7d6d9513f18120b61a5bba8aa70e4918129fb6",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -275,7 +275,7 @@
     },
     {
       "claim": "cor:generic-PC-log-inventory-transfer-refuted",
-      "fingerprint": "b128ed0d891e6ebbbb5014e423ee900f8d723e8160cbdcbe90380e026ffd95d7",
+      "fingerprint": "b206a4cf071208244e65b05bad2e13a836aeade02b728b509944ccc905b216d7",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -283,7 +283,7 @@
     },
     {
       "claim": "thm:row-predicate-trade-lift",
-      "fingerprint": "4bc5e82efac2d0e04d11d04382f5698a84eb6eee5ee38a13cce39bb9e03a9ad2",
+      "fingerprint": "169bbcc5b22588d82481bb9b11ebeae74beefa40c060f5f79c29a8f6b080854a",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -291,7 +291,7 @@
     },
     {
       "claim": "thm:coded-disjoint-trade-spanning",
-      "fingerprint": "a24401c3cfae7218ddcc11c479530b21d75bf92a03c478c08322034231b31f3b",
+      "fingerprint": "9fb5f4308ddaa75a277f685ceb3f94282fecc08bb7fb66719d5182dd7de97bbc",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -299,7 +299,7 @@
     },
     {
       "claim": "thm:multirow-predicate-trade-lift",
-      "fingerprint": "ea19b979b74599d55db1eee26f5b1a8510b54102e2cec8a4356d418b3cc2aac8",
+      "fingerprint": "485f954e5fe30c498b8f5cf6091e986ffdec1b77a8d609426d813bffba74ef43",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -307,7 +307,7 @@
     },
     {
       "claim": "thm:wide-row-predicate-complex-exactness",
-      "fingerprint": "228de3fba90fe0c2561e678b3b9dfb3267dc3e2c510c78d31414207850197ba9",
+      "fingerprint": "1fc256f021521107fdb959fb309c725a0d75b0a72833690eafe872d71468c3ea",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -315,7 +315,7 @@
     },
     {
       "claim": "thm:collective-parity-trade-lift",
-      "fingerprint": "e3f1599360841398a76cce783dd099c86570dec6d4aab38b0d7d6756afbbf347",
+      "fingerprint": "d9dd2c5fe4695a8770b7b736d3a0a78214e95da2d8279400a120217b4a08cd3c",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -323,7 +323,7 @@
     },
     {
       "claim": "thm:relative-coded-parity-lift",
-      "fingerprint": "619d4e8d5a150ceb5e2d720c8975c869307f85fca0690a9cbf7bf0569ad3fba3",
+      "fingerprint": "080ddd17c6972a2d94886c21a951da84b14f65e9852526a5d929c7a9f3d644a5",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -331,7 +331,7 @@
     },
     {
       "claim": "thm:heterogeneous-scalar-profile-frontier",
-      "fingerprint": "4cdbc53ee0ca5ac2bcec38e35ecdf96d42a860c374a6ec392251b6647bc71174",
+      "fingerprint": "5d5895eacb0d28be65ea11fbbcde3fc32ecf8e2bd319e036019568cec1a39668",
       "state": "pending",
       "note": "Focused open-problem search, 20 September: retain this independent exact frontier as a candidate with unknown novelty. Its constant-coefficient endpoint is classical Alon–Furedi. Located explicit questions concern infinite grids, multiplicities or general weight-determined subsets and are not settled by the finite encoded factor theorem. No matching explicitly posed open problem was identified; obtain expert comparison of the positive-degree encoded model before promotion. See entry-2026-09-20-frontier-open-problem-audit.",
       "actor": "agent",
@@ -347,7 +347,7 @@
     },
     {
       "claim": "lem:binary-polar-common-feature-lift",
-      "fingerprint": "e1cfdaf86fe4644ba4f48dceb5e8ec83d10666cef29459f2f0e2eca5ab9739b9",
+      "fingerprint": "82ef89d590271f89d2a12f3b920aeed9cd3f92fd37dd343ba5d9301060c6a33f",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -355,7 +355,7 @@
     },
     {
       "claim": "thm:general-binary-cubic-source-exclusion",
-      "fingerprint": "fe517f51126267d7e773822e70d25a7b3ee3c879390d82d556ba549b7df07bf5",
+      "fingerprint": "d27093eced60996819eeb18cd4c03bf4c3c44a336de20888d5dab46a520c8004",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -467,7 +467,7 @@
     },
     {
       "claim": "thm:power-budget-unary-affine-source-exclusion",
-      "fingerprint": "cc7d8c8bc6314da2de5208c7556e6ea05decdebffee94133ab536aee882bc4c7",
+      "fingerprint": "24562dbcbec3f2113b782e2d47bed64c59a49bb63f775fe4ac02c41ac15f6808",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -475,7 +475,7 @@
     },
     {
       "claim": "cor:ordinary-unary-PHP-parity-near-exponential",
-      "fingerprint": "1f42a9c2288a743cee7026f2a250fee34fa8c4f19d91809692a97d11816dfc64",
+      "fingerprint": "a254a31175b3c4dc0b2c1a5b72ea7960e6dd085de8ff782e9c6dd9aecbfccc70",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -483,7 +483,7 @@
     },
     {
       "claim": "lem:finite-field-punctured-first-jet-degree",
-      "fingerprint": "4cb702d8a54fd0e7f2b852a52ee94473101b3c563803cb917948a4cac7a9e2f8",
+      "fingerprint": "9b4850b2ce1b927fe06f6faece85d78b08afad83a5111a268431c0bd43c0ac56",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -491,7 +491,7 @@
     },
     {
       "claim": "thm:odd-field-double-cover-exact",
-      "fingerprint": "136dff09c0ffd73ee0dee8e66c25def4f37efd08b18f0ece58c1b3793717bfa7",
+      "fingerprint": "48a3335fdb0fc7c5c48987e53135b1d11637dde8cb7e34c9e2b563f46e0d1735",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -515,7 +515,7 @@
     },
     {
       "claim": "thm:affine-layer-graph-old-target-window",
-      "fingerprint": "2360cbf66092e6c5df90fce395a9bff661b5de1f376adb3eef57f4de98e16313",
+      "fingerprint": "a845c7b3070675bce885247874fb04f4dfcd95be95fd6dd148e3ed8d7483f74c",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -523,7 +523,7 @@
     },
     {
       "claim": "thm:full-unary-affine-old-preservation",
-      "fingerprint": "e84e332801df7dbeb980de1beb60dd0e1d9f93d97ecd9b4fc1d1c383761c8384",
+      "fingerprint": "916e0ddf5e19aa3ccc77295b39fbf82d901823b660f14d450aabbef3b1d4408d",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -531,7 +531,7 @@
     },
     {
       "claim": "cor:retained-affine-conditioning-gap",
-      "fingerprint": "a3c8ed19ec80d580e0f207a15b0c252b5ba7f7acbe2b32296eaba6c698bb473b",
+      "fingerprint": "158f88e66dda0315b31f77c209d2138235549731dc2e4c9a488213a7e8760f36",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -539,7 +539,7 @@
     },
     {
       "claim": "thm:intersection-span-stratum-source-map",
-      "fingerprint": "63af3d888f7e12351777a885bd761973e2b41edf80d843462c19a692aeec18d0",
+      "fingerprint": "890e19d94fe990727b5efbd627eaf38ea870ec2fe71e78d8279ffe1bf7ce8604",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -547,7 +547,7 @@
     },
     {
       "claim": "cor:rank-free-flat-value-choice",
-      "fingerprint": "927988390514eae0c9a38ab928d2fcbc6459141a793da690514c719438333c29",
+      "fingerprint": "975963b32a0d3b6bfed403f3e4fcdd51ea208231eece2ed441116c6d96720c59",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -555,7 +555,7 @@
     },
     {
       "claim": "thm:pure-reader-bottom-count-lift",
-      "fingerprint": "492dd4313d4f70adec47358e375f7f8c35b7a7502cbd5a3de9dcaca5a7f2087e",
+      "fingerprint": "0ee4ee8fbc7f0cfa1d4b56115428f201fde50578e421a44801ec414a766cd403",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -563,7 +563,7 @@
     },
     {
       "claim": "thm:greedy-internal-affine-reference-transfer",
-      "fingerprint": "4b64840e91531644e039f34054ea55b688e0e74d5d51cdadd4a5336ae46d1661",
+      "fingerprint": "c11d9714124bf08c43e94e653beec8e03ae497397fa81f65e7d9937fe7cd6068",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -571,7 +571,7 @@
     },
     {
       "claim": "lem:old-bit-multiplication-annihilator",
-      "fingerprint": "df3eef743328e4955289bd1766127d548e278753e1fa2842131e0f80eb4cb64c",
+      "fingerprint": "f44187acd6870ae1818f7fac292cd97d95479a3ded1e34d7cbf3e5b7ce730fa0",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -587,7 +587,7 @@
     },
     {
       "claim": "lem:buffered-mixed-affine-annihilator-codimension",
-      "fingerprint": "093241eb2fe7d61be8e8cc642fab17e04867c845ff5bb4e1f7244bda319e3a8e",
+      "fingerprint": "19d02f4f0c10332a2c255e1746522fd54373d865ced85c3569413713e02143fa",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -595,7 +595,7 @@
     },
     {
       "claim": "cor:generic-affine-flat-avoidance-hardness",
-      "fingerprint": "1501991c574ac1977d87d2dec5e5d24fa3a76ac213a7fc5239ae3fe588418f40",
+      "fingerprint": "67e5c0bc6d9fa653181444ab1c81c9c8abff275309a2abb33a6b849736da262d",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -603,7 +603,7 @@
     },
     {
       "claim": "thm:safe-probe-affine-augmentation",
-      "fingerprint": "2b03e7682f73d09796be8454d64cd032f11e03b954f8cf3128d9364300c65543",
+      "fingerprint": "44fa1f599afecbc179db8e169f0dbd9a9ccb24d587303c6596f7efae38901b63",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -611,7 +611,7 @@
     },
     {
       "claim": "cor:generic-affine-flat-avoidance-hardness",
-      "fingerprint": "1501991c574ac1977d87d2dec5e5d24fa3a76ac213a7fc5239ae3fe588418f40",
+      "fingerprint": "67e5c0bc6d9fa653181444ab1c81c9c8abff275309a2abb33a6b849736da262d",
       "state": "reviewed",
       "note": "The safe-probe record gives an older route to the same old linear-hardness conclusion via safe-systems-lemma. The separate sharper all-traces estimate remains valid, but no independent novelty claim for the hardness corollary is maintained; metadata now records route-specific significance. See entry-2026-09-21-safe-probes-affine-augmentation.",
       "actor": "agent",
@@ -619,7 +619,7 @@
     },
     {
       "claim": "thm:small-internal-inventory-binary-source-exclusion",
-      "fingerprint": "011c7adf5e34109d881178b63715584f8cc7f62faec665be6ae891c8270949ad",
+      "fingerprint": "ac5dea5dc5fdd3508626374187e2ae511f48fd9b42fb64811858c92fc0169f56",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -627,7 +627,7 @@
     },
     {
       "claim": "lem:frobenius-PC-companion-compression",
-      "fingerprint": "3b2ab3660e1d4510cf609034fba234de46ba64e0bf58a3a7624a0b966cfc6e6e",
+      "fingerprint": "48168f514804b2eb34a3c700680f1f9ebd91a3b563c3a5cec5202e61dff8c7f6",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -635,7 +635,7 @@
     },
     {
       "claim": "obs:punctured-higher-jet-polynomial-obstruction",
-      "fingerprint": "0a3a2beb753e01bf069386f73c0a5c9260e18c3fc7dbc4e6a24b0c9aeffeaa90",
+      "fingerprint": "5f44ee32536b38e6b949ca9f0bab073f1a951bd4efec793d72ca35ce88a85e28",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -643,7 +643,7 @@
     },
     {
       "claim": "thm:finite-field-high-origin-cover",
-      "fingerprint": "717eb4ff71ee4ac157df637face9f7dc697e83ef84dd5b2358a3aecd91448d99",
+      "fingerprint": "2ee41d8e606f3b6d8799a590ce12b5d61e64363978cde9602b597c10b06d6697",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -651,7 +651,7 @@
     },
     {
       "claim": "obs:ternary-unpaired-triple-covers",
-      "fingerprint": "45556937a36abb688c495e8847682c613b9d23d1c589af7d8db9b47f8f11a334",
+      "fingerprint": "cf77cfee0355a46d83eeebacdb3a752ba2af1c71f56040597bc399d0625c5d3f",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -659,7 +659,7 @@
     },
     {
       "claim": "obs:ternary-local-lift-no-infinite-iteration",
-      "fingerprint": "5f8ef1124491254951ae5773c44fe10c2e3b6ede1c1770311d755850b8a8a7b0",
+      "fingerprint": "875198f0f39109516db067ada12374a190ee998f61acd25ae8569d0846f4cdbe",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -667,7 +667,7 @@
     },
     {
       "claim": "thm:empty-aware-bipartite-switching",
-      "fingerprint": "d5dfeb78cd7b992c8bfc09de1b3a4cbc5374c403d1b886a5e9932fd7d4a97993",
+      "fingerprint": "0e71a3a3dd8590c44c36fe84118ff786f795e404470e6f4fe427c5acec266a65",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -683,7 +683,7 @@
     },
     {
       "claim": "lem:relative-matching-head-count",
-      "fingerprint": "07226d5a3a6680f0211e0793a006d3db2dfa4a40d68b93ccef98a95c58296b7e",
+      "fingerprint": "d9cfc7e00b0be6d6cff4e9f985e7de056c9a65f91df12526d09a976f222645e1",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -691,7 +691,7 @@
     },
     {
       "claim": "lem:first-active-quadratic-parent-lift",
-      "fingerprint": "d7fcd6b19bdee9dc14db1e29140b1480e5e1901d4c7ca4b70c4008bc3f76aa27",
+      "fingerprint": "a317676ad974291ca961b5bb07c41a2d59b51ba8d654161632b3a99072919947",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -699,7 +699,7 @@
     },
     {
       "claim": "lem:prime-retained-rectangular-pairing",
-      "fingerprint": "0fd880078cee92739efaeb06739fbc0ce19a3e0cbdf80f6160a484dc6fb1f21d",
+      "fingerprint": "01f69da78d017b86e1d564dc7a231257c6d9ce457398b033b2bdc0888ddb62e7",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -747,7 +747,7 @@
     },
     {
       "claim": "thm:subfifth-row-selector-source-exclusion",
-      "fingerprint": "1c5d2dee00fdcc99060cac01b49fb61644b8acf1d5cdf49fdc3475b708d23a07",
+      "fingerprint": "cc14147d07d495787b7e8315bb09bd14347bf833e51090bd5c61ffd3f6e3d875",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -755,7 +755,7 @@
     },
     {
       "claim": "thm:log-probe-row-local-selector-exclusion",
-      "fingerprint": "9f352a00068dc34d9af62b9cbe9f5bd006fd302ef9b0a5704a18751a7a4a2c27",
+      "fingerprint": "9fd5cdc033b506af11a6e25b0c8d724e9108814d52688659144761b1cdbe8209",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -787,7 +787,7 @@
     },
     {
       "claim": "thm:wide-row-p-complex-amplitude-exactness",
-      "fingerprint": "7c16ee66d0c8a816d50d1677c2374a1ca1402f12b533428525dfb328595c1a31",
+      "fingerprint": "f9ded07cf5c5df081a967215d7d08716ae5072aa46fd88350261f80a67fa526d",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -795,7 +795,7 @@
     },
     {
       "claim": "thm:wide-field-predicate-conditioned-filtration",
-      "fingerprint": "9101f8843e73f7a5990d1dab0e8d281ab7d3b2227bd997029c2c07fd402a56a6",
+      "fingerprint": "09f9e4bd57c467bbca5e38a87a767fc3f35ecebe48f05adf133cce4c8f1ebaa3",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -811,7 +811,7 @@
     },
     {
       "claim": "thm:ternary-two-selector-endpoint-lift",
-      "fingerprint": "40545f674eb4a4488093b0c8ad2ce5c8b60353bf7d254b41559e6624d74a7736",
+      "fingerprint": "4357bb8db68a869b17f0e1657ce35c910556d2b25fd852aba80c2d3abd96b50e",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -819,7 +819,7 @@
     },
     {
       "claim": "thm:prime-equation-clause-selector-transfer",
-      "fingerprint": "e71bf7b74854d5506f6e3cb445874b0eb7cbcb391ec4cfe9cdc1271309a8029a",
+      "fingerprint": "2119b7ecb55ce35064b9bd421a721a1b46a82c20090146cd0439f3a9ebd25196",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -827,7 +827,7 @@
     },
     {
       "claim": "thm:full-board-unary-selector-transfer",
-      "fingerprint": "ee014d81d88f0bfea52f140548fb24096662d7efc15c41158241298547cd5f3f",
+      "fingerprint": "0f4b11fd150fa0802328e12f09545ef7d772b0c9e0fed48806cf4f7f1b857f95",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -835,7 +835,7 @@
     },
     {
       "claim": "thm:fixed-expander-affine-source-endpoint",
-      "fingerprint": "bbe57b9f58a26ede88fcb279e772c98d3590fc34505db58a7ea525149cab6432",
+      "fingerprint": "52b9f4c3aa9cc581153cd8c417695a795f18234e81928e6c1ddea26e39c83624",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -843,7 +843,7 @@
     },
     {
       "claim": "thm:PHP-quotient-rank-selector-exclusion",
-      "fingerprint": "a92cec4c5112f0975ee8a04df30faddc8d7576d3a07f287199a3754f3d121b8e",
+      "fingerprint": "b1bc7d666fd519324acdd32515ca79fc3b579ae47ac6539d1e391a3e9760a165",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -875,7 +875,7 @@
     },
     {
       "claim": "thm:sublinear-row-remainder-selector-exclusion",
-      "fingerprint": "a4429f92d98bfe18cb34070248835db9363e3107131a72c90c07775fa171a172",
+      "fingerprint": "752f47acec2382adc8fe2e961e237055e6d9271cc847a047f0bb0fc0773bc382",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -883,7 +883,7 @@
     },
     {
       "claim": "thm:subquadratic-cell-support-source-exclusion",
-      "fingerprint": "de14c5ed1b7ccf82ca99058c135c59fad1bb794b61d3a803a91a6ae715bd344d",
+      "fingerprint": "95cebf7341d2c9c8a15077b302adac818188c74b9f9fce8ff8e979db66d6e187",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -899,7 +899,7 @@
     },
     {
       "claim": "thm:general-binary-unary-affine-source-exclusion",
-      "fingerprint": "f183546d0d420227ceaed490f0fe8bdab8c54269821ea6301a8b1a427920186c",
+      "fingerprint": "dfc0ec05e11de7480e5c0854864e1f4090330c6c2c02747c33b001b440a50a79",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -907,7 +907,7 @@
     },
     {
       "claim": "thm:all-prime-unary-affine-source-exclusion",
-      "fingerprint": "a554cfaa384cbfa30358f487d853c07378283c1cf33117cf3fe86c84d59614eb",
+      "fingerprint": "d904dfeb4e8e919878b8a76a625b4c8ec7e14b7c3c260d34ab86ae24485b5739",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -915,7 +915,7 @@
     },
     {
       "claim": "thm:ordinary-unary-PHP-Res-parity-superpolynomial",
-      "fingerprint": "6d420dfa69cc5e86887d33f7a4180401a3301e5a9357345d6accce0fe7692f4f",
+      "fingerprint": "23aa8dfb0666de31bd5d5a4cf27e9ac2adb35af80f0613197eabe2685c218b90",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -939,7 +939,7 @@
     },
     {
       "claim": "lem:random-graph-unary-separated-space",
-      "fingerprint": "86ff6bbfaa1bcf210fb8b24f9005185673de5c90c85f46a7f38df2919b85aa64",
+      "fingerprint": "0bf4ad31ded1baa6a319ba8789e8d4af5fba102e5b9dd0c16219560826fe8715",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -947,7 +947,7 @@
     },
     {
       "claim": "thm:ternary-low-or-dense-graph-rank-exclusion",
-      "fingerprint": "05154e562e70287ae9e427c2ce6235b62699d119342398eff026f4bec7f04456",
+      "fingerprint": "568defae12ae0476ad696970dafd169c89df0622acb90ae86edbd604e810fce4",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -955,7 +955,7 @@
     },
     {
       "claim": "cor:low-nonlocal-dimension-ResLinp-hardness",
-      "fingerprint": "28314e4294ba4776ed503c538bf41e5089fee41c7a37609b80902e8b269ac66b",
+      "fingerprint": "ed5a86f271142c00acf968ac2377a821398a8cfc9e5edad4dfe801630e8cd017",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -963,7 +963,7 @@
     },
     {
       "claim": "thm:cell-support-exclusion-with-exceptional-lines",
-      "fingerprint": "19ef170a3b4ec06e026abc5871e62f433d03a49cdd834252cada63892cd66efc",
+      "fingerprint": "762858bf0cd0096c1dacd0d6cee6e504806138dbffe810efc4cfaa5af737bb87",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -971,7 +971,7 @@
     },
     {
       "claim": "thm:nonlocal-dimension-exclusion-linear-exceptional-lines",
-      "fingerprint": "7f2f797f7ba30ac914404e6dfedc2681a795daf9ac46d4514de73762e2f1ff75",
+      "fingerprint": "308aaad9a2696bdc6f8f4b9fc67f6095d405d0e5d3a41ea826da7c747cc175ce",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -979,7 +979,7 @@
     },
     {
       "claim": "thm:modular-collision-linear-search-hardness",
-      "fingerprint": "48779dc34ffcbe74e691aa7cdd801817d1fdd859ac8cdd0ec51e07e33165b3d0",
+      "fingerprint": "85422c1c9ee9c13123afee10d550577240095e2c868547ef33624dd9a8386c98",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -987,7 +987,7 @@
     },
     {
       "claim": "thm:publication-Res-parity-bit-PHP",
-      "fingerprint": "182821f9e81fe01158e342bfa7fe88d1a98890be141876aa7996df7169ac28e9",
+      "fingerprint": "c0322b55d6c97d68f15abd6b88b1ad676e236ba547b45f371beff32e3a96d571",
       "state": "actioned",
       "note": "Published in the bit-PHP Res(parity) preprint (revision 2, arXiv) and verified in Lean; only external review remains. Marked actioned at the user's request, 23 September 2026.",
       "actor": "user",
@@ -995,7 +995,7 @@
     },
     {
       "claim": "cor:bit-PHP-exponential-parameter-bound",
-      "fingerprint": "ed7f800ecfcf5cd7ccdf862196f5b383c77408c03cc1535b5fc4aecf8c40e21b",
+      "fingerprint": "49965a022c1607f3554f86919a1730ec3012f6525746eeaf63522f946a20b8a8",
       "state": "actioned",
       "note": "Published in the bit-PHP Res(parity) preprint (revision 2, arXiv) and verified in Lean; only external review remains. Marked actioned at the user's request, 23 September 2026.",
       "actor": "user",
@@ -1011,7 +1011,7 @@
     },
     {
       "claim": "lem:power-of-two-factor-reduction",
-      "fingerprint": "59063d8459b89f70a8afb90623f8f0c149bac0b42c54b8c8a75b20495f440c7c",
+      "fingerprint": "d9217759efa80e7a3003d599ff0f6fd9f8bf4e12b43eadb27f005d4c834dfac9",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1019,7 +1019,7 @@
     },
     {
       "claim": "lem:dimension-free-symmetric-certificates",
-      "fingerprint": "d0035a3fa2321ebb52eb66e18b73477c90c4cac347ef50498f909d5b7491e902",
+      "fingerprint": "dd7ea261614f0ab713de31ba943d7e645eab57ab76de367fd4b048474b9f7361",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1131,7 +1131,7 @@
     },
     {
       "claim": "audit:binary-multiplicity-cover-question",
-      "fingerprint": "795b8e3d5e0705d1e4fb4ec44f695b4010ec9fb91d5c7143b4cf4c0e2d47033d",
+      "fingerprint": "c74e91544be759662b5a36b5e624b072ac646ae285bfdcf2e6fd908dbcf7f81c",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1195,7 +1195,7 @@
     },
     {
       "claim": "cor:binary-multiplicity-degree-extended-range",
-      "fingerprint": "d144d972efbc503a1e7845a548b70a234d4c2e63a6f90e1a47a4985b57416d35",
+      "fingerprint": "8876561bd5b450fad193a33cff56f70be9318c6a4f6958c181fff20f320ff64e",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1243,7 +1243,7 @@
     },
     {
       "claim": "conj:binary-multiplicity-degree-formula",
-      "fingerprint": "1c7cf6ea238405c10544d4bda0171a73ed3b66e98bfbb5b503a9ed3e40a3047d",
+      "fingerprint": "5f8f16d0cf7a0e1ee342b17899178a362dfb077eadd1bce1425dc9d17ee15329",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1251,7 +1251,7 @@
     },
     {
       "claim": "lem:one-dimension-degree-step",
-      "fingerprint": "23ac82a5506b7b45d8e870b0d407f08b1e25198fd158f728ab9a93291a0afb92",
+      "fingerprint": "289abeb127a8d7dda7f7408fd1daa6b8d7c02f130a2c9fab511ffae16b8c2a35",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1259,7 +1259,7 @@
     },
     {
       "claim": "thm:binary-multiplicity-lower-bound",
-      "fingerprint": "a8b4c68e0e7bdcb3e2e1e99603f04b5ea8e38bb4087ecf7b41917ea5dca2be2e",
+      "fingerprint": "8477c69ca7fd5cf9d32af2634353a7dd683b3be9add38b24753f6cd6ca257ce6",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1267,7 +1267,7 @@
     },
     {
       "claim": "cor:binary-multiplicity-degree-small-k",
-      "fingerprint": "7eb96040c336356b96d07a4f3f13c216e37381488c0da63bbef39a71f9522daa",
+      "fingerprint": "d5086e290abc956213d7df654eb6b36c901061ee30e07d59bc3047ca29466c29",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1275,7 +1275,7 @@
     },
     {
       "claim": "cor:binary-multiplicity-degree-through-31",
-      "fingerprint": "73bc0ebec31a7d7673d201b06475a8fa5cbd541153ba332efff9b5793c101bb0",
+      "fingerprint": "e867a833f831e89b4cdde76e48b25cae72f4430c43a763c0bedf9dc679cb9695",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1283,7 +1283,7 @@
     },
     {
       "claim": "thm:binary-multiplicity-degree-all-k-conditional",
-      "fingerprint": "2c1768670ff378990df0cac02cde3f46cca3b670f9d887c1e693e60a8a5e5de1",
+      "fingerprint": "875360f7b3db1a653cff05eceac64e3f66068b7b8583f82760edd340d9c46d50",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1291,7 +1291,7 @@
     },
     {
       "claim": "lem:per-order-dimension-step",
-      "fingerprint": "8ba75f53daa5e38dfaf95331106e1f988f590eb90c5c374394d3d8b20d58ea6a",
+      "fingerprint": "30435d0994c7a4beeba7f8de0cb54541ee801173cc93349b2017e64df8fb969d",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1299,7 +1299,7 @@
     },
     {
       "claim": "thm:catalan-truncation-per-order-construction",
-      "fingerprint": "6c79326ca8ae705a823d6312f65323c582781188d5745fc2383d2c42ce2aa16b",
+      "fingerprint": "2e6809e945968aa0772c7a95480cae6fa47aea23ebb90c5e34ac56aececc3c3f",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1307,7 +1307,7 @@
     },
     {
       "claim": "thm:binary-multiplicity-degree-formula",
-      "fingerprint": "e04d36accc406d14f82e5e9f5b57801d32387c962c76a15421fbda8811815098",
+      "fingerprint": "48675154dd94f38d138375ff803966141ca23ac7ebeba81b467c70e66de328d2",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1315,7 +1315,7 @@
     },
     {
       "claim": "thm:cube-transport-monotonicity",
-      "fingerprint": "18589cc0aea724b974e9564af51bf25b52a4bbbc18e5365872d6b68c0a846eb5",
+      "fingerprint": "d942c59b2969c2f801932eaea06e4fec85e4d6d85e4aab2fd4934075ee5df531",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1323,7 +1323,7 @@
     },
     {
       "claim": "thm:cube-transport-monotonicity",
-      "fingerprint": "18589cc0aea724b974e9564af51bf25b52a4bbbc18e5365872d6b68c0a846eb5",
+      "fingerprint": "d942c59b2969c2f801932eaea06e4fec85e4d6d85e4aab2fd4934075ee5df531",
       "state": "pending",
       "note": "All-dimensions characteristic-zero monotonicity is proved by an explicit degree-preserving operator; external novelty remains to be audited.",
       "actor": "agent",
@@ -1331,7 +1331,7 @@
     },
     {
       "claim": "prop:cube-monotonicity-char-five-refutation",
-      "fingerprint": "a9ee61e246274ecb65eb378c51f6f39119efae49e2e5c2208443d8ddd0819381",
+      "fingerprint": "9bddb95f9ff39d15d36fca840bad284ad89102fda214eae3f491643908b2dd9a",
       "state": "pending",
       "note": "The prior field-uniform conjecture is false already for n=4 in characteristic five; exact degrees jump from 10 to 13.",
       "actor": "agent",
@@ -1339,7 +1339,7 @@
     },
     {
       "claim": "thm:cube-limit-simple-ramification",
-      "fingerprint": "d5148f4073cdceb9df5c0f3a8a5f9475d7188ea2336df4d1075ff14553bf8bef",
+      "fingerprint": "945f82ae84a2dc83292d9c83cadb7d89959df5bcf7b7c1787f74f523664bbad7",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1347,7 +1347,7 @@
     },
     {
       "claim": "lem:epd-finite-jet-galois-separation",
-      "fingerprint": "92403a6ab872fca96e75f20470c436164d2526baa62ea64a801cd3392baa65fc",
+      "fingerprint": "e7227d1155c42221695af330642d35c96f7d427b64b32c82e39cf7774f655763",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1363,7 +1363,7 @@
     },
     {
       "claim": "cor:cube-cubic-first-step-bound",
-      "fingerprint": "b1ae84b273be44755ca70da9ef2bdb4904d72a46480e82135ebc4e094b274dcb",
+      "fingerprint": "07829ad6db7e1581057fd88baa22a8071ce2445e59ef9c80a750977c0d6f1e6c",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1371,7 +1371,7 @@
     },
     {
       "claim": "thm:cube-degree-two-boundary-all-dimensions",
-      "fingerprint": "5ef2706a430e20658a00a616ac85239ee2e2786022e83e38f1076de50cd0e544",
+      "fingerprint": "1e2a391841a24f1877ec9a0028b76bcba7fa6a25394cb3c50d48b4a9102dde5a",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1379,7 +1379,7 @@
     },
     {
       "claim": "cor:cube-count-prime-bound",
-      "fingerprint": "1750d6807000e7f2795f189704b075f42368cce764d71b7f28b8459db0bb72a0",
+      "fingerprint": "da4609339cdc7e9989c73ebb49889db69cb83bcf8f22be4fe6feae2e6086f204",
       "state": "pending",
       "note": "Uniform stable-order cutoff is polynomial in dimension at every fixed degree; this strengthens the recorded exponential cutoff as a direct corollary, without an independent novelty claim.",
       "actor": "agent",
@@ -1387,7 +1387,7 @@
     },
     {
       "claim": "thm:cube-boundary-prime-bound",
-      "fingerprint": "2a21c318886c3515ecb76b686c37fc97c4cd1441867aef6ab5e77d07da1ba1bc",
+      "fingerprint": "ffac9893fce30d1233c5ca28e88187e09de24b4746bd6f565d9793647410f210",
       "state": "pending",
       "note": "New explicit all-dimensional odd-characteristic range for the original degree-two boundary threshold, proved by direct gcd induction. Smaller primes and other thresholds remain open.",
       "actor": "agent",
@@ -1403,7 +1403,7 @@
     },
     {
       "claim": "prop:cubic-multiplicity-count-failure",
-      "fingerprint": "2b3c0e85cfa12dcbf6e81f13e9f2a2a9c7c68274ab376474262ef845523cc794",
+      "fingerprint": "7eb4d609c76944448dbd1888234ed836f084bc3bae518a751c78ac718c473954",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1419,7 +1419,7 @@
     },
     {
       "claim": "cor:cube-eventual-normality",
-      "fingerprint": "0b7cdc8987a4f2d014551cbdef1fca412db52960fd410dd136ee5fd2a343e2b3",
+      "fingerprint": "14bf23da592bb136ddd3a40f4ababe2d253f1401abd0e8964f557aa5a4d75284",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1427,7 +1427,7 @@
     },
     {
       "claim": "cor:cube-computable-exceptions",
-      "fingerprint": "a52f1ed5b8ed5eba33fa34bfbcfea147165eddaa9ef8cf9f7aa3e45351b29d46",
+      "fingerprint": "a369b07b46f13b594aa07151db518a5b39224309262f1790961e1715711154f9",
       "state": "pending",
       "note": "Reviewed terminating algorithm computes the complete finite generic-normality exception set for each fixed dimension and odd prime. This makes the preceding cofinite theorem effective in principle, but the algorithm is unimplemented, no new cutoff is evaluated, and no uncovered exception set is proved empty.",
       "actor": "agent",
@@ -1435,7 +1435,7 @@
     },
     {
       "claim": "thm:ordinary-cyclic-intersections",
-      "fingerprint": "d9a301751748c1476fe0153de4d26342d763362516a57da242d98fcaf3e9e58e",
+      "fingerprint": "34554ff644fea51d1eaac4e1a944ed0da86ed113a5f3e389aa131ea90794d87d",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1483,7 +1483,7 @@
     },
     {
       "claim": "thm:cube-boundary-eight-all-fields",
-      "fingerprint": "b2610724b863b4535712fe5bb2e4742a04f2237294e5b5bbaf3b5aa5288cbb0e",
+      "fingerprint": "69df7f5c36aaf13801eb3e0072f55b017335d99ed0793e32775e62c157de3698",
       "state": "pending",
       "note": "Recorded claim, scope, evidence or correction changed; reconsider prior decision.",
       "actor": "automatic",
@@ -1515,7 +1515,7 @@
     },
     {
       "claim": "lem:rank-retaining-multiplier",
-      "fingerprint": "caea96bbd44fdbbaf59f06814c5673a7f5645c1c72836b33e1c0411b331baf27",
+      "fingerprint": "f89ab6489dcbf89fb729f9d9afab6422d463b0878e5a2fa47be6f69ea332ab17",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1523,7 +1523,7 @@
     },
     {
       "claim": "cor:presentation-polynomial-size-bound",
-      "fingerprint": "7f1997bb956cfcb2ca5885f95e36b83f26b5e5c53630c992aa055c6863c4e20c",
+      "fingerprint": "7c48d1154c25140b02dc9622ad0350ed2fe5b226cb79e649802d9dcee6ee82ad",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1531,7 +1531,7 @@
     },
     {
       "claim": "thm:three-state-coded-removal",
-      "fingerprint": "a7dc466c8fd3e324e40b942a9f509ac1c3c44c5980093c2c718bfe36a1fb67ee",
+      "fingerprint": "2c4c71d9d86702a43a86705ea9b5817954d70a4576baad14dd0e70e61a4d8a8b",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1539,7 +1539,7 @@
     },
     {
       "claim": "thm:coset-character-degree-ceiling",
-      "fingerprint": "1850130b2d0f1d59ad765e7de0fbe5b90a8eedfd5c5dc65528bf3ea4528bd32f",
+      "fingerprint": "47cdbeb9e2803821b34aa62e2c8590ed5e4322ceb60acd9a846f25ee412d7bff",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1547,7 +1547,7 @@
     },
     {
       "claim": "thm:compact-colouring-degree-ceiling",
-      "fingerprint": "09246bf38acc7c90c6a4296109f05aa57c812e2c6fa254897beafe1eb7f60ae2",
+      "fingerprint": "a53d7406999f7abf40997fbe188847c57737c6ca5c4ad41e1a84f34ac4e6c8a6",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1555,7 +1555,7 @@
     },
     {
       "claim": "thm:triple-colouring-degree-ceiling",
-      "fingerprint": "1f85229d589ba438336078e5e7780cf4450135313d8e2861d6759122a84cade9",
+      "fingerprint": "5388b268cc7446946ab3c9a8f203894f70b2ab73a416631a822a956699f82ab5",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1563,7 +1563,7 @@
     },
     {
       "claim": "cor:random-triple-degree-ceiling",
-      "fingerprint": "37bb01503b3999ea67b5e27b7a2fe1675bcd0ac3db078119df93db85b037e4e7",
+      "fingerprint": "b21e28b227654a45628b8214055af8bd42913c68429297fa6afb2a9985c4c2ca",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1571,7 +1571,7 @@
     },
     {
       "claim": "thm:binomial-domain-rigidity",
-      "fingerprint": "bee8868bfa1074591fddb44eaec61c7e77eef070a224eeae293873de7e791117",
+      "fingerprint": "48d0d1fb29f12d02865afb98bf80cfaceb150f46a63c84522dce005e0b5963a8",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1579,7 +1579,7 @@
     },
     {
       "claim": "thm:parity-chain-degree-ceiling",
-      "fingerprint": "62fba7e911ba39b38198ffb0ec2c7358937f05c4e9c91577976ac8e21dd1c3fc",
+      "fingerprint": "37430425d2389354936e1720cd83847e4f049fc146504e30cc2a6f73cfd96da4",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1587,7 +1587,7 @@
     },
     {
       "claim": "cor:neighborhood-homology-ceiling",
-      "fingerprint": "b7d34416546822fc002da35ca9339a11cca8bfffb9f67e53a20c85f9c7ce0a9f",
+      "fingerprint": "bd6307d25e77ffc589ce255525ef861c9e561af46c34aa87ce01312e2509493c",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1595,7 +1595,7 @@
     },
     {
       "claim": "thm:independent-colour-degree-ceiling",
-      "fingerprint": "e51be2169dc4fe5c2d5ecd6fef5f7dbef320e5899a854d2c7705f27c01f6576c",
+      "fingerprint": "625b145724d7e685a7aef3ca227f6c09fafded8e4fd7032c79b073506f57371c",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1603,7 +1603,7 @@
     },
     {
       "claim": "thm:circuit-puncture-separation",
-      "fingerprint": "5c6655036afa9e910a202084c88d5a20bbaa89e87a9e1f41cdf429f5b25e67c2",
+      "fingerprint": "15d021043c25c2edbf9b8d30a7ae6d73d8689e13159ea285e1ea98423df1d0fe",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1611,7 +1611,7 @@
     },
     {
       "claim": "thm:deficit-circuit-removal",
-      "fingerprint": "267f89e5825faf8a9925b6e8c4f9a14d0af55ec854333e0927aa1633bf0d0c93",
+      "fingerprint": "6b3251fc87169b12e65790bbb39357d4ae2bb69c84bb7d21749a56bd29c75cf5",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1619,7 +1619,7 @@
     },
     {
       "claim": "cor:deficit-puncture-separation",
-      "fingerprint": "bcbe47b5b1c85da334c34e6ff8bfc861c4f5565d55b654f33fadeef24e21c7fa",
+      "fingerprint": "d3c608dc2e00f79111cbfec555d2d0773a227feb58049ca6bd0b0a1ba292e0a4",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1627,7 +1627,7 @@
     },
     {
       "claim": "lem:weighted-middle-inverse",
-      "fingerprint": "fd52c08b704c8bae7bd8b11872e486e1576317d111089e7589a0fb5d5d228eeb",
+      "fingerprint": "e616282f3b1c5db4b50b45247a128f264fcc5caaa04064a5cee14c7fe1e251bd",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1635,7 +1635,7 @@
     },
     {
       "claim": "thm:modular-pairing-interpolation",
-      "fingerprint": "7ef918b5cba6c46a6f177832ae4582815bc5d6a888b1ca6385785ca66f5dc2a7",
+      "fingerprint": "7c2d9963e6ee24d23d452d9ceb6cb85870876e33504eff62e30298210b77e729",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",
@@ -1643,7 +1643,7 @@
     },
     {
       "claim": "prop:triangular-concentration-gap",
-      "fingerprint": "17558d9d849a67f49b0a30c946ca97dca16abc40b0c1f9a4e72c525796aa9b44",
+      "fingerprint": "3c870312e84e3d8e934193da4decb3f5a98df23b616bf74aa283545b0cc1e0aa",
       "state": "pending",
       "note": "Significance metadata requests candidate attention; not a novelty verdict.",
       "actor": "automatic",

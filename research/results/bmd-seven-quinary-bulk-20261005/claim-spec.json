@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Complete quinary bulk normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-quinary-bulk)",
+    "record": "[Complete quinary bulk normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-quinary-bulk)",
     "label": "Complete quinary bulk normality",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-quinary-bulk",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-quinary-bulk",
       "tools/bmd_seven_quinary_third_states_20261005.sing",
       "tools/bmd_seven_quinary_first_states_20261005.sing",
       "tools/bmd_seven_quinary_third_control_20261005.gp",

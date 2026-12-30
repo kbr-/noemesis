@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/mixed_star_union_affine_profile_20260914_131/README.md",
-      "bytes": 2319,
-      "sha256": "ba4332c08229d8e9323b6919dbf11e47bf806e5cdc4d4ba10b81ee4f8f9feed3"
+      "bytes": 2309,
+      "sha256": "6c29e33aeb21c03dea216fdaf41fe2d87125fc879bdf530283edbb11ccb2088f"
     },
     {
       "path": "research/tools/check_mixed_star_union.cpp",

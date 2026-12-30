@@ -25,7 +25,7 @@
       "type": "depends_on",
       "scope": "The MP coefficient identity and degree ledger give the balanced-tree NS recurrence.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-theorem-approximation"
+        "https://kbr.dev/noemesis/#direct-theorem-approximation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -50,7 +50,7 @@
       "type": "refines",
       "scope": "Keeps the substituted target explicit in the same final-cofactor transfer argument; the proof is restated locally.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-target-transfer"
+        "https://kbr.dev/noemesis/#direct-target-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -75,7 +75,7 @@
       "type": "depends_on",
       "scope": "Boundary-only removal uses the earlier row/collision clause product certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-php-boundary"
+        "https://kbr.dev/noemesis/#direct-php-boundary"
       ],
       "review_status": "reviewed",
       "review": {
@@ -100,7 +100,7 @@
       "type": "depends_on",
       "scope": "Simultaneous clause removal uses the existing affine clause assignments and coefficient field images.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-php-boundary"
+        "https://kbr.dev/noemesis/#direct-php-boundary"
       ],
       "review_status": "reviewed",
       "review": {
@@ -125,7 +125,7 @@
       "type": "depends_on",
       "scope": "The original-degree target-image transfer changes the final product target into one.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-php-boundary"
+        "https://kbr.dev/noemesis/#direct-php-boundary"
       ],
       "review_status": "reviewed",
       "review": {
@@ -150,7 +150,7 @@
       "type": "depends_on",
       "scope": "DIRECT-AP supplies the theorem-approximation derivation before any clause assumptions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-php-transfer"
+        "https://kbr.dev/noemesis/#direct-php-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -175,7 +175,7 @@
       "type": "depends_on",
       "scope": "The final boundary and ordinary clause substitution turns that derivation into the weak-base refutation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-php-transfer"
+        "https://kbr.dev/noemesis/#direct-php-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -200,7 +200,7 @@
       "type": "applies",
       "scope": "Only the combined h>=4 variant adds the preceding eligible schema preprocessing.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-php-transfer"
+        "https://kbr.dev/noemesis/#direct-php-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -225,7 +225,7 @@
       "type": "depends_on",
       "scope": "Uses the core telescoping identity to assign the first coefficient vector; the local overhead does not establish global transfer.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-relative-implication"
+        "https://kbr.dev/noemesis/#direct-relative-implication"
       ],
       "review_status": "reviewed",
       "review": {
@@ -250,7 +250,7 @@
       "type": "applies",
       "scope": "Sharp source Booleanity supplies the residual premises for source inputs; the abstract theorem accepts supplied certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-affine-core-cover"
+        "https://kbr.dev/noemesis/#relative-affine-core-cover"
       ],
       "review_status": "reviewed",
       "review": {
@@ -275,7 +275,7 @@
       "type": "depends_on",
       "scope": "Uses the ordinary row/collision affine witness on the selected subtuple and zero on the additional coordinates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-php-superclauses"
+        "https://kbr.dev/noemesis/#relative-php-superclauses"
       ],
       "review_status": "reviewed",
       "review": {
@@ -300,7 +300,7 @@
       "type": "depends_on",
       "scope": "CORE-images and CORE-budget provide the retained-core mode and its original-degree images.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-combined-source"
+        "https://kbr.dev/noemesis/#relative-combined-source"
       ],
       "review_status": "reviewed",
       "review": {
@@ -325,7 +325,7 @@
       "type": "depends_on",
       "scope": "Clause-containing mode supplies the additional base-witness cases.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-combined-source"
+        "https://kbr.dev/noemesis/#relative-combined-source"
       ],
       "review_status": "reviewed",
       "review": {
@@ -350,7 +350,7 @@
       "type": "depends_on",
       "scope": "Extends the combined direct-PHP structural induction at the same LD0 ceiling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-combined-source"
+        "https://kbr.dev/noemesis/#relative-combined-source"
       ],
       "review_status": "reviewed",
       "review": {
@@ -375,7 +375,7 @@
       "type": "depends_on",
       "scope": "Companion-image proof reuses CORE-images, after explicit factor-bin packing for independent linear inputs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-optimal-linear-packing"
+        "https://kbr.dev/noemesis/#relative-optimal-linear-packing"
       ],
       "review_status": "reviewed",
       "review": {
@@ -400,7 +400,7 @@
       "type": "cites",
       "scope": "The introductory discussion applies FACTOR-T to literal forests; the counterexample itself is a direct bounded-height tautology construction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-forest-obstruction"
+        "https://kbr.dev/noemesis/#relative-forest-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -425,7 +425,7 @@
       "type": "depends_on",
       "scope": "The two block prefix identities yield the exact COPY identity and coefficient bounds.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-block-agreement"
+        "https://kbr.dev/noemesis/#copy-block-agreement"
       ],
       "review_status": "reviewed",
       "review": {
@@ -450,7 +450,7 @@
       "type": "depends_on",
       "scope": "OR step invokes COPY and COPY-NS; MOD and negation steps are given locally.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-formula-agreement"
+        "https://kbr.dev/noemesis/#copy-formula-agreement"
       ],
       "review_status": "reviewed",
       "review": {
@@ -475,7 +475,7 @@
       "type": "depends_on",
       "scope": "Proper input/value copy certificates pay the additional NS agreement cost.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-aware-mp"
+        "https://kbr.dev/noemesis/#copy-aware-mp"
       ],
       "review_status": "reviewed",
       "review": {
@@ -500,7 +500,7 @@
       "type": "depends_on",
       "scope": "The original MP expansion is modified by antecedent and consequent copy differences.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-aware-mp"
+        "https://kbr.dev/noemesis/#copy-aware-mp"
       ],
       "review_status": "reviewed",
       "review": {
@@ -525,7 +525,7 @@
       "type": "applies",
       "scope": "Its ordinary-PHP consequence uses the already established final and clause substitutions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-aware-mp"
+        "https://kbr.dev/noemesis/#copy-aware-mp"
       ],
       "review_status": "reviewed",
       "review": {
@@ -550,7 +550,7 @@
       "type": "refines",
       "scope": "Allows supplied nonliteral matched-input differences and charges their NS excess Gamma explicitly.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-matched-core-cover"
+        "https://kbr.dev/noemesis/#copy-matched-core-cover"
       ],
       "review_status": "reviewed",
       "review": {
@@ -575,7 +575,7 @@
       "type": "depends_on",
       "scope": "Uses MATCH-products and MATCH-image with final-line PC reuse instead of multiplying whole NS certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-pc-core-cover"
+        "https://kbr.dev/noemesis/#copy-pc-core-cover"
       ],
       "review_status": "reviewed",
       "review": {
@@ -600,7 +600,7 @@
       "type": "refines",
       "scope": "At a common PC ceiling removes the NS matching surcharge under the stated coordinate-degree hypothesis.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-pc-core-cover"
+        "https://kbr.dev/noemesis/#copy-pc-core-cover"
       ],
       "review_status": "reviewed",
       "review": {
@@ -625,7 +625,7 @@
       "type": "applies",
       "scope": "Only the supplementary comparison along a proof-line chain invokes FORMULA-COPY; the chain-height proof is graph-theoretic.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-proof-line-chains"
+        "https://kbr.dev/noemesis/#copy-proof-line-chains"
       ],
       "review_status": "reviewed",
       "review": {
@@ -650,7 +650,7 @@
       "type": "depends_on",
       "scope": "Negative axiom boundaries require fresh one-block old-target elimination.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination"
+        "https://kbr.dev/noemesis/#copy-signed-boundary-elimination"
       ],
       "review_status": "reviewed",
       "review": {
@@ -675,7 +675,7 @@
       "type": "depends_on",
       "scope": "Weighted replay converts positive antecedents, negative conclusions and value conclusions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination"
+        "https://kbr.dev/noemesis/#copy-signed-boundary-elimination"
       ],
       "review_status": "reviewed",
       "review": {
@@ -700,7 +700,7 @@
       "type": "depends_on",
       "scope": "The general line-scoped invariant uses old comparison certificates with ceiling C_copy.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination"
+        "https://kbr.dev/noemesis/#copy-signed-boundary-elimination"
       ],
       "review_status": "reviewed",
       "review": {
@@ -725,7 +725,7 @@
       "type": "depends_on",
       "scope": "Value-conclusion conversion uses sharp old Booleanity through 2L.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination"
+        "https://kbr.dev/noemesis/#copy-signed-boundary-elimination"
       ],
       "review_status": "reviewed",
       "review": {
@@ -750,7 +750,7 @@
       "type": "depends_on",
       "scope": "Specializes the signed invariant to canonical proper evaluations with literal comparisons C=0.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-shared-proper"
+        "https://kbr.dev/noemesis/#copy-shared-proper"
       ],
       "review_status": "reviewed",
       "review": {
@@ -775,7 +775,7 @@
       "type": "refines",
       "scope": "Canonical sharing eliminates only the copy-agreement cost, while private outer boundaries stay fresh.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-shared-proper"
+        "https://kbr.dev/noemesis/#copy-shared-proper"
       ],
       "review_status": "reviewed",
       "review": {
@@ -800,7 +800,7 @@
       "type": "depends_on",
       "scope": "The signed positive boundary invariant refutes the input tuple of final clause products.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-php-proper-only"
+        "https://kbr.dev/noemesis/#copy-php-proper-only"
       ],
       "review_status": "reviewed",
       "review": {
@@ -825,7 +825,7 @@
       "type": "applies",
       "scope": "The optional shared-proper construction gives the sharper SHARED-PROPER ceiling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-php-proper-only"
+        "https://kbr.dev/noemesis/#copy-php-proper-only"
       ],
       "review_status": "reviewed",
       "review": {
@@ -850,7 +850,7 @@
       "type": "depends_on",
       "scope": "Ordinary clause and final-PHP substitutions identify the extra inputs with weak-base generators.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-php-proper-only"
+        "https://kbr.dev/noemesis/#copy-php-proper-only"
       ],
       "review_status": "reviewed",
       "review": {
@@ -875,7 +875,7 @@
       "type": "applies",
       "scope": "The supplemental proper-input core-cover consequence requires the retained-core and factor-count hypotheses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-php-proper-only"
+        "https://kbr.dev/noemesis/#copy-php-proper-only"
       ],
       "review_status": "reviewed",
       "review": {
@@ -900,7 +900,7 @@
       "type": "cites",
       "scope": "Explains why the uniform NS copy ceiling cannot be silently replaced by an actual-input-degree multiple.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-degree-obligation"
+        "https://kbr.dev/noemesis/#copy-degree-obligation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -925,7 +925,7 @@
       "type": "cites",
       "scope": "Identifies the NS matching budget that remains relevant; degree padding is explicitly unused.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-degree-obligation"
+        "https://kbr.dev/noemesis/#copy-degree-obligation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -950,7 +950,7 @@
       "type": "cites",
       "scope": "The established PC endpoint requires no padding; the elementary padding construction is not incorporated there.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-degree-obligation"
+        "https://kbr.dev/noemesis/#copy-degree-obligation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -975,7 +975,7 @@
       "type": "depends_on",
       "scope": "Reuses the explicit degree-four PC target derivation, old satisfying model and saved degree-four separator to build the normalized design.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-design-control"
+        "https://kbr.dev/noemesis/#copy-design-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1000,7 +1000,7 @@
       "type": "applies",
       "scope": "The negative fixture explicitly executes old-target elimination and records its finite-prime degree costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-fixture-setup"
+        "https://kbr.dev/noemesis/#signed-fixture-setup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1025,7 +1025,7 @@
       "type": "applies",
       "scope": "Positive antecedent/value-conclusion traces instantiate weighted replay using actual companions and domain Booleanity.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-fixture-setup"
+        "https://kbr.dev/noemesis/#signed-fixture-setup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1050,7 +1050,7 @@
       "type": "applies",
       "scope": "The saved signed MOD traces instantiate the invariant; they are not an arbitrary Frege compiler.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-fixture-setup"
+        "https://kbr.dev/noemesis/#signed-fixture-setup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1075,7 +1075,7 @@
       "type": "refines",
       "scope": "Specializes the common-PC-ceiling principle to zero coefficient assignments; no retained core or factor-count premise is needed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-learned-input-pruning"
+        "https://kbr.dev/noemesis/#signed-learned-input-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1100,7 +1100,7 @@
       "type": "depends_on",
       "scope": "Zero-removal uses strictly earlier input proofs at one common ceiling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-negative-leaf-pruning"
+        "https://kbr.dev/noemesis/#signed-negative-leaf-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1125,7 +1125,7 @@
       "type": "depends_on",
       "scope": "The repaired application uses constructed strict-support certificates; proper-descendant containment alone is insufficient.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-negative-leaf-pruning"
+        "https://kbr.dev/noemesis/#signed-negative-leaf-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1150,7 +1150,7 @@
       "type": "depends_on",
       "scope": "Canonical proper coordinates match the recognized signed leaf inputs in the shared-proper simulation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-negative-leaf-pruning"
+        "https://kbr.dev/noemesis/#signed-negative-leaf-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1175,7 +1175,7 @@
       "type": "applies",
       "scope": "The supplementary negative-fixture replay uses NEG-inputs; it does not justify the general strict-support hypothesis.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-negative-leaf-pruning"
+        "https://kbr.dev/noemesis/#signed-negative-leaf-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1200,7 +1200,7 @@
       "type": "depends_on",
       "scope": "Positive roots extract older coefficient witnesses from the supplied ordinary NS unit certificate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leaf-all-boundary-pruning"
+        "https://kbr.dev/noemesis/#leaf-all-boundary-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1225,7 +1225,7 @@
       "type": "depends_on",
       "scope": "Triangular polynomial replay composes all positive/negative local assignments with explicit T and C costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leaf-all-boundary-pruning"
+        "https://kbr.dev/noemesis/#leaf-all-boundary-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1250,7 +1250,7 @@
       "type": "depends_on",
       "scope": "Negative roots use the repaired zero-mode input certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leaf-all-boundary-pruning"
+        "https://kbr.dev/noemesis/#leaf-all-boundary-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1275,7 +1275,7 @@
       "type": "depends_on",
       "scope": "Strict-support construction replaces the false automatic proper-descendant justification.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leaf-all-boundary-pruning"
+        "https://kbr.dev/noemesis/#leaf-all-boundary-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1300,7 +1300,7 @@
       "type": "depends_on",
       "scope": "The PHP endpoint combines existing clause and final-product modes with the selected axiom roots.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leaf-all-boundary-pruning"
+        "https://kbr.dev/noemesis/#leaf-all-boundary-pruning"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1325,7 +1325,7 @@
       "type": "applies",
       "scope": "The saved nested projection coefficients instantiate zero-specialization extraction; the separate degree-seven composition is an explicit prescribed-witness control.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leaf-extraction-checks"
+        "https://kbr.dev/noemesis/#leaf-extraction-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1350,7 +1350,7 @@
       "type": "corrects",
       "scope": "Clarifies the double-negation wrapper needed for the saved upper projection tuple; polynomial identities and the general extraction theorem remain unchanged.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ports-syntax-clarification"
+        "https://kbr.dev/noemesis/#ports-syntax-clarification"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1375,7 +1375,7 @@
       "type": "depends_on",
       "scope": "The flattened projection uses the exact argument-block prefixes; the remaining companion representations are explicit identities.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ports-projection"
+        "https://kbr.dev/noemesis/#ports-projection"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1400,7 +1400,7 @@
       "type": "depends_on",
       "scope": "Retained OR-product Booleanity uses the ordinary prefix identity with fresh unchanged coefficients.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ports-specialized-booleanity"
+        "https://kbr.dev/noemesis/#ports-specialized-booleanity"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1425,7 +1425,7 @@
       "type": "depends_on",
       "scope": "Each isolated Booleanity-port image receives the sharp specialized certificate fitting its original polynomial degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ports-removal"
+        "https://kbr.dev/noemesis/#ports-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1450,7 +1450,7 @@
       "type": "applies",
       "scope": "The supplementary projection specialization has all inner/root companion images zero; applicability to a complete PHP proof remains unproved.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ports-removal"
+        "https://kbr.dev/noemesis/#ports-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1475,7 +1475,7 @@
       "type": "obstructs",
       "scope": "Shows that the positive-antecedent weighted replay cannot replace required actual companions by Booleanity alone; it does not refute the invariant with those companions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#requests-booleanity-insufficient"
+        "https://kbr.dev/noemesis/#requests-booleanity-insufficient"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1500,7 +1500,7 @@
       "type": "depends_on",
       "scope": "Telescoping the substituted product produces the NS input cofactors after domain vanishing is proved.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#requests-normalizer-lower-bound"
+        "https://kbr.dev/noemesis/#requests-normalizer-lower-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1525,7 +1525,7 @@
       "type": "depends_on",
       "scope": "NS-normalizer converts the imported pebbling NS degree lower bound into the coefficient-degree obstruction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#requests-pebbling-obstruction"
+        "https://kbr.dev/noemesis/#requests-pebbling-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1550,7 +1550,7 @@
       "type": "cites",
       "scope": "Contrasts the stronger supplied NS certificate in positive-leaf extraction; that lemma is not needed for the obstruction proof.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#requests-pebbling-obstruction"
+        "https://kbr.dev/noemesis/#requests-pebbling-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1575,7 +1575,7 @@
       "type": "depends_on",
       "scope": "Only the claimed optimal affine coefficient degree at accuracy one invokes NS-normalizer; the finite NS/PC and constant-accuracy proofs are explicit.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#requests-path-control"
+        "https://kbr.dev/noemesis/#requests-path-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1600,7 +1600,7 @@
       "type": "corrects",
       "scope": "The original negative-leaf support explanation incorrectly inferred strict ENS level from arbitrary proper containment.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-flat-depth"
+        "https://kbr.dev/noemesis/#levels-flat-depth"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1625,7 +1625,7 @@
       "type": "corrects",
       "scope": "The original all-axiom-root automatic application used the same false strict-level inference; conditional triangular theorem survives.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-flat-depth"
+        "https://kbr.dev/noemesis/#levels-flat-depth"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1650,7 +1650,7 @@
       "type": "cites",
       "scope": "The conditional learned-input theorem already assumes strict support and is not retracted.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-flat-depth"
+        "https://kbr.dev/noemesis/#levels-flat-depth"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1675,7 +1675,7 @@
       "type": "cites",
       "scope": "The conditional triangular theorem retains its stated strictly earlier-ring hypothesis.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-flat-depth"
+        "https://kbr.dev/noemesis/#levels-flat-depth"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1700,7 +1700,7 @@
       "type": "cites",
       "scope": "Private-boundary elimination uses freshness rather than the false strict-level inference and is not retracted.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-flat-depth"
+        "https://kbr.dev/noemesis/#levels-flat-depth"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1725,7 +1725,7 @@
       "type": "depends_on",
       "scope": "Earlier substituted argument Booleanity certifies the schematic Boolean-domain identities.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-strict-leaf-support"
+        "https://kbr.dev/noemesis/#levels-strict-leaf-support"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1750,7 +1750,7 @@
       "type": "corrects",
       "scope": "Constructs sufficient strict-support certificates under the genuine flattened source convention, repairing the support gap identified in that audit.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-strict-leaf-support"
+        "https://kbr.dev/noemesis/#levels-strict-leaf-support"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1770,12 +1770,12 @@
       "target": {
         "namespace": "external",
         "id": "BIKPRS-1996-simulation",
-        "locator": "https://github.com/kbr-/math-research/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
       },
       "type": "depends_on",
       "scope": "Audited balancing, Lemmas 6.10 and 6.12 supply approximation and logical-axiom certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#direct-theorem-approximation"
+        "https://kbr.dev/noemesis/#direct-theorem-approximation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1795,12 +1795,12 @@
       "target": {
         "namespace": "external",
         "id": "BIKPRS-1996-simulation",
-        "locator": "https://github.com/kbr-/math-research/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
       },
       "type": "depends_on",
       "scope": "Source axiom-template bounds and balancing supply coherent line-scoped leaf certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-aware-mp"
+        "https://kbr.dev/noemesis/#copy-aware-mp"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1820,12 +1820,12 @@
       "target": {
         "namespace": "external",
         "id": "BIKPRS-1996-simulation",
-        "locator": "https://github.com/kbr-/math-research/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
       },
       "type": "depends_on",
       "scope": "The axiom-leaf bound A is the source simulation input; the elimination argument is new relative to that bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination"
+        "https://kbr.dev/noemesis/#copy-signed-boundary-elimination"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1845,12 +1845,12 @@
       "target": {
         "namespace": "external",
         "id": "BIKPRS-1996-simulation",
-        "locator": "https://github.com/kbr-/math-research/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
       },
       "type": "depends_on",
       "scope": "Section 1 depth convention and Definition 6.8(5) flatten OR clusters, permitting same-level proper subgroups.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-flat-depth"
+        "https://kbr.dev/noemesis/#levels-flat-depth"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1870,12 +1870,12 @@
       "target": {
         "namespace": "external",
         "id": "BIKPRS-1996-simulation",
-        "locator": "https://github.com/kbr-/math-research/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure"
       },
       "type": "depends_on",
       "scope": "Lemmas 6.11\u20136.12 give finite schematic comparison bounds; the local proof separately supplies strict-support reasoning.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-strict-leaf-support"
+        "https://kbr.dev/noemesis/#levels-strict-leaf-support"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1895,12 +1895,12 @@
       "target": {
         "namespace": "historical",
         "id": "thm:nested",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/08_batching.md#thm-nested"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/08_batching.md#thm-nested"
       },
       "type": "cites",
       "scope": "Contrasts the historical fresh genuine-refutation batch theorem with raw inclusion forests; the example does not disprove that theorem.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-forest-obstruction"
+        "https://kbr.dev/noemesis/#relative-forest-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1920,12 +1920,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:pebblingpc",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-pebblingpc"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-pebblingpc"
       },
       "type": "depends_on",
       "scope": "Historical degree-three topological PC derivation supplies the cheap-PC side of the separation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#requests-pebbling-obstruction"
+        "https://kbr.dev/noemesis/#requests-pebbling-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1945,12 +1945,12 @@
       "target": {
         "namespace": "historical",
         "id": "imp:pebbling",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#imp-pebbling"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#imp-pebbling"
       },
       "type": "depends_on",
       "scope": "Reuses the previously imported all-field Gamma(1,r) NS lower bound and encoding; no new paper audit.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#requests-pebbling-obstruction"
+        "https://kbr.dev/noemesis/#requests-pebbling-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1970,12 +1970,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:fieldreduction",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
       },
       "type": "depends_on",
       "scope": "Removed polynomial coefficient field equations have typed-domain certificates through pT.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-optimal-linear-packing"
+        "https://kbr.dev/noemesis/#relative-optimal-linear-packing"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1995,12 +1995,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:fieldreduction",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
       },
       "type": "depends_on",
       "scope": "Extracted older coefficients have domain certificates beta^p-beta through pA.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#leaf-positive-extraction"
+        "https://kbr.dev/noemesis/#leaf-positive-extraction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2020,12 +2020,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:fieldreduction",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
       },
       "type": "depends_on",
       "scope": "MOD-value Booleanity is obtained by degree-nonincreasing typed-domain division.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ports-specialized-booleanity"
+        "https://kbr.dev/noemesis/#ports-specialized-booleanity"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2045,12 +2045,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:fieldreduction",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
       },
       "type": "depends_on",
       "scope": "Boolean-cube vanishing of P_beta supplies an ordinary NS domain certificate within its degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#requests-normalizer-lower-bound"
+        "https://kbr.dev/noemesis/#requests-normalizer-lower-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2070,12 +2070,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:fieldreduction",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
       },
       "type": "depends_on",
       "scope": "Schematic vanishing uses Boolean-domain division before substituting earlier argument certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-strict-leaf-support"
+        "https://kbr.dev/noemesis/#levels-strict-leaf-support"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2089,704 +2089,704 @@
   "reviews": [
     {
       "id": "lem:theorem-approximation-simulation",
-      "claim_sha256": "ea60948cf211c055bc7f3d174c0ec73ccb3d46cbc44dff09a772f1fdb8b6af3d",
+      "claim_sha256": "835f755cc2cfe2b5dafd57e842151c4847634b1f41b5fa08b7061dd6c3c237b8",
       "state": "reviewed",
       "note": "The source axioms and MP recurrence are explicit; no ordinary row-assumption prelude is used.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#direct-theorem-approximation",
+          "target": "https://kbr-.github.io/noemesis/#direct-theorem-approximation",
           "sha256": "875644614b6027431eeb26e553a0426ead7c910093afce2a7f06620033b570be"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#direct-theorem-approximation",
+          "target": "https://kbr.dev/noemesis/#direct-theorem-approximation",
           "sha256": "875644614b6027431eeb26e553a0426ead7c910093afce2a7f06620033b570be"
         }
       ]
     },
     {
       "id": "lem:ns-target-image-transfer",
-      "claim_sha256": "e85225e3a5f08c4b0ed6cc49d96bfa0c4596640837adb8ea6e33560453b06aa4",
+      "claim_sha256": "f3baea650a27457cf32d30d2273c413aa5b9f480bdd5f955f574e45564b8223a",
       "state": "reviewed",
       "note": "The cofactor argument is given directly and refines hierarchical normalization by preserving the substituted target.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#direct-target-transfer",
+          "target": "https://kbr-.github.io/noemesis/#direct-target-transfer",
           "sha256": "61b852bee75f3288413a69a7cf23b932ee7f9fe447c646161af5246a876cf12b"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#direct-target-transfer",
+          "target": "https://kbr.dev/noemesis/#direct-target-transfer",
           "sha256": "61b852bee75f3288413a69a7cf23b932ee7f9fe447c646161af5246a876cf12b"
         }
       ]
     },
     {
       "id": "prop:php-final-boundary-pruning",
-      "claim_sha256": "78bd90b8a9b707595dd039c8df69be74f9584d4875c51d7c0adcfb6f9de088d5",
+      "claim_sha256": "617f853c6a91f1578be2185ed555efdabf5b0ef2dd6501b322eef6ec3569424a",
       "state": "reviewed",
       "note": "Separated boundary-only clause certificates, simultaneous clause assignments, and target-image transfer.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#direct-php-boundary",
+          "target": "https://kbr-.github.io/noemesis/#direct-php-boundary",
           "sha256": "6276caca03f77039742bca1ba664d74161df47855e5c5620501e42625ea93388"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#direct-php-boundary",
+          "target": "https://kbr.dev/noemesis/#direct-php-boundary",
           "sha256": "6276caca03f77039742bca1ba664d74161df47855e5c5620501e42625ea93388"
         }
       ]
     },
     {
       "id": "thm:direct-ordinary-php-transfer",
-      "claim_sha256": "23673acc8bd21b76de81f62a6496bb7b03cf195ffdf18344449d6ee14d81109a",
+      "claim_sha256": "f43647812202ab28b2813cf020b8acff12e27f7d7b7f014ebe78a270e5aa5d6f",
       "state": "reviewed",
       "note": "Core direct theorem uses DIRECT-AP plus final/clause removal; extra preprocessing is only the combined variant.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#direct-php-transfer",
+          "target": "https://kbr-.github.io/noemesis/#direct-php-transfer",
           "sha256": "9c9bad908dc079c529030f54296ce5bef3a0a9f8671cb8c17b889a5ecc057b65"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#direct-php-transfer",
+          "target": "https://kbr.dev/noemesis/#direct-php-transfer",
           "sha256": "9c9bad908dc079c529030f54296ce5bef3a0a9f8671cb8c17b889a5ecc057b65"
         }
       ]
     },
     {
       "id": "lem:relative-implication-image",
-      "claim_sha256": "16b1955f3c5dc7d1a434c31e1683d050b614fd44f3c6d033bcb646806d2d6e7d",
+      "claim_sha256": "a9df4f5c55d3bf81429dd6b652fb11e114afa9bada6a704c439361f83f40544c",
       "state": "reviewed",
       "note": "Local telescoping identity with supplied Booleanity, not a global compatibility theorem.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#direct-relative-implication",
+          "target": "https://kbr-.github.io/noemesis/#direct-relative-implication",
           "sha256": "4620715e40c733060d1a281b95cd8745c3551bc14a0abeb07df8f819757ccc1b"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#direct-relative-implication",
+          "target": "https://kbr.dev/noemesis/#direct-relative-implication",
           "sha256": "4620715e40c733060d1a281b95cd8745c3551bc14a0abeb07df8f819757ccc1b"
         }
       ]
     },
     {
       "id": "thm:affine-retained-core-cover",
-      "claim_sha256": "9d589ddc7a850ed8e38462c8abe172577053cc30e95aeba8a49382aca6c3174c",
+      "claim_sha256": "0ae79a6978f8ed65bb91ea1bdb311686e3592b9f8780bfd86c5ad3f12666978d",
       "state": "reviewed",
       "note": "Affine images are proved directly; source Booleanity is an application of the abstract supplied premise.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#relative-affine-core-cover",
+          "target": "https://kbr-.github.io/noemesis/#relative-affine-core-cover",
           "sha256": "bcfc7fc9f33b4f4c65e8e0662cae632121da1408e8b4942cc5cc3e45fb6f4c5f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#relative-affine-core-cover",
+          "target": "https://kbr.dev/noemesis/#relative-affine-core-cover",
           "sha256": "bcfc7fc9f33b4f4c65e8e0662cae632121da1408e8b4942cc5cc3e45fb6f4c5f"
         }
       ]
     },
     {
       "id": "cor:php-clause-containing-pruning",
-      "claim_sha256": "afbfe461e89fca8bb9d2fe6e4e5a3fb10d7a4b4d29d41732da4650d727f42968",
+      "claim_sha256": "e7667bf54f8359eb4f91b4f6b078400e1af911a22ae5cd9bf6a7b9fab80325a9",
       "state": "reviewed",
       "note": "Ordinary clause witness is extended by zero additional coordinates and global affine replay.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#relative-php-superclauses",
+          "target": "https://kbr-.github.io/noemesis/#relative-php-superclauses",
           "sha256": "26a016ee502c67e4d469161f1d4fbb5319b35f454bdfbd5f2d5b764cb267cb14"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#relative-php-superclauses",
+          "target": "https://kbr.dev/noemesis/#relative-php-superclauses",
           "sha256": "26a016ee502c67e4d469161f1d4fbb5319b35f454bdfbd5f2d5b764cb267cb14"
         }
       ]
     },
     {
       "id": "cor:core-cover-source-preprocessing",
-      "claim_sha256": "3f9a591077a370a5aea5deab6aeb2e8da6dedc9565ed3acf39bbd6663771f9d6",
+      "claim_sha256": "db5de134be03d3ca038c7fec488e9eec76ffebc869838e4e710c6e1e2b2f986e",
       "state": "reviewed",
       "note": "Combines the three explicitly identified modes under disjoint selection and retained-core requirements.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#relative-combined-source",
+          "target": "https://kbr-.github.io/noemesis/#relative-combined-source",
           "sha256": "de75aadd9dd60fb4219e7b4e96dc2a94ac5ab3e00390d1a51a7fa74be3e18df2"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#relative-combined-source",
+          "target": "https://kbr.dev/noemesis/#relative-combined-source",
           "sha256": "de75aadd9dd60fb4219e7b4e96dc2a94ac5ab3e00390d1a51a7fa74be3e18df2"
         }
       ]
     },
     {
       "id": "thm:optimal-linear-core-factor-packing",
-      "claim_sha256": "f744633e6f1392ef023f04ddb2f0931061c1ea06346250370fc2bbbef3208325",
+      "claim_sha256": "461547eff46df1f9081ca718006eb9e297c63a4e311de9f36b92939460447fee",
       "state": "reviewed",
       "note": "Reviewed factor-bin construction, retained-core companion images, domain images and independent-input sharpness.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#relative-optimal-linear-packing",
+          "target": "https://kbr-.github.io/noemesis/#relative-optimal-linear-packing",
           "sha256": "6485cccd9320f2fe6eddd1037e3918fb2d8c86c558450ed3027ae402aeb78f4d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#relative-optimal-linear-packing",
+          "target": "https://kbr.dev/noemesis/#relative-optimal-linear-packing",
           "sha256": "6485cccd9320f2fe6eddd1037e3918fb2d8c86c558450ed3027ae402aeb78f4d"
         }
       ]
     },
     {
       "id": "ex:raw-core-chain-height-obstruction",
-      "claim_sha256": "c29a7173853afa004ad102b3a74567a65b62b07c00919514207b3b3493a15d4b",
+      "claim_sha256": "79daa4e5aeeb899f4625e58bab192ef59fe21598db3d30a461fbbc01ef89520d",
       "state": "reviewed",
       "note": "Direct tautology counterexample; contextual forest estimates and historical fresh batching are citations, not counterexample premises.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#relative-forest-obstruction",
-          "sha256": "1887253f7da82d5d633e86d85e0ebb2bf53f7c3d1b99f411d676869c4a843868"
+          "target": "https://kbr-.github.io/noemesis/#relative-forest-obstruction",
+          "sha256": "7fb6d4ae2087b12eb41adf4a5502c9c18726192006a94f178aa47819fc38690f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#relative-forest-obstruction",
-          "sha256": "1887253f7da82d5d633e86d85e0ebb2bf53f7c3d1b99f411d676869c4a843868"
+          "target": "https://kbr.dev/noemesis/#relative-forest-obstruction",
+          "sha256": "7fb6d4ae2087b12eb41adf4a5502c9c18726192006a94f178aa47819fc38690f"
         }
       ]
     },
     {
       "id": "lem:block-copy-agreement",
-      "claim_sha256": "6a4a76ea65aa49ac1fc4cba42cf7529e7c048c6d12a4b94bd283b50330d8b95e",
+      "claim_sha256": "7cc0e9b5d0659c7a31a8074721d32cd8e07cf7577c851f06eb489951dfbd0cd0",
       "state": "reviewed",
       "note": "Exact prefix expansion and local NS/PC accounting; no dependency on future formula-copy claims.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-block-agreement",
+          "target": "https://kbr-.github.io/noemesis/#copy-block-agreement",
           "sha256": "145f17c419a721972d7ef758525d5dc2b5def72bfa57962224b1209d2df88ecb"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-block-agreement",
+          "target": "https://kbr.dev/noemesis/#copy-block-agreement",
           "sha256": "145f17c419a721972d7ef758525d5dc2b5def72bfa57962224b1209d2df88ecb"
         }
       ]
     },
     {
       "id": "lem:formula-copy-agreement",
-      "claim_sha256": "3bb7047303083f27a7f9c2b0cca13a0623687a8cc71c10f9b47810ffffceb34b",
+      "claim_sha256": "496b222406a8fa5eda4e4b090683ba16c38e089b6a12cb3017ce984369fea2fb",
       "state": "reviewed",
       "note": "Source-depth induction invokes the block COPY identity, with local MOD-power algebra.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-formula-agreement",
+          "target": "https://kbr-.github.io/noemesis/#copy-formula-agreement",
           "sha256": "aee8b22151cdaae954bbdaa0b49098915c30b787c8c0b9c89ca106bf765eff79"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-formula-agreement",
+          "target": "https://kbr.dev/noemesis/#copy-formula-agreement",
           "sha256": "aee8b22151cdaae954bbdaa0b49098915c30b787c8c0b9c89ca106bf765eff79"
         }
       ]
     },
     {
       "id": "prop:line-scoped-simulation",
-      "claim_sha256": "ce726f38633c9cfd34a944d906a19a6c75158b2266b7ec04ab357f7d3e7ea5af",
+      "claim_sha256": "1bcf0e9e9f24154f9963ef0dfcac545f807200aa4c9529cd114ce05e2e336392",
       "state": "reviewed",
       "note": "Copy certificates and original MP identity supply the simulation; imported leaf bounds are identified separately.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-aware-mp",
+          "target": "https://kbr-.github.io/noemesis/#copy-aware-mp",
           "sha256": "90c5877842ee347673f809947dcd373af70c9073e1ba379fe7c69fdadb7cb1c8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-aware-mp",
+          "target": "https://kbr.dev/noemesis/#copy-aware-mp",
           "sha256": "90c5877842ee347673f809947dcd373af70c9073e1ba379fe7c69fdadb7cb1c8"
         }
       ]
     },
     {
       "id": "thm:matched-core-ns-cover",
-      "claim_sha256": "1b86e00ad909f2c7ae0bdc90c07541122896985541a7d48a5ac40af02b41e679",
+      "claim_sha256": "e562025c19b06bd07f8696cfbb0aee8d0d6d08e8a9b7ea82e1ab40d884743042",
       "state": "reviewed",
       "note": "Extends literal core cover with matched differences and explicit NS Gamma budget.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-matched-core-cover",
+          "target": "https://kbr-.github.io/noemesis/#copy-matched-core-cover",
           "sha256": "a3ea4ffc6e1689ab73eff5a385cec92fd1b3b180f9662fe4029a2d10d12da629"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-matched-core-cover",
+          "target": "https://kbr.dev/noemesis/#copy-matched-core-cover",
           "sha256": "a3ea4ffc6e1689ab73eff5a385cec92fd1b3b180f9662fe4029a2d10d12da629"
         }
       ]
     },
     {
       "id": "lem:proof-line-core-chains",
-      "claim_sha256": "5362093f4b4da173aa15ea0ed33421df00ce49d10c15f48a631d5e21cdff3ed4",
+      "claim_sha256": "996019744d63f50dcd196aefa0376bfd34ffd298e4be3bb8b29eae9ad37f4381",
       "state": "reviewed",
       "note": "Chain graph proof is self-contained; its additional comparison corollary uses formula-copy agreement.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-proof-line-chains",
+          "target": "https://kbr-.github.io/noemesis/#copy-proof-line-chains",
           "sha256": "0bda3279ab480ec27365859cbe1962dbcc205790ddb8c2323e6420295fc2458e"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-proof-line-chains",
+          "target": "https://kbr.dev/noemesis/#copy-proof-line-chains",
           "sha256": "0bda3279ab480ec27365859cbe1962dbcc205790ddb8c2323e6420295fc2458e"
         }
       ]
     },
     {
       "id": "thm:matched-core-pc-cover",
-      "claim_sha256": "02dd3292984a4ba1196fa84fd5031ce839304edc5469fb9b5bb3153a189d24d2",
+      "claim_sha256": "af49af209d54cb6c623c5e2090f431e164f60fc1a125f861ead1587511c883e9",
       "state": "reviewed",
       "note": "Reuses matched-core product/image identities with PC final-line multiplication; scoped refinement not NS strengthening.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-pc-core-cover",
+          "target": "https://kbr-.github.io/noemesis/#copy-pc-core-cover",
           "sha256": "e66a3dd18c098f40146b93c07c497366d57e8142d6e60ffc86deddae53978a66"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-pc-core-cover",
+          "target": "https://kbr.dev/noemesis/#copy-pc-core-cover",
           "sha256": "e66a3dd18c098f40146b93c07c497366d57e8142d6e60ffc86deddae53978a66"
         }
       ]
     },
     {
       "id": "lem:weighted-refutation-replay",
-      "claim_sha256": "1625917944baf36c0ca6e8a3914720dde63cb1850386c3996b4be9cd00d1b297",
+      "claim_sha256": "3587fd4e5c4ed24b24b9f0f01bb39d1cfb9c97d6739a1bb0ec6353bf055876ce",
       "state": "reviewed",
       "note": "Self-contained weighted inference replay with supplied input-product proofs; no Booleanity premise.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-weighted-refutation",
+          "target": "https://kbr-.github.io/noemesis/#copy-weighted-refutation",
           "sha256": "a23c60c953e4766aa979662a8b93637358aac69c25b16464b5633be5337248c7"
         }
       ]
     },
     {
       "id": "thm:signed-proof-boundary-elimination",
-      "claim_sha256": "8e38f3ea19b2d7075c90f4430f7a2433fd923e32e0696b436fd34f6473e04cdc",
+      "claim_sha256": "bfee2a2b8fe471fa940d2c058f98e9bee115b418a3c7a1658d40203ae2ac9a81",
       "state": "reviewed",
       "note": "Reviewed all signed leaf, antecedent and conclusion conversions, freshness and degree recurrence.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-signed-boundary-elimination",
+          "target": "https://kbr-.github.io/noemesis/#copy-signed-boundary-elimination",
           "sha256": "3e2249c036d3d98be83cf7d7e293239fbcc94695938496b795346390bd9b46d8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination",
+          "target": "https://kbr.dev/noemesis/#copy-signed-boundary-elimination",
           "sha256": "3e2249c036d3d98be83cf7d7e293239fbcc94695938496b795346390bd9b46d8"
         }
       ]
     },
     {
       "id": "cor:shared-proper-boundary-simulation",
-      "claim_sha256": "0fba4fe50e63b5c47ac2780655fb6a16b5254254f734707bc26fd06055381147",
+      "claim_sha256": "ef2ac10ff2c6ff6a15c73d078f468c9b78ac02a88c9b28a036acbaf18f1d8216",
       "state": "reviewed",
       "note": "Resolved shared containing-anchor ambiguity: this is the C=0 canonical-proper specialization of the preceding invariant.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-signed-boundary-elimination",
+          "target": "https://kbr-.github.io/noemesis/#copy-signed-boundary-elimination",
           "sha256": "3e2249c036d3d98be83cf7d7e293239fbcc94695938496b795346390bd9b46d8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination",
+          "target": "https://kbr.dev/noemesis/#copy-signed-boundary-elimination",
           "sha256": "3e2249c036d3d98be83cf7d7e293239fbcc94695938496b795346390bd9b46d8"
         }
       ]
     },
     {
       "id": "cor:php-nonboundary-pc-transfer",
-      "claim_sha256": "564b7867f44904868d81b5c222f5ede7f8dd06137fb8f1ee20bff6f6ce35cba6",
+      "claim_sha256": "db49a9f4de3da2d96983c77af3526b971c3a9802ed010d2c3453bcc9e78541ff",
       "state": "reviewed",
       "note": "Uses boundary invariant plus ordinary PHP substitutions; optional core-cover and shared-proper claims remain separately scoped.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-php-proper-only",
+          "target": "https://kbr-.github.io/noemesis/#copy-php-proper-only",
           "sha256": "f5baebac2ab1a1eb5b73cf2d9753257fa458cb64b4af41c04b085652e364589b"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-php-proper-only",
+          "target": "https://kbr.dev/noemesis/#copy-php-proper-only",
           "sha256": "f5baebac2ab1a1eb5b73cf2d9753257fa458cb64b4af41c04b085652e364589b"
         }
       ]
     },
     {
       "id": "obs:boolean-domain-degree-padding",
-      "claim_sha256": "00e70a03bc77ded5153c99d676ec049d360a6ac61132901da2794429a9cf742c",
+      "claim_sha256": "b1c7bb254fc42d8679970b1b7230758b7ccf4c4db2270f0d1a107bfc23a45939",
       "state": "reviewed",
       "note": "Elementary domain-padding observation is independent; its cited copy budgets are context, not assumptions.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-degree-obligation",
+          "target": "https://kbr-.github.io/noemesis/#copy-degree-obligation",
           "sha256": "83afdce5f5715c743e2647342aa271063947fe683473e5369d74fa87e97008b1"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-degree-obligation",
+          "target": "https://kbr.dev/noemesis/#copy-degree-obligation",
           "sha256": "83afdce5f5715c743e2647342aa271063947fe683473e5369d74fa87e97008b1"
         }
       ]
     },
     {
       "id": "ex:copy-ns-pc-separation",
-      "claim_sha256": "178dd0eb851df95e1b4390c2e1d372610e70fe75b3f0e905fb2356b61a8f6887",
+      "claim_sha256": "207fe4028af85b300dad08577ee53c8b3ed8a103a088893c398193330ad9ad24",
       "state": "reviewed",
       "note": "Explicit COPY-gap identity and recorded finite dual certify the finite separation; no new numerical replay.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-ns-pc-separation",
-          "sha256": "10c0c4b1ce36951cd56187a19afc7f3f02f421c56534b72e28662b2dd8081487"
+          "target": "https://kbr-.github.io/noemesis/#copy-ns-pc-separation",
+          "sha256": "8a2d9b0c5294b0dc8d09f491a6a944c7068b2892e5d04f6d9c1b994a525ab06a"
         }
       ]
     },
     {
       "id": "cor:copy-degree-four-design-control",
-      "claim_sha256": "755155ab55da6e614e4c0de5d84856ab18b63b9acedf85fbeb9de91f285d2b23",
+      "claim_sha256": "d5724c62393707332e7e75c4d8e95a2ccc38ec1d53fb177ab46fefa4dab926b9",
       "state": "reviewed",
       "note": "Resolved shared-anchor ownership to the normalized-design paragraph, which uses the old model and degree-four target/dual data.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#copy-ns-pc-separation",
-          "sha256": "10c0c4b1ce36951cd56187a19afc7f3f02f421c56534b72e28662b2dd8081487"
+          "target": "https://kbr-.github.io/noemesis/#copy-ns-pc-separation",
+          "sha256": "8a2d9b0c5294b0dc8d09f491a6a944c7068b2892e5d04f6d9c1b994a525ab06a"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-ns-pc-separation",
-          "sha256": "10c0c4b1ce36951cd56187a19afc7f3f02f421c56534b72e28662b2dd8081487"
+          "target": "https://kbr.dev/noemesis/#copy-ns-pc-separation",
+          "sha256": "8a2d9b0c5294b0dc8d09f491a6a944c7068b2892e5d04f6d9c1b994a525ab06a"
         }
       ]
     },
     {
       "id": "ex:signed-boundary-mod-traces",
-      "claim_sha256": "d56a16b0404686558a57dd132d29df82868da065684d5584df33fd286c70791b",
+      "claim_sha256": "5b93abdc11599b8cc19d73abd0c0dff2d948290b7a3c43e700cfec707912d405",
       "state": "reviewed",
       "note": "Finite trace demonstration uses old-target and weighted replay and instantiates the signed invariant.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#signed-fixture-setup",
+          "target": "https://kbr-.github.io/noemesis/#signed-fixture-setup",
           "sha256": "be025038c600db8a2311ef178e0e326fc7f9c972ec630d409939e5ce7e526cc9"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#signed-fixture-setup",
+          "target": "https://kbr.dev/noemesis/#signed-fixture-setup",
           "sha256": "be025038c600db8a2311ef178e0e326fc7f9c972ec630d409939e5ce7e526cc9"
         }
       ]
     },
     {
       "id": "thm:earlier-input-pc-pruning",
-      "claim_sha256": "aa3bc44c4cf83107e098c5dd414e6fe295cdecca8a43050e675feda08b29e2ad",
+      "claim_sha256": "a8d4a7e1166b5ea7ab03daf6cb0d23e9a33a750c85d821e6523b0c7d0bfe15b6",
       "state": "reviewed",
       "note": "Direct strict-level zero substitution replay; related common-ceiling theorem is a refinement relationship.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#signed-learned-input-pruning",
+          "target": "https://kbr-.github.io/noemesis/#signed-learned-input-pruning",
           "sha256": "8dcf616a0471e249ffa9062e9ab74029e2da75abb4d2529f87813b88372d705f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#signed-learned-input-pruning",
+          "target": "https://kbr.dev/noemesis/#signed-learned-input-pruning",
           "sha256": "8dcf616a0471e249ffa9062e9ab74029e2da75abb4d2529f87813b88372d705f"
         }
       ]
     },
     {
       "id": "cor:negative-leaf-proper-pruning",
-      "claim_sha256": "25f82e7adcb9b0c5c506f5ba26cca83c626bd6cfaa3c700ca254ada845384b56",
+      "claim_sha256": "3f5de38dae2c0c23e9cf623b1113a28c1e5a1c96172ceb8e7b42b3facc94285f",
       "state": "reviewed",
       "note": "Read original and repair: current application requires strict-support lemma and common ceiling max(B,A_*), not mere proper containment.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#signed-negative-leaf-pruning",
+          "target": "https://kbr-.github.io/noemesis/#signed-negative-leaf-pruning",
           "sha256": "c8303a92422d11acc0c0e5fb1fcb47272587aef973ca86205e8e8aaed4641964"
         },
         {
-          "target": "https://kbr-.github.io/math-research/#levels-leaf-pruning",
+          "target": "https://kbr-.github.io/noemesis/#levels-leaf-pruning",
           "sha256": "63fbb71246adf26ac656984d446c7e89d614cee5ff8eed2d7d2d9ef8dd628f03"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#signed-negative-leaf-pruning",
+          "target": "https://kbr.dev/noemesis/#signed-negative-leaf-pruning",
           "sha256": "c8303a92422d11acc0c0e5fb1fcb47272587aef973ca86205e8e8aaed4641964"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-positive-support",
+          "target": "https://kbr.dev/noemesis/#levels-positive-support",
           "sha256": "064c3b7f283cdcb44d8a06f48fb43a6902b2daba7159960d2275ff5015b5573d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-negative-support",
+          "target": "https://kbr.dev/noemesis/#levels-negative-support",
           "sha256": "62b21fb4b3c21ec545d005251abb3778631c2f487e9ddb132ff1e1d8dd33f496"
         }
       ]
     },
     {
       "id": "lem:positive-leaf-witness-extraction",
-      "claim_sha256": "a14bd955098a8054d5f7039221f1e098ce0f58e00c538a4cd6882641ea781d4a",
+      "claim_sha256": "c90f1bfce7a74dbc0ce51d301bd7b8f90a582a6b801e58a7267c1e651d83af21",
       "state": "reviewed",
       "note": "Direct cofactor zero specialization plus typed-domain reduction, conditional on supplied older-ring NS certificate.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#leaf-positive-extraction",
+          "target": "https://kbr-.github.io/noemesis/#leaf-positive-extraction",
           "sha256": "094e565f89c44d466bf9b29f086c1de7aa6a620f6186e3e456119d8ff7fd8bb8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#leaf-positive-extraction",
+          "target": "https://kbr.dev/noemesis/#leaf-positive-extraction",
           "sha256": "094e565f89c44d466bf9b29f086c1de7aa6a620f6186e3e456119d8ff7fd8bb8"
         }
       ]
     },
     {
       "id": "thm:triangular-polynomial-pc-pruning",
-      "claim_sha256": "94b11502f94f08e564467482753d6fd97d4c2da7b38ebab84b70a78075a8be7f",
+      "claim_sha256": "bfe080d1d5c6bf9718b3abeb9259f12e3336c0dec0abbb23894a9d705f2f18bc",
       "state": "reviewed",
       "note": "Direct well-founded level induction and polynomial PC substitution with supplied earlier image proofs; no flattened-NS conclusion.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#leaf-triangular-pc",
+          "target": "https://kbr-.github.io/noemesis/#leaf-triangular-pc",
           "sha256": "a71518451ed0ff5c3cad15a03b507d5d8aa90c889b87fc35307e0c2b1f93d880"
         }
       ]
     },
     {
       "id": "cor:all-axiom-boundary-proper-pruning",
-      "claim_sha256": "2d312065fa0fd9c44fb2e13fd9bacddfa7849b4261999b2169e6f93c43b60b31",
+      "claim_sha256": "49375d7376d605756102fb678c6d497e74264ffad612f861c6801327ace0c84c",
       "state": "reviewed",
       "note": "Read original and corrected ledger; root removal now uses strict-support construction, witness extraction and triangular replay.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#leaf-all-boundary-pruning",
+          "target": "https://kbr-.github.io/noemesis/#leaf-all-boundary-pruning",
           "sha256": "6eaaffe7cd195f3e77d914063f1c54a9ff696018f19ac62b8f0c12580bec559a"
         },
         {
-          "target": "https://kbr-.github.io/math-research/#levels-leaf-pruning",
+          "target": "https://kbr-.github.io/noemesis/#levels-leaf-pruning",
           "sha256": "63fbb71246adf26ac656984d446c7e89d614cee5ff8eed2d7d2d9ef8dd628f03"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#leaf-all-boundary-pruning",
+          "target": "https://kbr.dev/noemesis/#leaf-all-boundary-pruning",
           "sha256": "6eaaffe7cd195f3e77d914063f1c54a9ff696018f19ac62b8f0c12580bec559a"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-positive-support",
+          "target": "https://kbr.dev/noemesis/#levels-positive-support",
           "sha256": "064c3b7f283cdcb44d8a06f48fb43a6902b2daba7159960d2275ff5015b5573d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-negative-support",
+          "target": "https://kbr.dev/noemesis/#levels-negative-support",
           "sha256": "62b21fb4b3c21ec545d005251abb3778631c2f487e9ddb132ff1e1d8dd33f496"
         }
       ]
     },
     {
       "id": "ex:triangular-witness-degree-growth",
-      "claim_sha256": "5e0c43cfc5d7063dd6c7001eec189880846700c770d29bde95ea0a1430c6d598",
+      "claim_sha256": "27fb6d1a96df113ef73161498dab6cc852732fdde0e34e7b73dec320b00abe0c",
       "state": "reviewed",
       "note": "Saved witness extraction example is separate from its explicit prescribed-degree composition control; syntax clarification remains linked.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#leaf-extraction-checks",
-          "sha256": "9ec8e9c6934cbda8496d5c9991643c35c50c9bcefa8a76ec3b7b9fc92b5720f1"
+          "target": "https://kbr-.github.io/noemesis/#leaf-extraction-checks",
+          "sha256": "744ef045852aa8a32217ce9d5e16d212cd442976090a36101872d777f64e984c"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#leaf-extraction-checks",
-          "sha256": "9ec8e9c6934cbda8496d5c9991643c35c50c9bcefa8a76ec3b7b9fc92b5720f1"
+          "target": "https://kbr.dev/noemesis/#leaf-extraction-checks",
+          "sha256": "744ef045852aa8a32217ce9d5e16d212cd442976090a36101872d777f64e984c"
         }
       ]
     },
     {
       "id": "note:nested-projection-syntax",
-      "claim_sha256": "b0f223805e548523553ea281b351066dddc9fed2bc20ee419775abc932b0284d",
+      "claim_sha256": "e6fc9ca673c7a73031c21b68288ce20e387c42d8e10ddf9cccd2bf67f474151e",
       "state": "reviewed",
       "note": "Corrects only the source-syntax interpretation of the saved upper tuple, not its polynomial identities.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#ports-syntax-clarification",
+          "target": "https://kbr-.github.io/noemesis/#ports-syntax-clarification",
           "sha256": "d102ff19824f18102937eee086f873e2e49f02a3718c688d3edc35320a63933b"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-syntax-clarification",
+          "target": "https://kbr.dev/noemesis/#ports-syntax-clarification",
           "sha256": "d102ff19824f18102937eee086f873e2e49f02a3718c688d3edc35320a63933b"
         }
       ]
     },
     {
       "id": "lem:flattened-projection-booleanity",
-      "claim_sha256": "fbf8584174753d420c3474203baa0b40b68a743ef2386cd04e0434b789140ee9",
+      "claim_sha256": "bd5d0e344ae1f24d286cbcf919d9a27fc7016aeaa90d521b6b2ac705397a0b5e",
       "state": "reviewed",
       "note": "Exact flattened input tuple, telescoping identity and packed inner factors give local Booleanity requests.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#ports-projection",
+          "target": "https://kbr-.github.io/noemesis/#ports-projection",
           "sha256": "6666a12dd4c7ddf5d7211cb9346cbfb8a9aaae337facab6bd10fc63245a11c5b"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-projection",
+          "target": "https://kbr.dev/noemesis/#ports-projection",
           "sha256": "6666a12dd4c7ddf5d7211cb9346cbfb8a9aaae337facab6bd10fc63245a11c5b"
         }
       ]
     },
     {
       "id": "lem:specialized-source-booleanity",
-      "claim_sha256": "d51bc5a05d7f8c608bc8246808b8b4f2fbadadcaa660e3f2b071e941e530e540",
+      "claim_sha256": "d154ed9be04ed2dbb197397a6c02437e45df41336a1cdba7c4f03b16b2e9768b",
       "state": "reviewed",
       "note": "Retained products use prefix certificates; MOD case uses typed domains; Boolean-constant hypothesis is essential.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#ports-specialized-booleanity",
+          "target": "https://kbr-.github.io/noemesis/#ports-specialized-booleanity",
           "sha256": "69506ae999b9a544ba91be782affeeae5acbce5a74a62f1522decf2b504e7d88"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-specialized-booleanity",
+          "target": "https://kbr.dev/noemesis/#ports-specialized-booleanity",
           "sha256": "69506ae999b9a544ba91be782affeeae5acbce5a74a62f1522decf2b504e7d88"
         }
       ]
     },
     {
       "id": "thm:booleanity-port-pruning",
-      "claim_sha256": "40b00dc72e2614a4433b7a9d0c26ecd656cf33aa247f14db6ca8ec8715a1f39d",
+      "claim_sha256": "c2fec0dae7ce7afb31b979a703d4030186297955900e1df18503412adf865683",
       "state": "reviewed",
       "note": "Port-image replacement uses specialized Booleanity with the original-degree cofactor budget, and only applies to isolated ports.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#ports-removal",
+          "target": "https://kbr-.github.io/noemesis/#ports-removal",
           "sha256": "8faac43b7f10406c663f018fc986875b5b8aa331edce7280e613102e0629369c"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-removal",
+          "target": "https://kbr.dev/noemesis/#ports-removal",
           "sha256": "8faac43b7f10406c663f018fc986875b5b8aa331edce7280e613102e0629369c"
         }
       ]
     },
     {
       "id": "obs:positive-antecedent-needs-companions",
-      "claim_sha256": "1faff056658ee0de14d75bfe9703b9e51d5c898de644d20a19a4a07a4f279eab",
+      "claim_sha256": "7027fee84bd9c3c0b4f6e0f4fbb8b116e95e2ad30cf968bc3513bd354721509a",
       "state": "reviewed",
       "note": "Direct all-zero coefficient countermodel blocks Booleanity-only positive antecedent conversion; input equations are not retained axioms.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#requests-booleanity-insufficient",
+          "target": "https://kbr-.github.io/noemesis/#requests-booleanity-insufficient",
           "sha256": "c5af89816528bd6f1c0f008b0c5576c05ec5e47122a15a809fdb2889a8d33097"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-booleanity-insufficient",
+          "target": "https://kbr.dev/noemesis/#requests-booleanity-insufficient",
           "sha256": "c5af89816528bd6f1c0f008b0c5576c05ec5e47122a15a809fdb2889a8d33097"
         }
       ]
     },
     {
       "id": "thm:ns-normalizer-degree-obstruction",
-      "claim_sha256": "d38d987076fbf194f5e1668998834ea54c0e7c62733fcdb98851896f0ec8be4d",
+      "claim_sha256": "e089e418e724bba1f3b7df5a8a274c4dd5bd0a04430280ae2d69025be1607113",
       "state": "reviewed",
       "note": "Direct soundness, Boolean-domain division and telescoping proof; only old domain base and all-companion images qualify.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#requests-normalizer-lower-bound",
+          "target": "https://kbr-.github.io/noemesis/#requests-normalizer-lower-bound",
           "sha256": "80f13dac552b8d83d571f01bfb52b736cc0626235788c1facfea8e935f207269"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-normalizer-lower-bound",
+          "target": "https://kbr.dev/noemesis/#requests-normalizer-lower-bound",
           "sha256": "80f13dac552b8d83d571f01bfb52b736cc0626235788c1facfea8e935f207269"
         }
       ]
     },
     {
       "id": "cor:pebbling-normalizer-obstruction",
-      "claim_sha256": "60659f01bf9494549ec952315f431819863ff2af752ee3bb8e1217059a7ae443",
+      "claim_sha256": "e893ac1b943e2a39ba286bb969afad326857a4e2661501dc87041d53a74ee737",
       "state": "reviewed",
       "note": "Imported pebbling NS lower bound and historical PC-three proof instantiate normalizer obstruction; not a PHP lower bound.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#requests-pebbling-obstruction",
-          "sha256": "71dd432fb8128151f9b5cf4018dcfb99cfdd7a47bd8accf104e09c00bf2332fd"
+          "target": "https://kbr-.github.io/noemesis/#requests-pebbling-obstruction",
+          "sha256": "8df721383a366937991e90c7f95646a59f69ab51d0cd2d8316f83ed29631620f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-pebbling-obstruction",
-          "sha256": "71dd432fb8128151f9b5cf4018dcfb99cfdd7a47bd8accf104e09c00bf2332fd"
+          "target": "https://kbr.dev/noemesis/#requests-pebbling-obstruction",
+          "sha256": "8df721383a366937991e90c7f95646a59f69ab51d0cd2d8316f83ed29631620f"
         }
       ]
     },
     {
       "id": "ex:path-ns-pc-normalizer-tradeoff",
-      "claim_sha256": "be7e699a51f2172ef40008146482cb8e1cee318e7543ed958a9178a980f72b4d",
+      "claim_sha256": "871943518f191339b512a3c3dc73a79f40db984c47f83b55ebcfcc0b8d68fbc7",
       "state": "reviewed",
       "note": "Explicit finite PC proof, NS identity and dual plus punctured-cube constant-accuracy proof; normalizer lemma supplies accuracy-one T optimality.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#requests-path-control",
+          "target": "https://kbr-.github.io/noemesis/#requests-path-control",
           "sha256": "076e34ab1a6415c4d7c16bd3ff6d2a17e6adfbcc0f2ad864ada4b26e1d733965"
         },
         {
-          "target": "https://kbr-.github.io/math-research/#requests-constant-accuracy",
+          "target": "https://kbr-.github.io/noemesis/#requests-constant-accuracy",
           "sha256": "72c8980d2c8bb5297b23e78b357b641b47ce81ce7ea0f8a22b040325c5747b6f"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-path-control",
+          "target": "https://kbr.dev/noemesis/#requests-path-control",
           "sha256": "076e34ab1a6415c4d7c16bd3ff6d2a17e6adfbcc0f2ad864ada4b26e1d733965"
         }
       ]
     },
     {
       "id": "obs:proper-or-subgroups-share-level",
-      "claim_sha256": "a4f7b19033508163b69a04ecacb6897052c45cc2ce52cd1454ca969740ac313a",
+      "claim_sha256": "7ab94e1c4f8601683b455b82364d58188512144afaead6aa1a32e33c3446cd24",
       "state": "reviewed",
       "note": "Read source convention and exact downstream corrections; only automatic strictness claims fail.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#levels-flat-depth",
+          "target": "https://kbr-.github.io/noemesis/#levels-flat-depth",
           "sha256": "76c08ea15a1eaccb52874734871334546e74a0c239ae15a01f41227b601d4c87"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-flat-depth",
+          "target": "https://kbr.dev/noemesis/#levels-flat-depth",
           "sha256": "76c08ea15a1eaccb52874734871334546e74a0c239ae15a01f41227b601d4c87"
         }
       ]
     },
     {
       "id": "lem:strict-level-axiom-input-certificates",
-      "claim_sha256": "d9ebb77175df2e1a8c4c05284d33e9de475c07681c60ab403b40d49a84825a84",
+      "claim_sha256": "21c007a47c4ca9c55367d5cc826847eb5db8eb128147b0e14f79beeda60e43ca",
       "state": "reviewed",
       "note": "Read positive and negative strict-support constructions, source comparison input and substituted earlier Booleanity.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#levels-strict-leaf-support",
+          "target": "https://kbr-.github.io/noemesis/#levels-strict-leaf-support",
           "sha256": "6a450c4c9af1b85f6901c947be12633765d635dc3e502878265e83806aa45e48"
         },
         {
-          "target": "https://kbr-.github.io/math-research/#levels-positive-support",
+          "target": "https://kbr-.github.io/noemesis/#levels-positive-support",
           "sha256": "064c3b7f283cdcb44d8a06f48fb43a6902b2daba7159960d2275ff5015b5573d"
         },
         {
-          "target": "https://kbr-.github.io/math-research/#levels-negative-support",
+          "target": "https://kbr-.github.io/noemesis/#levels-negative-support",
           "sha256": "62b21fb4b3c21ec545d005251abb3778631c2f487e9ddb132ff1e1d8dd33f496"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-strict-leaf-support",
+          "target": "https://kbr.dev/noemesis/#levels-strict-leaf-support",
           "sha256": "6a450c4c9af1b85f6901c947be12633765d635dc3e502878265e83806aa45e48"
         }
       ]
@@ -2794,288 +2794,288 @@
   ],
   "candidate_decisions": [
     {
-      "candidate_id": "dc6167bc8bbe2119b1b9fc4a",
-      "candidate_sha256": "fd8fc1b98ebc937cb9b48c1d1da4958e4a5767d870b0d06698d26fb37dec5ec1",
+      "candidate_id": "e6bb5eb011b6b8b05177ceb9",
+      "candidate_sha256": "375bec133a489af9d50a8ce25d10a49d12c93794b7e7e6f7ac62dec58cc5aaee",
       "state": "accepted",
       "relation_id": "lem:theorem-approximation-simulation::depends_on::lem:mp-composition",
       "reason": "Reviewed exact source role: The MP coefficient identity and degree ledger give the balanced-tree NS recurrence."
     },
     {
-      "candidate_id": "03567f241a48a7e178db346c",
-      "candidate_sha256": "ab8a62ba9afd1c0bc660b8df7b273ef51f6b5893ca740e0e003180e2ac2aeffc",
+      "candidate_id": "1b1b33fb16f9cddb32cc9fc2",
+      "candidate_sha256": "bd4d78de603fbb2a2d9a02b25c682a47d18e005e812822ed11283511c6f76e2f",
       "state": "accepted",
       "relation_id": "lem:ns-target-image-transfer::refines::thm:hierarchical-ns-normalization",
       "reason": "Reviewed exact source role: Keeps the substituted target explicit in the same final-cofactor transfer argument; the proof is restated locally."
     },
     {
-      "candidate_id": "8defab6918aea86995179bc0",
-      "candidate_sha256": "55975b1b81a790d93b6ebf142f5f8b46565694eb0fdee8d212ed44a964957322",
+      "candidate_id": "2547a0e01ce24016ee34e242",
+      "candidate_sha256": "05797852292fb25e3bdb3e599a36a8da7cc57eb2dc572d27f64d2b1ed3b7d189",
       "state": "rejected",
       "relation_id": null,
       "reason": "Candidate is a coarse/shared-region reference or duplicates multiple individually scoped roles; explicit reviewed edges and source inventory supersede its automatic ownership proposal."
     },
     {
-      "candidate_id": "2a36877c91e05278244d15b1",
-      "candidate_sha256": "70ce4d0d5bc4536c0d86fb99c8104a47438d9ad0cd5e756e82d054d8fc0ec5f1",
+      "candidate_id": "d483bd7fcdc65288548d3d30",
+      "candidate_sha256": "c4b9b342962ea4f36b34ea18995fdf4ad6be07bc3241aa3989b53bd37008d56f",
       "state": "accepted",
       "relation_id": "prop:php-final-boundary-pruning::depends_on::lem:php-clause-certificates",
       "reason": "Reviewed exact source role: Boundary-only removal uses the earlier row/collision clause product certificates."
     },
     {
-      "candidate_id": "07acc0e1f7cde2f97bc671f7",
-      "candidate_sha256": "4312a05f6b01c64da3d30134995ce7c45b0553f202b0b299870746976a32a86f",
+      "candidate_id": "e67eef378268a875425a4927",
+      "candidate_sha256": "0aae350bbdad5f66c05495ac4b6cfd2d5ed219a07b4a88313e9e16870d2b2420",
       "state": "accepted",
       "relation_id": "prop:php-final-boundary-pruning::depends_on::prop:php-clause-block-pruning",
       "reason": "Reviewed exact source role: Simultaneous clause removal uses the existing affine clause assignments and coefficient field images."
     },
     {
-      "candidate_id": "af2305f8c78597149ee54cbc",
-      "candidate_sha256": "934d718a02cbc666eda48cd53b463019a55b18defaaafab44e66a402e4b8ab3e",
+      "candidate_id": "644ebbd66ac73d142c66ac8e",
+      "candidate_sha256": "48457be1b95f01e3872bdf1ed5a0d49a0e8ca803edb3f2d2f5a6f850319f482a",
       "state": "accepted",
       "relation_id": "thm:direct-ordinary-php-transfer::depends_on::lem:theorem-approximation-simulation",
       "reason": "Reviewed exact source role: DIRECT-AP supplies the theorem-approximation derivation before any clause assumptions."
     },
     {
-      "candidate_id": "1888e5cd22802a6600214dc6",
-      "candidate_sha256": "97580472d945839cbe75b825317040b3f997ce7465eb47bf60ae9f2b77b1881f",
+      "candidate_id": "67a31a32cd5c03060ac50aec",
+      "candidate_sha256": "3cd5b940862220932355fca0fd594a4282041618eff5136eb298629c1d347487",
       "state": "accepted",
       "relation_id": "thm:direct-ordinary-php-transfer::applies::cor:combined-schema-preprocessing",
       "reason": "Reviewed exact source role: Only the combined h>=4 variant adds the preceding eligible schema preprocessing."
     },
     {
-      "candidate_id": "4a82ef849baf9715510ae785",
-      "candidate_sha256": "e9739d7f425f64abf82a9fd55378ad36bdd26a6ab83da22219269406d3023836",
+      "candidate_id": "05e96cbd6fcf74a23b5d1d4f",
+      "candidate_sha256": "dffbfef6a1bc0c431a2fece3caf020dc4429e775ea7b4fe62e8498c8ffc9b4e7",
       "state": "accepted",
       "relation_id": "thm:affine-retained-core-cover::applies::lem:approximation-booleanity-degree",
       "reason": "Reviewed exact source role: Sharp source Booleanity supplies the residual premises for source inputs; the abstract theorem accepts supplied certificates."
     },
     {
-      "candidate_id": "b3e068896774ceaba14e9274",
-      "candidate_sha256": "2d0a38dae424e9591cf467a8bb92be4992b663c00a6a9fd9c8b2f35f5d3ae3ae",
+      "candidate_id": "62b5d27958274581ea31e966",
+      "candidate_sha256": "bfa69d78b70ff81d67f04108f3a44ea4bedc843cb949e6b82a33a841e89f599b",
       "state": "accepted",
       "relation_id": "cor:php-clause-containing-pruning::depends_on::prop:php-clause-block-pruning",
       "reason": "Reviewed exact source role: Uses the ordinary row/collision affine witness on the selected subtuple and zero on the additional coordinates."
     },
     {
-      "candidate_id": "56f4efbd4bfa97bc8d1a048e",
-      "candidate_sha256": "c3bfaf56f2446f2ef250e38d89a4be195f482091351dd0f5ac0eefe0d548ee33",
+      "candidate_id": "68f9dffeb0e5a831d84710f7",
+      "candidate_sha256": "6625c9b963e889780d0f29e2e2d26a38aa7d1b9ffa2a9225c5b82da9125d452a",
       "state": "accepted",
       "relation_id": "cor:core-cover-source-preprocessing::depends_on::thm:affine-retained-core-cover",
       "reason": "Reviewed exact source role: CORE-images and CORE-budget provide the retained-core mode and its original-degree images."
     },
     {
-      "candidate_id": "8e0483d7dc9a0d567b750232",
-      "candidate_sha256": "9a0b0372f1b40de97afc707bca5f8d9d7c73bd22899b0cf02799ed8af97b9685",
+      "candidate_id": "ac6b4c075bafa0d107a67dc3",
+      "candidate_sha256": "f0ffb6b6ecb93efdb7cdf3a940803b0ef8c0c8dc1a827e862e5d488d1d2afb7b",
       "state": "accepted",
       "relation_id": "cor:core-cover-source-preprocessing::depends_on::thm:affine-retained-core-cover",
       "reason": "Reviewed exact source role: CORE-images and CORE-budget provide the retained-core mode and its original-degree images."
     },
     {
-      "candidate_id": "6ed2fc0c0c0e1a766df3c94f",
-      "candidate_sha256": "319f51dba6ff4c9003a7427a23e2d90b9fa582f999c9e107d4347ee0191a390a",
+      "candidate_id": "1da5b38032fd7e7bbaefa589",
+      "candidate_sha256": "e8c3a8fcd179a963c76a3185498ce695b5cfd4a2fc824f34af28da4d17090cf6",
       "state": "accepted",
       "relation_id": "cor:core-cover-source-preprocessing::depends_on::thm:direct-ordinary-php-transfer",
       "reason": "Reviewed exact source role: Extends the combined direct-PHP structural induction at the same LD0 ceiling."
     },
     {
-      "candidate_id": "6d891d88f8930f1d7b7dda8d",
-      "candidate_sha256": "e1afc91e4db10e1174aa401b26c4bdcae6230fc3c2e3a31e4946d3381c6bb53d",
+      "candidate_id": "a64773c288eb50da90f75d98",
+      "candidate_sha256": "38d6e71be98e6e8492849aac1f89e5337db40409ea198d3073691dd683ae8501",
       "state": "accepted",
       "relation_id": "thm:optimal-linear-core-factor-packing::depends_on::thm:affine-retained-core-cover",
       "reason": "Reviewed exact source role: Companion-image proof reuses CORE-images, after explicit factor-bin packing for independent linear inputs."
     },
     {
-      "candidate_id": "82c17187720e5bb3636313c5",
-      "candidate_sha256": "b55b993b4f727adc17ab92af4f14051f3f6cc1a963b7edbf42fb4063a2c8e695",
+      "candidate_id": "c0739672833cc168ca4aeea3",
+      "candidate_sha256": "a4a9863dffa40c7b437793683ba7a82a6f534b072e3f2da212eef162cb844d51",
       "state": "accepted",
       "relation_id": "ex:raw-core-chain-height-obstruction::cites::thm:optimal-linear-core-factor-packing",
       "reason": "Reviewed exact source role: The introductory discussion applies FACTOR-T to literal forests; the counterexample itself is a direct bounded-height tautology construction."
     },
     {
-      "candidate_id": "b6b78c388d314b10a94c817b",
-      "candidate_sha256": "f45f1db1c40c3905c84eb59415b59e2214ecef3d81a047867542ab8cded45950",
+      "candidate_id": "3353283fd06c3587ea3950f8",
+      "candidate_sha256": "c9fc50acbb3e41db6e4931191900ff19bc7696832bb4dc1ab650984735ac5e84",
       "state": "accepted",
       "relation_id": "lem:formula-copy-agreement::depends_on::lem:block-copy-agreement",
       "reason": "Reviewed exact source role: OR step invokes COPY and COPY-NS; MOD and negation steps are given locally."
     },
     {
-      "candidate_id": "2919cc3a3771fa2c3b657ea6",
-      "candidate_sha256": "aac7831d1ce0973a798ca325a7e4bd1922d87fe82b75f7761cdf32ecb8379d6f",
+      "candidate_id": "23853c31b3b10b427a08368d",
+      "candidate_sha256": "d68f3777170e3ddebe3c3d6f2ab7991c608f82d8b4e3ca95051488d5c50dd0a5",
       "state": "accepted",
       "relation_id": "lem:formula-copy-agreement::depends_on::lem:block-copy-agreement",
       "reason": "Reviewed exact source role: OR step invokes COPY and COPY-NS; MOD and negation steps are given locally."
     },
     {
-      "candidate_id": "505450f90e5e2832dc38571c",
-      "candidate_sha256": "0073730ef0ee107e7d87fee76334885650c26dafa55f6b3866693852f486ce9a",
+      "candidate_id": "148bd1bd855d5e5c29a73bb7",
+      "candidate_sha256": "e2a714defb1a83478c68b32e15695f2ee1900a52dea5f4b0775bef557e89c663",
       "state": "accepted",
       "relation_id": "lem:proof-line-core-chains::applies::lem:formula-copy-agreement",
       "reason": "Reviewed exact source role: Only the supplementary comparison along a proof-line chain invokes FORMULA-COPY; the chain-height proof is graph-theoretic."
     },
     {
-      "candidate_id": "2b4f307036291c2607f4f08b",
-      "candidate_sha256": "16f397d5ba7aa05be27404ed16b1b4f73d98fb29e6ba6f5d252fd1af659cb340",
+      "candidate_id": "cfd72227bb8b01c534a5ea05",
+      "candidate_sha256": "4fc1d0cd5a9e30eeb20f18849dd4a4ff3ff45194eb1c9a3a57740cf5091f715e",
       "state": "rejected",
       "relation_id": null,
       "reason": "Candidate is a coarse/shared-region reference or duplicates multiple individually scoped roles; explicit reviewed edges and source inventory supersede its automatic ownership proposal."
     },
     {
-      "candidate_id": "1ee3e541abe5208344f5083b",
-      "candidate_sha256": "28ed16856d580320b170cc8bbcce2ccf49d6e7e1ee7ccd81b0916593c3ada84b",
+      "candidate_id": "17b0d439898aa42c86e437ba",
+      "candidate_sha256": "1e65c9139f5a9a01c7f4b8b374ed191c22d0b66ec769bd4c69396719d27e1f95",
       "state": "rejected",
       "relation_id": null,
       "reason": "Candidate is a coarse/shared-region reference or duplicates multiple individually scoped roles; explicit reviewed edges and source inventory supersede its automatic ownership proposal."
     },
     {
-      "candidate_id": "14ccbb2758db94d3d35143b8",
-      "candidate_sha256": "18fde20a741aef2ceb98508851d28087c4e903fa1c0d79ac14b04d517f0a7b47",
+      "candidate_id": "3875ad2404ac44849e2117c3",
+      "candidate_sha256": "15f0b1cb6c88bec7c6ab00b7dfb67b0612ecca43e0c29da7f9924ad3fc934f89",
       "state": "accepted",
       "relation_id": "thm:signed-proof-boundary-elimination::depends_on::lem:old-consequence-transfer",
       "reason": "Reviewed exact source role: Negative axiom boundaries require fresh one-block old-target elimination."
     },
     {
-      "candidate_id": "613b1e31b7c2f8e6de35b829",
-      "candidate_sha256": "c1f3a0cd94363f05626efd435b7004b48764491425451dc82df207c111ad3f25",
+      "candidate_id": "f063f7923a1827bd6df1910b",
+      "candidate_sha256": "58bb1f02d3ad8ea9b003720c74cf6647b13797cc74548c4263434371eddb7a64",
       "state": "rejected",
       "relation_id": null,
       "reason": "Candidate is a coarse/shared-region reference or duplicates multiple individually scoped roles; explicit reviewed edges and source inventory supersede its automatic ownership proposal."
     },
     {
-      "candidate_id": "5d1e61a944551f12dbe77d25",
-      "candidate_sha256": "6c6788a39e26b1ed441de1842936698e2c2cc80afbadb9384f05583d2fc6bc21",
+      "candidate_id": "3a452a72b4621660d9af1b41",
+      "candidate_sha256": "578efa6a726785f8f5cf2384b942456c17f2958ddf2049be835f3418b5460ab7",
       "state": "rejected",
       "relation_id": null,
       "reason": "Candidate is a coarse/shared-region reference or duplicates multiple individually scoped roles; explicit reviewed edges and source inventory supersede its automatic ownership proposal."
     },
     {
-      "candidate_id": "6d3190e262c5052b8a3a4ac4",
-      "candidate_sha256": "9c23485b762c325f237ff6ed59968c0a4298c152da98df90107b7bbae8d68c79",
+      "candidate_id": "42a0ae2980370b8bf30bcd48",
+      "candidate_sha256": "43000613ed8fd8ff5fa4bea18d3c444650af1d07a70d8dc5e5c04a6006bb1a6d",
       "state": "accepted",
       "relation_id": "obs:boolean-domain-degree-padding::cites::lem:formula-copy-agreement",
       "reason": "Reviewed exact source role: Explains why the uniform NS copy ceiling cannot be silently replaced by an actual-input-degree multiple."
     },
     {
-      "candidate_id": "9286df6e1825f94bfe5d970d",
-      "candidate_sha256": "f790c30584b9a6f41fdcd6f9b936d8afcca28e0a8a11991fa4109a3bb52415f5",
+      "candidate_id": "abca66e0f9c8cea6fa91a62f",
+      "candidate_sha256": "53325a9a169a95911e520892006dacb7d35c26aef612590d6a295a369ecba087",
       "state": "accepted",
       "relation_id": "obs:boolean-domain-degree-padding::cites::thm:matched-core-ns-cover",
       "reason": "Reviewed exact source role: Identifies the NS matching budget that remains relevant; degree padding is explicitly unused."
     },
     {
-      "candidate_id": "30b6779c083ac8b4c61417e6",
-      "candidate_sha256": "ba7bc5e74e20ba383ba504cf56f3918bf585a783e49a0fa20ca5c62d4fa895bf",
+      "candidate_id": "5a9a6b0d99108b8c75f5702a",
+      "candidate_sha256": "09eb3919889859bba227016741708ed6bb4122ec5719e57190c6e04b511d392b",
       "state": "accepted",
       "relation_id": "obs:boolean-domain-degree-padding::cites::cor:php-nonboundary-pc-transfer",
       "reason": "Reviewed exact source role: The established PC endpoint requires no padding; the elementary padding construction is not incorporated there."
     },
     {
-      "candidate_id": "3e6f8e5325c290825630b766",
-      "candidate_sha256": "74fd86f9497cde26e18c6799246c87cbf69f9c8de3e00cea19a952130086888a",
+      "candidate_id": "b405d0d831016f7d2b2083c2",
+      "candidate_sha256": "bfc87fed86a67acc9dfeb893c9a51522887579886bd10e0a8a6c9ba9e8c1d519",
       "state": "accepted",
       "relation_id": "ex:signed-boundary-mod-traces::applies::lem:old-consequence-transfer",
       "reason": "Reviewed exact source role: The negative fixture explicitly executes old-target elimination and records its finite-prime degree costs."
     },
     {
-      "candidate_id": "076a965f65e9f79e3b1fbef9",
-      "candidate_sha256": "df4a518768a40cc9f5bd8265c5d03952ad50fc23c93aaee5de9da00f06b71f66",
+      "candidate_id": "0b965013cccfb2c51efce0bf",
+      "candidate_sha256": "b961e7b70d5affea106099eb0c245eef4c5cd6e15eecc6275334a18f7203f20c",
       "state": "accepted",
       "relation_id": "cor:negative-leaf-proper-pruning::depends_on::thm:earlier-input-pc-pruning",
       "reason": "Reviewed exact source role: Zero-removal uses strictly earlier input proofs at one common ceiling."
     },
     {
-      "candidate_id": "b263869cbf499abad5d167c0",
-      "candidate_sha256": "70932ce3e3f3dcfdd2cc45a9a1c47e4b6058d1bb2a168603884b91c86bd8b6db",
+      "candidate_id": "262cf1a90be3bae559d2e112",
+      "candidate_sha256": "70052fb178efe0ff7f3d5502e97cf20081db3f40e89095e24c48f5b467774f92",
       "state": "accepted",
       "relation_id": "cor:negative-leaf-proper-pruning::applies::ex:signed-boundary-mod-traces",
       "reason": "Reviewed exact source role: The supplementary negative-fixture replay uses NEG-inputs; it does not justify the general strict-support hypothesis."
     },
     {
-      "candidate_id": "13597067611a0180b25b08a3",
-      "candidate_sha256": "3f4186d62a4d0f6cf9cf3b499a4bf0ebda72932d1fc225f5582a93b211462066",
+      "candidate_id": "a02fc0401e6ad5c20b03b65c",
+      "candidate_sha256": "e63cab0b61c4af1ebddfaf33f926bd506ac81994dde0a526d2f6a421a716a8c8",
       "state": "accepted",
       "relation_id": "cor:all-axiom-boundary-proper-pruning::depends_on::lem:positive-leaf-witness-extraction",
       "reason": "Reviewed exact source role: Positive roots extract older coefficient witnesses from the supplied ordinary NS unit certificate."
     },
     {
-      "candidate_id": "5ea443d1903fa93b7cd906d8",
-      "candidate_sha256": "58ab6ee39eb29a6f888456375ccd62b75214b700e9235187a4d8fbb0bd46be8e",
+      "candidate_id": "4cbef160d5a1223b7b395e33",
+      "candidate_sha256": "77d5680c5f4bf459aaf7a31bc18dacea40f66e27c31e86e4b897ac04ea853662",
       "state": "accepted",
       "relation_id": "cor:all-axiom-boundary-proper-pruning::depends_on::thm:triangular-polynomial-pc-pruning",
       "reason": "Reviewed exact source role: Triangular polynomial replay composes all positive/negative local assignments with explicit T and C costs."
     },
     {
-      "candidate_id": "58c79059efb2d68774385704",
-      "candidate_sha256": "155e3c0723f0ef54ee2897d6e024f179b0f0a43b6be88db79e41468cc7fead27",
+      "candidate_id": "23c1f2828beabace1d31aea6",
+      "candidate_sha256": "0f36dc5fb1923cfee169a0c70c92fc52b17f35a439ff7d0a69c468cd8f927cc3",
       "state": "accepted",
       "relation_id": "cor:all-axiom-boundary-proper-pruning::depends_on::cor:negative-leaf-proper-pruning",
       "reason": "Reviewed exact source role: Negative roots use the repaired zero-mode input certificates."
     },
     {
-      "candidate_id": "06e6c45d4d7abf371d28334c",
-      "candidate_sha256": "193f46e64c0e1615e72850f7f60758d074c361b3366e424a3d58bc22ae1e6a98",
+      "candidate_id": "9ead059d21f9ed0a259291e0",
+      "candidate_sha256": "7790b2f5a3ca892cafe2a5d0d2b0f42957605a43c847bd06703a2eee2629c0a7",
       "state": "accepted",
       "relation_id": "ex:triangular-witness-degree-growth::applies::lem:positive-leaf-witness-extraction",
       "reason": "Reviewed exact source role: The saved nested projection coefficients instantiate zero-specialization extraction; the separate degree-seven composition is an explicit prescribed-witness control."
     },
     {
-      "candidate_id": "b85a4b6786d83ef89b123382",
-      "candidate_sha256": "647e37d4e0cbc581808f1f1d0c27ddab145cbf817cb7dca207d3105afa44f1ed",
+      "candidate_id": "8520e752120aed857110daa1",
+      "candidate_sha256": "ccfce5d635f693ee209e41c1471b1d333e0fbdc1cbc7c96fde2fbb0b6f95afac",
       "state": "accepted",
       "relation_id": "note:nested-projection-syntax::corrects::ex:triangular-witness-degree-growth",
       "reason": "Reviewed exact source role: Clarifies the double-negation wrapper needed for the saved upper projection tuple; polynomial identities and the general extraction theorem remain unchanged."
     },
     {
-      "candidate_id": "1aa9b3c8e0dfc3ef16558268",
-      "candidate_sha256": "16cdebfb2bfcd0286aaadab669969b5b81babf1ed1c50c29cc371013fe366185",
+      "candidate_id": "c59a9c8c59fd2c14e6110fe2",
+      "candidate_sha256": "9f3a1772b7170ea07ab6fe6f0f554187e0565bcdfc6a1741845e98c8bdc1b38f",
       "state": "accepted",
       "relation_id": "cor:pebbling-normalizer-obstruction::depends_on::thm:ns-normalizer-degree-obstruction",
       "reason": "Reviewed exact source role: NS-normalizer converts the imported pebbling NS degree lower bound into the coefficient-degree obstruction."
     },
     {
-      "candidate_id": "1a4d7739fac1a83287f25c4f",
-      "candidate_sha256": "4ec9d16657970ed3905de31984e6debb4ce0e29d795e78cb5c4d28440c62bbbb",
+      "candidate_id": "2d9fbff42a8b1a44b8518b7d",
+      "candidate_sha256": "ec5f3bb4ed3d45aa79caf90fb69ac86d538b24b461d6f3c88aa1ceba02088a3a",
       "state": "accepted",
       "relation_id": "cor:pebbling-normalizer-obstruction::cites::lem:positive-leaf-witness-extraction",
       "reason": "Reviewed exact source role: Contrasts the stronger supplied NS certificate in positive-leaf extraction; that lemma is not needed for the obstruction proof."
     },
     {
-      "candidate_id": "28bc94ab893e00fc6fc2150c",
-      "candidate_sha256": "713b334acca0f164e35697c9eba526d536e75ff2198c3782cf7feedf9dc78df8",
+      "candidate_id": "851ad2e0971d6ac84bccf8c9",
+      "candidate_sha256": "fd4676a755650517f2f9726f3f19f66b59daf841db341b37884e993fda7d23fa",
       "state": "accepted",
       "relation_id": "ex:path-ns-pc-normalizer-tradeoff::depends_on::thm:ns-normalizer-degree-obstruction",
       "reason": "Reviewed exact source role: Only the claimed optimal affine coefficient degree at accuracy one invokes NS-normalizer; the finite NS/PC and constant-accuracy proofs are explicit."
     },
     {
-      "candidate_id": "a876450938754a52c07c2905",
-      "candidate_sha256": "5ea23aaed19988999bbc8707fc6d0c386371e92dd6ed41cb35a73557d76da042",
+      "candidate_id": "9e643d65a7b1ed6286adc725",
+      "candidate_sha256": "5f6d7120c5a8230275b7c1f29c9fa7276fed3b3ccb1b69bec321fd327d6abffe",
       "state": "accepted",
       "relation_id": "ex:path-ns-pc-normalizer-tradeoff::depends_on::thm:ns-normalizer-degree-obstruction",
       "reason": "Reviewed exact source role: Only the claimed optimal affine coefficient degree at accuracy one invokes NS-normalizer; the finite NS/PC and constant-accuracy proofs are explicit."
     },
     {
-      "candidate_id": "8523c17a3978607018d27c71",
-      "candidate_sha256": "67b5ed0554f00559d2927ccd98c241ea28fe81dd2679d2c4e61d9a28b643cd6a",
+      "candidate_id": "6b5cd15ed58c8de20ea17a67",
+      "candidate_sha256": "e1166986895e61f56eafb40850219a4d516dc8b4ed8a7151d7a65eeb8585d67a",
       "state": "accepted",
       "relation_id": "obs:proper-or-subgroups-share-level::corrects::cor:negative-leaf-proper-pruning",
       "reason": "Reviewed exact source role: The original negative-leaf support explanation incorrectly inferred strict ENS level from arbitrary proper containment."
     },
     {
-      "candidate_id": "e8fa35efcbdb434f2d755490",
-      "candidate_sha256": "be6d927ddfc299df903dd5a7231555a8525638d531f395219c7ae8d3b06e8acc",
+      "candidate_id": "ae9d1f35d36b7d5cefb4f716",
+      "candidate_sha256": "f6e53b42ab0867116f579b297dd36c6af98d65b7e2e9851033be8339d40c6b83",
       "state": "accepted",
       "relation_id": "obs:proper-or-subgroups-share-level::corrects::cor:all-axiom-boundary-proper-pruning",
       "reason": "Reviewed exact source role: The original all-axiom-root automatic application used the same false strict-level inference; conditional triangular theorem survives."
     },
     {
-      "candidate_id": "78f10c0c5e700c4f2c74f6f4",
-      "candidate_sha256": "2e3cdf8c5249ad9ac912fc28f199123b87406e364878e166c400c4c1de2defad",
+      "candidate_id": "8a30eca74cff24ff2bb8e8d1",
+      "candidate_sha256": "e2d6831ea99a6c3ee49a2e0dba1ce100cbc371d1e0471c42faf347ad18b5a53b",
       "state": "accepted",
       "relation_id": "obs:proper-or-subgroups-share-level::cites::thm:earlier-input-pc-pruning",
       "reason": "Reviewed exact source role: The conditional learned-input theorem already assumes strict support and is not retracted."
     },
     {
-      "candidate_id": "cf98253a41ab0169b1205ea1",
-      "candidate_sha256": "ab535cbd6e2e145d2188ad7f1620c8192751a54a810ac2daf47efba486efc6a3",
+      "candidate_id": "862dbd41d22592f01f183846",
+      "candidate_sha256": "104476b7a6495d9018b9bb8a98d99dc08068b0164ecb8b0b0fdaa8cc4693d873",
       "state": "accepted",
       "relation_id": "obs:proper-or-subgroups-share-level::cites::thm:triangular-polynomial-pc-pruning",
       "reason": "Reviewed exact source role: The conditional triangular theorem retains its stated strictly earlier-ring hypothesis."

@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Hankel Gegenbauer disjointness](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-hankel-gegenbauer-disjoint)",
+    "record": "[Hankel Gegenbauer disjointness](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-hankel-gegenbauer-disjoint)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-hankel-gegenbauer-disjoint",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20261009-kem/pfaff-two-adic.txt"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-hankel-gegenbauer-disjoint",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20261009-kem/pfaff-two-adic.txt"
     ],
     "label": "Hankel Gegenbauer disjointness"
   },

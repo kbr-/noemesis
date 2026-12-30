@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Confluent window rank](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-confluent-window-rank)",
+    "record": "[Confluent window rank](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-confluent-window-rank)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-confluent-window-rank",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20260929-i/provenance.json"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-confluent-window-rank",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20260929-i/provenance.json"
     ],
     "label": "Confluent window rank"
   },

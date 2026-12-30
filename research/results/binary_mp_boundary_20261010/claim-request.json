@@ -11,7 +11,7 @@
         "id": "cor:two-step-boundary-rank",
         "summary": "For consecutive MP regions over any field, with value degrees<=L, weight degree<=beta, linear U<=V_K and beta+K+2L<=D, let X be the kernel of the first region including its incoming premises, copies and defect. The second region list (d,b-bdoubleprime,tprime-t,R2) has the same kernel/rank on X as (d,b-bdoubleprime,tprime-t,t). Joint rank equals first rank plus this conditional boundary rank; a unit outgoing t makes the increment dim X.",
         "assessment": "Explicit local consequence of weighted replay and rank-nullity. All incoming/copy observations retained unless paid memberships justify omission. No Booleanity needed. Does not estimate the conditional rank from proof size or construct coherent legal values.",
-        "record": "[Two-step boundary](https://kbr.is-a.dev/math-research/#entry-2026-10-10-two-step-boundary)",
+        "record": "[Two-step boundary](https://kbr.dev/noemesis/#entry-2026-10-10-two-step-boundary)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "cor:proof-observation-rank",
         "summary": "For any-field degree-D pseudoideal, weight<=b and F-linear U<=V_K, a finite MP proof DAG with fixed occurrence falsity values<=L and final value1 has leaf/copy/MP observation kernel exactly ker(f->wf) if b+K+2L<=D; its rank is dim[wU], with no Booleanity needed. A complete PC source refuted through C after degree-T coefficient-preserving substitution has the same kernel at b+K+TC<=D when old weighted images lie in J_D and all included fresh generators fit C. Binary coefficient fields can be omitted only with their paid Boolean-image certificates. Thus both complete maps have equal full weighted rank in the common window, without precluding size-dependent upper-bound contradictions or partial savings.",
         "assessment": "Working exact kernel formulation of existing weighted replay, checked by the sole medium reviewer. Explicitly retains every actual leaf, copy discrepancies, one coherent interpretation, original substitution/replay degrees, and the F-linear domain. No source-size lower bound or new replay principle; the proposed unconditional full-map rank comparison ends in equality.",
-        "record": "[Complete proof observation rank](https://kbr.is-a.dev/math-research/#entry-2026-10-09-proof-observation-rank)",
+        "record": "[Complete proof observation rank](https://kbr.dev/noemesis/#entry-2026-10-09-proof-observation-rank)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,7 +160,7 @@
         "id": "lem:conditional-defect-transport",
         "summary": "For semantic defects R1=b-(1-a)u and R2=c-(1-u)v, let T=(1-a)R2+vR1. If Pa lies in a degree-D pseudoideal and degP+K+3L<=D for value degrees<=L, the stacked maps (PR1,PR2) and (PR1,PT) on any U subset V_K have equal kernels and ranks.",
         "assessment": "Working all-field bounded-absorption proof passed by the sole medium reviewer. Correct implication/conclusion orientation, a fixed common domain and the antecedent condition are essential to the stated semantic use. No rank saving or source normalization is claimed.",
-        "record": "[Proof-incidence review](https://kbr.is-a.dev/math-research/#entry-2026-10-08-proof-incidence-review)",
+        "record": "[Proof-incidence review](https://kbr.dev/noemesis/#entry-2026-10-08-proof-incidence-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -234,7 +234,7 @@
         "id": "cor:boundary-filter-rank",
         "summary": "Over any field and degree-D pseudoideal J, weight degree<=b, errors E_i degree<=e, filter q degree<=delta, U subset V_K and b+K+e+delta<=D: for arbitrary masks eta_i in {0,1}, the stacked maps (wqf,w(1-q)^eta_i E_i f)_i and (wqf,wE_i f)_i have equal kernels and ranks. Thus including a changed active unit-boundary error q prevents this common filter from decreasing total rank. If wq lies in J, the weighted error maps themselves coincide.",
         "assessment": "Working bounded-absorption identity; same mechanism as the recorded conditional defect transport. No Booleanity or weight survival needed for the abstract rank statement. Global OR-mask application separately retains Boolean degree, shared input spans, unused row slots and original source costs. Does not exclude noncommon filters, disconnected active groups or a new weight.",
-        "record": "[Boundary filter test](https://kbr.is-a.dev/math-research/#entry-2026-10-08-boundary-filter-test)",
+        "record": "[Boundary filter test](https://kbr.dev/noemesis/#entry-2026-10-08-boundary-filter-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

@@ -11,7 +11,7 @@
         "id": "thm:PHP-extension-certificates",
         "summary": "For weak unary PHP with n+1 pigeons and n>=1 holes, original row violations and column collisions plus Boolean/commutator generators have a placeholder-linear noncommutative IPS formula of size O(n^8) and constant ordered unbounded-fan-in depth over K=F_(2^a), |K|=O(n^2). Compact row/column Laurent identities, paid sorting and coefficient z^-1 extraction over range [-L,L], L=4(n(n+1)+n+1), give the certificate. Coefficientwise trace gives a binary-coefficient certificate with a shallow K formula of size O(n^8 log(n+2)). No constant-depth F2 formula, small word ranks or extra row functionality is claimed.",
         "assessment": "Working all-n Laurent construction, passed by the sole fresh GPT-6.1-Sol medium reviewer. The committed local and one-hole checker passed all written expectations; no shallow binary-formula or word-rank conclusion.",
-        "record": "[PHP Laurent test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-php-laurent-test)",
+        "record": "[PHP Laurent test](https://kbr.dev/noemesis/#entry-2026-10-11-php-laurent-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -84,7 +84,7 @@
         "id": "lem:certificate-cube-erasure",
         "summary": "For binary old-variable formulas F_i of total size s/depth delta with no common Boolean zero, any supplied free-algebra IPS formula C for the full tuple, size S/depth d, transforms to D=H+PC, where P=ordered product(1-F_i) and H=sum_i ordered prefix(1-F_j)Y_i. D is a certificate of size O(S+(m+1)(s+m+1)), depth <=max(d,delta+3)+2, preserving placeholder-linearity. For every Boolean old point a, D(a,Y)=H(a,Y) even for noncommuting placeholders. This is ordered iterated axiom-cut normalization, not a certificate from nothing, formal coefficient fixation, exact-depth or matched-image preservation claim.",
         "assessment": "Working ordered whole-cube consequence of the earlier axiom-cut identity, passed by the sole fresh GPT-6.1-Sol medium reviewer. This is a costed normalization of a supplied certificate, not a new refutation or exact-image result.",
-        "record": "[PHP Laurent test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-php-laurent-test)",
+        "record": "[PHP Laurent test](https://kbr.dev/noemesis/#entry-2026-10-11-php-laurent-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -157,7 +157,7 @@
         "id": "prop:flow-extension-certificates",
         "summary": "For fixed maximum degree Delta, canonical positive integer-flow CNFs on a nonempty finite simple graph with n vertices and m edges have original-input noncommutative IPS formulas of size O_Delta((n+m+1)^4) and constant ordered unbounded-fan-in depth over K=F_(2^a) of size O(m+1), retaining Boolean and commutator generators. A binary-coefficient certificate has a constant-depth K formula with an extra O(log(m+2)) size factor, by coefficientwise trace. Local Laurent characters cancel globally while positivity removes the constant coefficient; interpolate exponents [-2m,2m] at 4m+1 nonzero points. Isolated vertices have a unit input. No binary constant-depth formula or simultaneous small word-rank claim for flow is made.",
         "assessment": "Working complete Laurent-parameter and field-trace construction, passed by the sole fresh GPT-6.1-Sol medium reviewer with exact local GAP controls. Shallow extension formulas need not have small word flattenings; binary constant-depth complexity remains open.",
-        "record": "[Noncommutative rank test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-noncommutative-rank-test)",
+        "record": "[Noncommutative rank test](https://kbr.dev/noemesis/#entry-2026-10-11-noncommutative-rank-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -230,7 +230,7 @@
         "id": "prop:binary-word-rank-witness",
         "summary": "For every fixed-degree ternary one-hot Tseitin graph with nonzero total charge, s=n+m+1, there exists a binary original-input noncommutative IPS certificate C of degree O_Delta(s) such that every degree-r word tensor flattened across any subset of positions has F2 matrix rank O_Delta(s^2), also after positionwise F2-linear tensor maps. C has a constant-depth F4 sum-of-products-of-homogeneous-linear-forms formula of size O_Delta(s^3). Use C=omega^2 D+omega sigma(D) for the earlier F4 certificate, with coefficientwise Frobenius fixing letters. No constant-depth F2 formula or membership in the matched shallow simulation image is claimed.",
         "assessment": "Working all-parameter rank witness, passed by the sole fresh GPT-6.1-Sol medium reviewer. Refutes the large-rank premise for all certificates, not a premise restricted to already-small binary certificates or the matched image.",
-        "record": "[Noncommutative rank test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-noncommutative-rank-test)",
+        "record": "[Noncommutative rank test](https://kbr.dev/noemesis/#entry-2026-10-11-noncommutative-rank-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -303,7 +303,7 @@
         "id": "lem:axiom-cut-normalization",
         "summary": "For any IPS certificate C and chosen input generator F0, D=(1-F0)C+Y0 is a certificate with D=Y0 modulo (1-F0), size O(S+sizeF0+1) and constant added depth. It preserves Hilbert-likeness and applies to any substitution sending F0 to one. In the specified binary sequent simulation, left weakening the final contradiction by input A0, moving it right by negation and cutting with a fresh input leaf compiles exactly to D. Three inference steps and one leaf suffice. Thus the unit-slice erasure is available inside this simulation image, including bounded-depth rank input formulas; no shallow refutation is constructed from nothing.",
         "assessment": "Working elementary algebraic refinement and exact sequent-image realization passed by the sole medium reviewer. Local rule/encoding checker completed 219 checks with zero failures and two negative controls. The printed source's parity constant is reconciled with its empty-gate axiom; the theorem is not refuted. No lower-bound progress.",
-        "record": "[Simulation patch test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-simulation-patch-test)",
+        "record": "[Simulation patch test](https://kbr.dev/noemesis/#entry-2026-10-11-simulation-patch-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -377,7 +377,7 @@
         "id": "cor:coefficient-cube-traces",
         "summary": "For every identity P=sum_j b_j(x)(x_j^2-x_j) over any field, b_j(a)=(2a_j-1)partial_j P(a) at every Boolean a. All Boolean-point coefficient values are syzygy invariant. For a literal CNF satisfaction product P, r_j=(2x_j-1)partial_jP jointly represent these values with size O(s^3), depth<=8 via the literal product rule. These representatives need not be formal correction coefficients; duplicated inconsistent units give P=B^2, b=B, all traces zero but P formally nonzero.",
         "assessment": "Working elementary differentiation identity and all-parameter cheap representatives, checked by same medium reviewer. Values of coefficients, not their higher derivatives, are determined. Compatible with prior finite-jet selector control.",
-        "record": "[Clause coefficient test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-clause-coefficient-test)",
+        "record": "[Clause coefficient test](https://kbr.dev/noemesis/#entry-2026-10-11-clause-coefficient-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -451,7 +451,7 @@
         "id": "lem:prime-field-residual-normalization",
         "summary": "For fixed prime p, input circuits F_i over F_p of total size s/depth Delta, and Boolean B_j=x_j^2-x_j, put A=product_i(1-F_i^(p-1)). A general IPS certificate of size S/depth d yields a circuit Q(x,Z), linear in Z, with Q(x,0)=0 and Q(x,B)=A, at polynomial size in S+s+n+m and depth O(d+Delta+1). Conversely Q yields a full certificate with input coefficients F_i^(p-2) product_(l<i)(1-F_l^(p-1)). The forward proof explicitly linearizes general IPS by gate telescoping and constructs small Frobenius Boolean-defect certificates. No PC-degree, multilinearity-in-x or extension-field preservation is claimed.",
         "assessment": "Working complete formal transformation, passed by the sole fresh medium reviewer. This composes the earlier clause-normalization scaling with standard circuit telescoping and prime-field Frobenius certificates. It gives an equivalent residual-certificate task, not a lower bound or a cheap correction circuit. The older all-field literal-CNF theorem keeps its separate field and sharper-depth scope.",
-        "record": "[Algebraic transfer test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-algebraic-transfer-test)",
+        "record": "[Algebraic transfer test](https://kbr.dev/noemesis/#entry-2026-10-11-algebraic-transfer-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -526,7 +526,7 @@
         "id": "thm:shallow-noncommutative-sequent-simulation",
         "summary": "For a size-S>=2 DAG refutation of depth d in the audited binary Grochow-Pitassi sequent presentation with corrected standard odd-parity translation, the original CNF generators plus Boolean and variable commutator axioms have a placeholder-linear F2 noncommutative IPS formula of tree size O(S^12) and ordered unbounded-fan-in depth at most d+10. Ordered prefix products absorb earlier premises through Booleanity and paid commutators, avoiding DAG unrolling. No binary-fan-in constant-depth, low-PC-degree, all-prime, or new arbitrary-presentation conversion claim.",
         "assessment": "Working resource-preserving extension for the specified binary DAG sequent model, passed by the sole fresh GPT-6.1-Sol medium reviewer after explicitly retaining input-order corrections. No novelty, lower-bound, or arbitrary-presentation conversion claim.",
-        "record": "[Noncommutative depth audit](https://kbr.is-a.dev/math-research/#entry-2026-10-11-noncommutative-depth-audit)",
+        "record": "[Noncommutative depth audit](https://kbr.dev/noemesis/#entry-2026-10-11-noncommutative-depth-audit)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

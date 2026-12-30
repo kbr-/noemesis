@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_middle_rank_20261009/claim-spec.json",
-      "bytes": 3108,
-      "sha256": "ae0a27da4c4e0872a77c22715a17e64b5df395e4ff3d5dee6d7427a30c7de051"
+      "bytes": 3098,
+      "sha256": "8ed49dbcea5dc19ee63d5d45514935289345eac2d26599ced171589648b26b7e"
     },
     {
       "path": "research/results/binary_middle_rank_20261009/compression-dependency.html",

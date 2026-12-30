@@ -2,7 +2,7 @@
 
 11 September 2026. Timing session: `tautology_normalization_20260911_07`.
 Full identities, hypotheses, proofs, and scope:
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-axiom-normalization).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-axiom-normalization).
 
 ## Scope and complete output
 

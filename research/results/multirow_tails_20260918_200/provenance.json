@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/multirow_tails_20260918_200/README.md",
-      "bytes": 916,
-      "sha256": "77a171c3a4e0f4cb9cccb94c96bc3a2cb35f2d24eecba5564fecb9dd8408ebc7"
+      "bytes": 906,
+      "sha256": "acd1945e83a7ca7bf4f3d1a954c324c835b0d866827c0a78ea271a302e4a4359"
     },
     {
       "path": "research/results/multirow_tails_20260918_200/roundtrip_both_3rows.jsonl",

@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/binary_mixed_layer_test_20261012/claim-spec.json",
-      "bytes": 6571,
-      "sha256": "29a84f962abfd3f44ad2a0fdc5ce5fbd8c5b0d1ea23bd691b644ddcca5cba069"
+      "bytes": 6561,
+      "sha256": "6b56211457cfc59d6aee8981094c04850bba603b62c46f3618ff81eee24bf267"
     },
     {
       "path": "research/results/binary_mixed_layer_test_20261012/duplicate-control-final.txt",

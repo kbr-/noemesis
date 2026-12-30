@@ -11,7 +11,7 @@
         "id": "lem:module-repair-factorization",
         "summary": "Over a field, for R=k[x], axioms a_j, a filtered R-module N (any generators and relations) with a degree-D pseudo-submodule J_N, errors E_i, protected w and nu in F_K N with b+K<=D and deg(wE_i)+K<=D, call nu a module repair when a_j m nu in J_N for deg(a_j m)<=D-K, w E_i nu in J_N and w nu not in J_N. Maps compatible with multiplication modulo J_N are multiplication by nu modulo J_N. If a linear beta from F_D N into a filtered commutative algebra S carries J_N into J' (closed under each phi(x_i)), is compatible up to a k-algebra map phi:R->S with degree bounds, and beta(w nu) is not in J', then beta(nu) is an S-valued repair of the phi-image system; for S=R and phi the identity a scalar repair of the old system at no larger degree; free modules with matrix-preimage closures yield (B nu)_l at parameter K; for N=R/I the certificates are f with If in J' modulo J'. First-order differential certificates g->g+eps dg into R[eps]/eps^2 with target J+eps J, J the old closure with Boolean axioms on the differentiated variables, soundness reaching them and degree room, yield f0 or f1 as a scalar repair on the window deg(a_j m)<=D-K. Every repair puts w outside the degree-(D-K) closure of the axioms with the weighted errors wE_i added.",
         "assessment": "Working proof passed by the sole fresh-context medium reviewer with two follow-ups (review record in research/results/common_multiplier_module_repair_20261016); the J+eps J collapse is the reviewer's suggestion, proved in the entry and checked by it.",
-        "record": "[Module repair factorization](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-16-module-repair)",
+        "record": "[Module repair factorization](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-16-module-repair)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -83,7 +83,7 @@
         "id": "lem:cyclic-repair-map",
         "summary": "For R=k[x_1,...,x_n], an R-module M and a linear map T:R_<=d to M intertwining every multiplication by x_i within the window, T(q)=qT(1). A filtered image of one of degree b costs at most b; maps R/I to M correspond to Ann_M(I). This describes linear compatible repair, not arbitrary proof transformations or a module quotient for an unverified PC pseudoideal.",
         "assessment": "Working self-contained proof of the standard cyclic-module universal property, passed by the sole fresh-context medium reviewer.",
-        "record": "[Compatible repair and separation](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-multiplier-separation)",
+        "record": "[Compatible repair and separation](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-multiplier-separation)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -156,7 +156,7 @@
         "id": "thm:certified-repair-composition",
         "summary": "At fixed final D, take 0<=b<=D, S<=k[x]_<=b, h<=dim S/(S intersect J_D), explicit observations rho_a with independent rank bounds r_a and sum r_a<h, and a proved construction turning any selected common-kernel weight w outside J_D into frozen exact errors E_j with wE_j in J_D. Linear algebra selects such w. With no residual stage W=w; otherwise the finite-grid theorem's hypotheses for the frozen tuples give W=wf of degree<=b+K outside J_D, killing their adaptive errors and every earlier E_j with deg(wE_j)+K<=D. A subsequently fixed substitution of degree<=T replays source degree B under W when weighted image axioms are certified and b+K+TB<=D. Costs include static selection, exact certificate construction, explicit adaptive matrices and rank tests. Braun is the static ordinary-restriction/cofactor adapter; Pang is S=span1 plus Boolean-grid adaptive repair and its separately checked approximate-inference adapter. No automatic certificate extraction for arbitrary sources or implicit-basis efficiency.",
         "assessment": "Working constructive synthesis passed by the sole fresh-context medium reviewer, including explicit corrected Braun inventory hypotheses, separate Pang replay, mixed witness and scoped goal completion. Not an unrestricted lower-bound claim.",
-        "record": "[Certified repair](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-certified-repair-composition)",
+        "record": "[Certified repair](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-certified-repair-composition)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -230,13 +230,13 @@
         "id": "prop:local-design-criterion",
         "summary": "Local design criterion: for a finite point set B, a subspace Lambda of functions (e.g. the row terms x_T(r_i - 1)) and clause sets S with allowed sets P_S in B, the constant 1 lies outside Lambda_{<=D} + sum_S I(P_S)_{<=D} iff there is a functional mu on functions of degree <= D with mu(1) = 1, mu(Lambda) = 0 and, for every S, a measure on P_S agreeing with mu in degree <= D (a local design); a local design is a degree-D Nullstellensatz dual functional for Lambda, the clauses and all closed members; a design supported on the whole allowed set (prop:failure-set-criterion) is local; conj:satisfiable-cover-generation implies local designs exist, in the setting stated in the entry.",
         "assessment": "Working proof (linear duality) after a fresh-context review.",
-        "record": "[Local design criterion](https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion)",
+        "record": "[Local design criterion](https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
           ],
           "artifacts": []
         },
@@ -250,7 +250,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
           ],
           "next_action": "Test whether the matching design kills low-degree functions supported on single W_RS excluded sets."
         }
@@ -260,7 +260,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
           ],
           "next_action": null
         },
@@ -268,7 +268,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
           ],
           "next_action": null
         },
@@ -276,7 +276,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
           ],
           "next_action": null
         },
@@ -284,7 +284,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
           ],
           "next_action": null
         },
@@ -292,7 +292,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Maximal member collapse: new relationship with prop:maximal-member-collapse. Closed-member correction: new relationship with prop:closed-member-row-condition. Parallel class bound entry: new relationship with lem:parallel-class-kill-bound. Local-global gap entry: new relationship with lem:static-degree-local-gap. Closure dual criterion entry: new relationship with lem:closure-dual-criterion. Module repair factorization: new relationship with lem:module-repair-factorization.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-28-local-design-criterion"
           ],
           "next_action": null
         }

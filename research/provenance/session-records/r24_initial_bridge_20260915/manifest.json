@@ -17,16 +17,16 @@
   {
     "original_path": "logs/r24_initial_bridge_20260915-4458a14fc4.output.txt",
     "canonical_path": "results/r24_initial_bridge_20260915/lean-verification.txt",
-    "sha256": "881d0349d984117ad3dc4b1e2e83ffc4bbfed20d139a15de5205da818f94fa3d"
+    "sha256": "87b20492616a7b154d0a2742809dc542eb8948ba884be03beaf867b8ee16e281"
   },
   {
     "original_path": "logs/r24_initial_bridge_20260915-9f0e2a8c13.output.txt",
     "canonical_path": "results/r24_initial_bridge_20260915/lean-verification-final.txt",
-    "sha256": "c73e57c2e0e37f50d27a4c990f419fee50823e03ff5b806e93be6b6e5096d081"
+    "sha256": "5f990fb85a107e0efc277e98a2f8215d68c13249d5cf81cd4c0ce6d915a031e0"
   },
   {
     "original_path": "logs/r24_initial_bridge_20260915-2210676ac9.output.txt",
     "canonical_path": "results/r24_initial_bridge_20260915/prefix-verification.txt",
-    "sha256": "c8078ce0fa4a531519e5b5dec6368f321180d403d1fedf8fdc0cb97097c5d7e0"
+    "sha256": "0eb4acfd8cf78f0b9edefd95bfc418e4c41d514389b31c8a18a8394fa8136cb4"
   }
 ]

@@ -1,7 +1,7 @@
 # Partial MOD frontiers with an unchanged conclusion interface
 
 Recorded 11 September 2026. Full statements and proofs are in
-[the notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-partial-mod-frontiers).
+[the notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-partial-mod-frontiers).
 The source theorem keeps the complete MP proof, removes covered argument roots
 in both antecedent occurrences, and retains a possibly nonconstant MOD scalar.
 Its image proofs use conclusion inputs; they are not unconditional old-system

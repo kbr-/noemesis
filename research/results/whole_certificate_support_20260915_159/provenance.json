@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/whole_certificate_support_20260915_159/README.md",
-      "bytes": 5129,
-      "sha256": "d190924da46d8ac63263e0946d73658b7a31ba2eaebe8254775c2049188a919d"
+      "bytes": 5119,
+      "sha256": "4cbd5e15081a500276bf129616ea388b0f389dfc007e75861e35cae3088df1d4"
     },
     {
       "path": "research/results/whole_certificate_support_20260915_159/boundary-compression-checks.jsonl",

@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Polygon residue criterion](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-polygon-residue-theorem)",
+    "record": "[Polygon residue criterion](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-polygon-residue-theorem)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-polygon-residue-theorem",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20261009-kex/residue-criterion.txt"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-polygon-residue-theorem",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20261009-kex/residue-criterion.txt"
     ],
     "label": "Polygon residue criterion"
   },

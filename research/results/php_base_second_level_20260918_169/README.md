@@ -1,6 +1,6 @@
 # Functional PHP base controls for fresh affine helpers
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-rank-two-conservativity)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-rank-two-conservativity)
 records the exact coefficient criterion, the rank-two conservativity statement (a rediscovery of the
 existing rank-two normalization lemma, with a second proof), and why a larger PHP composition test
 was not run.

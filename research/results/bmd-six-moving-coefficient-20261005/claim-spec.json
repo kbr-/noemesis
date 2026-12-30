@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Moving dimension-six coefficient](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-moving-coefficient)",
+    "record": "[Moving dimension-six coefficient](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-moving-coefficient)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-moving-coefficient",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-moving-coefficient",
       "tools/bmd_six_moving_matching_20261005.gp",
       "tools/bmd_matching_precision_audit_20261005.py",
       "results/bmd-six-moving-coefficient-20261005/matching-matrices.txt",

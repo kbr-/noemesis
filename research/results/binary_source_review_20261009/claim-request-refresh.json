@@ -11,7 +11,7 @@
         "id": "imp:depth-preserving-IPS-simulation",
         "summary": "Imported Grochow-Pitassi Theorem2.3 (April2014 manuscript): their depth-d modular Frege presentation is polynomially simulated over F_p by depth-(d+2) IPS. The read binary sequent/3CNF proof constructs Hilbert-like certificates and includes Boolean axioms. A matching bounded-depth Hilbert-like IPS size lower bound would suffice for that Frege presentation; no low-PC-degree conclusion follows.",
         "assessment": "Established published simulation, attributed to Grochow and Pitassi. Exact statement and Section2.3 proof read; Section1.6 Hilbert-like syzygy-coset framework also read. Presentation conversion, field and hard-input certificate model must be matched. No new simulation, unrestricted IPS lower bound, or solution of the binary goal is asserted.",
-        "record": "[Source construction review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-construction-review)",
+        "record": "[Source construction review](https://kbr.dev/noemesis/#entry-2026-10-09-source-construction-review)",
         "mathematical_status": "established",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "prop:acyclic-support-gluing-failure",
         "summary": "Over any field, the normalized binary-bag tables p_(x,y)=[[1,1],[-1,0]] and q_(y,z)=[[0,0],[1,0]] have matching y-marginals(0,1), but no joint table supported within both local nonzero supports. This holds on the acyclic two-bag hypergraph.",
         "assessment": "Working elementary all-field support control. Every q-supported joint table is zero at y=0, contradicting p(0,0)=1. It does not refute the positive-real marginal theorem or rule out signed extensions that cancel on forbidden local entries. The support requirement models local allowed choices; field-valued zero marginal can conceal nonzero local weights.",
-        "record": "[Source construction review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-construction-review)",
+        "record": "[Source construction review](https://kbr.dev/noemesis/#entry-2026-10-09-source-construction-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

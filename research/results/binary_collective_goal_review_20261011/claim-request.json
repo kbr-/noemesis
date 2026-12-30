@@ -11,7 +11,7 @@
         "id": "prop:symmetric-rank-moment-obstruction",
         "summary": "Over any characteristic-two field, for m,n>=2 and F_ij=(AB)_ij+delta_ij, no linear functional through degree four both normalizes one, annihilates q F_ij for deg q<=2, and is invariant under every permutation of the inner indices. The two-by-two minor has functional value one from the equations but zero from its even ordered-pair orbits. No Boolean axioms are needed. The added symmetry is impossible even in the satisfiable m=2<=n control, not a degree-four refutation of the rank contradiction.",
         "assessment": "Working exact minor and orbit-count control, passed by the sole staged medium reviewer. Symmetry is an added premise; no Boolean axioms or rank-deficiency hypothesis is needed.",
-        "record": "[Collective goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-collective-goal-review)",
+        "record": "[Collective goal review](https://kbr.dev/noemesis/#entry-2026-10-11-collective-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -84,7 +84,7 @@
         "id": "lem:odd-group-certificate-average",
         "summary": "For a finite odd-order group permuting old variables and the full generator/placeholder tuple compatibly over F2, summing all transforms of a Hilbert-like certificate gives an invariant certificate. Size O(|G|(S+1)), depth at most d+1, coefficient degree does not increase. If an input and its placeholder are individually fixed, the axiom-cut normalization commutes with averaging. No full even-order symmetry or lower bound follows.",
         "assessment": "Working certificate instance of standard Reynolds averaging with explicit orbit cost, passed by the sole staged medium reviewer. Degree is an upper bound, not an equality; unit-generator and even-order controls included.",
-        "record": "[Collective goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-collective-goal-review)",
+        "record": "[Collective goal review](https://kbr.dev/noemesis/#entry-2026-10-11-collective-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -157,7 +157,7 @@
         "id": "lem:certificate-syzygy-free",
         "summary": "Over a polynomial ring R over any field, if F dot c=1 for F in R^r, then ker(F:R^r->R) is free of rank r-1 and all coefficient certificates form c+ker F. The row splits, making its kernel finitely generated projective; Quillen-Suslin supplies freeness. No effective basis or circuit-size bound is asserted.",
         "assessment": "Working elementary split-row consequence of the published Quillen-Suslin theorem, passed by the sole staged medium reviewer; source theorem read in Dicks Theorem6. This is the full polynomial-ring module, not a truncated PC kernel.",
-        "record": "[Collective goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-collective-goal-review)",
+        "record": "[Collective goal review](https://kbr.dev/noemesis/#entry-2026-10-11-collective-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -230,7 +230,7 @@
         "id": "lem:binary-product-coordinate-formulas",
         "summary": "For L ordered factors a_i+omega b_i in the central noncommutative extension F4<X>, omega^2=omega+1, with supplied binary-coordinate formulas of size<=B and depth<=e, both coordinates of the product have noncommutative F2 formulas of size O((B+1)L^2) and depth<=e+2ceil(log2 L)+1. Use the regular 2-by-2 matrix representation and balanced ordered products. Empty product handled separately. No free extraction from arbitrary F4 circuits or constant-depth descent claimed.",
         "assessment": "Working explicit regular-representation and four-branch balanced formula recurrence, verified by the author and passed by the same reviewer's follow-up. Only supplied factor coordinates are used; no global certificate or fixed-depth descent is proved.",
-        "record": "[Collective goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-collective-goal-review)",
+        "record": "[Collective goal review](https://kbr.dev/noemesis/#entry-2026-10-11-collective-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -303,7 +303,7 @@
         "id": "imp:noncommutative-IPS-Frege-simulation",
         "summary": "Li-Tzameret-Wang Theorem1.4: noncommutative IPS formulas over Q or a prime field polynomially simulate ordinary Frege with the source's tautology translation. Boolean and commutator axioms are retained. No fixed-depth guarantee or newly audited modular-presentation transfer is asserted.",
         "assessment": "Published source statement; exact definition, theorem and Section3.1 simulation proof including commutator certificates read. Import scope passed by the sole staged medium reviewer; no formula lower bound or new modular-presentation transfer supplied.",
-        "record": "[Collective goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-collective-goal-review)",
+        "record": "[Collective goal review](https://kbr.dev/noemesis/#entry-2026-10-11-collective-goal-review)",
         "mathematical_status": "established",
         "formalization": {
           "status": "not_started",
@@ -376,7 +376,7 @@
         "id": "cor:binary-coordinate-depth-gap",
         "summary": "Smolensky's MOD3 lower bound implies a degree/descent scope gap: H_n=product_i(1+(zeta-1)x_i)+product_i(1+(zeta²-1)x_i), zeta²+zeta+1=0 over F4, is binary multilinear of degree<=n with O(n)-size depth<=4 unbounded-fan-in arithmetic circuits over F4, but has no polynomial-size fixed-depth F2 arithmetic circuits even agreeing on Boolean inputs. Its Boolean field relation has a degree-2n certificate. For n>=2, the satisfiable complete-map source {y-H_n,y²-y}, W=1,T=B=n,D=n² fits weighted degree descent but does not permit a fixed-depth polynomial-size binary map.",
         "assessment": "Attributed scope corollary of Smolensky 1987 Theorem 2 and his root-of-unity construction. Degree/membership/rank descent remains valid. No new circuit lower-bound technique, hard CNF, general IPS certificate lower bound, or Frege lower bound is claimed.",
-        "record": "[Source mechanism review](https://kbr.is-a.dev/math-research/#entry-2026-10-10-source-mechanism-review)",
+        "record": "[Source mechanism review](https://kbr.dev/noemesis/#entry-2026-10-10-source-mechanism-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -450,7 +450,7 @@
         "id": "cor:rectangular-inverse-degree-transfer",
         "summary": "Over F2, any ordinary-PC degree-D refutation of Boolean A B=I for A of size (n+1) by n and B of size n by (n+1) yields functional unary PHP degree max(D,2); impossible for D>=2 and n>=2D-1.",
         "assessment": "Known rank-principle/PHP reduction, explicitly verified in ordinary PC: identify A_ij and B_ji with X_ij, derive diagonals using Booleanity and row sums, and off-diagonals from column collisions. Bounded exact matrix controls pass. Does not instantiate a complete Frege/ENS compiler or meet a near-half-variable target.",
-        "record": "[The nonlinear replay obligation needs more than symmetry](https://kbr.is-a.dev/math-research/#entry-2026-10-08-after-symmetry-review)",
+        "record": "[The nonlinear replay obligation needs more than symmetry](https://kbr.dev/noemesis/#entry-2026-10-08-after-symmetry-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -523,7 +523,7 @@
         "id": "prop:invariant-moment-conflict",
         "summary": "In the charged binary quotient through degree at least two, a cycle edge gives a fixed three-query multiplicativity conflict for every normalized circulation-invariant linear answer map.",
         "assessment": "Working proof: circulation invariance makes all three label answers equal to one in characteristic two, whereas two distinct labels multiply to zero. Does not reject adaptive, nonlinear or source-restricted answer strategies.",
-        "record": "[The nonlinear replay obligation needs more than symmetry](https://kbr.is-a.dev/math-research/#entry-2026-10-08-after-symmetry-review)",
+        "record": "[The nonlinear replay obligation needs more than symmetry](https://kbr.dev/noemesis/#entry-2026-10-08-after-symmetry-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -596,7 +596,7 @@
         "id": "lem:axiom-cut-normalization",
         "summary": "For any IPS certificate C and chosen input generator F0, D=(1-F0)C+Y0 is a certificate with D=Y0 modulo (1-F0), size O(S+sizeF0+1) and constant added depth. It preserves Hilbert-likeness and applies to any substitution sending F0 to one. In the specified binary sequent simulation, left weakening the final contradiction by input A0, moving it right by negation and cutting with a fresh input leaf compiles exactly to D. Three inference steps and one leaf suffice. Thus the unit-slice erasure is available inside this simulation image, including bounded-depth rank input formulas; no shallow refutation is constructed from nothing.",
         "assessment": "Working elementary algebraic refinement and exact sequent-image realization passed by the sole medium reviewer. Local rule/encoding checker completed 219 checks with zero failures and two negative controls. The printed source's parity constant is reconciled with its empty-gate axiom; the theorem is not refuted. No lower-bound progress.",
-        "record": "[Simulation patch test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-simulation-patch-test)",
+        "record": "[Simulation patch test](https://kbr.dev/noemesis/#entry-2026-10-11-simulation-patch-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -670,7 +670,7 @@
         "id": "imp:depth-preserving-IPS-simulation",
         "summary": "Imported Grochow-Pitassi Theorem2.3 (April2014 manuscript): their depth-d modular Frege presentation is polynomially simulated over F_p by depth-(d+2) IPS. The read binary sequent/3CNF proof constructs Hilbert-like certificates and includes Boolean axioms. A matching bounded-depth Hilbert-like IPS size lower bound would suffice for that Frege presentation; no low-PC-degree conclusion follows.",
         "assessment": "Established published simulation, attributed to Grochow and Pitassi. Exact statement and Section2.3 proof read; Section1.6 Hilbert-like syzygy-coset framework also read. Presentation conversion, field and hard-input certificate model must be matched. No new simulation, unrestricted IPS lower bound, or solution of the binary goal is asserted.",
-        "record": "[Source construction review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-construction-review)",
+        "record": "[Source construction review](https://kbr.dev/noemesis/#entry-2026-10-09-source-construction-review)",
         "mathematical_status": "established",
         "formalization": {
           "status": "not_started",

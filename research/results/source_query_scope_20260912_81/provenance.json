@@ -19,12 +19,12 @@
     {
       "path": "research/results/rank_two_query_classification_20260912_80/provenance.json",
       "bytes": 1450,
-      "sha256": "6c07251c0dd2ede48eeff4a82aa9965bcb86473123fe1ad14dc117488296df23"
+      "sha256": "b4a6cd0d411e422d07bc70f711d4f0ee471acda163717d7fb1ae4477d77c0851"
     },
     {
       "path": "research/results/source_query_scope_20260912_81/README.md",
-      "bytes": 3928,
-      "sha256": "280d7a20d75f7cccc32b18b711be509c8b6431124291e9d164ea6975bf5900ad"
+      "bytes": 3923,
+      "sha256": "ca3b445295a98a9b663cd88ee5fddda7e515d4b2714edde71c7e8e7d3b0979c8"
     },
     {
       "path": "research/results/source_query_scope_20260912_81/sources.json",

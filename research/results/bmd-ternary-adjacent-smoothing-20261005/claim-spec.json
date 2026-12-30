@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Arbitrary-dimensional adjacent smoothing](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-ternary-adjacent-smoothing)",
+    "record": "[Arbitrary-dimensional adjacent smoothing](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-ternary-adjacent-smoothing)",
     "label": "Arbitrary-dimensional adjacent smoothing",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-ternary-adjacent-smoothing",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-ternary-adjacent-smoothing",
       "tools/bmd_ternary_second_merge_20261005.gp",
       "results/bmd-ternary-adjacent-smoothing-20261005/controls.txt",
       "results/bmd-ternary-adjacent-smoothing-20261005/review.txt"

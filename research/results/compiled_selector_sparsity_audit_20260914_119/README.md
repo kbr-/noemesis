@@ -1,6 +1,6 @@
 # Compiled selector-sparsity applicability audit
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-compiled-sparsity-audit)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-compiled-sparsity-audit)
 gives an application of the existing PC compiler to unbalanced sparse compact
 proofs, the literal-substitution counterexample, and the remaining input-class
 gap. This is an analytical source audit with no new numerical experiment.

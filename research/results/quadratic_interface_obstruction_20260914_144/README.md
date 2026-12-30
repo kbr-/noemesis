@@ -1,6 +1,6 @@
 # Audit of the quadratic pair-consequence interface
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-quadratic-pair-interface-audit)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-quadratic-pair-interface-audit)
 refines the earlier disjoint-sum span obstruction to the full Boolean
 vanishing ideal. For disjoint q_i=a_i*b_i+c_i*d_i, its multilinear
 degree-at-most-two part is exactly the constant span of the q_i.

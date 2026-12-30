@@ -1,7 +1,7 @@
 # Canonical row-local source preprocessing
 
 The full source pass and its alternative-order limitation are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-row-local-source-preprocessing).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-row-local-source-preprocessing).
 This fixture checks the actual selector-linear input syntax and original
 image/cofactor budgets, without instantiating a complete Frege or PHP proof.
 

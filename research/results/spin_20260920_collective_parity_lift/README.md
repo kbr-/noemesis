@@ -1,6 +1,6 @@
 # Collective parity lifting and cancellation control
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-20-collective-parity-lift)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-20-collective-parity-lift)
 proves a common lift from projective-combination exactness through a stated
 higher-degree range. The matching application requires minimum active-row
 distance greater than d+s-1 and N>6(d+s-1); this is a sufficient, unoptimized

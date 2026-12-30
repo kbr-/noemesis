@@ -1,6 +1,6 @@
 /-
 Claim: audit:binary-multiplicity-cover-question
-Source: https://kbr.is-a.dev/math-research/#binary-multiplicity-cover-question
+Source: https://kbr.dev/noemesis/#binary-multiplicity-cover-question
 Scope: For positive n and k, every nonzero P ∈ F_2[x_1,…,x_n] with Hasse multiplicity at least k at every
 nonzero point of F_2^n has total degree at least 2k − ⌊k/2^(n−1)⌋ (the bound asked in BBDM 2023
 Question 4.3, without its k ≥ 2^(n−2) threshold), by multiplicity Schwartz–Zippel with S = F_2. The

@@ -1,6 +1,6 @@
 /-
 Claim: audit:matching-extension-arbitrary-row-count
-Source: https://kbr.is-a.dev/math-research/#lean-matching-extension-stable-filtration
+Source: https://kbr.dev/noemesis/#lean-matching-extension-stable-filtration
 Scope: Full prescribed bounded-functional extension, ordinary NS filtration stability, PC=NS and normalized nonrefutation for N≥1,N≥2B−1 and arbitrary row count m; the source's m≥B hypothesis is unnecessary.
 Declarations: MathResearch.PolynomialCalculus.bounded_matching_annihilator_extension MathResearch.PolynomialCalculus.matching_normalized_annihilator MathResearch.PolynomialCalculus.functionalUnary_ns_stable MathResearch.PolynomialCalculus.functionalUnary_ns_filtration MathResearch.PolynomialCalculus.Derives.functionalUnary_ns MathResearch.PolynomialCalculus.functionalUnary_pc_eq_ns MathResearch.PolynomialCalculus.functionalUnary_no_ns_refutation MathResearch.PolynomialCalculus.functionalUnary_no_pc_refutation MathResearch.PolynomialCalculus.functionalUnary_normalized_design MathResearch.PolynomialCalculus.functionalUnary_normalized_span
 -/

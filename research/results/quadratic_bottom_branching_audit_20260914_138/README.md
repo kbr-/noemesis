@@ -1,6 +1,6 @@
 # General binary rank-two bottoms and affine branches
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-quadratic-bottom-affine-branches)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-quadratic-bottom-affine-branches)
 gives the working source theorem. Complete rank-two affine bottom blocks
 normalize to quadratic products without degree loss. A maximal collection
 of r jointly independent factor pairs supplies 2r linear coordinates whose

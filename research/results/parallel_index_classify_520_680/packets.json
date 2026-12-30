@@ -12,13 +12,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#compact-source-polynomial-rank-obstruction",
+          "target": "https://kbr.dev/noemesis/#compact-source-polynomial-rank-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-source-polynomial-rank-obstruction",
+          "target": "https://kbr.dev/noemesis/#compact-source-polynomial-rank-obstruction",
           "source_sha256": "45b77cc5c1eeb6f367fdb2f921920588106941eefe82a1da70179bac7aa9de71",
           "widened": false,
           "excerpts": [
@@ -57,14 +57,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#selector-span-profile-exact-checks",
+          "target": "https://kbr.dev/noemesis/#selector-span-profile-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#selector-span-profile-exact-checks",
-          "source_sha256": "1c6db3b63f2ef310f6ace91998b6cfbde7087cde1812d2ec7e763090f35c0d7e",
+          "target": "https://kbr.dev/noemesis/#selector-span-profile-exact-checks",
+          "source_sha256": "65156f32fdf1f6f51e5975fd6ef952b6233908c1c82513209bfe42c3c4616495",
           "widened": false,
           "excerpts": [
             {
@@ -107,13 +107,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#top-row-linear-monomial-detector",
+          "target": "https://kbr.dev/noemesis/#top-row-linear-monomial-detector",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#top-row-linear-monomial-detector",
+          "target": "https://kbr.dev/noemesis/#top-row-linear-monomial-detector",
           "source_sha256": "e3aeca893cb667b5afe7019dc329b58cf86e43f5f842e4df2642908d63c882eb",
           "widened": false,
           "excerpts": [
@@ -142,13 +142,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#safe-leading-row-target-product",
+          "target": "https://kbr.dev/noemesis/#safe-leading-row-target-product",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#safe-leading-row-target-product",
+          "target": "https://kbr.dev/noemesis/#safe-leading-row-target-product",
           "source_sha256": "5b9826920832c84c6d5652955df1c011e6e80db9a05fb0875da5e98592a86ecd",
           "widened": false,
           "excerpts": [
@@ -182,13 +182,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-old-row-linear-target-separation",
+          "target": "https://kbr.dev/noemesis/#affine-level-old-row-linear-target-separation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-old-row-linear-target-separation",
+          "target": "https://kbr.dev/noemesis/#affine-level-old-row-linear-target-separation",
           "source_sha256": "4efd8082d6a46ec0b0092e46b0b0d35be2ed06c2930abc8c80548b0f43f0404c",
           "widened": false,
           "excerpts": [
@@ -232,13 +232,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-row-linear-moment-extension",
+          "target": "https://kbr.dev/noemesis/#affine-level-row-linear-moment-extension",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-row-linear-moment-extension",
+          "target": "https://kbr.dev/noemesis/#affine-level-row-linear-moment-extension",
           "source_sha256": "8c8fdc9205bf5de7735423360c381fd28281110ca43a3b31fe054b159016f1aa",
           "widened": false,
           "excerpts": [
@@ -277,13 +277,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#affine-selector-moment-scope-controls",
+          "target": "https://kbr.dev/noemesis/#affine-selector-moment-scope-controls",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-selector-moment-scope-controls",
+          "target": "https://kbr.dev/noemesis/#affine-selector-moment-scope-controls",
           "source_sha256": "65fc796b29ac150bc142d8d8ef11fe260eeb2c6b1b76a59baac23ab0a3f60c6e",
           "widened": false,
           "excerpts": [
@@ -317,14 +317,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#affine-old-target-exact-checks",
+          "target": "https://kbr.dev/noemesis/#affine-old-target-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-old-target-exact-checks",
-          "source_sha256": "1707af87d9e654f8ac73f3bd4a60ab4e447d48b66e9d93d5fcf4f0601c2a8ff8",
+          "target": "https://kbr.dev/noemesis/#affine-old-target-exact-checks",
+          "source_sha256": "a6269efd47377219b5693e4092cb0a23545c8155ecde0d49cb849ff985b30c29",
           "widened": false,
           "excerpts": [
             {
@@ -367,13 +367,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#multi-axis-cube-residual-detector",
+          "target": "https://kbr.dev/noemesis/#multi-axis-cube-residual-detector",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#multi-axis-cube-residual-detector",
+          "target": "https://kbr.dev/noemesis/#multi-axis-cube-residual-detector",
           "source_sha256": "f54b62bfd5e0c15e7a9e0581ad6947ec7db8ce8d158875fbf763d2c675a8d51c",
           "widened": false,
           "excerpts": [
@@ -417,13 +417,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#target-first-cube-packing",
+          "target": "https://kbr.dev/noemesis/#target-first-cube-packing",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#target-first-cube-packing",
+          "target": "https://kbr.dev/noemesis/#target-first-cube-packing",
           "source_sha256": "d47d5fc26cd63b21d2bd2fdd174ad911e051ff1b0bbdc50ea806ae7cca78cb68",
           "widened": false,
           "excerpts": [
@@ -467,13 +467,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-full-old-low-degree-separation",
+          "target": "https://kbr.dev/noemesis/#affine-level-full-old-low-degree-separation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-full-old-low-degree-separation",
+          "target": "https://kbr.dev/noemesis/#affine-level-full-old-low-degree-separation",
           "source_sha256": "ae872cfe52cd1a5bfc141e80576f0893b71f83338a68ba23549a2d4e2414e175",
           "widened": false,
           "excerpts": [
@@ -517,13 +517,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-full-old-moment-extension",
+          "target": "https://kbr.dev/noemesis/#affine-level-full-old-moment-extension",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-full-old-moment-extension",
+          "target": "https://kbr.dev/noemesis/#affine-level-full-old-moment-extension",
           "source_sha256": "205427588f5c74a09a27848606ea3a0550975affcdfe9bfc40c5b5ccf586c53e",
           "widened": false,
           "excerpts": [
@@ -557,14 +557,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks",
+          "target": "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks",
-          "source_sha256": "6dc9855fc7715e0fccd3a069bd171becfdd80a52ca9dd77007cad8a9bd9fe8b8",
+          "target": "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks",
+          "source_sha256": "704876b2381e45fbdc7a56e3b9795ae727f4e1d263cc9262c0eefb8f8c0a2247",
           "widened": false,
           "excerpts": [
             {
@@ -607,13 +607,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#joint-high-selector-zero-preservation",
+          "target": "https://kbr.dev/noemesis/#joint-high-selector-zero-preservation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#joint-high-selector-zero-preservation",
+          "target": "https://kbr.dev/noemesis/#joint-high-selector-zero-preservation",
           "source_sha256": "9a924a350bea30ca18cc3c5b4dd7d49c64b2fe09b75a9b169b16fb8765089a6c",
           "widened": false,
           "excerpts": [
@@ -657,13 +657,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#joint-zero-old-moment-extension",
+          "target": "https://kbr.dev/noemesis/#joint-zero-old-moment-extension",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#joint-zero-old-moment-extension",
+          "target": "https://kbr.dev/noemesis/#joint-zero-old-moment-extension",
           "source_sha256": "3a24904a9255e631dad6c5c33a82fe019f2fcd2d8a8108227b97273bc415f233",
           "widened": false,
           "excerpts": [
@@ -692,13 +692,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#clamped-bottom-zero-source-profile",
+          "target": "https://kbr.dev/noemesis/#clamped-bottom-zero-source-profile",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#clamped-bottom-zero-source-profile",
+          "target": "https://kbr.dev/noemesis/#clamped-bottom-zero-source-profile",
           "source_sha256": "2b76c0958a1b17122e7ac65ac0445630bd3d53d9dea972265118ef6b26cddccc",
           "widened": false,
           "excerpts": [
@@ -742,13 +742,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#surviving-selector-rank-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#surviving-selector-rank-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#surviving-selector-rank-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#surviving-selector-rank-source-exclusion",
           "source_sha256": "77592e49f30d33aad09dd372e28454f8406f0aa782fe2c67c43bf6896090edd8",
           "widened": false,
           "excerpts": [
@@ -792,14 +792,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#joint-selector-zero-exact-controls",
+          "target": "https://kbr.dev/noemesis/#joint-selector-zero-exact-controls",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#joint-selector-zero-exact-controls",
-          "source_sha256": "403b3aa9d82cda4e2d16f0475631fd67f3aac10bfd87b2733297d6bb2439e50e",
+          "target": "https://kbr.dev/noemesis/#joint-selector-zero-exact-controls",
+          "source_sha256": "b93de62a69e327b4c34908bb08211a237ebd346c4c9f8be91d93c83a40cdb447",
           "widened": false,
           "excerpts": [
             {
@@ -842,13 +842,13 @@
       "references": [
         {
           "label": "Setup",
-          "target": "https://kbr.is-a.dev/math-research/#dense-shared-bit-source-setup",
+          "target": "https://kbr.dev/noemesis/#dense-shared-bit-source-setup",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dense-shared-bit-source-setup",
+          "target": "https://kbr.dev/noemesis/#dense-shared-bit-source-setup",
           "source_sha256": "c0087ef8cd1fd58445d1ca5d4220bb50fe553da5ac742ab2c16f99ab74746a83",
           "widened": false,
           "excerpts": [
@@ -877,13 +877,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#shared-bit-bottom-complete-specialization",
+          "target": "https://kbr.dev/noemesis/#shared-bit-bottom-complete-specialization",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#shared-bit-bottom-complete-specialization",
+          "target": "https://kbr.dev/noemesis/#shared-bit-bottom-complete-specialization",
           "source_sha256": "3a880d8f625b3df2b2154a603b94d86637f842799993c19a3438b0c3aa25c19f",
           "widened": false,
           "excerpts": [
@@ -922,13 +922,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#shared-bit-parent-original-degree-map",
+          "target": "https://kbr.dev/noemesis/#shared-bit-parent-original-degree-map",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#shared-bit-parent-original-degree-map",
+          "target": "https://kbr.dev/noemesis/#shared-bit-parent-original-degree-map",
           "source_sha256": "902b71022677dbe1a319242386d7e6426eea792c476a02da4c526c308ecfc04e",
           "widened": false,
           "excerpts": [
@@ -962,13 +962,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer",
           "source_sha256": "7417d34981155f868c7743cd4b1660c7799c8b5fec9257e8fd2ad6e1d73884b1",
           "widened": false,
           "excerpts": [
@@ -1012,14 +1012,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#shared-bit-complete-source-checks",
+          "target": "https://kbr.dev/noemesis/#shared-bit-complete-source-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#shared-bit-complete-source-checks",
-          "source_sha256": "2d9dfd05bcb9302f375ad4fba5a3329f9aa281fd9f32e4a6fd5964f7315460be",
+          "target": "https://kbr.dev/noemesis/#shared-bit-complete-source-checks",
+          "source_sha256": "ee03af77a518e2f867b1587418a875a868e30d30e2137906eb993d541a961a00",
           "widened": false,
           "excerpts": [
             {
@@ -1057,13 +1057,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#canonical-pair-bottom-source-profiles",
+          "target": "https://kbr.dev/noemesis/#canonical-pair-bottom-source-profiles",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#canonical-pair-bottom-source-profiles",
+          "target": "https://kbr.dev/noemesis/#canonical-pair-bottom-source-profiles",
           "source_sha256": "4d765bee979a95766d3c477a85e5211ef7e18ad082044f65182554e6dde51024",
           "widened": false,
           "excerpts": [
@@ -1092,13 +1092,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#shared-core-clamped-old-bit-profile",
+          "target": "https://kbr.dev/noemesis/#shared-core-clamped-old-bit-profile",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#shared-core-clamped-old-bit-profile",
+          "target": "https://kbr.dev/noemesis/#shared-core-clamped-old-bit-profile",
           "source_sha256": "919440ac375c86f0e4e97ed1ecf89b86b13905d8639f94397f74dd6a640d2563",
           "widened": false,
           "excerpts": [
@@ -1132,13 +1132,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#shared-core-projected-source-criterion",
+          "target": "https://kbr.dev/noemesis/#shared-core-projected-source-criterion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#shared-core-projected-source-criterion",
+          "target": "https://kbr.dev/noemesis/#shared-core-projected-source-criterion",
           "source_sha256": "63cd91355e75768656f0847d04019b021084d6b824039fdf14c65e462d0a316d",
           "widened": false,
           "excerpts": [
@@ -1182,14 +1182,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#shared-core-third-level-exact-checks",
+          "target": "https://kbr.dev/noemesis/#shared-core-third-level-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#shared-core-third-level-exact-checks",
-          "source_sha256": "d8264f61f034e5736c9b6f0b5756cf25280afe3c6f6fbb9c766532aa05948135",
+          "target": "https://kbr.dev/noemesis/#shared-core-third-level-exact-checks",
+          "source_sha256": "72c73727c38098229736c024d23a1ab34f5519bf114193924c16820e70b4e4f5",
           "widened": false,
           "excerpts": [
             {
@@ -1227,13 +1227,13 @@
       "references": [
         {
           "label": "Setup",
-          "target": "https://kbr.is-a.dev/math-research/#mixed-star-union-original-setup",
+          "target": "https://kbr.dev/noemesis/#mixed-star-union-original-setup",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-star-union-original-setup",
+          "target": "https://kbr.dev/noemesis/#mixed-star-union-original-setup",
           "source_sha256": "c4ff428d7a61fa5e3e0d1b44c2ceb6d31ffa3582322747e58d0c65292690a264",
           "widened": false,
           "excerpts": [
@@ -1267,13 +1267,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#mixed-star-union-affine-core-profile",
+          "target": "https://kbr.dev/noemesis/#mixed-star-union-affine-core-profile",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-star-union-affine-core-profile",
+          "target": "https://kbr.dev/noemesis/#mixed-star-union-affine-core-profile",
           "source_sha256": "789df96101328cdeac3a5b61f9e3f719ddd7b76113fad1a978e764911b1f5138",
           "widened": false,
           "excerpts": [
@@ -1317,13 +1317,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#mixed-union-source-compiler-application",
+          "target": "https://kbr.dev/noemesis/#mixed-union-source-compiler-application",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-union-source-compiler-application",
+          "target": "https://kbr.dev/noemesis/#mixed-union-source-compiler-application",
           "source_sha256": "e3edab17682395d0b21b95501ba0fa5acfd4076cff57b30450a93cd110cfad1b",
           "widened": false,
           "excerpts": [
@@ -1362,14 +1362,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#mixed-star-union-exact-checks",
+          "target": "https://kbr.dev/noemesis/#mixed-star-union-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-star-union-exact-checks",
-          "source_sha256": "0cec605f4734b55a7f17b22dad21f429e502a46596dd1086cdd8274afadb6138",
+          "target": "https://kbr.dev/noemesis/#mixed-star-union-exact-checks",
+          "source_sha256": "a04a052d8a85537404231c59c8d659916ca7a496acd65ac17df2cf9bbdd893a9",
           "widened": false,
           "excerpts": [
             {
@@ -1412,23 +1412,23 @@
       "references": [
         {
           "label": "Literature",
-          "target": "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
+          "target": "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
           "field": "record"
         },
         {
           "label": "dependency audit",
-          "target": "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
+          "target": "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
           "field": "record"
         },
         {
           "label": "verdict",
-          "target": "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict",
+          "target": "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bit-PHP-prior-size-lower-bounds",
+          "target": "https://kbr.dev/noemesis/#bit-PHP-prior-size-lower-bounds",
           "source_sha256": "33ed0a462b1270d21878f66b64567b4f6686d758ba44df124d94c382f47e1d1b",
           "widened": false,
           "excerpts": [
@@ -1443,7 +1443,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#bit-PHP-publication-dependency-audit",
+          "target": "https://kbr.dev/noemesis/#bit-PHP-publication-dependency-audit",
           "source_sha256": "dc2196913788312ff64fa6d41fe92215dde823ecb2d17bab72e33caa9f7603f8",
           "widened": false,
           "excerpts": [
@@ -1463,8 +1463,8 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#bit-PHP-publication-audit-verdict",
-          "source_sha256": "2a03fe68211078e9fb2d66724f9d24bf5a576b5adf1962b6e8a8055825b95c9f",
+          "target": "https://kbr.dev/noemesis/#bit-PHP-publication-audit-verdict",
+          "source_sha256": "a910431e37c0d17faf878a3976b9c72a446aec713beb523ed527d648cb1a72b0",
           "widened": false,
           "excerpts": [
             {
@@ -1507,13 +1507,13 @@
       "references": [
         {
           "label": "Argument and scope",
-          "target": "https://kbr.is-a.dev/math-research/#unary-to-bit-Frege-encoding-clarification",
+          "target": "https://kbr.dev/noemesis/#unary-to-bit-Frege-encoding-clarification",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unary-to-bit-Frege-encoding-clarification",
+          "target": "https://kbr.dev/noemesis/#unary-to-bit-Frege-encoding-clarification",
           "source_sha256": "45b45bf3723f9a818fad958371b13322838cd9927bfae5f1fcf7432955f76e88",
           "widened": false,
           "excerpts": [
@@ -1557,12 +1557,12 @@
       "references": [
         {
           "label": "Publication statement",
-          "target": "https://kbr.is-a.dev/math-research/#publication-Res-parity-bit-PHP-theorem",
+          "target": "https://kbr.dev/noemesis/#publication-Res-parity-bit-PHP-theorem",
           "field": "record"
         },
         {
           "label": "Full formal proof record",
-          "target": "https://kbr.is-a.dev/math-research/#lean-publication-bit-PHP-superpolynomial",
+          "target": "https://kbr.dev/noemesis/#lean-publication-bit-PHP-superpolynomial",
           "field": "record"
         },
         {
@@ -1573,7 +1573,7 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#publication-Res-parity-bit-PHP-theorem",
+          "target": "https://kbr.dev/noemesis/#publication-Res-parity-bit-PHP-theorem",
           "source_sha256": "a4407be0c89f5003f1fba4270ed8b4c0087016544aa6a4b0d23d5ca850293087",
           "widened": false,
           "excerpts": [
@@ -1593,8 +1593,8 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-publication-bit-PHP-superpolynomial",
-          "source_sha256": "37246534c3f86233ae29608d29e27ad38f0ca0798b3bdd3b9d27fce52cbd5163",
+          "target": "https://kbr.dev/noemesis/#lean-publication-bit-PHP-superpolynomial",
+          "source_sha256": "949043a42d666582baac67fa1bb2d626ec850136bd17de7fb19c514cb0c65b0a",
           "widened": false,
           "excerpts": [
             {
@@ -1637,13 +1637,13 @@
       "references": [
         {
           "label": "Comparison and sources",
-          "target": "https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature",
+          "target": "https://kbr.dev/noemesis/#publication-additional-regularity-literature",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#publication-additional-regularity-literature",
+          "target": "https://kbr.dev/noemesis/#publication-additional-regularity-literature",
           "source_sha256": "9c1347964665a191173574c6ca49dded279ae764a320ca5a1c88c31ada0387e9",
           "widened": false,
           "excerpts": [
@@ -1677,13 +1677,13 @@
       "references": [
         {
           "label": "Argument",
-          "target": "https://kbr.is-a.dev/math-research/#two-bit-row-restriction-dimension",
+          "target": "https://kbr.dev/noemesis/#two-bit-row-restriction-dimension",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-bit-row-restriction-dimension",
+          "target": "https://kbr.dev/noemesis/#two-bit-row-restriction-dimension",
           "source_sha256": "17fcb40c6ee7ebca15c4a3af1ae2ea1fbf2ab7466b5fee13f23186ef7d501a54",
           "widened": false,
           "excerpts": [
@@ -1712,18 +1712,18 @@
       "references": [
         {
           "label": "Argument",
-          "target": "https://kbr.is-a.dev/math-research/#two-bit-row-residual-board-separation",
+          "target": "https://kbr.dev/noemesis/#two-bit-row-residual-board-separation",
           "field": "record"
         },
         {
           "label": "pending assembly",
-          "target": "https://kbr.is-a.dev/math-research/#constant-accuracy-assembly-pending",
+          "target": "https://kbr.dev/noemesis/#constant-accuracy-assembly-pending",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-bit-row-residual-board-separation",
+          "target": "https://kbr.dev/noemesis/#two-bit-row-residual-board-separation",
           "source_sha256": "1ad7bf6cc003d734d2db3d995c532a93a8c432863ebb87d2ad427b37ed2c6b31",
           "widened": false,
           "excerpts": [
@@ -1738,7 +1738,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#constant-accuracy-assembly-pending",
+          "target": "https://kbr.dev/noemesis/#constant-accuracy-assembly-pending",
           "source_sha256": "8866165352f4321fb9e4584448d7a7b33e6ca8f7f46f8230b0629e91c9438d83",
           "widened": false,
           "excerpts": [
@@ -1772,14 +1772,14 @@
       "references": [
         {
           "label": "Draft record and files",
-          "target": "https://kbr.is-a.dev/math-research/#expanded-Res-parity-whitepaper-draft",
+          "target": "https://kbr.dev/noemesis/#expanded-Res-parity-whitepaper-draft",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#expanded-Res-parity-whitepaper-draft",
-          "source_sha256": "d7d7c905bc8dd6ad88a8759bd4957c99675061598d792ba18fbc9f325dc7b97e",
+          "target": "https://kbr.dev/noemesis/#expanded-Res-parity-whitepaper-draft",
+          "source_sha256": "65d0651943a9fca1422a77bd5924a01109fe41df059fa930342fa608bea84397",
           "widened": false,
           "excerpts": [
             {
@@ -1812,13 +1812,13 @@
       "references": [
         {
           "label": "Statements and proofs",
-          "target": "https://kbr.is-a.dev/math-research/#whitepaper-chessboard-homology-expansion",
+          "target": "https://kbr.dev/noemesis/#whitepaper-chessboard-homology-expansion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#whitepaper-chessboard-homology-expansion",
+          "target": "https://kbr.dev/noemesis/#whitepaper-chessboard-homology-expansion",
           "source_sha256": "c8a2dfa6b7c9ac35d72da2c05a66af08d9d2a489921210cb48a1ed5c342b7a54",
           "widened": false,
           "excerpts": [
@@ -1862,7 +1862,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-filling",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-filling",
           "field": "record"
         },
         {
@@ -1883,8 +1883,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-filling",
-          "source_sha256": "63d469774b4e73b0de588c5f6c080fec3126d6b36d5809804486b851e8d98a38",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-filling",
+          "source_sha256": "52b259871fda3b48526df25d4f8b96e97d50499d88f809b2003d3a1d7f6cefcf",
           "widened": false,
           "excerpts": [
             {
@@ -1927,13 +1927,13 @@
       "references": [
         {
           "label": "Finite conditions and proof",
-          "target": "https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion",
+          "target": "https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion",
+          "target": "https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion",
           "source_sha256": "725f95269f906b67659fc53b47fdf2f78186d781af5b885ad0cf587ac3bff70e",
           "widened": false,
           "excerpts": [
@@ -1977,14 +1977,14 @@
       "references": [
         {
           "label": "Checks and controls",
-          "target": "https://kbr.is-a.dev/math-research/#constant-accuracy-complete-image-checks",
+          "target": "https://kbr.dev/noemesis/#constant-accuracy-complete-image-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#constant-accuracy-complete-image-checks",
-          "source_sha256": "20a26c867f28499a2d9cdb1ebb5d64da5c5996b059f16619ada8b17ded4a1100",
+          "target": "https://kbr.dev/noemesis/#constant-accuracy-complete-image-checks",
+          "source_sha256": "83da6a9de49a296994cd4797ec7fbf1751c9ab1088bc479b7048aac6c16153e1",
           "widened": false,
           "excerpts": [
             {
@@ -2027,13 +2027,13 @@
       "references": [
         {
           "label": "Finite conditions and proof",
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion",
           "source_sha256": "edd7ac0b568325f28b2c2060e62487ad4ea1296d1e8fe0648449f87420ce68b5",
           "widened": false,
           "excerpts": [
@@ -2077,13 +2077,13 @@
       "references": [
         {
           "label": "Proof and source exclusion",
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer",
           "source_sha256": "daaecfdc259655e91c9bb0acdc40d942472177412152d49f37ff00ed3020cfa5",
           "widened": false,
           "excerpts": [
@@ -2122,14 +2122,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-complete-image-checks",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-complete-image-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-complete-image-checks",
-          "source_sha256": "84b5d112f3ac9fc8f6da9553a4c6d3072b86dec84fb402a603b5f35c7bb892c3",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-complete-image-checks",
+          "source_sha256": "77778a7e15ae7a618666f81acf7a9d61a4eaa05d3437144e4141599928e78059",
           "widened": false,
           "excerpts": [
             {
@@ -2172,13 +2172,13 @@
       "references": [
         {
           "label": "Map and degree ledger",
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-bottom-quadratic-transfer",
+          "target": "https://kbr.dev/noemesis/#rank-two-bottom-quadratic-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-bottom-quadratic-transfer",
+          "target": "https://kbr.dev/noemesis/#rank-two-bottom-quadratic-transfer",
           "source_sha256": "f7253526af4fe733d63ef428af2bf849830202bbdc0135c117e909e1283e6837",
           "widened": false,
           "excerpts": [
@@ -2217,13 +2217,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#independent-pair-affine-branches",
+          "target": "https://kbr.dev/noemesis/#independent-pair-affine-branches",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#independent-pair-affine-branches",
+          "target": "https://kbr.dev/noemesis/#independent-pair-affine-branches",
           "source_sha256": "75a67f0948da9526213dc4cd0efede3c0dc49dcc0f74739caae75442677a0da8",
           "widened": false,
           "excerpts": [
@@ -2267,13 +2267,13 @@
       "references": [
         {
           "label": "Complete proof",
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#quadratic-branch-complete-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#quadratic-branch-complete-transfer",
           "source_sha256": "acedbfb7fd6ed96b4641445a7455d3dae903f452dfdda0fe5da41bc6c7084232",
           "widened": false,
           "excerpts": [
@@ -2317,13 +2317,13 @@
       "references": [
         {
           "label": "Parameters and scope",
-          "target": "https://kbr.is-a.dev/math-research/#bounded-independent-pair-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#bounded-independent-pair-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bounded-independent-pair-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#bounded-independent-pair-source-exclusion",
           "source_sha256": "8b51d1163fc65e38b73ca67cf0b300c7e86d2a8cdf59fcf6aeeb9e4e4f54851a",
           "widened": false,
           "excerpts": [
@@ -2367,14 +2367,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-checks",
+          "target": "https://kbr.dev/noemesis/#quadratic-branch-complete-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-checks",
-          "source_sha256": "8182cc732b7628ffb5839bdaaece56b8277300cab4283dea51f206e08324dc71",
+          "target": "https://kbr.dev/noemesis/#quadratic-branch-complete-checks",
+          "source_sha256": "d8736760cfa84e9a683faa02e6241ded8e07c62fb8cc944e57aa9f3d96117910",
           "widened": false,
           "excerpts": [
             {
@@ -2417,13 +2417,13 @@
       "references": [
         {
           "label": "Proof and finite conditions",
-          "target": "https://kbr.is-a.dev/math-research/#cube-volume-multiplier-space",
+          "target": "https://kbr.dev/noemesis/#cube-volume-multiplier-space",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#cube-volume-multiplier-space",
+          "target": "https://kbr.dev/noemesis/#cube-volume-multiplier-space",
           "source_sha256": "f466e1a2b326f2284050097c8e1121ed9acf85ab3070d4a0a0f381c3cfc6099e",
           "widened": false,
           "excerpts": [
@@ -2467,13 +2467,13 @@
       "references": [
         {
           "label": "Exact quotient and bound",
-          "target": "https://kbr.is-a.dev/math-research/#independent-quadratic-filtered-quotient",
+          "target": "https://kbr.dev/noemesis/#independent-quadratic-filtered-quotient",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#independent-quadratic-filtered-quotient",
+          "target": "https://kbr.dev/noemesis/#independent-quadratic-filtered-quotient",
           "source_sha256": "a46754c4859d8b6a3f0ca60d84c05fc9e222bf726d41c8fa935c81fb4de27991",
           "widened": false,
           "excerpts": [
@@ -2512,13 +2512,13 @@
       "references": [
         {
           "label": "Construction",
-          "target": "https://kbr.is-a.dev/math-research/#combined-quadratic-affine-kernel",
+          "target": "https://kbr.dev/noemesis/#combined-quadratic-affine-kernel",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#combined-quadratic-affine-kernel",
+          "target": "https://kbr.dev/noemesis/#combined-quadratic-affine-kernel",
           "source_sha256": "cb47dcded745038ba97646b0b43ce1c2824e9257bcf08c2eb3c2bd2ea2b6276b",
           "widened": false,
           "excerpts": [
@@ -2547,13 +2547,13 @@
       "references": [
         {
           "label": "Finite theorem and actual-source proof",
-          "target": "https://kbr.is-a.dev/math-research/#combined-rank-two-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#combined-rank-two-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#combined-rank-two-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#combined-rank-two-source-exclusion",
           "source_sha256": "37b4676d14a12d989e14504c288aa8464f13eb41673dd412f40a0e945fe4f47e",
           "widened": false,
           "excerpts": [
@@ -2597,14 +2597,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#combined-quadratic-source-checks",
+          "target": "https://kbr.dev/noemesis/#combined-quadratic-source-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#combined-quadratic-source-checks",
-          "source_sha256": "e654cef8fbeb12e86e349813b8de23af7c10e6b2cda49afb7551471d8ccbe656",
+          "target": "https://kbr.dev/noemesis/#combined-quadratic-source-checks",
+          "source_sha256": "6a139a9563362366acef87cbaf64eeeb5c920fe48fddc49021e8f4fb1b2dfe6d",
           "widened": false,
           "excerpts": [
             {
@@ -2647,13 +2647,13 @@
       "references": [
         {
           "label": "Source transfer",
-          "target": "https://kbr.is-a.dev/math-research/#rank-three-bottom-normalization",
+          "target": "https://kbr.dev/noemesis/#rank-three-bottom-normalization",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-three-bottom-normalization",
+          "target": "https://kbr.dev/noemesis/#rank-three-bottom-normalization",
           "source_sha256": "da94ac8a97e6ab43ad6834ec5149c21c98d4a6e9edbdf42e809e14da074935ac",
           "widened": false,
           "excerpts": [
@@ -2697,13 +2697,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#flat-indicator-branch-closure",
+          "target": "https://kbr.dev/noemesis/#flat-indicator-branch-closure",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#flat-indicator-branch-closure",
+          "target": "https://kbr.dev/noemesis/#flat-indicator-branch-closure",
           "source_sha256": "bcdc5f6e1050bd836dcb55e84d041001ed0872ce621c374c998f424a74b367b2",
           "widened": false,
           "excerpts": [
@@ -2737,13 +2737,13 @@
       "references": [
         {
           "label": "Quotient and joint dimension",
-          "target": "https://kbr.is-a.dev/math-research/#independent-triple-filtered-quotient",
+          "target": "https://kbr.dev/noemesis/#independent-triple-filtered-quotient",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#independent-triple-filtered-quotient",
+          "target": "https://kbr.dev/noemesis/#independent-triple-filtered-quotient",
           "source_sha256": "7ff5f37b395eef1278b87302b884dbf2531f08ef153d6328b31f7e5413623951",
           "widened": false,
           "excerpts": [
@@ -2772,13 +2772,13 @@
       "references": [
         {
           "label": "Finite theorem and source corollary",
-          "target": "https://kbr.is-a.dev/math-research/#rank-three-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#rank-three-complete-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-three-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#rank-three-complete-source-exclusion",
           "source_sha256": "5a3c217615da14b032c54f4186012dfbb60f633d3be5849bf8fde9ecf2b712c2",
           "widened": false,
           "excerpts": [
@@ -2822,14 +2822,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#rank-three-source-exact-controls",
+          "target": "https://kbr.dev/noemesis/#rank-three-source-exact-controls",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-three-source-exact-controls",
-          "source_sha256": "f96bdf704b169c90406e12bc4367583d95f54c75241ed0cd165d4862d05476d4",
+          "target": "https://kbr.dev/noemesis/#rank-three-source-exact-controls",
+          "source_sha256": "992644f7ee5d8e85a921a13bae3bf382b767054e9e776460737f221ef067df82",
           "widened": false,
           "excerpts": [
             {
@@ -2872,13 +2872,13 @@
       "references": [
         {
           "label": "Argument",
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-sum-flat-span-obstruction",
+          "target": "https://kbr.dev/noemesis/#quadratic-sum-flat-span-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-sum-flat-span-obstruction",
+          "target": "https://kbr.dev/noemesis/#quadratic-sum-flat-span-obstruction",
           "source_sha256": "e5934edf1a25a3dfd9c57816c6c994c1d1b2aff8b06b61e8be9f1a946ff9e7c1",
           "widened": false,
           "excerpts": [
@@ -2917,13 +2917,13 @@
       "references": [
         {
           "label": "Construction and bound",
-          "target": "https://kbr.is-a.dev/math-research/#independent-probe-monomial-reduction",
+          "target": "https://kbr.dev/noemesis/#independent-probe-monomial-reduction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#independent-probe-monomial-reduction",
+          "target": "https://kbr.dev/noemesis/#independent-probe-monomial-reduction",
           "source_sha256": "d9a6665adbf675d4b0ab5fe6fa22eb9dbc88fdc2ca28096e6021c1732d24fb63",
           "widened": false,
           "excerpts": [
@@ -2967,13 +2967,13 @@
       "references": [
         {
           "label": "Finite theorem and parameters",
-          "target": "https://kbr.is-a.dev/math-research/#bounded-affine-probe-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#bounded-affine-probe-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bounded-affine-probe-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#bounded-affine-probe-source-exclusion",
           "source_sha256": "9fef21e72b57b206161a35921b65691cbe639a6cae06846d6f9194fe996815fa",
           "widened": false,
           "excerpts": [
@@ -3017,13 +3017,13 @@
       "references": [
         {
           "label": "Source transfer and scope",
-          "target": "https://kbr.is-a.dev/math-research/#bounded-indicator-sum-source-transfer",
+          "target": "https://kbr.dev/noemesis/#bounded-indicator-sum-source-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bounded-indicator-sum-source-transfer",
+          "target": "https://kbr.dev/noemesis/#bounded-indicator-sum-source-transfer",
           "source_sha256": "4adf803baef87b10c1dd14526427b4fc47ecb45d76bba038b55cd971214d8cc2",
           "widened": false,
           "excerpts": [
@@ -3067,14 +3067,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#bounded-probe-source-checks",
+          "target": "https://kbr.dev/noemesis/#bounded-probe-source-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bounded-probe-source-checks",
-          "source_sha256": "d346482d458681a76457288b54d14a861a2ed56983fde7430264b1028e285d3f",
+          "target": "https://kbr.dev/noemesis/#bounded-probe-source-checks",
+          "source_sha256": "3b7e2a2314a5d05c382332b63f5a363b1964c823e117fec9dab04edc245ea1aa",
           "widened": false,
           "excerpts": [
             {
@@ -3117,13 +3117,13 @@
       "references": [
         {
           "label": "Argument",
-          "target": "https://kbr.is-a.dev/math-research/#balanced-bilinear-arity-control",
+          "target": "https://kbr.dev/noemesis/#balanced-bilinear-arity-control",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#balanced-bilinear-arity-control",
+          "target": "https://kbr.dev/noemesis/#balanced-bilinear-arity-control",
           "source_sha256": "de182eb818efce7d90a499ce5f06644be2261a6fa99c7dcb7978528fd1477a81",
           "widened": false,
           "excerpts": [
@@ -3152,13 +3152,13 @@
       "references": [
         {
           "label": "Construction and bound",
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-leading-pair-kernel-map",
+          "target": "https://kbr.dev/noemesis/#quadratic-leading-pair-kernel-map",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-leading-pair-kernel-map",
+          "target": "https://kbr.dev/noemesis/#quadratic-leading-pair-kernel-map",
           "source_sha256": "03025fdfed8b2a9805875d9ddfe2d4f34d76481d88b68f4676899fec104bd9be",
           "widened": false,
           "excerpts": [
@@ -3202,13 +3202,13 @@
       "references": [
         {
           "label": "Finite theorem",
-          "target": "https://kbr.is-a.dev/math-research/#all-prime-leading-pair-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#all-prime-leading-pair-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#all-prime-leading-pair-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#all-prime-leading-pair-source-exclusion",
           "source_sha256": "1bd0ed96c10cb4a3fa233ad2430c5f7004077ddc213b4642fdf263f6d98e5215",
           "widened": false,
           "excerpts": [
@@ -3252,13 +3252,13 @@
       "references": [
         {
           "label": "Source and transfer",
-          "target": "https://kbr.is-a.dev/math-research/#shared-tail-unbounded-sum-source",
+          "target": "https://kbr.dev/noemesis/#shared-tail-unbounded-sum-source",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#shared-tail-unbounded-sum-source",
+          "target": "https://kbr.dev/noemesis/#shared-tail-unbounded-sum-source",
           "source_sha256": "d5278c041d1a0538ec3bb74a366b211b1e8aeff71d330e8e8778a88a983b1d2f",
           "widened": false,
           "excerpts": [
@@ -3302,14 +3302,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#leading-pair-source-exact-checks",
+          "target": "https://kbr.dev/noemesis/#leading-pair-source-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#leading-pair-source-exact-checks",
-          "source_sha256": "a373c28fb84462f23d518459d02714218424f892e2fb41ff80477cdf36c22594",
+          "target": "https://kbr.dev/noemesis/#leading-pair-source-exact-checks",
+          "source_sha256": "89f5353ef6e4e62900cc3d141d34422408abef3850464edbaf09786b8462689e",
           "widened": false,
           "excerpts": [
             {
@@ -3347,13 +3347,13 @@
       "references": [
         {
           "label": "Construction and accounting",
-          "target": "https://kbr.is-a.dev/math-research/#costed-Boolean-pair-kernel",
+          "target": "https://kbr.dev/noemesis/#costed-Boolean-pair-kernel",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#costed-Boolean-pair-kernel",
+          "target": "https://kbr.dev/noemesis/#costed-Boolean-pair-kernel",
           "source_sha256": "60d5f29b96bcdf12e9df20ab482fdbbb24778637da14450affe7ca76179391d2",
           "widened": false,
           "excerpts": [
@@ -3397,13 +3397,13 @@
       "references": [
         {
           "label": "Identity and span distinction",
-          "target": "https://kbr.is-a.dev/math-research/#field-product-Boolean-pair-certificates",
+          "target": "https://kbr.dev/noemesis/#field-product-Boolean-pair-certificates",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#field-product-Boolean-pair-certificates",
+          "target": "https://kbr.dev/noemesis/#field-product-Boolean-pair-certificates",
           "source_sha256": "d3d9ecc82d29e0f17e09834f17c086119e4f8f95caecbf278e75f1b49d06f3e4",
           "widened": false,
           "excerpts": [
@@ -3432,13 +3432,13 @@
       "references": [
         {
           "label": "Decomposition and pullback",
-          "target": "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-field-decomposition",
+          "target": "https://kbr.dev/noemesis/#binary-cyclic-sum-field-decomposition",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-field-decomposition",
+          "target": "https://kbr.dev/noemesis/#binary-cyclic-sum-field-decomposition",
           "source_sha256": "49ac21740593446daa290463dff1c131b3cb7b9d4d54e92a6111242ab927982c",
           "widened": false,
           "excerpts": [
@@ -3472,13 +3472,13 @@
       "references": [
         {
           "label": "Finite theorem and source corollary",
-          "target": "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion",
           "source_sha256": "4cf818256c2dd6f68f0f1ef46663989bc05b957526ccf5314451122e64223938",
           "widened": false,
           "excerpts": [
@@ -3522,14 +3522,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#cyclic-source-exact-controls",
+          "target": "https://kbr.dev/noemesis/#cyclic-source-exact-controls",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#cyclic-source-exact-controls",
-          "source_sha256": "498e7f941cb39cfeaa8e094273a8c3accd572375e05c2078f0d60dd114dac083",
+          "target": "https://kbr.dev/noemesis/#cyclic-source-exact-controls",
+          "source_sha256": "d30fab307e14785b5cf13a8cf0c78b69d2a3ca8cc555f8ce8da02f5dd76cd3e0",
           "widened": false,
           "excerpts": [
             {
@@ -3572,13 +3572,13 @@
       "references": [
         {
           "label": "Classification and proof",
-          "target": "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal",
+          "target": "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal",
+          "target": "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal",
           "source_sha256": "7aecebdd50d1947152ecd0ad1140233af92669eb03c3e56fb98300e93dcabb0d",
           "widened": false,
           "excerpts": [
@@ -3607,13 +3607,13 @@
       "references": [
         {
           "label": "Coverage and identity",
-          "target": "https://kbr.is-a.dev/math-research/#pair-consequence-obstruction-does-not-block-reduction",
+          "target": "https://kbr.dev/noemesis/#pair-consequence-obstruction-does-not-block-reduction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-consequence-obstruction-does-not-block-reduction",
+          "target": "https://kbr.dev/noemesis/#pair-consequence-obstruction-does-not-block-reduction",
           "source_sha256": "6a52224c8f89805898f060a159af8795d6380eac7689a2d72463dc36c4e14585",
           "widened": false,
           "excerpts": [
@@ -3652,13 +3652,13 @@
       "references": [
         {
           "label": "Exact condition and ledger",
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-kernel-compression-obligation",
+          "target": "https://kbr.dev/noemesis/#quadratic-kernel-compression-obligation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-kernel-compression-obligation",
+          "target": "https://kbr.dev/noemesis/#quadratic-kernel-compression-obligation",
           "source_sha256": "19d2cb4cf8b215a415aaf0ca2b54c68e94304baa7f0ce5bf56436098057fa3eb",
           "widened": false,
           "excerpts": [
@@ -3702,14 +3702,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-pair-interface-exact-checks",
+          "target": "https://kbr.dev/noemesis/#quadratic-pair-interface-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#quadratic-pair-interface-exact-checks",
-          "source_sha256": "4f744ad98477f8ff177ea2ecf40fed590a35725d640d67edfb26c9a781204c21",
+          "target": "https://kbr.dev/noemesis/#quadratic-pair-interface-exact-checks",
+          "source_sha256": "870d92a20dd27e43ca2a78f9155a97f5c6dbd8796b69774c2a02c74fabb69076",
           "widened": false,
           "excerpts": [
             {
@@ -3752,13 +3752,13 @@
       "references": [
         {
           "label": "Coordinate proof",
-          "target": "https://kbr.is-a.dev/math-research/#conjugate-coordinates-twisted-Boolean-relations",
+          "target": "https://kbr.dev/noemesis/#conjugate-coordinates-twisted-Boolean-relations",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#conjugate-coordinates-twisted-Boolean-relations",
+          "target": "https://kbr.dev/noemesis/#conjugate-coordinates-twisted-Boolean-relations",
           "source_sha256": "062c4cd23e83b9f363dc8debb131651daad49489c0cf1b2a6300d9b73a4ec975",
           "widened": false,
           "excerpts": [
@@ -3787,13 +3787,13 @@
       "references": [
         {
           "label": "Reduction and descent",
-          "target": "https://kbr.is-a.dev/math-research/#large-field-reduction-and-binary-descent",
+          "target": "https://kbr.dev/noemesis/#large-field-reduction-and-binary-descent",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#large-field-reduction-and-binary-descent",
+          "target": "https://kbr.dev/noemesis/#large-field-reduction-and-binary-descent",
           "source_sha256": "55bab7ed3276dd0df1b41e21c30c4ce1fadaa38eda8362b4db587d39a17a2f46",
           "widened": false,
           "excerpts": [
@@ -3827,13 +3827,13 @@
       "references": [
         {
           "label": "Finite theorem and actual source",
-          "target": "https://kbr.is-a.dev/math-research/#large-binary-field-product-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#large-binary-field-product-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#large-binary-field-product-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#large-binary-field-product-source-exclusion",
           "source_sha256": "cafb8e714dbfbc16e674717169bf10e3d186ffb998c7f75033d809e655ca0073",
           "widened": false,
           "excerpts": [
@@ -3877,14 +3877,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#large-field-source-exact-checks",
+          "target": "https://kbr.dev/noemesis/#large-field-source-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#large-field-source-exact-checks",
-          "source_sha256": "ca1f6e3c8e7398ae8641de57cec7f44f98040b8e6083fd9d85fac3459b2b94dd",
+          "target": "https://kbr.dev/noemesis/#large-field-source-exact-checks",
+          "source_sha256": "5be66209f87ab298340396652fd18fc6e98dc3f91648f4696bae188f2c0f504d",
           "widened": false,
           "excerpts": [
             {
@@ -3927,13 +3927,13 @@
       "references": [
         {
           "label": "Map and product identities",
-          "target": "https://kbr.is-a.dev/math-research/#cyclic-local-Taylor-coordinate-map",
+          "target": "https://kbr.dev/noemesis/#cyclic-local-Taylor-coordinate-map",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#cyclic-local-Taylor-coordinate-map",
+          "target": "https://kbr.dev/noemesis/#cyclic-local-Taylor-coordinate-map",
           "source_sha256": "7d14df44a0b0be3c27aec1e4710f1d5bcc2da82731e9407b85c3009500c0b1aa",
           "widened": false,
           "excerpts": [
@@ -3967,13 +3967,13 @@
       "references": [
         {
           "label": "Domain and order proof",
-          "target": "https://kbr.is-a.dev/math-research/#cyclic-local-domain-and-weighted-heads",
+          "target": "https://kbr.dev/noemesis/#cyclic-local-domain-and-weighted-heads",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#cyclic-local-domain-and-weighted-heads",
+          "target": "https://kbr.dev/noemesis/#cyclic-local-domain-and-weighted-heads",
           "source_sha256": "b4552c79602427270e09a29a9af75557f494ecfc0882d3a9d51410b39036d46a",
           "widened": false,
           "excerpts": [
@@ -4002,13 +4002,13 @@
       "references": [
         {
           "label": "Pullback and descent",
-          "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-binary-kernel-descent",
+          "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-binary-kernel-descent",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-binary-kernel-descent",
+          "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-binary-kernel-descent",
           "source_sha256": "9675621275081c517c69f9245d1daa899fd0780e4dc91b25e8078a1249fd6102",
           "widened": false,
           "excerpts": [
@@ -4037,13 +4037,13 @@
       "references": [
         {
           "label": "Finite theorem and source corollary",
-          "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion",
           "source_sha256": "d763115691f7f281f49bc9bcfe209b88c18fb4c67c5400520f44571dc8cd15c7",
           "widened": false,
           "excerpts": [
@@ -4087,14 +4087,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-source-exact-checks",
+          "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-source-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-source-exact-checks",
-          "source_sha256": "99403ac853ebe9dc913c10f6a3fcd38964f1be2dc3d10b9990db949df586a4d9",
+          "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-source-exact-checks",
+          "source_sha256": "448aa67ad5f46f03e0a1b0fc9bede8f523ad88f2e76435e60c91dc566aa36760",
           "widened": false,
           "excerpts": [
             {
@@ -4137,13 +4137,13 @@
       "references": [
         {
           "label": "Setup",
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-original-input-space",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-original-input-space",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-original-input-space",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-original-input-space",
           "source_sha256": "c0e5c793f9bea6ea4bca7c97ea7be81b7fc2b9a167f528fb17cd10e294c995a2",
           "widened": false,
           "excerpts": [
@@ -4172,13 +4172,13 @@
       "references": [
         {
           "label": "Matching and pullback",
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-parity-leading-matching",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-parity-leading-matching",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-parity-leading-matching",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-parity-leading-matching",
           "source_sha256": "2dfa82b7a0226b82aa610109dc917109b6bc2ac76ce94a859b578c8154cac83b",
           "widened": false,
           "excerpts": [
@@ -4212,13 +4212,13 @@
       "references": [
         {
           "label": "Rank split and degree ledger",
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map",
           "source_sha256": "71be8b51ea13d52f87f14021053aadac8806188e2a560a6ae709482481d4fbc4",
           "widened": false,
           "excerpts": [
@@ -4247,13 +4247,13 @@
       "references": [
         {
           "label": "Finite theorem and actual source",
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-complete-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-complete-source-exclusion",
           "source_sha256": "9a6cc7cdbf52e20eefe419b0cec59ab3173a48527755d06ddbde07c813d00b10",
           "widened": false,
           "excerpts": [
@@ -4297,13 +4297,13 @@
       "references": [
         {
           "label": "Statement, proof, and evidence",
-          "target": "https://kbr.is-a.dev/math-research/#affine-intersection-original-degree-gap",
+          "target": "https://kbr.dev/noemesis/#affine-intersection-original-degree-gap",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-intersection-original-degree-gap",
+          "target": "https://kbr.dev/noemesis/#affine-intersection-original-degree-gap",
           "source_sha256": "429a8c4c8563acfaab5b10567394db4a68e23d6dd9811e34c7155534beba7af9",
           "widened": false,
           "excerpts": [
@@ -4332,14 +4332,14 @@
       "references": [
         {
           "label": "Evidence",
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-source-exact-checks",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-source-exact-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#projected-cyclic-source-exact-checks",
-          "source_sha256": "507e00fe048d64529f067332023c5a89956773bd458eac0df7da2600fa56e257",
+          "target": "https://kbr.dev/noemesis/#projected-cyclic-source-exact-checks",
+          "source_sha256": "2261b5f7d1ea2ae04c85a607bb8afeaa5654829624a6f085ec519428c82e69f7",
           "widened": false,
           "excerpts": [
             {
@@ -4382,13 +4382,13 @@
       "references": [
         {
           "label": "Construction and original-input proof",
-          "target": "https://kbr.is-a.dev/math-research/#source-profile-rank-inflation",
+          "target": "https://kbr.dev/noemesis/#source-profile-rank-inflation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-profile-rank-inflation",
+          "target": "https://kbr.dev/noemesis/#source-profile-rank-inflation",
           "source_sha256": "1e95d32443a4067abceb81739c335ea5922d3a779b3057b7c4f3b30f94180f61",
           "widened": false,
           "excerpts": [
@@ -4432,23 +4432,23 @@
       "references": [
         {
           "label": "Source and quantifiers",
-          "target": "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
+          "target": "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
           "field": "record"
         },
         {
           "label": "budget audit",
-          "target": "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
+          "target": "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
           "field": "record"
         },
         {
           "label": "next test",
-          "target": "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict",
+          "target": "https://kbr.dev/noemesis/#depth-uniform-route-verdict",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
+          "target": "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
           "source_sha256": "4ae54af28e5b60b719b149cbda6c3c43ccd08fe8b5a2051646b1462da4c63352",
           "widened": false,
           "excerpts": [
@@ -4478,7 +4478,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
+          "target": "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
           "source_sha256": "ccf779ec28e1f9614138cbc9909a8348d3c548eca960c2a0f43b3eb515069d0b",
           "widened": false,
           "excerpts": [
@@ -4508,8 +4508,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict",
-          "source_sha256": "73f8d451e94c48307d3c9580e2c174aff32ded3088ee48051f1fc65d414f4617",
+          "target": "https://kbr.dev/noemesis/#depth-uniform-route-verdict",
+          "source_sha256": "67ecc5bf950c6c50237f34afa7a171d5322d20869612a3d8df2241ebad088147",
           "widened": false,
           "excerpts": [
             {
@@ -4552,13 +4552,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#approximate-majority-all-field-certifiers",
+          "target": "https://kbr.dev/noemesis/#approximate-majority-all-field-certifiers",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#approximate-majority-all-field-certifiers",
+          "target": "https://kbr.dev/noemesis/#approximate-majority-all-field-certifiers",
           "source_sha256": "0b52268b2816e84f24f9b96544646e53b6544f3811d6e0fefb07f173ad49481b",
           "widened": false,
           "excerpts": [
@@ -4597,13 +4597,13 @@
       "references": [
         {
           "label": "Construction, source, and original weights",
-          "target": "https://kbr.is-a.dev/math-research/#polynomial-size-three-level-majority-source",
+          "target": "https://kbr.dev/noemesis/#polynomial-size-three-level-majority-source",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#polynomial-size-three-level-majority-source",
+          "target": "https://kbr.dev/noemesis/#polynomial-size-three-level-majority-source",
           "source_sha256": "a44ea7694f73d6ce12e1e7809271c22868e2ea1ed9b7823733e02cbf52459fe9",
           "widened": false,
           "excerpts": [
@@ -4637,13 +4637,13 @@
       "references": [
         {
           "label": "Theorem and scope",
-          "target": "https://kbr.is-a.dev/math-research/#universal-Boolean-source-map-obstruction",
+          "target": "https://kbr.dev/noemesis/#universal-Boolean-source-map-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#universal-Boolean-source-map-obstruction",
+          "target": "https://kbr.dev/noemesis/#universal-Boolean-source-map-obstruction",
           "source_sha256": "9fde3ffb690b63f29d6a8f8c12c511858ec96df3838e67576d2615ee04673d0a",
           "widened": false,
           "excerpts": [
@@ -4687,13 +4687,13 @@
       "references": [
         {
           "label": "Construction and bound",
-          "target": "https://kbr.is-a.dev/math-research/#affine-domain-realization-and-profile-barrier",
+          "target": "https://kbr.dev/noemesis/#affine-domain-realization-and-profile-barrier",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-domain-realization-and-profile-barrier",
+          "target": "https://kbr.dev/noemesis/#affine-domain-realization-and-profile-barrier",
           "source_sha256": "a25e0c62761774fa97e81f723680030ce12e1e9f2147edbf0aa1b42a05e2805a",
           "widened": false,
           "excerpts": [
@@ -4737,13 +4737,13 @@
       "references": [
         {
           "label": "Proof and complete coefficient realization",
-          "target": "https://kbr.is-a.dev/math-research/#bare-profile-free-parameter-obstruction",
+          "target": "https://kbr.dev/noemesis/#bare-profile-free-parameter-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bare-profile-free-parameter-obstruction",
+          "target": "https://kbr.dev/noemesis/#bare-profile-free-parameter-obstruction",
           "source_sha256": "6ed0059494ee0ec06e530ca5c61c58dfc29e76c0ab109bc885952ffd72a18fb3",
           "widened": false,
           "excerpts": [
@@ -4787,13 +4787,13 @@
       "references": [
         {
           "label": "Derivation and scope",
-          "target": "https://kbr.is-a.dev/math-research/#selector-value-domain-and-flat-expansion",
+          "target": "https://kbr.dev/noemesis/#selector-value-domain-and-flat-expansion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#selector-value-domain-and-flat-expansion",
+          "target": "https://kbr.dev/noemesis/#selector-value-domain-and-flat-expansion",
           "source_sha256": "4765319db6928c4d3d2220f9639c6f578417ad51309c1fd04d1292e5cef26d6c",
           "widened": false,
           "excerpts": [
@@ -4827,14 +4827,14 @@
       "references": [
         {
           "label": "Evidence and route verdict",
-          "target": "https://kbr.is-a.dev/math-research/#Boolean-domain-obstruction-evidence-and-route",
+          "target": "https://kbr.dev/noemesis/#Boolean-domain-obstruction-evidence-and-route",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#Boolean-domain-obstruction-evidence-and-route",
-          "source_sha256": "4b88d161a7aedc7f844fa1d31116ea38f0b3f703a8ce33d5c597b452f02d859a",
+          "target": "https://kbr.dev/noemesis/#Boolean-domain-obstruction-evidence-and-route",
+          "source_sha256": "e889537fe32f16eafa6167c2bbf96d680e3d3e76b09e8c98b4a102b330bcbc67",
           "widened": false,
           "excerpts": [
             {
@@ -4877,13 +4877,13 @@
       "references": [
         {
           "label": "Statements, proofs, and scope",
-          "target": "https://kbr.is-a.dev/math-research/#formal-old-base-input-rigidity",
+          "target": "https://kbr.dev/noemesis/#formal-old-base-input-rigidity",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#formal-old-base-input-rigidity",
+          "target": "https://kbr.dev/noemesis/#formal-old-base-input-rigidity",
           "source_sha256": "8565ebfa12c614c39ce6ee9699a16abf9af354ca732888c5af8d71ff1d518c94",
           "widened": false,
           "excerpts": [
@@ -4927,18 +4927,18 @@
       "references": [
         {
           "label": "Interface audit",
-          "target": "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
+          "target": "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
           "field": "record"
         },
         {
           "label": "verdict",
-          "target": "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict",
+          "target": "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
+          "target": "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
           "source_sha256": "c03fefa86222e528edbb0cea4d85643f241292da6f901a46c9c90e48079055af",
           "widened": false,
           "excerpts": [
@@ -4963,8 +4963,8 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict",
-          "source_sha256": "59cba7cb4f3d2cb9c103f6e79f31dc4d68d8ad6a21157b7075ee6a234417ab0d",
+          "target": "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict",
+          "source_sha256": "7e4f54a1b4bcfaceb9915f61ef02e5ce4ff125b55d6855d66a3bc3311f7d1f8a",
           "widened": false,
           "excerpts": [
             {
@@ -5007,13 +5007,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#signed-row-trade-spanning",
+          "target": "https://kbr.dev/noemesis/#signed-row-trade-spanning",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#signed-row-trade-spanning",
+          "target": "https://kbr.dev/noemesis/#signed-row-trade-spanning",
           "source_sha256": "8f3cd6aa92a23bcd2ea4edcdf6efbd80110e942183ca5ccdf8ba269caaa5646d",
           "widened": false,
           "excerpts": [
@@ -5057,13 +5057,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#matching-class-row-trade-detector",
+          "target": "https://kbr.dev/noemesis/#matching-class-row-trade-detector",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#matching-class-row-trade-detector",
+          "target": "https://kbr.dev/noemesis/#matching-class-row-trade-detector",
           "source_sha256": "434c5522fb617d0546a911afda205df91325c5352311f90f9105261fc35e6dc8",
           "widened": false,
           "excerpts": [
@@ -5102,18 +5102,18 @@
       "references": [
         {
           "label": "Theorem",
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
+          "target": "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
           "field": "record"
         },
         {
           "label": "moments and scope",
-          "target": "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps",
+          "target": "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
+          "target": "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
           "source_sha256": "8f76948ed2465fc8ced2ce4da01160ca3d2e1597ff01bddb11b5239acea5a205",
           "widened": false,
           "excerpts": [
@@ -5143,7 +5143,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps",
+          "target": "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps",
           "source_sha256": "7c38f5616301cc77081d3b4e23ce078ee363de3345780f08af3b15d075364f5e",
           "widened": false,
           "excerpts": [
@@ -5187,13 +5187,13 @@
       "references": [
         {
           "label": "Identity and failure",
-          "target": "https://kbr.is-a.dev/math-research/#rank-cutoff-selector-moment-failure",
+          "target": "https://kbr.dev/noemesis/#rank-cutoff-selector-moment-failure",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-cutoff-selector-moment-failure",
+          "target": "https://kbr.dev/noemesis/#rank-cutoff-selector-moment-failure",
           "source_sha256": "1d8ab299fb1d98ce5c48e6c7624a11e04c1940b499cce9c0293c67f32c5955d2",
           "widened": false,
           "excerpts": [
@@ -5227,18 +5227,18 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#elementary-matching-row-set-filling",
+          "target": "https://kbr.dev/noemesis/#elementary-matching-row-set-filling",
           "field": "record"
         },
         {
           "label": "boundary controls and old consequence",
-          "target": "https://kbr.is-a.dev/math-research/#elementary-filling-controls-and-consequence",
+          "target": "https://kbr.dev/noemesis/#elementary-filling-controls-and-consequence",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#elementary-matching-row-set-filling",
+          "target": "https://kbr.dev/noemesis/#elementary-matching-row-set-filling",
           "source_sha256": "f97dc343b4d7ac35359f6c7df41f6e7576a65ae66018fe22b9485490882c996f",
           "widened": false,
           "excerpts": [
@@ -5268,8 +5268,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#elementary-filling-controls-and-consequence",
-          "source_sha256": "43e85d15058dc050e65ae0d921e20bf5c34fcb885a42a233385ddc8119210427",
+          "target": "https://kbr.dev/noemesis/#elementary-filling-controls-and-consequence",
+          "source_sha256": "bac9a2dcac6ca77b9301dc2fdfa348f1a09f677e89c48f82736a3b8d07446153",
           "widened": false,
           "excerpts": [
             {
@@ -5312,13 +5312,13 @@
       "references": [
         {
           "label": "Audit",
-          "target": "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers",
+          "target": "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers",
+          "target": "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers",
           "source_sha256": "2b5ab86734be7c4966798f3117e3343690b2de6863c94b857fc9b471b1d387d9",
           "widened": false,
           "excerpts": [
@@ -5362,18 +5362,18 @@
       "references": [
         {
           "label": "Argument",
-          "target": "https://kbr.is-a.dev/math-research/#source-module-functional-inverse-barrier",
+          "target": "https://kbr.dev/noemesis/#source-module-functional-inverse-barrier",
           "field": "record"
         },
         {
           "label": "source audit",
-          "target": "https://kbr.is-a.dev/math-research/#source-module-functional-audit-verdict",
+          "target": "https://kbr.dev/noemesis/#source-module-functional-audit-verdict",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-module-functional-inverse-barrier",
+          "target": "https://kbr.dev/noemesis/#source-module-functional-inverse-barrier",
           "source_sha256": "b8053928692a91a3c7025c9c1d0ad16b76459bf1d887f2970e0b2fdebf6ab852",
           "widened": false,
           "excerpts": [
@@ -5393,8 +5393,8 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-module-functional-audit-verdict",
-          "source_sha256": "9880bba5d5a9c47485b935ed2cf4fbcd0b90d5e9409b413db2abaa1575aa8978",
+          "target": "https://kbr.dev/noemesis/#source-module-functional-audit-verdict",
+          "source_sha256": "7399930ca6c9949a0c1b266b385e510b26cdc309123181de191377e9880f8ae7",
           "widened": false,
           "excerpts": [
             {
@@ -5437,13 +5437,13 @@
       "references": [
         {
           "label": "Equations and completeness",
-          "target": "https://kbr.is-a.dev/math-research/#full-costed-source-coupled-marginals",
+          "target": "https://kbr.dev/noemesis/#full-costed-source-coupled-marginals",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#full-costed-source-coupled-marginals",
+          "target": "https://kbr.dev/noemesis/#full-costed-source-coupled-marginals",
           "source_sha256": "04d793c97e18579de0b809668047730c45fed2e2eecafb54c2895ee4e1427cab",
           "widened": false,
           "excerpts": [
@@ -5487,18 +5487,18 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#no-conditioning-natural-moment-sections",
+          "target": "https://kbr.dev/noemesis/#no-conditioning-natural-moment-sections",
           "field": "record"
         },
         {
           "label": "exact controls",
-          "target": "https://kbr.is-a.dev/math-research/#conditioning-moment-finite-controls",
+          "target": "https://kbr.dev/noemesis/#conditioning-moment-finite-controls",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#no-conditioning-natural-moment-sections",
+          "target": "https://kbr.dev/noemesis/#no-conditioning-natural-moment-sections",
           "source_sha256": "200b939a49aa112af26971dd5b78ac0de030cec55e4bde3ef0205aa78e59d06a",
           "widened": false,
           "excerpts": [
@@ -5528,8 +5528,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#conditioning-moment-finite-controls",
-          "source_sha256": "64dcaaab2956cacd246e0c2ed90952abfbae9301953d4a1ef3d859e52a5fc43e",
+          "target": "https://kbr.dev/noemesis/#conditioning-moment-finite-controls",
+          "source_sha256": "4544e21f9de8b414bcb8bc60f865d2f58d8d6acfbf6b39335f44ad5057d14159",
           "widened": false,
           "excerpts": [
             {
@@ -5562,7 +5562,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-finite-augmented-chain-api",
+          "target": "https://kbr.dev/noemesis/#lean-finite-augmented-chain-api",
           "field": "record"
         },
         {
@@ -5573,8 +5573,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-finite-augmented-chain-api",
-          "source_sha256": "0ce3bbd4889129b736ca4ee60b9e650b1905095606b604a8c4ccc186e0de9d32",
+          "target": "https://kbr.dev/noemesis/#lean-finite-augmented-chain-api",
+          "source_sha256": "d7d5c521ca1a9d637c48b50ca532532c5cc81c1a41e302d0f5cf01c2252dbb36",
           "widened": false,
           "excerpts": [
             {
@@ -5617,7 +5617,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-augmented-boundary-squared-zero",
+          "target": "https://kbr.dev/noemesis/#lean-augmented-boundary-squared-zero",
           "field": "record"
         },
         {
@@ -5628,8 +5628,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-augmented-boundary-squared-zero",
-          "source_sha256": "8202d0cb5bf204dfa8de06a97dba39c37424d897d35559abd5a4d07807add074",
+          "target": "https://kbr.dev/noemesis/#lean-augmented-boundary-squared-zero",
+          "source_sha256": "cc83dfb9a0b2d1c0b175dc6a1c81496845c43872b036625a9311573f099289a3",
           "widened": false,
           "excerpts": [
             {
@@ -5672,7 +5672,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-augmented-chain-naturality",
+          "target": "https://kbr.dev/noemesis/#lean-augmented-chain-naturality",
           "field": "record"
         },
         {
@@ -5683,8 +5683,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-augmented-chain-naturality",
-          "source_sha256": "174c1e2579afaec80ab875dc888fcdf76610b6b0f7adffd645a21d7df43de1d0",
+          "target": "https://kbr.dev/noemesis/#lean-augmented-chain-naturality",
+          "source_sha256": "9a193522acd8a5e214d02bafc06785ce4e0f43741eef20ed33aca7d1ca6caa0e",
           "widened": false,
           "excerpts": [
             {
@@ -5727,7 +5727,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#chessboard-parameter-arithmetic",
+          "target": "https://kbr.dev/noemesis/#chessboard-parameter-arithmetic",
           "field": "record"
         },
         {
@@ -5738,8 +5738,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#chessboard-parameter-arithmetic",
-          "source_sha256": "bc85ef6da52db76bf1b2fc20dc5a925446a7c3bc23b01880e1754909f287a34c",
+          "target": "https://kbr.dev/noemesis/#chessboard-parameter-arithmetic",
+          "source_sha256": "fa8b57541cb01b7761d044971f5dc269eeab051b8e57a3b331795f53ced62fe9",
           "widened": false,
           "excerpts": [
             {
@@ -5777,7 +5777,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-augmented-cone-contraction",
+          "target": "https://kbr.dev/noemesis/#lean-augmented-cone-contraction",
           "field": "record"
         },
         {
@@ -5788,8 +5788,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-augmented-cone-contraction",
-          "source_sha256": "ae1b640ae98dd04dbbb85d1d8a5e2b386e4eaab56a93cbe38f5b2ff7a00a9e5f",
+          "target": "https://kbr.dev/noemesis/#lean-augmented-cone-contraction",
+          "source_sha256": "893f2146bd5ccd0ac5e428f2c802100be836d05095eea9f405ae0a89b430ffd4",
           "widened": false,
           "excerpts": [
             {
@@ -5832,7 +5832,7 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-cover",
           "field": "record"
         },
         {
@@ -5843,8 +5843,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover",
-          "source_sha256": "d375ec7a6d2adca73db8b691d055b9e90ce23d197b22c56483dabfd30704e9a9",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-cover",
+          "source_sha256": "cdf9a17e1f168cc5a0cb32cc7a313fb50e426b62465fca47c4fe92b830f13bbc",
           "widened": false,
           "excerpts": [
             {
@@ -5887,7 +5887,7 @@
       "references": [
         {
           "label": "Definitions and conventions",
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-cover",
           "field": "record"
         },
         {
@@ -5898,8 +5898,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover",
-          "source_sha256": "d375ec7a6d2adca73db8b691d055b9e90ce23d197b22c56483dabfd30704e9a9",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-cover",
+          "source_sha256": "cdf9a17e1f168cc5a0cb32cc7a313fb50e426b62465fca47c4fe92b830f13bbc",
           "widened": false,
           "excerpts": [
             {
@@ -5942,7 +5942,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-simplex-boundary-acyclicity",
+          "target": "https://kbr.dev/noemesis/#lean-simplex-boundary-acyclicity",
           "field": "record"
         },
         {
@@ -5953,8 +5953,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-simplex-boundary-acyclicity",
-          "source_sha256": "16bd44d248f3ebd6591ed643929312bcf241d20ea2edf4d9a3690bf3b11b647c",
+          "target": "https://kbr.dev/noemesis/#lean-simplex-boundary-acyclicity",
+          "source_sha256": "d31c902be2e5e6d683f31b1f3928f1500f46a2fb8f6ce3a1b6138244e6ef954f",
           "widened": false,
           "excerpts": [
             {
@@ -5997,7 +5997,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-finite-cover-double-complex",
+          "target": "https://kbr.dev/noemesis/#lean-finite-cover-double-complex",
           "field": "record"
         },
         {
@@ -6008,8 +6008,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-finite-cover-double-complex",
-          "source_sha256": "1352347a6e4a93857c3e9ab92196764838f60477da6da505f6af4771816de561",
+          "target": "https://kbr.dev/noemesis/#lean-finite-cover-double-complex",
+          "source_sha256": "10303015fc631b17404d09949858839a5b7abfe505d5b085648ee0da3ae1835d",
           "widened": false,
           "excerpts": [
             {
@@ -6052,7 +6052,7 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-intersections",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-intersections",
           "field": "record"
         },
         {
@@ -6063,7 +6063,7 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-intersections",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-intersections",
           "source_sha256": "3436f135957350c071edabab83ee3c93cdc8aa167880f7f0136b77804f4a4fd6",
           "widened": false,
           "excerpts": [
@@ -6092,7 +6092,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-intersections",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-intersections",
           "field": "record"
         },
         {
@@ -6103,7 +6103,7 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-intersections",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-intersections",
           "source_sha256": "3436f135957350c071edabab83ee3c93cdc8aa167880f7f0136b77804f4a4fd6",
           "widened": false,
           "excerpts": [
@@ -6132,7 +6132,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-nerve",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-nerve",
           "field": "record"
         },
         {
@@ -6143,8 +6143,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-star-nerve",
-          "source_sha256": "850d2f3f0e44b73d2e287916286f08b37643d1996a7289ac79d215dd56d957b5",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-star-nerve",
+          "source_sha256": "657188a8cdad4a14d713a77f0f69f9040d5bdfa5c4b0f135467de3332e60a031",
           "widened": false,
           "excerpts": [
             {
@@ -6187,7 +6187,7 @@
       "references": [
         {
           "label": "Full alternative proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-homological-cover-lemma",
+          "target": "https://kbr.dev/noemesis/#lean-homological-cover-lemma",
           "field": "record"
         },
         {
@@ -6198,7 +6198,7 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-homological-cover-lemma",
+          "target": "https://kbr.dev/noemesis/#lean-homological-cover-lemma",
           "source_sha256": "df9f06e86a7ae35b42254472aa3ddcfa2d0bccd721f70bbedeb90bc57edd9da1",
           "widened": false,
           "excerpts": [
@@ -6227,7 +6227,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-homological-bound",
           "field": "record"
         },
         {
@@ -6238,8 +6238,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound",
-          "source_sha256": "d5aa3209cd3466047754ec648308fba2b3328832d75fe250d3198ae7f93cfdca",
+          "target": "https://kbr.dev/noemesis/#lean-chessboard-homological-bound",
+          "source_sha256": "bbd0c6ba54417e6c363632b9f7ea5aeee0ba53027834dd3f2024061af46f43da",
           "widened": false,
           "excerpts": [
             {
@@ -6282,18 +6282,18 @@
       "references": [
         {
           "label": "Window bound",
-          "target": "https://kbr.is-a.dev/math-research/#costed-source-active-moment-windows",
+          "target": "https://kbr.dev/noemesis/#costed-source-active-moment-windows",
           "field": "record"
         },
         {
           "label": "proof",
-          "target": "https://kbr.is-a.dev/math-research/#active-window-old-extension-reduction",
+          "target": "https://kbr.dev/noemesis/#active-window-old-extension-reduction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#costed-source-active-moment-windows",
+          "target": "https://kbr.dev/noemesis/#costed-source-active-moment-windows",
           "source_sha256": "c2a24ee8bb4e0ccea3a0b0d87d85b8cf0e35ee861d04a154e146941a5192e5ff",
           "widened": false,
           "excerpts": [
@@ -6313,7 +6313,7 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#active-window-old-extension-reduction",
+          "target": "https://kbr.dev/noemesis/#active-window-old-extension-reduction",
           "source_sha256": "55a3565894fc75ad288122821b432ee628a679c8edbb38c35b700b64ec11764c",
           "widened": false,
           "excerpts": [
@@ -6357,18 +6357,18 @@
       "references": [
         {
           "label": "Application and scope",
-          "target": "https://kbr.is-a.dev/math-research/#full-binary-source-active-window-application",
+          "target": "https://kbr.dev/noemesis/#full-binary-source-active-window-application",
           "field": "record"
         },
         {
           "label": "band control",
-          "target": "https://kbr.is-a.dev/math-research/#active-window-band-control-and-scope",
+          "target": "https://kbr.dev/noemesis/#active-window-band-control-and-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#full-binary-source-active-window-application",
+          "target": "https://kbr.dev/noemesis/#full-binary-source-active-window-application",
           "source_sha256": "411acdf5d884682592e0f0290737362ac6a0b175a447a287322eddd4695b8769",
           "widened": false,
           "excerpts": [
@@ -6398,8 +6398,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#active-window-band-control-and-scope",
-          "source_sha256": "0a48cf1a3ef76fe5869ce60b18ed6b36d27e70276457697770717a0e8ab54423",
+          "target": "https://kbr.dev/noemesis/#active-window-band-control-and-scope",
+          "source_sha256": "72e03fb68937d2e0f61a3ac2454d7d7e38dcc6f72eb1ed48984b438e511f6804",
           "widened": false,
           "excerpts": [
             {
@@ -6442,18 +6442,18 @@
       "references": [
         {
           "label": "Budget",
-          "target": "https://kbr.is-a.dev/math-research/#old-query-case-split-budget",
+          "target": "https://kbr.dev/noemesis/#old-query-case-split-budget",
           "field": "record"
         },
         {
           "label": "source comparison",
-          "target": "https://kbr.is-a.dev/math-research/#adaptive-query-fixed-distribution-gap",
+          "target": "https://kbr.dev/noemesis/#adaptive-query-fixed-distribution-gap",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#old-query-case-split-budget",
+          "target": "https://kbr.dev/noemesis/#old-query-case-split-budget",
           "source_sha256": "3df6d095364a63cb042fb55d93c5f9b90cf95971428c842bb37c60d21b8b7cf1",
           "widened": false,
           "excerpts": [
@@ -6483,8 +6483,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#adaptive-query-fixed-distribution-gap",
-          "source_sha256": "11c047216db6007953269dc0b42a2a65aa68c54f74058bb751fa71ac38e3daa0",
+          "target": "https://kbr.dev/noemesis/#adaptive-query-fixed-distribution-gap",
+          "source_sha256": "5ac5e2a4fd17ac35e098ff8b7be791444761a9075757809afd0b2078d5398396",
           "widened": false,
           "excerpts": [
             {
@@ -6527,18 +6527,18 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#finite-polynomial-graph-cover-barrier",
+          "target": "https://kbr.dev/noemesis/#finite-polynomial-graph-cover-barrier",
           "field": "record"
         },
         {
           "label": "complete-source application",
-          "target": "https://kbr.is-a.dev/math-research/#complete-ENS-cover-degree-obstruction",
+          "target": "https://kbr.dev/noemesis/#complete-ENS-cover-degree-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#finite-polynomial-graph-cover-barrier",
+          "target": "https://kbr.dev/noemesis/#finite-polynomial-graph-cover-barrier",
           "source_sha256": "0f00384ce0d32994b68afd20dd814d7defaa61ddcc45505472c01d90f21b915b",
           "widened": false,
           "excerpts": [
@@ -6553,7 +6553,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#complete-ENS-cover-degree-obstruction",
+          "target": "https://kbr.dev/noemesis/#complete-ENS-cover-degree-obstruction",
           "source_sha256": "ef8cc9130a3480290ffe60d0c6ae18edb5ed5cb5d1d406404737c2706f8508d3",
           "widened": false,
           "excerpts": [
@@ -6587,18 +6587,18 @@
       "references": [
         {
           "label": "Proof and budget obstruction",
-          "target": "https://kbr.is-a.dev/math-research/#finite-cover-NS-combination",
+          "target": "https://kbr.dev/noemesis/#finite-cover-NS-combination",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#finite-cover-existence-and-scope",
+          "target": "https://kbr.dev/noemesis/#finite-cover-existence-and-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#finite-cover-NS-combination",
+          "target": "https://kbr.dev/noemesis/#finite-cover-NS-combination",
           "source_sha256": "3f5fe53d843a2c9a652f44392a9f48c109c25b2584a117abbd64ad780d96b174",
           "widened": false,
           "excerpts": [
@@ -6618,7 +6618,7 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#finite-cover-existence-and-scope",
+          "target": "https://kbr.dev/noemesis/#finite-cover-existence-and-scope",
           "source_sha256": "19b7d319bc74ab61c5d86c71a9213e70c497c83b435c4f86952cf024d3bd200b",
           "widened": false,
           "excerpts": [
@@ -6647,13 +6647,13 @@
       "references": [
         {
           "label": "Audit",
-          "target": "https://kbr.is-a.dev/math-research/#proof-specific-pruning-reuse-audit",
+          "target": "https://kbr.dev/noemesis/#proof-specific-pruning-reuse-audit",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#proof-specific-pruning-reuse-audit",
+          "target": "https://kbr.dev/noemesis/#proof-specific-pruning-reuse-audit",
           "source_sha256": "e4d4b8924c6351e97492db30bfbdc0faf8b894ead5efb004945b4a3b1d7037e4",
           "widened": false,
           "excerpts": [
@@ -6697,18 +6697,18 @@
       "references": [
         {
           "label": "Flat control",
-          "target": "https://kbr.is-a.dev/math-research/#matrix-flat-normalizer-degree-control",
+          "target": "https://kbr.dev/noemesis/#matrix-flat-normalizer-degree-control",
           "field": "record"
         },
         {
           "label": "complete-source argument",
-          "target": "https://kbr.is-a.dev/math-research/#matrix-approximate-majority-normalization-barrier",
+          "target": "https://kbr.dev/noemesis/#matrix-approximate-majority-normalization-barrier",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#matrix-flat-normalizer-degree-control",
+          "target": "https://kbr.dev/noemesis/#matrix-flat-normalizer-degree-control",
           "source_sha256": "abeffb89ce9f08513c1035b93bb7bbf671d8d5c39a7962642439461d0e2d087f",
           "widened": false,
           "excerpts": [
@@ -6728,7 +6728,7 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#matrix-approximate-majority-normalization-barrier",
+          "target": "https://kbr.dev/noemesis/#matrix-approximate-majority-normalization-barrier",
           "source_sha256": "c7b52fa2fddc44541abe90ea0598b4b61b98c44ece0c02755656cf6b036f8df0",
           "widened": false,
           "excerpts": [
@@ -6767,13 +6767,13 @@
       "references": [
         {
           "label": "Identity and scope",
-          "target": "https://kbr.is-a.dev/math-research/#aggregate-companion-input-cycle",
+          "target": "https://kbr.dev/noemesis/#aggregate-companion-input-cycle",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#aggregate-companion-input-cycle",
+          "target": "https://kbr.dev/noemesis/#aggregate-companion-input-cycle",
           "source_sha256": "384d2bf4d6366d3c88a5e3bdbce54338e3b418fd3c9fc97c8ccb3989249e7f4f",
           "widened": false,
           "excerpts": [
@@ -6807,13 +6807,13 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#affine-boundary-type-certificates",
+          "target": "https://kbr.dev/noemesis/#affine-boundary-type-certificates",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-boundary-type-certificates",
+          "target": "https://kbr.dev/noemesis/#affine-boundary-type-certificates",
           "source_sha256": "e227fc0828bef9f559cdfd41cc3dde4c75483d540b5b19b80781226830cf1d69",
           "widened": false,
           "excerpts": [
@@ -6857,18 +6857,18 @@
       "references": [
         {
           "label": "Interpolation",
-          "target": "https://kbr.is-a.dev/math-research/#comparison-component-boundary-interpolation",
+          "target": "https://kbr.dev/noemesis/#comparison-component-boundary-interpolation",
           "field": "record"
         },
         {
           "label": "source transfer",
-          "target": "https://kbr.is-a.dev/math-research/#boundary-component-source-transfer",
+          "target": "https://kbr.dev/noemesis/#boundary-component-source-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#comparison-component-boundary-interpolation",
+          "target": "https://kbr.dev/noemesis/#comparison-component-boundary-interpolation",
           "source_sha256": "09e0ff324711de1e231bd136d8f3c4988a9d0ca47a8bd417ce5d0ce98451145b",
           "widened": false,
           "excerpts": [
@@ -6893,7 +6893,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#boundary-component-source-transfer",
+          "target": "https://kbr.dev/noemesis/#boundary-component-source-transfer",
           "source_sha256": "a8fcd835cad10e986ea23adf0cbdf6355aaca74a078da6ecc498c9bd565779cb",
           "widened": false,
           "excerpts": [
@@ -6937,18 +6937,18 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#one-boundary-affine-comparison-compression",
+          "target": "https://kbr.dev/noemesis/#one-boundary-affine-comparison-compression",
           "field": "record"
         },
         {
           "label": "source-shaped checks",
-          "target": "https://kbr.is-a.dev/math-research/#boundary-component-source-checks",
+          "target": "https://kbr.dev/noemesis/#boundary-component-source-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#one-boundary-affine-comparison-compression",
+          "target": "https://kbr.dev/noemesis/#one-boundary-affine-comparison-compression",
           "source_sha256": "8dbb0366167356235f03ee0011ed1bd9eaa805faf7221f5fad78dca6910388cc",
           "widened": false,
           "excerpts": [
@@ -6963,8 +6963,8 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#boundary-component-source-checks",
-          "source_sha256": "e7098b67af775c679b83fc5bfc78dd01f276362c7ca4bd2024a090d46bd7aea8",
+          "target": "https://kbr.dev/noemesis/#boundary-component-source-checks",
+          "source_sha256": "0f2b868334f12cc56956b94769743ba9acea9ffc3e9122231240f82c173de632",
           "widened": false,
           "excerpts": [
             {
@@ -7007,7 +7007,7 @@
       "references": [
         {
           "label": "Record",
-          "target": "https://kbr.is-a.dev/math-research/#ordinary-polynomial-proof-foundations",
+          "target": "https://kbr.dev/noemesis/#ordinary-polynomial-proof-foundations",
           "field": "record"
         },
         {
@@ -7018,8 +7018,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#ordinary-polynomial-proof-foundations",
-          "source_sha256": "692f21404677e629e9d01f121012906edf61eb848006ace017c41e77282cea59",
+          "target": "https://kbr.dev/noemesis/#ordinary-polynomial-proof-foundations",
+          "source_sha256": "438ceac16513d3a8389992c6c4501ba18dd5c8e2f23dffdf2212fd16953f99c9",
           "widened": false,
           "excerpts": [
             {
@@ -7067,7 +7067,7 @@
         },
         {
           "label": "Formalization proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-pc-completed-line-reuse",
+          "target": "https://kbr.dev/noemesis/#lean-pc-completed-line-reuse",
           "field": "record"
         },
         {
@@ -7078,8 +7078,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-pc-completed-line-reuse",
-          "source_sha256": "55e9ebf9fbac61fe7258bbada1006f1a96d015f36fc5d1bfc56b5325bce5a2e2",
+          "target": "https://kbr.dev/noemesis/#lean-pc-completed-line-reuse",
+          "source_sha256": "c14ae8fe633968cea9bed6c1e8fcfef8f14441d84a71e6d295e8a512afae28bd",
           "widened": false,
           "excerpts": [
             {
@@ -7122,7 +7122,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-row-linear-polynomial-space",
+          "target": "https://kbr.dev/noemesis/#lean-row-linear-polynomial-space",
           "field": "record"
         },
         {
@@ -7133,7 +7133,7 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-row-linear-polynomial-space",
+          "target": "https://kbr.dev/noemesis/#lean-row-linear-polynomial-space",
           "source_sha256": "4d67ef446d923187fade9a27b7b5d5f689650ef13e5c395eee28136f0464ad3f",
           "widened": false,
           "excerpts": [
@@ -7162,7 +7162,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-ordinary-restriction-dimension",
+          "target": "https://kbr.dev/noemesis/#lean-ordinary-restriction-dimension",
           "field": "record"
         },
         {
@@ -7173,8 +7173,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-ordinary-restriction-dimension",
-          "source_sha256": "43e3e6f1109c8ddcce4f8032e4c25ea3268083c91f80e2a72f524ec749199f92",
+          "target": "https://kbr.dev/noemesis/#lean-ordinary-restriction-dimension",
+          "source_sha256": "f6ed835a7162c38b862b1108a80cca2e600467fdd676e4b55713f5aed611446c",
           "widened": false,
           "excerpts": [
             {
@@ -7222,7 +7222,7 @@
         },
         {
           "label": "Formalization proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-pc-degree-substitution",
+          "target": "https://kbr.dev/noemesis/#lean-pc-degree-substitution",
           "field": "record"
         },
         {
@@ -7233,8 +7233,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-pc-degree-substitution",
-          "source_sha256": "02bbd78a6cc052a010c91dc33ad4a04e0c7f6d024a7d2ce9ff2f38db98973af2",
+          "target": "https://kbr.dev/noemesis/#lean-pc-degree-substitution",
+          "source_sha256": "9e91c7e4ac1d0279e6c6f8a5a6fdac26ec9c41f95c9d170269ab7b85f8a248a9",
           "widened": false,
           "excerpts": [
             {
@@ -7277,7 +7277,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-binary-degree-controlled-Boolean-reduction",
+          "target": "https://kbr.dev/noemesis/#lean-binary-degree-controlled-Boolean-reduction",
           "field": "record"
         },
         {
@@ -7288,8 +7288,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-binary-degree-controlled-Boolean-reduction",
-          "source_sha256": "f7ff7a073b6782640c26cca8deb502fbd951a51f756874a215b020f4620cad17",
+          "target": "https://kbr.dev/noemesis/#lean-binary-degree-controlled-Boolean-reduction",
+          "source_sha256": "62fd98e498a1d3fb685068dc4465adf6f2fa9eafa3f0d21cb3c8eafb2f7c552f",
           "widened": false,
           "excerpts": [
             {
@@ -7317,7 +7317,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-linear-annihilator-extension",
+          "target": "https://kbr.dev/noemesis/#lean-linear-annihilator-extension",
           "field": "record"
         },
         {
@@ -7328,8 +7328,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-linear-annihilator-extension",
-          "source_sha256": "1dedbe01d772ab1b51af9cbd07f2fc01bd076edb2b4abef2b19e524ceac2ba92",
+          "target": "https://kbr.dev/noemesis/#lean-linear-annihilator-extension",
+          "source_sha256": "d544872b7dceef17af39e60a49bde0e041c4720c03a0bef9dff476189167c55e",
           "widened": false,
           "excerpts": [
             {
@@ -7367,7 +7367,7 @@
         },
         {
           "label": "Formalization proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-pc-finite-separation",
+          "target": "https://kbr.dev/noemesis/#lean-pc-finite-separation",
           "field": "record"
         },
         {
@@ -7378,8 +7378,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-pc-finite-separation",
-          "source_sha256": "521b1af5d515deabed6bbe8677b60c609e7a1569858569e31d6893d8e9171c4e",
+          "target": "https://kbr.dev/noemesis/#lean-pc-finite-separation",
+          "source_sha256": "c831167ef1464ea027dea18ad637645b5736f5a38300b357238d6694344a17f1",
           "widened": false,
           "excerpts": [
             {
@@ -7422,7 +7422,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-squarefree-forbidden-pair-certificate",
+          "target": "https://kbr.dev/noemesis/#lean-squarefree-forbidden-pair-certificate",
           "field": "record"
         },
         {
@@ -7433,8 +7433,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-squarefree-forbidden-pair-certificate",
-          "source_sha256": "4a7bfdd1ae719191d6a4178433ef910a060933997cc0968bef50331eac7a56af",
+          "target": "https://kbr.dev/noemesis/#lean-squarefree-forbidden-pair-certificate",
+          "source_sha256": "fc591aa1b6c40014419b9498b32841dcf8923d3c435dab8358c0757a3b9d8777",
           "widened": false,
           "excerpts": [
             {
@@ -7477,7 +7477,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-affine-form-polynomial-interface",
+          "target": "https://kbr.dev/noemesis/#lean-affine-form-polynomial-interface",
           "field": "record"
         },
         {
@@ -7488,7 +7488,7 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-affine-form-polynomial-interface",
+          "target": "https://kbr.dev/noemesis/#lean-affine-form-polynomial-interface",
           "source_sha256": "3f966834f70462637713c6d9fd6e513aff4b90f56ee2858d834602e4b4d8c192",
           "widened": false,
           "excerpts": [
@@ -7517,7 +7517,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-affine-system-linear-algebra",
+          "target": "https://kbr.dev/noemesis/#lean-affine-system-linear-algebra",
           "field": "record"
         },
         {
@@ -7528,8 +7528,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-affine-system-linear-algebra",
-          "source_sha256": "5cf0071aa8ffbfd8505b1c22f37d6ce473228e2b639dc8a33324fc719c89fac6",
+          "target": "https://kbr.dev/noemesis/#lean-affine-system-linear-algebra",
+          "source_sha256": "966799c0eaabc8f5c20dd3f1acbd282b1cdf25fc34288d79880e7a535bab1906",
           "widened": false,
           "excerpts": [
             {
@@ -7572,7 +7572,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-affine-coordinate-completion",
+          "target": "https://kbr.dev/noemesis/#lean-affine-coordinate-completion",
           "field": "record"
         },
         {
@@ -7583,8 +7583,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-affine-coordinate-completion",
-          "source_sha256": "d720bb37094a0261b43368252023b14a6d27989e856831c29c095dfa82876ee1",
+          "target": "https://kbr.dev/noemesis/#lean-affine-coordinate-completion",
+          "source_sha256": "e580fe6c01059b253f180d7512dea9241580aedb383c3c086a82eae558b568dc",
           "widened": false,
           "excerpts": [
             {
@@ -7627,7 +7627,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-compact-bit-decoder-coordinates",
+          "target": "https://kbr.dev/noemesis/#lean-compact-bit-decoder-coordinates",
           "field": "record"
         },
         {
@@ -7638,8 +7638,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-compact-bit-decoder-coordinates",
-          "source_sha256": "98974e215c6f45adabacc050bd4bc6ec5889400b1b0cab6a11b805599d027ea7",
+          "target": "https://kbr.dev/noemesis/#lean-compact-bit-decoder-coordinates",
+          "source_sha256": "6f89b071a6d4774ab7b50add0bf5fca78a4c79cc408303edb9d161221ae09b12",
           "widened": false,
           "excerpts": [
             {
@@ -7672,7 +7672,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder",
+          "target": "https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder",
           "field": "record"
         },
         {
@@ -7683,8 +7683,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder",
-          "source_sha256": "5dc44730ef62e861b8267f48e199e7d4e11841fd3a7ae8e0b12b89ca5f6df467",
+          "target": "https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder",
+          "source_sha256": "dd96403a50debb98d9da3c1365afe33a9c865dc445e25c954a605bd621f11209",
           "widened": false,
           "excerpts": [
             {
@@ -7727,7 +7727,7 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-functional-matching-normal-form",
+          "target": "https://kbr.dev/noemesis/#lean-functional-matching-normal-form",
           "field": "record"
         },
         {
@@ -7738,7 +7738,7 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-functional-matching-normal-form",
+          "target": "https://kbr.dev/noemesis/#lean-functional-matching-normal-form",
           "source_sha256": "6e52d14d6c60dd38cc4e936a18a0caa8bad69aca978bd7f5cce170d9242b10b1",
           "widened": false,
           "excerpts": [
@@ -7772,7 +7772,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-block-degree",
+          "target": "https://kbr.dev/noemesis/#lean-fresh-ENS-block-degree",
           "field": "record"
         },
         {
@@ -7783,8 +7783,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-block-degree",
-          "source_sha256": "012b95d746b9ae44bbd0f91c280003c0a59283ec57f7e3dd413792c17527aa01",
+          "target": "https://kbr.dev/noemesis/#lean-fresh-ENS-block-degree",
+          "source_sha256": "5734d5e747ded570973f91b9f265c9e95411c66491919a1c44213a25e3732f95",
           "widened": false,
           "excerpts": [
             {
@@ -7827,7 +7827,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-scalar-cleanup",
+          "target": "https://kbr.dev/noemesis/#lean-fresh-ENS-scalar-cleanup",
           "field": "record"
         },
         {
@@ -7838,8 +7838,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-scalar-cleanup",
-          "source_sha256": "f077bac8887c288388539b9418299671d3c98e3ab42377e718c7d114967fb144",
+          "target": "https://kbr.dev/noemesis/#lean-fresh-ENS-scalar-cleanup",
+          "source_sha256": "6d4263ea8bd2c82484a00358eeb39450d61a5146670ce8e328fc180e30a1c253",
           "widened": false,
           "excerpts": [
             {
@@ -7882,7 +7882,7 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-polynomial-bridge",
+          "target": "https://kbr.dev/noemesis/#lean-finite-affine-map-polynomial-bridge",
           "field": "record"
         },
         {
@@ -7893,8 +7893,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-polynomial-bridge",
-          "source_sha256": "5cb71fae7ebc31b27a15746de3781e9fd3f0649c506425ddf7f60dac47a28aa5",
+          "target": "https://kbr.dev/noemesis/#lean-finite-affine-map-polynomial-bridge",
+          "source_sha256": "471611dd23ada951b5eb3f629089179bc5d06800bf63b53e3b6e9465e2c47511",
           "widened": false,
           "excerpts": [
             {
@@ -7922,7 +7922,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-low-rank-ENS-specialization",
+          "target": "https://kbr.dev/noemesis/#lean-low-rank-ENS-specialization",
           "field": "record"
         },
         {
@@ -7933,8 +7933,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-low-rank-ENS-specialization",
-          "source_sha256": "60ce4bd3b732f8635256cbae0597ef1a50795edff469d5c04e2497be828c40d5",
+          "target": "https://kbr.dev/noemesis/#lean-low-rank-ENS-specialization",
+          "source_sha256": "169d8cf3e67853efb3e1adbb14127b2092e927cc8c09597c3c42b080d71a0ce2",
           "widened": false,
           "excerpts": [
             {
@@ -7977,7 +7977,7 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-span-witnesses",
+          "target": "https://kbr.dev/noemesis/#lean-finite-affine-map-span-witnesses",
           "field": "record"
         },
         {
@@ -7988,8 +7988,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-span-witnesses",
-          "source_sha256": "b3f0385e7ca61edabd756a75e97f0b0783467160d3720ff7bc6db55bb267f84f",
+          "target": "https://kbr.dev/noemesis/#lean-finite-affine-map-span-witnesses",
+          "source_sha256": "067d64f004e90caa8d9eec9afa31c6dce317c9a684d20bce3bc437f71c9da2a9",
           "widened": false,
           "excerpts": [
             {
@@ -8022,7 +8022,7 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal",
+          "target": "https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal",
           "field": "record"
         },
         {
@@ -8033,8 +8033,8 @@
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal",
-          "source_sha256": "3d5ecb90434011f963af8b99f1f92ee66267483f4237af2c2766d438d7faa716",
+          "target": "https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal",
+          "source_sha256": "e6dd4eef9d631c11b6304133b5c67c9da6d9541fdc035686f8fba07904801716",
           "widened": false,
           "excerpts": [
             {

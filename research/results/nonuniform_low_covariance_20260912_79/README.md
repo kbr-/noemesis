@@ -1,6 +1,6 @@
 # A rank-two design and its logarithmic collision attack
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-low-covariance-collision-prototype)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-low-covariance-collision-prototype)
 contains the complete construction, query proof, degree accounting, and scope.
 
 Over F2, a one-collision mean vector can be corrected to a quadratic

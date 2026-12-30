@@ -1,6 +1,6 @@
 # An explicit prime-field affine-disequality calculus
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-prime-disequality-clause-simulation)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-prime-disequality-clause-simulation)
 defines the calculus and proves its complete forward simulation and working
 bit-PHP size bound. Its lines are disjunctions of affine disequalities. Rules
 are valid on the full prime field, and Boolean domains are explicit initial

@@ -11,7 +11,7 @@ Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Scope: claims.PerOrderMinimumDirect
 Claim file: claims/PerOrderMinimumDirect.lean
 Claim: lem:per-order-all-dimension-minimum (part (ii), the paper's digit argument; and the extremal orders)
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-all-dimension-minimum
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-all-dimension-minimum
 Scope: For n, k ≥ 1, with h(m) = 2⌊m/2^n⌋ + s₂(m mod 2^n) (so Φ(n,k,ℓ) + h(k−ℓ−1) = n + 2(k−1)):
 the largest value of h on 0 ≤ m ≤ k − 1 is n + 2(k−1) − D(n,k), where D = degreeMin is the closed form;
 hence min_{ℓ<k} Φ(n,k,ℓ) = D(n,k), proved by the digit argument of the preprint (largest digit sum up

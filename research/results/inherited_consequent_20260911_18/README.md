@@ -1,6 +1,6 @@
 # Inherited consequent families and positive zero replay
 
-11 September 2026. The [full notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-inherited-consequents)
+11 September 2026. The [full notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-inherited-consequents)
 proves the live-forest invariant, positive-boundary zero replay, and inherited
 PC transfer with mode-dependent degree charges. Essential argument and MOD
 families remain an open obligation.

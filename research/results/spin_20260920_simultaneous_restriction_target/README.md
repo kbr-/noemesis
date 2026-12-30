@@ -1,6 +1,6 @@
 # Literal naming and the actual source-feasibility obligation
 
-The [notebook review](https://kbr.is-a.dev/math-research/#entry-2026-09-20-literal-naming-source-review)
+The [notebook review](https://kbr.dev/noemesis/#entry-2026-09-20-literal-naming-source-review)
 records the exact costed equivalence after naming old bits, and proves that the
 E=D-L core still extends when literal names are substituted away before the
 original completion and restored afterward.

@@ -11,7 +11,7 @@
         "id": "cor:complementary-parent-target-collapse",
         "summary": "For any old binary Boolean system Gamma, r>=1 and h>=2, retain complete accuracy-h bottom blocks on (1+y_i,1+x) and (1+y_i,x), with genuine products P_i,R_i and retained base Gamma_0. For the parent tuples G_+=(y_i+P_i) and G_-=(y_i+R_i), any old Q in both degree-C NS consequence spaces of Gamma_0+G_+ and Gamma_0+G_-, C>=2h+1, is an old Gamma consequence through C+1; likewise for PC. A coherent constant bottom map sends the products to y_i x and y_i(1+x), and selector multiplication glues the two proofs. Nevertheless selecting input one in both parents gives weighted companion normalization with W=y_1 through degree five, conditional on old survival, and full original replay at D>=B+1, B>=max(old width,2h^2+3h). The universal common-target demand fails; no general companion-normalization impossibility or Frege lower bound is asserted.",
         "assessment": "Working application of the recorded selector case split with an explicit genuine two-level source realization. The sole medium reviewer passed the complete degrees, positive control, nonvacuity and title scope. The displayed C threshold is conservative. The result does not claim every small proof contains this fragment or exclude proof-specific common targets.",
-        "record": "[Pivot mixture test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-pivot-mixture-test)",
+        "record": "[Pivot mixture test](https://kbr.dev/noemesis/#entry-2026-10-11-pivot-mixture-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

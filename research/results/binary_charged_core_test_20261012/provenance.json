@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_charged_core_test_20261012/claim-spec.json",
-      "bytes": 3255,
-      "sha256": "960194bd7e22504471d32c932ff64af8f134cc3eaadc882559e942cee7d5873b"
+      "bytes": 3245,
+      "sha256": "609ad0d580a03682d67bb8d852b2daa435a2b6f97641edb1e4c80fd6aa415ba2"
     },
     {
       "path": "research/results/binary_charged_core_test_20261012/entry.html",

@@ -12,11 +12,11 @@
   {
     "original_path": "logs/r16_unit_family_extension_20260915-f0646ce679.output.txt",
     "canonical_path": "results/r16_unit_family_extension_20260915/lean-verification.txt",
-    "sha256": "2687b1def9add89e5da47341547917a969c0a233c41927ecda6ffa4776a01cf5"
+    "sha256": "47cfce48392e06353244eba92f2bc25bebbbecc9f6384ebef4965c49d890ec27"
   },
   {
     "original_path": "logs/r16_unit_family_extension_20260915-56dff24a2e.output.txt",
     "canonical_path": "results/r16_unit_family_extension_20260915/original-wrapper-verification.txt",
-    "sha256": "42d446c74e2f81eeedc3be70d3f3b6ed09ca1d429b0168edb570fa490a83bbdb"
+    "sha256": "ddae370a42309791ff19a29fb34736a63ea9ab7e2161f279a7b5ad338d27c55a"
   }
 ]

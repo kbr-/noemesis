@@ -1,6 +1,6 @@
 # Affine freezing of column occupancies
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-column-statistic-freezing)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-column-statistic-freezing)
 contains the full projection, original-degree image proofs, statistic-package
 elimination theorem, joint-design corollary, and precise remaining scope.
 

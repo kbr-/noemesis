@@ -1,6 +1,6 @@
 # Nonzero weighted-port reuse audit
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-weighted-mixed-port-reuse)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-weighted-mixed-port-reuse)
 records the complete mask identity, actual tautology-frame coefficients,
 ordinary NS degree budget, and unchanged global obligation.
 

@@ -1,7 +1,7 @@
 # Empty-aware bipartite switching: exact encoding controls
 
 The full proof and its scoped all-prime source consequence are in the notebook
-[entry](https://kbr.is-a.dev/math-research/#entry-2026-09-21-empty-aware-bipartite-switching).
+[entry](https://kbr.dev/noemesis/#entry-2026-09-21-empty-aware-bipartite-switching).
 This report checks finite encoding/decoding instances, not the asymptotic bound.
 
 Reproduce from the repository root, with a fresh report path:

@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "research/results/binary_incoming_weight_20261015/claim-report.json",
-      "bytes": 7240,
-      "sha256": "b6b9756a35201c838b3ec1d1f0ba0bb599b10a8003b3f6d1b33b193aa1b9dc3f"
+      "bytes": 7235,
+      "sha256": "8c2c2095fd99b7587e457a96dc994b0b28981c89e4d9af3ec0cdfe222ebbbd9e"
     },
     {
       "path": "research/results/binary_incoming_weight_20261015/claim-request.json",
-      "bytes": 39159,
-      "sha256": "6c73fef61603bc86ed2355dac9fcd2ca907b1cb6258afb1622bfdf86106922ea"
+      "bytes": 39029,
+      "sha256": "c62a7523afef2f3aa9fd29a61ff208fc92e8b76e23c160ff4d18896c1f59de32"
     },
     {
       "path": "research/results/binary_incoming_weight_20261015/claim-spec.json",
-      "bytes": 5743,
-      "sha256": "abae4e1c4c355e3956d15cac52a0b132f5cc5f1d231e30ea12b8c60a03dc1808"
+      "bytes": 5733,
+      "sha256": "411564f424c385882081f81f8756831aff7cdae2ce014a40c258e4a4cbd7855b"
     },
     {
       "path": "research/results/binary_incoming_weight_20261015/dependency-affine.html",

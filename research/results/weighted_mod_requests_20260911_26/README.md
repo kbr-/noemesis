@@ -1,7 +1,7 @@
 # Fresh MOD frontiers under disjunction input assumptions
 
 Recorded 11 September 2026. The conditional theorem, exact MP identities, and
-scope are in [the notebook](https://kbr-.github.io/math-research/#entry-2026-09-11-mod-frontier-replay).
+scope are in [the notebook](https://kbr-.github.io/noemesis/#entry-2026-09-11-mod-frontier-replay).
 This is an application of earlier zero-replay results. Global integration of
 the additional private roots has not been proved.
 

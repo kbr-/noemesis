@@ -1,6 +1,6 @@
 # Correlated literal-copy control
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-correlated-copy-moment-control)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-correlated-copy-moment-control)
 contains the complete source, original-cost ledger, scalar-component
 contradiction, and correlated pullback.
 

@@ -11,7 +11,7 @@
         "id": "lem:marked-filtration-descent",
         "summary": "Over any field, a finite paid source representation E_0 injects into ... into E_B with nonzero mark u in E_0, compatible commuting variable maps E_b->E_(b+1), and original source generators killing u, equipped with a finite increasing auxiliary filtration preserved by all actions and strict for degree inclusions, yields a source-compatible marked cyclic representation on one auxiliary associated-graded component at the same cutoff B. Take the first filtration index containing u; strictness preserves its nonzero graded image and injective degree maps, so the terminal evaluation kernel is a proper PC pseudoideal containing the source. Thus fixed diagonal components lacking any joint cyclic witness cannot gain one via such strict triangular corrections. This is necessary only: no converse lifting, automatic strictness, or general nilpotent obstruction is asserted.",
         "assessment": "Working elementary strict-filtration argument with complete PC cancellation/reset verification. An exhaustive binary two-component control checks four off-diagonal pairs, two commuting pairs and 16 vectors. No lower-bound or independent novelty claim.",
-        "record": "[Triangular correction test](https://kbr.is-a.dev/math-research/#entry-2026-10-10-triangular-correction-test)",
+        "record": "[Triangular correction test](https://kbr.dev/noemesis/#entry-2026-10-10-triangular-correction-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "lem:source-compatible-cover",
         "summary": "Over any field, a fixed normalized vector observation Lambda on V_D admits an inclusion-injective finite horizon cover with compatible paid variable actions, a marked unit and vanishing supplied source generators iff Lambda annihilates C_D. Every cover restricts to a cyclic cover. Minimum terminal dimension is min dim(V_D/I) over degree-D pseudoideals containing the source and contained in ker Lambda; it is between the horizon birth sum and dim(V_D/C_D).",
         "assessment": "Elementary quotient characterization applying the recorded horizon and PC closure results. Hidden states avoid requiring ker Lambda itself to be PC-closed. No small source-dependent cover or qualifying observation is constructed. The normalized Boolean-only control attains the exponential birth bound; the degree-two path NS design admits no compatible cover of any dimension.",
-        "record": "[Source-compatible covers](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-compatible-covers)",
+        "record": "[Source-compatible covers](https://kbr.dev/noemesis/#entry-2026-10-09-source-compatible-covers)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "prop:boolean-face-conjugation",
         "summary": "For the full Boolean algebra on m>=1 fresh bits over F2, coefficient dual basis e_H, actual multiplication M_i e_H=1_(i in H)(e_H+e_(H-i)), and D_i e_H=1_(i in H)e_H, the incidence map Z e_H=sum_(S subset H)e_S satisfies Z^2=I, (Z-I)^2=0, M_i=Z D_i Z, and is the unique invertible binary intertwiner for these labelled actions. Strict subface operators form a nilpotent ideal of index at most m+1. The transpose sends r_S to r_S product_(j notin S)(1+r_j), of exact multilinear degree m; in particular (Z lambda)(1)=lambda(product_j(1+r_j)). On the complete accuracy-m unit-input block, every normalized full Boolean source annihilator is therefore sent to zero on the unchanged unit. This controls that active correction, not coordinate changes with transported tests or all nilpotent lifting methods.",
         "assessment": "Working classical incidence-transform calculation and source-normalization calibration. Native GAP checks all multiplication basis columns for m1..4 and evaluates every transpose selector. The source control is satisfiable; no source hardness or Frege advance is asserted.",
-        "record": "[Nilpotent face test](https://kbr.is-a.dev/math-research/#entry-2026-10-10-nilpotent-face-test)",
+        "record": "[Nilpotent face test](https://kbr.dev/noemesis/#entry-2026-10-10-nilpotent-face-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

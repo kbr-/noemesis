@@ -1,10 +1,10 @@
 {
   "source": {
-    "record": "[Hankel Gegenbauer p-adic](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-hankel-gegenbauer-padic)",
+    "record": "[Hankel Gegenbauer p-adic](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-hankel-gegenbauer-padic)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-hankel-gegenbauer-padic",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20261009-kej/gegenbauer-topterm-200.txt",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20261009-kej/gegenbauer-adversarial.txt"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-09-cube-hankel-gegenbauer-padic",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20261009-kej/gegenbauer-topterm-200.txt",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20261009-kej/gegenbauer-adversarial.txt"
     ],
     "label": "Hankel Gegenbauer p-adic"
   },

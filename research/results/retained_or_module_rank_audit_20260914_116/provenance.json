@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/retained_or_module_rank_audit_20260914_116/README.md",
-      "bytes": 2104,
-      "sha256": "fb43f50b8241d9d8f118f6e960351d814be206bc8702c37ae27de517e6f90af6"
+      "bytes": 2094,
+      "sha256": "e5752b1d1d4e859330679a3fa25aaf3e9f494e07c2799417c97b49eb36678624"
     },
     {
       "path": "research/results/selector_all_order_realization_20260914_115/code-and-cut-certificates.jsonl",
@@ -14,7 +14,7 @@
     {
       "path": "research/results/selector_all_order_realization_20260914_115/provenance.json",
       "bytes": 884,
-      "sha256": "a1928f8f2977bd02d191e97e366f97bc74395d0d588c9cba58420b14a1a07be1"
+      "sha256": "19f2f13868fc36c86cee43206ff9e04419cb319b739997aead8674549368dd18"
     },
     {
       "path": "research/tools/check_all_order_selector_codes.cpp",

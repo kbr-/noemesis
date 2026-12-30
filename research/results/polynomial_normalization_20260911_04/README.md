@@ -3,7 +3,7 @@
 Research date: 11 September 2026. Timing session:
 `polynomial_normalization_20260911_04`.
 The full statements, proofs, scope, and timing table are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-polynomial-normalization).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-polynomial-normalization).
 
 ## Results and evidence
 

@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/binary_adaptive_profile_20261009/claim-spec.json",
-      "bytes": 3073,
-      "sha256": "91643ba9e5d35fdaeef05fbf3657236c6983b25c332e4a716a75cb3766b0db5b"
+      "bytes": 3063,
+      "sha256": "57427d005c939d1997a3eb83d94ba2db74eb810d13063d3f568885cdc711ac92"
     },
     {
       "path": "research/results/binary_adaptive_profile_20261009/entry.html",
-      "bytes": 12502,
-      "sha256": "e67a9587ff83937c0d10e62b20dc4b6eee0082013ff11115c6805f77fd5f0fbd"
+      "bytes": 12497,
+      "sha256": "9a8a35b2aed02dbbe8ce46f72b8dba95496023c9d7975e8deaf39e68fb2376f6"
     },
     {
       "path": "research/results/binary_adaptive_profile_20261009/review.txt",

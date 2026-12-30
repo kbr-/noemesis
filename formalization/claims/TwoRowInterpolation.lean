@@ -1,6 +1,6 @@
 /-
 Claim: lem:two-functional-row-state-interpolation
-Source: https://kbr.is-a.dev/math-research/#lean-two-functional-row-interpolation
+Source: https://kbr.dev/noemesis/#lean-two-functional-row-interpolation
 Scope: Ordinary degree-complete bilinear state interpolation for two binary functional rows, without cross-row collision axioms, through max(original degree,2).
 Declarations: MathResearch.PolynomialCalculus.twoRow_interpolation
 -/

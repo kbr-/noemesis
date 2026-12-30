@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Septenary kernel and elliptic repair](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-septenary-repair)",
+    "record": "[Septenary kernel and elliptic repair](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-septenary-repair)",
     "label": "Septenary kernel and elliptic repair",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-septenary-repair",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-septenary-repair",
       "results/bmd-eight-septenary-variation-20261006/boundary-kernel.txt",
       "results/bmd-eight-septenary-variation-20261006/rank-identity.txt",
       "results/bmd-eight-septenary-variation-20261006/uniform-variation.txt",
@@ -104,7 +104,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-residual-primes",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-residual-primes",
           "results/bmd-eight-small-prime-source-20261006/profiles.txt",
           "results/bmd-eight-small-prime-source-20261006/matrices-p7.sing",
           "results/bmd-eight-small-prime-source-20261006/matrices-p11.sing",
@@ -129,7 +129,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-residual-primes",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-residual-primes",
           "results/bmd-eight-small-prime-source-20261006/profiles.txt",
           "results/bmd-eight-small-prime-source-20261006/matrices-p7.sing",
           "results/bmd-eight-small-prime-source-20261006/matrices-p11.sing",
@@ -154,7 +154,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-residual-primes",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-residual-primes",
           "results/bmd-eight-small-prime-source-20261006/profiles.txt",
           "results/bmd-eight-small-prime-source-20261006/matrices-p7.sing",
           "results/bmd-eight-small-prime-source-20261006/matrices-p11.sing",
@@ -179,7 +179,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
           "results/bmd-eight-unshifted-source-20261006/control.txt",
           "results/bmd-eight-unshifted-source-20261006/review.txt"
         ],

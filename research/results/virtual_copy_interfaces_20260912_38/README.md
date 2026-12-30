@@ -1,6 +1,6 @@
 # Copy agreement from conditional value interfaces
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-virtual-copy-interfaces)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-virtual-copy-interfaces)
 contains the full local theorem and conditional structural induction.
 The uniform bound is max(A*, U*+L, 2L). Completed input-equality polynomials are
 multiplied using PC reuse, so their proof cost is not increased at each connective.

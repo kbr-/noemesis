@@ -1,6 +1,6 @@
 # Affine defining extensions and the ordinary-degree audit
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-affine-extension-audit)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-affine-extension-audit)
 contains the full comparison arguments, explicit ENS product certificate,
 characteristic-sensitive aggregate control, and unresolved simulation question.
 This cycle follows the user's strategic question about PHP; it does not switch

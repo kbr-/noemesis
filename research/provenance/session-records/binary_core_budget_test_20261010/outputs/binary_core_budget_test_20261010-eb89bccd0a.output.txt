@@ -17,7 +17,7 @@ FAIL: test_default_display_surfaces_historical_elimination_without_changing_tsv 
 Traceback (most recent call last):
   File "/home/kbr/dev/math-auxiliary/tools/tests/test_claim_registry.py", line 383, in test_default_display_surfaces_historical_elimination_without_changing_tsv
     self.assertIn('historical:thm:one-elimination', display)
-AssertionError: 'historical:thm:one-elimination' not found in 'lem:partial\n  One-block additive elimination of fresh coefficients.\n  Assessment: Partial Lean scope; stronger hypotheses only\n  Formalization classification: unknown (see assessment)\n  Source: https://kbr.is-a.dev/math-research/#proof\n1 of 1 matches; 0 omitted. Use --show LABEL for full metadata; ellipses mark shortened text.\n'
+AssertionError: 'historical:thm:one-elimination' not found in 'lem:partial\n  One-block additive elimination of fresh coefficients.\n  Assessment: Partial Lean scope; stronger hypotheses only\n  Formalization classification: unknown (see assessment)\n  Source: https://kbr.dev/noemesis/#proof\n1 of 1 matches; 0 omitted. Use --show LABEL for full metadata; ellipses mark shortened text.\n'
 
 ----------------------------------------------------------------------
 Ran 1 test in 0.103s

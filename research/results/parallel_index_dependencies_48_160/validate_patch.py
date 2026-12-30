@@ -10,7 +10,7 @@ wrong='lem:strict-level-axiom-input-certificates::corrects::obs:proper-or-subgro
 old=next(e for e in patches[0]['edges'] if e['id']==wrong)
 correct=[]
 for t in ['cor:negative-leaf-proper-pruning','cor:all-axiom-boundary-proper-pruning']:
- e=copy.deepcopy(old);e['target']['id']=t;e['id']=e['source']['id']+'::corrects::'+t;e['scope']='Supplies the strict-support certificates missing from the original automatic application, preserving the corrected asymptotic result; the valid same-level obstruction audit is not retracted.';e['evidence']=['https://kbr.is-a.dev/math-research/#levels-leaf-pruning','https://kbr.is-a.dev/math-research/#levels-positive-support','https://kbr.is-a.dev/math-research/#levels-negative-support'];correct.append(e)
+ e=copy.deepcopy(old);e['target']['id']=t;e['id']=e['source']['id']+'::corrects::'+t;e['scope']='Supplies the strict-support certificates missing from the original automatic application, preserving the corrected asymptotic result; the valid same-level obstruction audit is not retracted.';e['evidence']=['https://kbr.dev/noemesis/#levels-leaf-pruning','https://kbr.dev/noemesis/#levels-positive-support','https://kbr.dev/noemesis/#levels-negative-support'];correct.append(e)
 amend={'remove_proposed_edge_ids':[wrong],'add_edges':correct,'reason':'Repair corrects the faulty automatic applications, not the valid audit that identified their gap. Supersedes only that relation in immutable patch.json.'}
 (P/'patch_review_amendment.json').write_text(json.dumps(amend,indent=2)+'\n')
 d=load();existing={e['id']:e for e in d['relationships']};conflicts=[];edges=[e for p in patches for e in p['edges'] if e['id']!=wrong]+correct

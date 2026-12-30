@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_coset_invariant_test_20261012/claim-spec.json",
-      "bytes": 2763,
-      "sha256": "d454d5f30aedfa651ed56d6830804940507a41eabc1ace294375fc43f6a121a1"
+      "bytes": 2753,
+      "sha256": "4ebecea3b397036f9fc23515e780d6c7e32e87b32f117bb93c409f7dbd1d7ccf"
     },
     {
       "path": "research/results/binary_coset_invariant_test_20261012/entry.html",

@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/bmd-adjacent-branch-units-20261006/claim-spec.json",
-      "bytes": 3780,
-      "sha256": "6060177eb431ebc08e8ae2e1ca79447cab25deb997a185a8f350b5184e2ff773"
+      "bytes": 3760,
+      "sha256": "726632ebb4746ffe8bb2ecbe8e0bd27aadb42a5f630b78e232a6f62e09d804fb"
     },
     {
       "path": "research/results/bmd-adjacent-branch-units-20261006/control.txt",

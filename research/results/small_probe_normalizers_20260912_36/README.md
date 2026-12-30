@@ -1,7 +1,7 @@
 # Small probes and the pebbling antichain obstruction
 
 Full statements, proofs, and scope are in the
-[12 September notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-small-probe-normalizers).
+[12 September notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-small-probe-normalizers).
 This extends the existing weighted-refutation and factor-packing mechanisms.
 It does not establish a PHP elimination theorem or convert PC witnesses into NS.
 

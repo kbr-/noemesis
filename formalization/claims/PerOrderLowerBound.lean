@@ -1,6 +1,6 @@
 /-
 Claim: thm:per-order-value-all-dimensions (lower half)
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-value-all-dimensions
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-value-all-dimensions
 Scope: Over F_2 with a finite variable type σ of cardinality n ≥ 1: for all 0 ≤ ℓ < k, every P with
 Hasse multiplicity ≥ k at every nonzero point of F_2^σ and multiplicity exactly ℓ at the origin has
 total degree ≥ n + 2ℓ + Σ_{j<n} ⌊(k−ℓ−1)/2^j⌋. The proof is the notebook's: the series w = P(xhat(y)) has

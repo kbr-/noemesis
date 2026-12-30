@@ -1,6 +1,6 @@
 # Hole-only rule: counterexample to the adaptive rule and round-trip tests
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-bipartite-theorem) records
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-bipartite-theorem) records
 the results.
 
 - `adaptive_counterexample.json`: `python3 research/tools/check_adaptive_rule_counterexample.py --L 4

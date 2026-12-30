@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/binary_pivot_frame_test_20261012/claim-spec.json",
-      "bytes": 4471,
-      "sha256": "644b0a9a72dc16db7e90bc5832b513ea75905ce87a6a216b081460ac082bebc5"
+      "bytes": 4461,
+      "sha256": "0c4fa7f8f11dbf3e5c9343ee58db4021fbd2a422d79a3f5a437d9a19d531233d"
     },
     {
       "path": "research/results/binary_pivot_frame_test_20261012/entry.html",
-      "bytes": 17833,
-      "sha256": "a77de29819ba4235986dfcce69ee6b2a556f57bf19cd2dffa513683b859c925e"
+      "bytes": 17823,
+      "sha256": "2d75f1421a53bd2b724472fee34a8c59b0c9b5916445df8e413c6289c58e96c5"
     },
     {
       "path": "research/results/binary_pivot_frame_test_20261012/review.md",

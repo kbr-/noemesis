@@ -1,6 +1,6 @@
 # Occurrence-separated MP interfaces
 
-11 September 2026. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-occurrence-mp-interfaces)
+11 September 2026. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-occurrence-mp-interfaces)
 contains the full occurrence-copy leaf construction, freshness argument, and
 subtree-local PC transfer. The remaining proper family is not eliminated.
 

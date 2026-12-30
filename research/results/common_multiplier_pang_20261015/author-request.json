@@ -11,7 +11,7 @@
         "id": "lem:coordinate-radical-realization",
         "summary": "For any finite-dimensional linear T:U->W over any field, choose independent rows ell_1..ell_r spanning its row space. For every s>=2, sum_j product_a ell_j(u_a) is a symmetric s-linear form with radical ker T. In particular R^T R for the surjective row-basis map R has exactly that kernel, over the original field. Over F_p, s=p realizes diagonal observation via coordinate products; no native polynomial product or old functional is asserted. Every subspace can occur as such a radical, so unrestricted auxiliary scalarization imposes no additional selection constraint.",
         "assessment": "Working elementary row-basis construction and representation limit, passed by the sole fresh-context medium reviewer after explicit rank-zero normalization. Not a new rank bound or novelty claim.",
-        "record": "[Pang observation calibration](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-pang-observation-calibration)",
+        "record": "[Pang observation calibration](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-pang-observation-calibration)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "cor:pang-observation-calibration",
         "summary": "Under Pang v1 Theorem4.3's Boolean F_p setup, proper C_D, S fixed degree<=d families, 1<=d<=K<=n,t>=1, Delta=(p-1)dt and Delta+K+d<=D, choose approximators with error ranks <=H(1-eta)^t, eta=(1-1/p)N_n(K-d)/N_n(K), H=dim V_K/(C_D intersect V_K). After adaptive choices, an auxiliary base-field bilinear form and a p-linear observation realization have radical exactly the stacked error kernel on that quotient. S(1-eta)^t<1 gives the original surviving multilinear multiplier. The original simulation separately pays K+max(2Delta+2d,Delta+w)<=D. The established binary leveled choice order and constructive error-correcting-pair observable kernel are preserved. The preceding full-space native moment theorem uses the sufficient reserve Delta+d+pK<=D, not implied by the original selection cutoff. No contraction rate, decoder or source lower bound is improved.",
         "assessment": "Working matched representation calibration passed by the sole fresh-context medium reviewer and correction check; primary recurrence and constructive coding estimates retained as dependencies. Nonvacuity is selection-only, and the native reserve is sufficient rather than necessary.",
-        "record": "[Pang observation calibration](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-pang-observation-calibration)",
+        "record": "[Pang observation calibration](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-pang-observation-calibration)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,7 +159,7 @@
         "id": "thm:diagonal-observation-principle",
         "summary": "For finite F_p-spaces U,V, nonzero v0 in V and fixed symmetric p-linear beta_i:U^p->V, let d_i(u)=beta_i(u,...,u), which is F_p-linear, and C=intersection ker d_i. If beta_i(C,U,...,U)=0 for all i, a generic scalar form lambda(sum t_i beta_i) has radical exactly C after scalar extension. Over every finite extension of size>2r+1, r=rank stacked d_i, some coefficients and lambda(v0)=1 retain that radical. A finite fixed family shares lambda over size>1+2sum r_a. Independent bounds rank d_i<=R_i with sum R_i<dim U-dim L0, L0<=C, give a base-field vector in C outside L0. The previously proved paid-PC moment theorem follows at b+e+pK<=D; no abstract filtration cost or rank contraction is automatic.",
         "assessment": "Working structural extension of the common-moment theorem, passed by the sole fresh-context medium reviewer. The diagonal-to-radical condition is checked in each native algebra; a scalar symmetric-form control shows it cannot be omitted.",
-        "record": "[Ordinary restriction moments](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-ordinary-restriction-moments)",
+        "record": "[Ordinary restriction moments](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-ordinary-restriction-moments)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -233,7 +233,7 @@
         "id": "lem:common-moment-adjoint",
         "summary": "For proper binary Boolean degree-D pseudoideal J, nonzero binary S<=Q_s, actual fixed binary errors E_i of degree<=e>=1, L=s+e and 2L<=D, T:S->Q_L^r, f->([E_i f]), admits one normalized old annihilator mu over a finite extension, nonsingular on Q_L,S,kerT. The shared input/output moment pairing gives Tdagger y=Pi_S(sum E_i y_i), with Pi determined by mu(f Pi v)=mu(fv), all tested products through2L. Thus Tdagger returns degree<=s and rank(T Tdagger)=rankT. A field larger than1+dimQ_L+dimS+dimkerT suffices. For S=[wU], w degree b and U binary linear through k, reserve2(b+k+e)<=D recovers each nonzero adjoint output as wq, q in extended U of degree<=k. Spaces/map are fixed before mu; no contraction, inverse-source theorem, uniformity for mu-dependent maps, or legal coefficient-map claim.",
         "assessment": "Working explicit composition of the scalar finite-family pairing theorem with actual multiplier tuples and old-weight recovery. Reviewed after clarifying linear U and fixed-before-mu data. Native GAP verifies64 one-bit tuple maps,16 nonzero kernel restrictions, and opposite-Gram/singular-moment controls.",
-        "record": "[Common error adjoint](https://kbr.is-a.dev/math-research/#entry-2026-10-10-common-error-adjoint)",
+        "record": "[Common error adjoint](https://kbr.dev/noemesis/#entry-2026-10-10-common-error-adjoint)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -309,13 +309,13 @@
         "id": "thm:binary-approximator-rank",
         "summary": "Over F_2: for 1 <= d <= K <= n, t >= 1, dt + K + d <= D and any family g_1..g_s of degree <= d there is P = prod_{j<=t}(1 + q_j), q_j in span{g_i}, with c_P(K) <= h_K (1 - N_n(K-d)/(2 N_n(K)))^t, h_K = dim V_K/(C_D ∩ V_K), n the free dimension.",
         "assessment": "Working self-contained proof; it is the first part of Theorem 4.3 of arXiv:2610.00837v1 at p = 2 with the free dimension. Passed by the sole medium reviewer as a proof.",
-        "record": "[Statements and proofs](https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank)",
+        "record": "[Statements and proofs](https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
             "results/near-half-binary-rank-20261009/review.txt"
           ],
           "artifacts": []
@@ -329,7 +329,7 @@
           "novelty": "known",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
             "results/near-half-binary-rank-20261009/review.txt"
           ],
           "next_action": null
@@ -340,7 +340,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
             "results/near-half-binary-rank-20261009/review.txt"
           ],
           "next_action": null
@@ -349,7 +349,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
             "results/near-half-binary-rank-20261009/review.txt"
           ],
           "next_action": null
@@ -358,7 +358,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
             "results/near-half-binary-rank-20261009/review.txt"
           ],
           "next_action": null
@@ -367,7 +367,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
             "results/near-half-binary-rank-20261009/review.txt"
           ],
           "next_action": null
@@ -376,7 +376,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Level-size transfer entry: new relationship with thm:level-size-degree-transfer. Engine colon families entry: new relationship with lem:engine-colon-families. Plateau between cubes entry: new relationship with lem:derived-affine-dimension. Rank theorem comparison entry: new relationship with cor:weighted-binary-approximation. Rank engine records entry: new relationship with lem:leveled-common-multiplier. Pang observation calibration: new relationship with cor:pang-observation-calibration.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-binary-approximator-rank",
             "results/near-half-binary-rank-20261009/review.txt"
           ],
           "next_action": null
@@ -388,13 +388,13 @@
         "id": "lem:leveled-common-multiplier",
         "summary": "Over F_2 with 1 not in C_D: for families arranged in levels 1..l, S_i families at level i with members of degree <= Delta_{i-1} possibly depending on lower-level approximators, Delta_i = Delta_{i-1} t_i, Delta_{i-1} <= K <= n, Delta_i + K + Delta_{i-1} <= D: if sum_i S_i (1 - eta_K(Delta_{i-1}))^{t_i} < 1 there are approximators with t_i factors and a multilinear f of degree <= K outside C_D with f g P in C_D for all families and members. eta_K(d) = N_n(K-d)/(2 N_n(K)), n the free dimension when the base contains affine equations.",
         "assessment": "Working proof. Stated and reviewed as conditional on Pang, arXiv:2610.00837v1, Theorem 4.3 (first part); that statement is proved at p = 2 with the free dimension as thm:binary-approximator-rank, which discharges the condition (status corrected 11 October 2026). The free-dimension change to the source's Lemma 4.1 is proved in the entry.",
-        "record": "[Statements and proofs](https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer)",
+        "record": "[Statements and proofs](https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
             "results/near-half-depth-transfer-20261009/review.txt"
           ],
           "artifacts": []
@@ -408,7 +408,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
             "results/near-half-depth-transfer-20261009/review.txt"
           ],
           "next_action": null
@@ -419,7 +419,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate. Condition discharged by thm:binary-approximator-rank; the reviewer of the correcting entry read the proof and found no other import.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
             "results/near-half-depth-transfer-20261009/review.txt"
           ],
           "next_action": null
@@ -428,7 +428,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
             "results/near-half-depth-transfer-20261009/review.txt"
           ],
           "next_action": null
@@ -437,7 +437,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
             "results/near-half-depth-transfer-20261009/review.txt"
           ],
           "next_action": null
@@ -446,7 +446,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
             "results/near-half-depth-transfer-20261009/review.txt"
           ],
           "next_action": null
@@ -455,7 +455,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Rank theorem comparison entry: new relationship with cor:weighted-binary-approximation. Pang observation calibration: new relationship with cor:pang-observation-calibration.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-bounded-depth-transfer",
             "results/near-half-depth-transfer-20261009/review.txt"
           ],
           "next_action": null
@@ -467,7 +467,7 @@
         "id": "thm:bilinear-error-recovery",
         "summary": "For finite-dimensional U,V,W,Z, bilinear beta:U x V to W, tester Q:W to Z, clean C<=V and errors E, assume Q beta(U,C)=0, rank beta_e<dim U, ker Q intersect beta(U,e)=0 for every e, and beta_a injective on C for every nonzero a. For y=c+e, any nonzero solution Q beta(a,y)=0 kills e and uniquely recovers c by a second linear system. Standard error-correcting pairs satisfy these conditions when (A*B) perpendicular C, dim A>t, d(B-perp)>t and d(A)+d(C)>n, yielding O(n^3) field operations with bases supplied. Reed-Solomon evaluations work for n>=k+2t.",
         "assessment": "Working self-contained synthesis of the established error-correcting-pair mechanism, passed by the sole medium reviewer; primary Definition 2.1 and Remark 2.2 of Pellikaan 1996 read. No new decoding algorithm claimed; faithful testers alone preserve action ranks.",
-        "record": "[Compatible repair and separation](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-multiplier-separation)",
+        "record": "[Compatible repair and separation](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-multiplier-separation)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -540,7 +540,7 @@
         "id": "thm:common-moment-radical",
         "summary": "For prime p, proper F_p degree-D pseudoideal J containing old Boolean or F_p domain consequences, fixed w of degree<=b, U<=V_K and errors E_i of degree<=e, b+e+pK<=D gives a normalized old annihilator mu and scalar combination E=sum a_i E_i over any finite extension of size>2r+1 such that the symmetric p-linear form mu(w E u_1...u_p) has radical exactly ker(u->([wE_i u])_i), whose rank is r. A finite fixed family shares one mu over size>1+2 sum r_a. The form factors through the forbidden weight kernel and detects useful multipliers; finite specialization preserves flattening rank, not generic diagonal anisotropy. At p2 this is a bilinear form at b+e+2K, not the prior adjoint construction or a new rank deficit.",
         "assessment": "Working weighted-error extension of the recorded Frobenius moment mechanism, passed by the sole fresh-context medium reviewer, with generic p-power independence and finite-minor specialization. All maps fixed before choosing the common functional; no independent selection bound or matched Braun/Pang ledger.",
-        "record": "[Common moment radical](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-common-moment-radical)",
+        "record": "[Common moment radical](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-common-moment-radical)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

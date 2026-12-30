@@ -13,28 +13,28 @@
     },
     {
       "path": "research/results/binary_sparse_source_20261009/claim-refresh-spec.json",
-      "bytes": 3651,
-      "sha256": "411e3e9283b99394f34556d3aca0802f3220f4bac00eb2a5d82f73eb9d67b630"
+      "bytes": 3641,
+      "sha256": "d1d47893bf8dcf7b8b383c9bf1c2fe230442490d0cb36beb44d27fd604d1be63"
     },
     {
       "path": "research/results/binary_sparse_source_20261009/claim-request-refresh.json",
-      "bytes": 7928,
-      "sha256": "673db6402f6392e7fcb9629a76c412b02918543334e5bcae5065243d72c74ea5"
+      "bytes": 7908,
+      "sha256": "860861c0c303143215bffa78addef511541d4a72ea763b14818945ac06c7f9bc"
     },
     {
       "path": "research/results/binary_sparse_source_20261009/claim-request.json",
-      "bytes": 38692,
-      "sha256": "e8c115ffeb8537a0573e5e222b28847726d48923e29dac531d705f4924c5bbf2"
+      "bytes": 38212,
+      "sha256": "b6f0f7e977fddc686fd64d2c005da6c5d83a13d0b34eafa6bdec40e6ab1105fe"
     },
     {
       "path": "research/results/binary_sparse_source_20261009/claim-spec.json",
-      "bytes": 5253,
-      "sha256": "3540b3674a58be30689f38365f9a688941c21046665924298fc9a405dc70d4bc"
+      "bytes": 5243,
+      "sha256": "83724009722aa35919247c69c8174a57a96b45f610524e8eab287a4572416eda"
     },
     {
       "path": "research/results/binary_sparse_source_20261009/entry.html",
-      "bytes": 19327,
-      "sha256": "1e5bb4d7a2056276b9a138f096ce953b2e0ed206783ce9664a7541114ad55f2f"
+      "bytes": 19317,
+      "sha256": "94f9669bdcddd08c9802abbee3bc83e062940a92d2667b43e81e952ad58a5f7b"
     },
     {
       "path": "research/results/binary_sparse_source_20261009/next.html",
@@ -54,7 +54,7 @@
     {
       "path": "research/results/binary_sparse_source_20261009/provenance-precheck.json",
       "bytes": 2471,
-      "sha256": "bfbf9dc3631c66e6d03514c6d1e97df698cda1741ef311f1be2987b3742e6475"
+      "sha256": "3ccee63220fc646b7b19df923f2216e5cf392e3be62f0edabf425f780d5b8792"
     },
     {
       "path": "research/results/binary_sparse_source_20261009/review.txt",

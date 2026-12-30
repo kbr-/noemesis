@@ -127,7 +127,7 @@ class ExcerptTest(unittest.TestCase):
 <article id="entry-2026-09-03"><h3>Later</h3>
 <a href="#target">one</a>
 <a href="https://kbr.dev/noemesis/branches/demo/#%74arget">two</a>
-<a href="https://kbr-.github.io/math-research/branches/demo/#target">three</a>
+<a href="https://kbr-.github.io/noemesis/branches/demo/#target">three</a>
 <a href="research/branches/demo/notebook.html#target">four</a>
 <a href="notebook.html#target">five</a>
 <a href="https://kbr.dev/noemesis/#target">different notebook</a>

@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Confluent half-class reduction](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-confluent-half-class-reduction)",
+    "record": "[Confluent half-class reduction](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-confluent-half-class-reduction)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-confluent-half-class-reduction",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20260929-m/provenance.json"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-confluent-half-class-reduction",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20260929-m/provenance.json"
     ],
     "label": "Confluent half-class reduction"
   },

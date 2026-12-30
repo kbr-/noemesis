@@ -1,7 +1,7 @@
 # Global row projection and pivot-independent normal forms
 
 The complete statements and proofs are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-php-row-projection).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-php-row-projection).
 The affine row quotient appeared earlier in the spread analysis; this cycle
 applies it to full proof/family preprocessing, with exact degree and support rules.
 

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/source_arithmetic_depth_20260912_83/README.md",
-      "bytes": 5943,
-      "sha256": "6536e8b2a6cdef82313f50184dc1a5cebbe16ec61bcfe902d6c6b2193697168a"
+      "bytes": 5938,
+      "sha256": "7640307e2d82e48594378c35a2b8306af9ed7961fdc203d982c1096612c96e6a"
     },
     {
       "path": "research/results/source_arithmetic_depth_20260912_83/degree-mixture-checks.jsonl",
@@ -19,12 +19,12 @@
     {
       "path": "research/results/source_query_scope_20260912_81/provenance.json",
       "bytes": 1198,
-      "sha256": "0de3c0b17ac3cc467cc95d2c20ab0639dbd804812abb26f3d09ce5fd13b5e1c3"
+      "sha256": "d1e765ca504060975872fc3699ddd677d67ad463881cd12e0846cf75d6f6529d"
     },
     {
       "path": "research/results/succinct_covariance_probe_20260912_82/provenance.json",
       "bytes": 1303,
-      "sha256": "17ad64681df0ede8a57cbe89d3dc70c08910b1d1f66dfb04cc91a541e4947170"
+      "sha256": "b2db14a66f587e87dc345bc05dd13ba52b5f45a5a464f6dbd284dd6b910a8c98"
     },
     {
       "path": "research/tools/check_degree_mixture_generator.cpp",

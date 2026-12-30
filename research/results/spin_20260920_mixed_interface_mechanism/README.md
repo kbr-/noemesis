@@ -1,7 +1,7 @@
 # Mixed-interface certificate controls
 
 These exact binary ordinary-NS certificates check the hand construction in
-[`mixed-polarization-helper-certificates`](https://kbr.is-a.dev/math-research/#mixed-polarization-helper-certificates).
+[`mixed-polarization-helper-certificates`](https://kbr.dev/noemesis/#mixed-polarization-helper-certificates).
 They do not compute least proof degrees or establish a general conservativity theorem.
 The rank-three retained degree lower bound is reused from the earlier archived matrices.
 

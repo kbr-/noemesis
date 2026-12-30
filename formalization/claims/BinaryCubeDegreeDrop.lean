@@ -1,6 +1,6 @@
 /-
 Claim: lem:binary-cube-degree-drop
-Source: https://kbr.is-a.dev/math-research/#lean-binary-cube-degree-drop
+Source: https://kbr.dev/noemesis/#lean-binary-cube-degree-drop
 Scope: Explicit binary cube sums of constant substitutions in selected variable groups lower ordinary total degree by the number of groups and transport bounded ordinary NS certificates when generator images are fixed across the cube.
 Declarations: MathResearch.PolynomialCalculus.flipChoice_involutive MathResearch.PolynomialCalculus.flipChoice_ne MathResearch.PolynomialCalculus.cube_sum_cancel MathResearch.PolynomialCalculus.cubeDifference_apply MathResearch.PolynomialCalculus.cubeDifference_monomial_missing MathResearch.PolynomialCalculus.cube_degree_partition MathResearch.PolynomialCalculus.cube_inside_degree_bound MathResearch.PolynomialCalculus.cubeInput_monomial_degree MathResearch.PolynomialCalculus.cubeDifference_monomial_degree MathResearch.PolynomialCalculus.cubeDifference_degree MathResearch.PolynomialCalculus.cubeDifference_fixed_factor MathResearch.PolynomialCalculus.cubeDifference_ns MathResearch.PolynomialCalculus.cubeDifference_annihilates MathResearch.PolynomialCalculus.cubeDifference_low_degree
 -/

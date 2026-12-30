@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Dimension-eight conic profiles and obstruction](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary)",
+    "record": "[Dimension-eight conic profiles and obstruction](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary)",
     "label": "Dimension-eight conic profiles and obstruction",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-conic-boundary",
       "results/bmd-eight-conic-source-20261006/opposite-cut-verified.txt",
       "results/bmd-eight-conic-source-20261006/marked-control.txt",
       "results/bmd-eight-conic-source-20261006/rational-kernel.txt",
@@ -94,7 +94,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-elliptic-source",
           "results/bmd-eight-unshifted-source-20261006/control.txt",
           "results/bmd-eight-unshifted-source-20261006/review.txt"
         ],

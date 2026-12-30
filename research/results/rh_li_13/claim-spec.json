@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Li threshold](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-li-coefficient-threshold)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-li-coefficient-threshold"],
+    "record": "[Li threshold](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-li-coefficient-threshold)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-li-coefficient-threshold"],
     "label": "Li's coefficients of a finite configuration with off-line pairs"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

@@ -9,12 +9,12 @@
     {
       "path": "research/results/costed_virtual_or_folding_20260914_117/provenance.json",
       "bytes": 866,
-      "sha256": "c0130b0cd4bcbd05692025f127e643347cf0c984615e67de66aca43da9e830c3"
+      "sha256": "48e1705520f6d16d3b4dddc40fe3f7d127168bc63b43f9ba5c0748739a6be3b9"
     },
     {
       "path": "research/results/source_fold_coverage_20260914_118/README.md",
-      "bytes": 1854,
-      "sha256": "2683eb9e20c477e404e74b64df4793e9fec1a39a45090caae447dd974a6af10a"
+      "bytes": 1844,
+      "sha256": "5873c0bfbd30380bebeadfa9ef1deede966e111ffee83bc88a5f60e7d9af1b4f"
     },
     {
       "path": "research/tools/check_virtual_or_folding.cpp",

@@ -1,6 +1,6 @@
 # Every-order selector realization and degree elimination
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-all-order-selector-realization)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-all-order-selector-realization)
 proves the exact affine-flat cut rank, balanced-code construction, every-order
 source-selector obstruction, and degree-preserving normalizer for the same
 family. These are not complete PHP refutations or new PHP lower bounds.

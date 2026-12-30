@@ -1,6 +1,6 @@
 # Rank-dependent fresh-block loss
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-rank-dependent-fresh-block-loss)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-rank-dependent-fresh-block-loss)
 states the finite claims, the witness shape, and the scope. The checker and its encoding are
 described in `../fresh_block_conservativity_20260917_167/README.md`; this cycle added three suites.
 

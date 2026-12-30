@@ -1,6 +1,6 @@
 # Affine inventory profiles and a freezing control
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-affine-inventory-profiles)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-affine-inventory-profiles)
 contains the exact recognition proof, the affine degree-two freezing obstruction,
 and the full scope control. This is an analytic cycle with no new numerical run.
 
@@ -25,10 +25,10 @@ It is not asserted to be forced by the actual Frege source inventory.
 
 Dependencies, read in their exact relevant forms:
 
-- [Proper-normal-form recognition and earlier label control](https://kbr-.github.io/math-research/#partition-statistic-recognition).
-- [Common-partition cell clearing](https://kbr-.github.io/math-research/#partition-freezing-completed-rows),
+- [Proper-normal-form recognition and earlier label control](https://kbr-.github.io/noemesis/#partition-statistic-recognition).
+- [Common-partition cell clearing](https://kbr-.github.io/noemesis/#partition-freezing-completed-rows),
   used as the template for the new direct probe obstruction.
-- [Single-column normalizer and original-degree transfer](https://kbr-.github.io/math-research/#column-state-normalizer).
+- [Single-column normalizer and original-degree transfer](https://kbr-.github.io/noemesis/#column-state-normalizer).
 - [Archived finite normalizer evidence](../column_state_normalizers_20260912_46/checks-01.jsonl),
   retained as prior evidence, not rerun in this cycle.
 

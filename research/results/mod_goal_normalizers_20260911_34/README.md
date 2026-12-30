@@ -3,7 +3,7 @@
 Research cycle `mod_goal_normalizers_20260911_34`, 11 September 2026.
 The complete source criteria, degree proof, residue controls, Booleanity
 comparison, and accuracy argument are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-mod-goal-normalizers).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-mod-goal-normalizers).
 
 ## Complete evidence and scope
 

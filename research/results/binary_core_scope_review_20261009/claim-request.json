@@ -11,7 +11,7 @@
         "id": "prop:representative-image-gap",
         "summary": "For q>=0 and r>q+1, any q+1 singleton members of a free rank-r linear matroid form a q-representative family of all r singletons, yet replacing r Boolean coordinate features by those q+1 changes the degree-one word space on initial domain <1> from dimension r+1 to q+2.",
         "assessment": "Elementary all-parameter separation of extension preservation from polynomial-image preservation. This is not a counterexample to the rank-(p+q) representative-family theorem, and matroid truncation is not a supplied old-quotient map. No hard-source conclusion.",
-        "record": "[Core scope review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-core-scope-review)",
+        "record": "[Core scope review](https://kbr.dev/noemesis/#entry-2026-10-09-core-scope-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -84,7 +84,7 @@
         "id": "lem:binary-join-factorization",
         "summary": "For subspace families of V=F2^r, the matrix H(U,W)=1 if U+W=V factors over F2 as C_left C_right^T, where C(U,a)=1 if a vanishes on U for a in V*. Hence rank H<=2^r, with equality when both families contain all subspaces, including r=0.",
         "assessment": "Elementary auxiliary incidence/parity factorization, analogous to the published connectivity matrix construction. Full rank follows from the V and hyperplane rows spanning all dual-point coordinate vectors. No degree-faithful map from actual source polynomial images or affordable interface dimension is supplied.",
-        "record": "[Core scope review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-core-scope-review)",
+        "record": "[Core scope review](https://kbr.dev/noemesis/#entry-2026-10-09-core-scope-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -157,7 +157,7 @@
         "id": "prop:stabilizer-parity-gap",
         "summary": "For every n>=4, the diagonal complex n-qubit projectors for x1*x2 and x3*x4 are stabilizer-code projectors, but the projector for their Boolean XOR has rank 3*2^(n-3), not a power of two, so is not a single nonzero stabilizer-code projector.",
         "assessment": "Direct rank/trace control of single-projector closure under a permitted source parity operation. It concerns a complex auxiliary model, not a charged binary quotient. Stabilizer mixtures, other encodings and general error removal are not excluded.",
-        "record": "[Core scope review](https://kbr.is-a.dev/math-research/#entry-2026-10-09-core-scope-review)",
+        "record": "[Core scope review](https://kbr.dev/noemesis/#entry-2026-10-09-core-scope-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -230,7 +230,7 @@
         "id": "prop:coordinate-word-saturation",
         "summary": "For v Boolean variables, U=V_K and s coordinate features, the length-h feature-word space has basis x_R with |R|<=K+h and |R minus E|<=K. Its dimension is sum_(j<=min(K,v-s)) binom(v-s,j) sum_(i<=min(s,K+h-j)) binom(s,i). Adding one feature for h>=1 increases dimension by binom(v-s-1,K) sum_(i<=min(s,h-1))binom(s,i), zero once v-s<=K.",
         "assessment": "All-parameter exact Boolean monomial count, including cutoff saturation. Independent feature matroid elements can add no dimension because the multiplier space already supplies them. This is a filtration calibration, not a hard-source or lower-bound obstruction.",
-        "record": "[Filtered word deletion](https://kbr.is-a.dev/math-research/#entry-2026-10-09-filtered-word-deletion)",
+        "record": "[Filtered word deletion](https://kbr.dev/noemesis/#entry-2026-10-09-filtered-word-deletion)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -304,7 +304,7 @@
         "id": "lem:filtered-word-deletion",
         "summary": "In a binary degree-D pseudoideal, with weight degree b, parent prefix p0, tuple and feature degrees <=delta, U<=V_K and h>=1, b+p0+K+(h+1)delta<=D makes feature multiplication descend from A_(h-1)(E-e) to the tuple quotient modulo A_h(E-e). Here A_j is the actual image of feature-set words of length <=j times U. The exact recurrence is dim A_h(E)=dim A_h(E-e)+rank C_e, with C_e that quotient multiplication map.",
         "assessment": "Elementary paid image-space deletion identity, not a new error-contraction engine or matroid bound. Actual input-word images may be a strict subspace of the feature enlargement. The older shortening and equal-span buffers remain separate; no invariant deletion module is assumed.",
-        "record": "[Filtered word deletion](https://kbr.is-a.dev/math-research/#entry-2026-10-09-filtered-word-deletion)",
+        "record": "[Filtered word deletion](https://kbr.dev/noemesis/#entry-2026-10-09-filtered-word-deletion)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

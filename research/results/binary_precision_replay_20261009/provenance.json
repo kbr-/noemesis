@@ -38,18 +38,18 @@
     },
     {
       "path": "research/results/binary_precision_replay_20261009/claim-request-final.json",
-      "bytes": 42935,
-      "sha256": "bad7a95e851259e33fb31cd6280730c3ac9dfbb52256a3c57a6a380fdd4597b5"
+      "bytes": 42695,
+      "sha256": "6919825b209d3a98953740cbe47d0053bea597b6a7d3a955237a720f553f57cc"
     },
     {
       "path": "research/results/binary_precision_replay_20261009/claim-request.json",
-      "bytes": 42935,
-      "sha256": "bad7a95e851259e33fb31cd6280730c3ac9dfbb52256a3c57a6a380fdd4597b5"
+      "bytes": 42695,
+      "sha256": "6919825b209d3a98953740cbe47d0053bea597b6a7d3a955237a720f553f57cc"
     },
     {
       "path": "research/results/binary_precision_replay_20261009/claim-spec.json",
-      "bytes": 6349,
-      "sha256": "d11f683affda3828ceba1029a635baef3a81e3cb98453a92d1e0b8553a940348"
+      "bytes": 6339,
+      "sha256": "0095648ee59aef0496dc7c6640f1fe9e9802ca5eb6bf8b0a302b575b01fcc661"
     },
     {
       "path": "research/results/binary_precision_replay_20261009/entry.html",

@@ -9,7 +9,7 @@ existing accuracy/rank audit -> cor:compact-source-polynomial-rank-obstruction
 complete first deletion -> thm:conditioned-bottom-level-removal
 sums of low affine-flat indicators -> obs:second-level-affine-flat-indicator-inputs
 conditioned barrier -> thm:conditioned-compact-bit-filtration
-source/evidence note -> https://github.com/kbr-/math-research/blob/main/research/results/depth_uniform_source_audit_20260914_148/README.md
+source/evidence note -> https://github.com/kbr-/noemesis/blob/main/research/results/depth_uniform_source_audit_20260914_148/README.md
 
  616 lem:all-field-approximate-majority-certifier-barrier
 Definition 2.1 -> https://theoryofcomputing.org/articles/v014a012/v014a012.pdf#page=5
@@ -31,9 +31,9 @@ earlier selector-scope warning -> thm:genuine-selector-weighted-embedding
 ordinary degree reflection -> thm:genuine-selector-weighted-embedding
 
  622 ex:profile-certifier-obstruction-checks
-reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/general_local_profile_test_20260914_149/README.md
-complete exact output -> https://github.com/kbr-/math-research/blob/main/research/results/general_local_profile_test_20260914_149/profile-certifier-obstruction.jsonl
-PDF -> https://github.com/kbr-/math-research/blob/main/research/references/cache/Kopparty-Srinivasan-2018.pdf
+reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/general_local_profile_test_20260914_149/README.md
+complete exact output -> https://github.com/kbr-/noemesis/blob/main/research/results/general_local_profile_test_20260914_149/profile-certifier-obstruction.jsonl
+PDF -> https://github.com/kbr-/noemesis/blob/main/research/references/cache/Kopparty-Srinivasan-2018.pdf
 
  623 lem:formal-old-base-input-rigidity
 old row-linear separation -> lem:signed-cube-row-linear-separation
@@ -48,7 +48,7 @@ logical PC compiler -> cor:costed-profile-unbalanced-PC-compiler
 relative-learning theorem -> lem:full-base-relative-learning
 relative quotient criterion -> prop:quadratic-PHP-relative-interface
 existing telescoping proof -> thm:stable-ideal-ENS-input-replacement
-audit note -> https://github.com/kbr-/math-research/blob/main/research/results/php_relative_profile_interface_20260914_150/README.md
+audit note -> https://github.com/kbr-/noemesis/blob/main/research/results/php_relative_profile_interface_20260914_150/README.md
 
  625 lem:signed-row-trade-spanning
 
@@ -70,7 +70,7 @@ failed cutoff prescription -> obs:rank-cutoff-selector-moment-failure
 Björner–Lovász–Vrećica–Živaljević chessboard-complex theorem -> https://lovasz.web.elte.hu/morepapers/chess.pdf
 old matching-extension proof -> thm:all-field-matching-filtration
 row-trade lemma -> lem:signed-row-trade-spanning
-evidence note -> https://github.com/kbr-/math-research/blob/main/research/results/mixed_selector_extension_20260915_152/README.md
+evidence note -> https://github.com/kbr-/noemesis/blob/main/research/results/mixed_selector_extension_20260915_152/README.md
 
  630 audit:mixed-selector-extension-quantifiers
 previous theorem -> thm:affine-level-full-relative-old-preservation
@@ -86,7 +86,7 @@ existing affine-factor construction -> lem:linear-factor-subset-matrix-program
 recorded source refinement -> thm:source-outer-linear-factor-normal-form
 joint moment endpoint -> audit:mixed-selector-extension-quantifiers
 query-rate obstruction -> thm:depth-four-ENS-query-obstruction
-audit note -> https://github.com/kbr-/math-research/blob/main/research/results/relative_module_construction_20260915_153/README.md
+audit note -> https://github.com/kbr-/noemesis/blob/main/research/results/relative_module_construction_20260915_153/README.md
 
  632 prop:full-costed-source-coupled-marginals
 costed modular source interface -> cor:binary-weighted-old-target-interface
@@ -94,6 +94,6 @@ old normal-form argument -> audit:matching-moment-completeness
 
  633 obs:no-conditioning-natural-moment-sections
 old extension theorem -> thm:all-field-matching-filtration
-compiled checker -> https://github.com/kbr-/math-research/blob/main/research/tools/check_conditioning_extension.cpp
-the JSONL evidence -> https://github.com/kbr-/math-research/blob/main/research/results/selector_coefficient_fillings_20260915_154/conditioning-controls.jsonl
-reproduction note -> https://github.com/kbr-/math-research/blob/main/research/results/selector_coefficient_fillings_20260915_154/README.md
+compiled checker -> https://github.com/kbr-/noemesis/blob/main/research/tools/check_conditioning_extension.cpp
+the JSONL evidence -> https://github.com/kbr-/noemesis/blob/main/research/results/selector_coefficient_fillings_20260915_154/conditioning-controls.jsonl
+reproduction note -> https://github.com/kbr-/noemesis/blob/main/research/results/selector_coefficient_fillings_20260915_154/README.md

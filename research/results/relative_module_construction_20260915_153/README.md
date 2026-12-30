@@ -1,6 +1,6 @@
 # Functional route audit for the source module representation
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-source-module-functional-barrier)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-source-module-functional-barrier)
 records the argument. No new simultaneous module design or source-level
 compression was obtained.
 

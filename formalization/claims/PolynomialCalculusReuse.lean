@@ -1,6 +1,6 @@
 /-
 Claim: lem:reuse
-Source: https://kbr.is-a.dev/math-research/#lean-pc-completed-line-reuse
+Source: https://kbr.dev/noemesis/#lean-pc-completed-line-reuse
 Scope: Completed-line polynomial multiplication with max(old ceiling, degree multiplier + degree line), NS flattening multiplication, and ordinary NS-to-PC inclusion over any field; zero inputs included.
 Declarations: MathResearch.PolynomialCalculus.Derives.mul_polynomial MathResearch.PolynomialCalculus.nsSpace_mul MathResearch.PolynomialCalculus.nsSpace_le_pcSpace
 -/

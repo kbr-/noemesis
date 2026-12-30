@@ -1,6 +1,6 @@
 /-
 Claim: lem:row-cube-coefficient-isolation
-Source: https://kbr.is-a.dev/math-research/#lean-row-cube-coefficient-isolation
+Source: https://kbr.dev/noemesis/#lean-row-cube-coefficient-isolation
 Scope: Mixed binary coordinate differences isolate a prescribed maximal-row monomial coefficient of an ordinary row-linear polynomial. Selected-row images are the given two label endpoints; outside images need only be independent of cube choice and may have arbitrary degree. Includes zero polynomials, degree-zero targets, and strict degree bounds.
 Declarations: MathResearch.PolynomialCalculus.row_cube_coefficient_isolation
 -/

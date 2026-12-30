@@ -1,6 +1,6 @@
 # Retained rank excludes critical equality kernels
 
-The [full notebook proof](https://kbr-.github.io/math-research/#entry-2026-09-13-bit-critical-retained-rank)
+The [full notebook proof](https://kbr-.github.io/noemesis/#entry-2026-09-13-bit-critical-retained-rank)
 extends the unconditional affine-bit NS design range to h+u+1=ell, at
 D=3h+u, 1<=u<=h, h>=ceil(ell/2), ell>=4, and n=2^ell>=2D-1.
 The actual affine packing map leaves only input spaces of rank above

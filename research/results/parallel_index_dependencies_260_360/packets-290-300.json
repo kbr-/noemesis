@@ -13,18 +13,18 @@
       "references": [
         {
           "label": "Parameterization",
-          "target": "https://kbr-.github.io/math-research/#functional-quadratic-design-law",
+          "target": "https://kbr-.github.io/noemesis/#functional-quadratic-design-law",
           "field": "record"
         },
         {
           "label": "bound and proof",
-          "target": "https://kbr-.github.io/math-research/#uniform-quadratic-covariance-bound",
+          "target": "https://kbr-.github.io/noemesis/#uniform-quadratic-covariance-bound",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#functional-quadratic-design-law",
+          "target": "https://kbr.dev/noemesis/#functional-quadratic-design-law",
           "source_sha256": "996e58eb8877c6c4683f885e2ace64b56f0d78cbc8f73af907c4f2df4b1bc90b",
           "widened": false,
           "excerpts": [
@@ -49,7 +49,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#uniform-quadratic-covariance-bound",
+          "target": "https://kbr.dev/noemesis/#uniform-quadratic-covariance-bound",
           "source_sha256": "9f66a0c8ade47cdd254b48045cae7305f8e38a806d242878c518d24fdb9a2001",
           "widened": false,
           "excerpts": [
@@ -93,13 +93,13 @@
           "lem:uniform-degree-two-affine-rigidity"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#functional-quadratic-design-law",
+        "locator": "https://kbr.dev/noemesis/#functional-quadratic-design-law",
         "token": "#affine-Booleanity-rigidity",
-        "id": "654af7780bd239a2651ee62c",
+        "id": "bf1ea1ff2c33ade0b943c90c",
         "source_sha256": "996e58eb8877c6c4683f885e2ace64b56f0d78cbc8f73af907c4f2df4b1bc90b",
-        "source_claim_sha256": "4c4ebf1901a7c7f656fb5a6d0957927a04bdca367bb7670c5a47df5cfb5acd2e",
+        "source_claim_sha256": "3f971addca01c192378d7af6df500de7895b9ac5fd13b9dd91a9e2ab192864a5",
         "target_claim_sha256": {
-          "lem:uniform-degree-two-affine-rigidity": "3fde017928a2a913aee7009003de82b4d5f7c7776a2dc02d813f5fdc3afda70d"
+          "lem:uniform-degree-two-affine-rigidity": "ecd4cb25457c4bae8306851fcb709ee58a7dd9340532799ad81c519cbeeceee0"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -111,7 +111,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "cb9601d2feda541b5f209fdddd15c2a03a8d977ec14f56fe8ad0529e85458dbd"
+        "candidate_sha256": "d7b22b6cab5c0def19bc03dae4abd31b842971dba704a4212ae89d6da31cea8f"
       },
       {
         "source": "thm:uniform-functional-quadratic-covariance",
@@ -119,13 +119,13 @@
           "lem:binary-covariance-conflict-probe"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#uniform-quadratic-covariance-bound",
+        "locator": "https://kbr.dev/noemesis/#uniform-quadratic-covariance-bound",
         "token": "#binary-covariance-conflict-probe",
-        "id": "304185ce932e4a736cb185df",
+        "id": "32fe4c0a7834ac8a1dfc9bf4",
         "source_sha256": "9f66a0c8ade47cdd254b48045cae7305f8e38a806d242878c518d24fdb9a2001",
-        "source_claim_sha256": "4c4ebf1901a7c7f656fb5a6d0957927a04bdca367bb7670c5a47df5cfb5acd2e",
+        "source_claim_sha256": "3f971addca01c192378d7af6df500de7895b9ac5fd13b9dd91a9e2ab192864a5",
         "target_claim_sha256": {
-          "lem:binary-covariance-conflict-probe": "0cb4286a2720615d165cd696d3c02fdbe92d4fde4db37cde798e0ed16f1f7260"
+          "lem:binary-covariance-conflict-probe": "05e6b7a498cb172c3a6a8f0250fed28e740bbeb1017210109c27b92955cd4edd"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -137,7 +137,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "62b53e12872b40cba92f2b90c3c3ff684db53fbc560324e0076ea0cf293adf9a"
+        "candidate_sha256": "0dde20b9ea644e4be48f51defbd84730cc12cc05bdd95f304a162d3f8646313a"
       }
     ]
   },
@@ -155,18 +155,18 @@
       "references": [
         {
           "label": "Proof and measure hypotheses",
-          "target": "https://kbr-.github.io/math-research/#uniform-lift-measure-comparison",
+          "target": "https://kbr-.github.io/noemesis/#uniform-lift-measure-comparison",
           "field": "record"
         },
         {
           "label": "rate consequence",
-          "target": "https://kbr-.github.io/math-research/#uniform-design-rate-obstruction",
+          "target": "https://kbr-.github.io/noemesis/#uniform-design-rate-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#uniform-lift-measure-comparison",
+          "target": "https://kbr.dev/noemesis/#uniform-lift-measure-comparison",
           "source_sha256": "b6412b02a23df5286bd24fae2b9c80d65ba461a8b242db8957f3ac870d4690d9",
           "widened": false,
           "excerpts": [
@@ -191,7 +191,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#uniform-design-rate-obstruction",
+          "target": "https://kbr.dev/noemesis/#uniform-design-rate-obstruction",
           "source_sha256": "22c10457181420f67490bdccb8e370d5f2fd4867bba55c99c27aae4d5eb9f57a",
           "widened": false,
           "excerpts": [
@@ -215,13 +215,13 @@
           "thm:uniform-functional-quadratic-covariance"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#uniform-lift-measure-comparison",
+        "locator": "https://kbr.dev/noemesis/#uniform-lift-measure-comparison",
         "token": "MOM-covariance",
-        "id": "14a388ae8286a79354b46caa",
+        "id": "3d39004c8f053600abd5b688",
         "source_sha256": "b6412b02a23df5286bd24fae2b9c80d65ba461a8b242db8957f3ac870d4690d9",
-        "source_claim_sha256": "be13fe0f40524bfbdf45bd1bab314031695414f5a479000e5930c10b8849aa17",
+        "source_claim_sha256": "f55010e2ccc3bdb09e734c4abe97cec441562dc7eb9288392d880a029608a231",
         "target_claim_sha256": {
-          "thm:uniform-functional-quadratic-covariance": "4c4ebf1901a7c7f656fb5a6d0957927a04bdca367bb7670c5a47df5cfb5acd2e"
+          "thm:uniform-functional-quadratic-covariance": "3f971addca01c192378d7af6df500de7895b9ac5fd13b9dd91a9e2ab192864a5"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -238,12 +238,12 @@
             "claims": [
               "thm:uniform-functional-quadratic-covariance"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#uniform-quadratic-covariance-bound",
+            "locator": "https://kbr.dev/noemesis/#uniform-quadratic-covariance-bound",
             "sha256": "9f66a0c8ade47cdd254b48045cae7305f8e38a806d242878c518d24fdb9a2001",
             "widened": false
           }
         ],
-        "candidate_sha256": "7601d6bae5591287147cdb0622dafe3a87db328d6b8ddb9bb421d876ae6c0cba"
+        "candidate_sha256": "f4de6fbe7a4f241e8569408084aacd70b615a4391f1ecc8f320c9b10c77df16c"
       }
     ]
   },
@@ -261,13 +261,13 @@
       "references": [
         {
           "label": "Exact moment equations and proof",
-          "target": "https://kbr-.github.io/math-research/#matching-moment-homology-extension",
+          "target": "https://kbr-.github.io/noemesis/#matching-moment-homology-extension",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#matching-moment-homology-extension",
+          "target": "https://kbr.dev/noemesis/#matching-moment-homology-extension",
           "source_sha256": "f8f3db6c32836df9ae21c8f2e3434afe6325b80a7f0b14c7268382b9646afa29",
           "widened": false,
           "excerpts": [
@@ -315,14 +315,14 @@
       "references": [
         {
           "label": "Dimensions and evidence",
-          "target": "https://kbr-.github.io/math-research/#functional-design-marginal-checks",
+          "target": "https://kbr-.github.io/noemesis/#functional-design-marginal-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#functional-design-marginal-checks",
-          "source_sha256": "bd9aac2465efba1effc16ce900f004f5b4bbeb3b164f0e791071521424c304cc",
+          "target": "https://kbr.dev/noemesis/#functional-design-marginal-checks",
+          "source_sha256": "14464534ccc25dcba2f8be8334bfdb9ad3cb0197bec416f9dad569c9920aa7d0",
           "widened": false,
           "excerpts": [
             {
@@ -360,13 +360,13 @@
           "prop:matching-moment-homology-extension"
         ],
         "method": "equation_reference",
-        "locator": "https://kbr.is-a.dev/math-research/#functional-design-marginal-checks",
+        "locator": "https://kbr.dev/noemesis/#functional-design-marginal-checks",
         "token": "MOM-homology",
-        "id": "830dea741e83255c1079f3af",
-        "source_sha256": "bd9aac2465efba1effc16ce900f004f5b4bbeb3b164f0e791071521424c304cc",
-        "source_claim_sha256": "e152665736ece9c86816451313ebda730977b9964e053e0ebcdb6c0c3841e1de",
+        "id": "709759212d91a6ff8e702dd9",
+        "source_sha256": "14464534ccc25dcba2f8be8334bfdb9ad3cb0197bec416f9dad569c9920aa7d0",
+        "source_claim_sha256": "5e1ab29b6fb97c43aff5f063870c59cac672076dcf2ebd84531cd4bdf4321b80",
         "target_claim_sha256": {
-          "prop:matching-moment-homology-extension": "7b84461712cd32198f6cc86af7ae2017dfc831b7f2ed9c458eac6dbe6d84a3e3"
+          "prop:matching-moment-homology-extension": "1e434d9ccf8d22f1bb457162d9beb8f4f5de9144567096cce43476b8940c9950"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -383,12 +383,12 @@
             "claims": [
               "prop:matching-moment-homology-extension"
             ],
-            "locator": "https://kbr.is-a.dev/math-research/#matching-moment-homology-extension",
+            "locator": "https://kbr.dev/noemesis/#matching-moment-homology-extension",
             "sha256": "f8f3db6c32836df9ae21c8f2e3434afe6325b80a7f0b14c7268382b9646afa29",
             "widened": false
           }
         ],
-        "candidate_sha256": "58ce6e8f790d81655b6bebb16451ce2057a9db08484a43fbbcb9fa2c8fb3867a"
+        "candidate_sha256": "f598d2032312bc51dd5dff72776c57e0e847b6a3c51c91ac83122b2103e4b5fb"
       }
     ]
   },
@@ -406,18 +406,18 @@
       "references": [
         {
           "label": "Primary input",
-          "target": "https://kbr-.github.io/math-research/#chessboard-connectivity-source",
+          "target": "https://kbr-.github.io/noemesis/#chessboard-connectivity-source",
           "field": "record"
         },
         {
           "label": "extension theorem and proof",
-          "target": "https://kbr-.github.io/math-research/#chessboard-quadratic-extension",
+          "target": "https://kbr-.github.io/noemesis/#chessboard-quadratic-extension",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#chessboard-connectivity-source",
+          "target": "https://kbr.dev/noemesis/#chessboard-connectivity-source",
           "source_sha256": "41e7ca534197d1adc76982a55f6252a4edb898b6003c4ab29ed63c65796656e4",
           "widened": false,
           "excerpts": [
@@ -447,7 +447,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#chessboard-quadratic-extension",
+          "target": "https://kbr.dev/noemesis/#chessboard-quadratic-extension",
           "source_sha256": "6578083acc3a5c4dbcf059d50233fa7e6d16107adc42f24e2408bace4c891622",
           "widened": false,
           "excerpts": [
@@ -481,13 +481,13 @@
           "prop:matching-moment-homology-extension"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#chessboard-quadratic-extension",
+        "locator": "https://kbr.dev/noemesis/#chessboard-quadratic-extension",
         "token": "#matching-moment-homology-extension",
-        "id": "4201094677638ef481320e08",
+        "id": "965b2582b0b5f174de04f5f2",
         "source_sha256": "6578083acc3a5c4dbcf059d50233fa7e6d16107adc42f24e2408bace4c891622",
-        "source_claim_sha256": "c3ba0f0655b612b193d111c5690cf002fb70066e1cb1eb7123572964594aad25",
+        "source_claim_sha256": "4aab6ae05a5fd8af4c1bf6218708783e4a2b2a25b74a68cab83ce1ab2b6facd0",
         "target_claim_sha256": {
-          "prop:matching-moment-homology-extension": "7b84461712cd32198f6cc86af7ae2017dfc831b7f2ed9c458eac6dbe6d84a3e3"
+          "prop:matching-moment-homology-extension": "1e434d9ccf8d22f1bb457162d9beb8f4f5de9144567096cce43476b8940c9950"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -499,7 +499,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "71d23b363ac7703bdad66339ce80044c9d70d6f690ee32e364c2a36a05797201"
+        "candidate_sha256": "949b098a88e7b8166c8cdbd4e2a7b8312e3ac3d254654a4ca3b53ef70222129d"
       }
     ]
   },
@@ -517,13 +517,13 @@
       "references": [
         {
           "label": "Setup, proof, and scope",
-          "target": "https://kbr-.github.io/math-research/#uniform-high-degree-candidate-obstruction",
+          "target": "https://kbr-.github.io/noemesis/#uniform-high-degree-candidate-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#uniform-high-degree-candidate-obstruction",
+          "target": "https://kbr.dev/noemesis/#uniform-high-degree-candidate-obstruction",
           "source_sha256": "7002faa3b38c303ee1ee72a4d02855b069b4b5679b5c29717d8f2747d293e313",
           "widened": false,
           "excerpts": [
@@ -567,13 +567,13 @@
           "lem:uniform-lift-distinct-map-comparison"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#uniform-high-degree-candidate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#uniform-high-degree-candidate-obstruction",
         "token": "#uniform-lift-measure-comparison",
-        "id": "6d12b1c438c1f8927bb931ed",
+        "id": "2d07d9da8c400ad5a2488b63",
         "source_sha256": "7002faa3b38c303ee1ee72a4d02855b069b4b5679b5c29717d8f2747d293e313",
-        "source_claim_sha256": "c8867057259df2eeba79b066144657732dbdff3c66c9578ce39275a158d685c6",
+        "source_claim_sha256": "48f06c346b29fde2c217399bb5003b644a0dc8063f125074037cf1b90a05adfb",
         "target_claim_sha256": {
-          "lem:uniform-lift-distinct-map-comparison": "be13fe0f40524bfbdf45bd1bab314031695414f5a479000e5930c10b8849aa17"
+          "lem:uniform-lift-distinct-map-comparison": "f55010e2ccc3bdb09e734c4abe97cec441562dc7eb9288392d880a029608a231"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -585,7 +585,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "dfa8ade7df70fff92728bc40aa3cbea22b2090f698c0f7373459c526fb67360a"
+        "candidate_sha256": "8c6944a49bd44ea290eacebece96a5ea3ee1bea14f980f45e11382ce880089cd"
       },
       {
         "source": "thm:uniform-residual-pseudosolution-rate-obstruction",
@@ -593,13 +593,13 @@
           "lem:binary-covariance-conflict-probe"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#uniform-high-degree-candidate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#uniform-high-degree-candidate-obstruction",
         "token": "#binary-covariance-conflict-probe",
-        "id": "f08e562dd6b4d2a7729092ea",
+        "id": "61749a944b711f0bc484847b",
         "source_sha256": "7002faa3b38c303ee1ee72a4d02855b069b4b5679b5c29717d8f2747d293e313",
-        "source_claim_sha256": "c8867057259df2eeba79b066144657732dbdff3c66c9578ce39275a158d685c6",
+        "source_claim_sha256": "48f06c346b29fde2c217399bb5003b644a0dc8063f125074037cf1b90a05adfb",
         "target_claim_sha256": {
-          "lem:binary-covariance-conflict-probe": "0cb4286a2720615d165cd696d3c02fdbe92d4fde4db37cde798e0ed16f1f7260"
+          "lem:binary-covariance-conflict-probe": "05e6b7a498cb172c3a6a8f0250fed28e740bbeb1017210109c27b92955cd4edd"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -611,7 +611,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "798de546fd7e07f8eda8f7e82e1b6747e71bd99ce3ec721248d87be0b55e4519"
+        "candidate_sha256": "9681e69f61ca7aa32e184e5c21ba39453a5d288587446f7b8b6b0e6996221227"
       },
       {
         "source": "thm:uniform-residual-pseudosolution-rate-obstruction",
@@ -619,13 +619,13 @@
           "lem:weighted-ENS-conflict-rate"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#uniform-high-degree-candidate-obstruction",
+        "locator": "https://kbr.dev/noemesis/#uniform-high-degree-candidate-obstruction",
         "token": "#pseudo-ENS-rate-bridge",
-        "id": "af30787c1e452dcc7cd9206d",
+        "id": "92ba59bb3a8eeba64c2646a5",
         "source_sha256": "7002faa3b38c303ee1ee72a4d02855b069b4b5679b5c29717d8f2747d293e313",
-        "source_claim_sha256": "c8867057259df2eeba79b066144657732dbdff3c66c9578ce39275a158d685c6",
+        "source_claim_sha256": "48f06c346b29fde2c217399bb5003b644a0dc8063f125074037cf1b90a05adfb",
         "target_claim_sha256": {
-          "lem:weighted-ENS-conflict-rate": "2f75caf40524042ec499bd6c6ebc61b7851086ea50d27ea20af7a2eb45af56e2"
+          "lem:weighted-ENS-conflict-rate": "6cb4666504616696c9ca76c341ba73456e76ddee411c47c202ac3b69f6b93a58"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -637,7 +637,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "054357dd7d6d4a70f08a342847e6a6351ed38e0189fd259cdf5a56d997d278a3"
+        "candidate_sha256": "e856062c32b82374d35d3c342b78fe5503697735fb685ba47e154b1e26e900ec"
       }
     ]
   },
@@ -655,13 +655,13 @@
       "references": [
         {
           "label": "Moments and proof",
-          "target": "https://kbr-.github.io/math-research/#rank-two-functional-design",
+          "target": "https://kbr-.github.io/noemesis/#rank-two-functional-design",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-functional-design",
+          "target": "https://kbr.dev/noemesis/#rank-two-functional-design",
           "source_sha256": "e7fd6c5ee5e163136eeebdf34128b92a79e585959f2bb2340a9dbb3a1951deec",
           "widened": false,
           "excerpts": [
@@ -695,13 +695,13 @@
           "thm:uniform-functional-quadratic-covariance"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#rank-two-functional-design",
+        "locator": "https://kbr.dev/noemesis/#rank-two-functional-design",
         "token": "#functional-quadratic-design-law",
-        "id": "87d4af0c32d108f27e3bead0",
+        "id": "6b4432d8265731a07d944d67",
         "source_sha256": "e7fd6c5ee5e163136eeebdf34128b92a79e585959f2bb2340a9dbb3a1951deec",
-        "source_claim_sha256": "4877792a4f0aecfe144d30cf0b8cdcbaa5728510b63c759089d11fb11ab93b4a",
+        "source_claim_sha256": "01f059fb08aebef873f90c0c83ce4dc61a6ccdeb738186c1e1c968629e3be88b",
         "target_claim_sha256": {
-          "thm:uniform-functional-quadratic-covariance": "4c4ebf1901a7c7f656fb5a6d0957927a04bdca367bb7670c5a47df5cfb5acd2e"
+          "thm:uniform-functional-quadratic-covariance": "3f971addca01c192378d7af6df500de7895b9ac5fd13b9dd91a9e2ab192864a5"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -713,7 +713,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "ebded115e441df7b0e544ff1aa37f782d4e6658d59838aeb2eb8509091a36a7d"
+        "candidate_sha256": "6d555e734c6bbbc9339028824377d69706685797e8187f0a494c3a7bfb1cccf5"
       },
       {
         "source": "ex:rank-two-functional-design",
@@ -721,13 +721,13 @@
           "thm:chessboard-quadratic-design-extension"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#rank-two-functional-design",
+        "locator": "https://kbr.dev/noemesis/#rank-two-functional-design",
         "token": "#chessboard-quadratic-extension",
-        "id": "e77401e7e082874f55b45d92",
+        "id": "88b0e7e9a0217f0c94b6ba6a",
         "source_sha256": "e7fd6c5ee5e163136eeebdf34128b92a79e585959f2bb2340a9dbb3a1951deec",
-        "source_claim_sha256": "4877792a4f0aecfe144d30cf0b8cdcbaa5728510b63c759089d11fb11ab93b4a",
+        "source_claim_sha256": "01f059fb08aebef873f90c0c83ce4dc61a6ccdeb738186c1e1c968629e3be88b",
         "target_claim_sha256": {
-          "thm:chessboard-quadratic-design-extension": "c3ba0f0655b612b193d111c5690cf002fb70066e1cb1eb7123572964594aad25"
+          "thm:chessboard-quadratic-design-extension": "4aab6ae05a5fd8af4c1bf6218708783e4a2b2a25b74a68cab83ce1ab2b6facd0"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -739,7 +739,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "f9827556621b66fda1c72e7782f875cdefd14b08f10287c1672ea379f1c97099"
+        "candidate_sha256": "3dfdbb17da1be1c71e568221546361f6a65c8a112fbf0f817cda78c1a4ef0952"
       }
     ]
   },
@@ -757,23 +757,23 @@
       "references": [
         {
           "label": "Tree and proof",
-          "target": "https://kbr-.github.io/math-research/#one-collision-linear-query-attack",
+          "target": "https://kbr-.github.io/noemesis/#one-collision-linear-query-attack",
           "field": "record"
         },
         {
           "label": "evidence",
-          "target": "https://kbr-.github.io/math-research/#low-covariance-prototype-verdict",
+          "target": "https://kbr-.github.io/noemesis/#low-covariance-prototype-verdict",
           "field": "record"
         },
         {
           "label": "prior-source attribution",
-          "target": "https://kbr-.github.io/math-research/#pointwise-parity-attack-attribution",
+          "target": "https://kbr-.github.io/noemesis/#pointwise-parity-attack-attribution",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#one-collision-linear-query-attack",
+          "target": "https://kbr.dev/noemesis/#one-collision-linear-query-attack",
           "source_sha256": "33c3ad171f33dfb9f4fb6a9581dedaada7d062b0aa7aea01f2866e98dfeb0173",
           "widened": false,
           "excerpts": [
@@ -803,8 +803,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#low-covariance-prototype-verdict",
-          "source_sha256": "79c08d08e49cc898e8d6569fc00ef5adda9675230fc233e6053f9239a2a71469",
+          "target": "https://kbr.dev/noemesis/#low-covariance-prototype-verdict",
+          "source_sha256": "350e299af22e7dd5fab2443979cdb354d296fef3e0c6c7477e522f1d925cb1e5",
           "widened": false,
           "excerpts": [
             {
@@ -838,7 +838,7 @@
           "included_blocks": 5
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#pointwise-parity-attack-attribution",
+          "target": "https://kbr.dev/noemesis/#pointwise-parity-attack-attribution",
           "source_sha256": "863e90ea8938566236ad6f4a54e1b0982106684aa15ebaddc8dee0f44d13fc74",
           "widened": false,
           "excerpts": [
@@ -862,13 +862,13 @@
           "lem:weighted-ENS-conflict-rate"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#low-covariance-prototype-verdict",
+        "locator": "https://kbr.dev/noemesis/#low-covariance-prototype-verdict",
         "token": "#pseudo-ENS-rate-bridge",
-        "id": "cb72ca952ec0e2a0e1db6163",
-        "source_sha256": "79c08d08e49cc898e8d6569fc00ef5adda9675230fc233e6053f9239a2a71469",
-        "source_claim_sha256": "529a76d6e02cc4a48bd7d339ffff321c4eb60c91ff5f3a5cce8d27618f4567b4",
+        "id": "c1d9e27406a2bf7cdb349086",
+        "source_sha256": "350e299af22e7dd5fab2443979cdb354d296fef3e0c6c7477e522f1d925cb1e5",
+        "source_claim_sha256": "caa92c9967c28b5a4d4f51456f5305a0392d2816c56464a688347eca018592e7",
         "target_claim_sha256": {
-          "lem:weighted-ENS-conflict-rate": "2f75caf40524042ec499bd6c6ebc61b7851086ea50d27ea20af7a2eb45af56e2"
+          "lem:weighted-ENS-conflict-rate": "6cb4666504616696c9ca76c341ba73456e76ddee411c47c202ac3b69f6b93a58"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -880,7 +880,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "4a8a5f50c1b7ad99a75ff755dc68d3c5e5f7a16754baec4e5a18db39ca5a40bc"
+        "candidate_sha256": "e251baab95a435eb359dcbd3a7267f2f22e8fcffb2183887f581e5845efeb027"
       }
     ]
   },
@@ -898,18 +898,18 @@
       "references": [
         {
           "label": "Flatness proof",
-          "target": "https://kbr-.github.io/math-research/#boolean-quadratic-no-flat-moments",
+          "target": "https://kbr-.github.io/noemesis/#boolean-quadratic-no-flat-moments",
           "field": "record"
         },
         {
           "label": "centered rank bounds",
-          "target": "https://kbr-.github.io/math-research/#all-polynomial-covariance-rank",
+          "target": "https://kbr-.github.io/noemesis/#all-polynomial-covariance-rank",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#boolean-quadratic-no-flat-moments",
+          "target": "https://kbr.dev/noemesis/#boolean-quadratic-no-flat-moments",
           "source_sha256": "5df8afa24fd042fb2f3c4eece8533829e3dd202946889ec0aacf0d671e69bbd7",
           "widened": false,
           "excerpts": [
@@ -939,7 +939,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#all-polynomial-covariance-rank",
+          "target": "https://kbr.dev/noemesis/#all-polynomial-covariance-rank",
           "source_sha256": "e3632473fb7c33880f32aed409298389fe0d718fa4e4f6f2604f57cb3466288b",
           "widened": false,
           "excerpts": [
@@ -972,13 +972,13 @@
       "references": [
         {
           "label": "Tree and averaging proof",
-          "target": "https://kbr-.github.io/math-research/#full-space-covariance-query-probe",
+          "target": "https://kbr-.github.io/noemesis/#full-space-covariance-query-probe",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#full-space-covariance-query-probe",
+          "target": "https://kbr.dev/noemesis/#full-space-covariance-query-probe",
           "source_sha256": "5d8f9f1e3e508752126194f117bd76e3f58efd29cada0a859219e2632362b0dd",
           "widened": false,
           "excerpts": [
@@ -1007,13 +1007,13 @@
           "lem:binary-covariance-conflict-probe"
         ],
         "method": "notebook_link",
-        "locator": "https://kbr.is-a.dev/math-research/#full-space-covariance-query-probe",
+        "locator": "https://kbr.dev/noemesis/#full-space-covariance-query-probe",
         "token": "#binary-covariance-conflict-probe",
-        "id": "f64e4a71716244df71f30b63",
+        "id": "4865c5b2e0f1a89f2c7fe1d3",
         "source_sha256": "5d8f9f1e3e508752126194f117bd76e3f58efd29cada0a859219e2632362b0dd",
-        "source_claim_sha256": "92d83371f550998a4c3bf19a4ce82f4a1e5bdc5c56b8a2d2e6eab5a244973883",
+        "source_claim_sha256": "5fcd7b727b46e7ae6e3b556dde422fc96bf6354051877ace0bc36391f597863b",
         "target_claim_sha256": {
-          "lem:binary-covariance-conflict-probe": "0cb4286a2720615d165cd696d3c02fdbe92d4fde4db37cde798e0ed16f1f7260"
+          "lem:binary-covariance-conflict-probe": "05e6b7a498cb172c3a6a8f0250fed28e740bbeb1017210109c27b92955cd4edd"
         },
         "proposed_type": "cites",
         "ownership_ambiguous": false,
@@ -1025,7 +1025,7 @@
           }
         ],
         "existing_relationships": [],
-        "candidate_sha256": "9b8075226d54eadde39a291f687ba96b9f3a1d9f28fa9cd0cbfc034b31bd968c"
+        "candidate_sha256": "36f3bd34ef840c799dc66aa6d4c5273372156a0247ea8c4808f0f918063bcbaa"
       }
     ]
   }

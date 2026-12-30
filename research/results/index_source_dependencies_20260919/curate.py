@@ -6,7 +6,7 @@ from claim_registry import load,validate,write_json,REGISTRY
 from claim_reviews import make_review,Evidence
 p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);args=p.parse_args()
 data=load();claims={c['id']:c for c in data['claims']};REV=subprocess.check_output(['git','rev-parse','dc1d95b'],cwd=ROOT,text=True).strip()
-WEB='https://kbr.is-a.dev/math-research/#';GH='https://github.com/kbr-/math-research/blob/main/'
+WEB='https://kbr.dev/noemesis/#';GH='https://github.com/kbr-/noemesis/blob/main/'
 BIK=GH+'research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure'
 added=[];reused=[];incident={}
 def put(source,target,kind,anchor,scope,namespace='current',locator=None):

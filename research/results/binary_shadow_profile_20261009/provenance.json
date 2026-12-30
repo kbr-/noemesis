@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_shadow_profile_20261009/claim-spec.json",
-      "bytes": 2581,
-      "sha256": "1261a372538565e3559370311a3c2076339d4ec6ebe33fe88d53239c0b1032a9"
+      "bytes": 2571,
+      "sha256": "3c63cfea69ad59acd8e8db02d3172b3e7f739989e2d4a1c249278bdc20f665dc"
     },
     {
       "path": "research/results/binary_shadow_profile_20261009/entry.html",

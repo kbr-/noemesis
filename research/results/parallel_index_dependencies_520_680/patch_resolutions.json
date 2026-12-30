@@ -10,12 +10,12 @@
     {
       "id": "ex:higher-cube-complete-moment-checks",
       "position": 532,
-      "claim_sha256": "7d2a3afb8e7153114e70e9397306df8dc197096d8870000ca8f69985175c8f1b",
+      "claim_sha256": "41dce6949410e0076542903fd6a89df2c3e56e61e9b2679c90d6d2a02e9a6045",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks",
-        "https://kbr.is-a.dev/math-research/#cube-dual-complete-marginal-checks",
-        "https://kbr.is-a.dev/math-research/#odd-prime-affine-complete-checks",
+        "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks",
+        "https://kbr.dev/noemesis/#cube-dual-complete-marginal-checks",
+        "https://kbr.dev/noemesis/#odd-prime-affine-complete-checks",
         "../research/tools/check_cube_dual_design.cpp"
       ],
       "note": "Resolved by exact earlier finite passages and check_cube_dual_design.cpp lines69\u201393. This is explicit finite residual data, not an invocation of Razborov lower-bound existence for the fixture.",
@@ -24,11 +24,11 @@
     {
       "id": "lem:two-bit-row-restriction-dimension",
       "position": 555,
-      "claim_sha256": "f22d5dc02b4f81ac634ee50bb0a4546c4c49a1c3a78255b39eddad0b0dcfa8d7",
+      "claim_sha256": "755c350df9f45099935e9df6872262c1f12c899c80b8fd7026516bd1f37c60b1",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-bit-row-restriction-dimension",
-        "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit"
+        "https://kbr.dev/noemesis/#two-bit-row-restriction-dimension",
+        "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit"
       ],
       "note": "Resolved by the all-prime source literal-coordinate paragraph, whose field-independent proof is the earlier ordinary-restriction audit: monomials vanishing on the coordinate zero flat each contain a constrained coordinate. The union-bound and changed binomial dimension estimate are proved locally.",
       "next_action": null
@@ -36,11 +36,11 @@
     {
       "id": "lem:projected-cyclic-low-rank-complete-map",
       "position": 610,
-      "claim_sha256": "31623bdac56b0eb3f61ac41fa602e7b07eec1162edcba9d1a00521e5021e96e9",
+      "claim_sha256": "76379315898fb166d2884b4cdcb800911890707247791ae3c5da431748bc9c69",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map",
-        "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit"
+        "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map",
+        "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit"
       ],
       "note": "Resolved the unnamed affine witness source to the explicit ordinary-restriction audit. Pulling back to quadratic original inputs keeps coefficient degree but may cost k+1 in NS; the separate low-rank basis-prefix map is proved directly.",
       "next_action": null
@@ -62,9 +62,9 @@
       "type": "depends_on",
       "scope": "Reuses the explicit residual degree-two design concentrated at q and three pair cells (q,a),(b,a),(b,q).",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks",
-        "https://kbr.is-a.dev/math-research/#cube-dual-complete-marginal-checks",
-        "https://kbr.is-a.dev/math-research/#odd-prime-affine-complete-checks",
+        "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks",
+        "https://kbr.dev/noemesis/#cube-dual-complete-marginal-checks",
+        "https://kbr.dev/noemesis/#odd-prime-affine-complete-checks",
         "../research/tools/check_cube_dual_design.cpp"
       ],
       "review_status": "reviewed",
@@ -90,9 +90,9 @@
       "type": "depends_on",
       "scope": "Reuses signed residual path coefficients (1,-1,1) in the F3 extension.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks",
-        "https://kbr.is-a.dev/math-research/#cube-dual-complete-marginal-checks",
-        "https://kbr.is-a.dev/math-research/#odd-prime-affine-complete-checks",
+        "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks",
+        "https://kbr.dev/noemesis/#cube-dual-complete-marginal-checks",
+        "https://kbr.dev/noemesis/#odd-prime-affine-complete-checks",
         "../research/tools/check_cube_dual_design.cpp"
       ],
       "review_status": "reviewed",
@@ -118,9 +118,9 @@
       "type": "applies",
       "scope": "Tests signed multi-axis residual detector.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks",
-        "https://kbr.is-a.dev/math-research/#cube-dual-complete-marginal-checks",
-        "https://kbr.is-a.dev/math-research/#odd-prime-affine-complete-checks",
+        "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks",
+        "https://kbr.dev/noemesis/#cube-dual-complete-marginal-checks",
+        "https://kbr.dev/noemesis/#odd-prime-affine-complete-checks",
         "../research/tools/check_cube_dual_design.cpp"
       ],
       "review_status": "reviewed",
@@ -146,9 +146,9 @@
       "type": "applies",
       "scope": "Checks separated target-cube and multiplier-edge accounting.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks",
-        "https://kbr.is-a.dev/math-research/#cube-dual-complete-marginal-checks",
-        "https://kbr.is-a.dev/math-research/#odd-prime-affine-complete-checks",
+        "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks",
+        "https://kbr.dev/noemesis/#cube-dual-complete-marginal-checks",
+        "https://kbr.dev/noemesis/#odd-prime-affine-complete-checks",
         "../research/tools/check_cube_dual_design.cpp"
       ],
       "review_status": "reviewed",
@@ -174,8 +174,8 @@
       "type": "depends_on",
       "scope": "Reuses its ordinary affine-coordinate literal ideal-witness argument f=sum a_i g_i with degree(a_i)<=k-1; domain multiplier dimension is replaced here.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-bit-row-restriction-dimension",
-        "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit"
+        "https://kbr.dev/noemesis/#two-bit-row-restriction-dimension",
+        "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit"
       ],
       "review_status": "reviewed",
       "review": {
@@ -200,8 +200,8 @@
       "type": "depends_on",
       "scope": "Supplies actual original input span and affine intersection.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map",
-        "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit"
+        "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map",
+        "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit"
       ],
       "review_status": "reviewed",
       "review": {
@@ -226,8 +226,8 @@
       "type": "depends_on",
       "scope": "Supplies high-affine ordinary restriction estimate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map",
-        "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit"
+        "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map",
+        "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit"
       ],
       "review_status": "reviewed",
       "review": {
@@ -252,8 +252,8 @@
       "type": "depends_on",
       "scope": "Supplies exact ordinary affine-coordinate literal ideal representation in the binary case.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#projected-cyclic-low-rank-complete-map",
-        "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit"
+        "https://kbr.dev/noemesis/#projected-cyclic-low-rank-complete-map",
+        "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit"
       ],
       "review_status": "reviewed",
       "review": {

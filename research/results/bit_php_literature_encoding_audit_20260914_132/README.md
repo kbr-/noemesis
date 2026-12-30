@@ -1,6 +1,6 @@
 # Bit-PHP publication and encoding audit
 
-The [full notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-bit-PHP-publication-audit)
+The [full notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-bit-PHP-publication-audit)
 records a positive internal audit of the working unrestricted DAG-like Res(parity)
 size lower bound. The checked literature has regularity or proof-depth restrictions;
 the unrestricted superpolynomial size statement would be the new contribution.

@@ -1,6 +1,6 @@
 /-
 Claim: third-party:finite-augmented-chain-api
-Source: https://kbr.is-a.dev/math-research/#lean-finite-augmented-chain-api
+Source: https://kbr.dev/noemesis/#lean-finite-augmented-chain-api
 Scope: Finite F₂ augmented chains on downward-closed face families, graded support, boundary linearity and augmentation, including the empty face.
 Declarations: MathResearch.ThirdParty.Augmented.boundary_add MathResearch.ThirdParty.Augmented.boundary_smul MathResearch.ThirdParty.Augmented.boundary_supported MathResearch.ThirdParty.Augmented.boundary_empty MathResearch.ThirdParty.Augmented.faceChainEquiv MathResearch.ThirdParty.Augmented.chessboardComplex MathResearch.ThirdParty.Augmented.chessboardChainEquiv MathResearch.ThirdParty.Augmented.differential
 -/

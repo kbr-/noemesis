@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/joint_high_selector_zero_profiles_20260914_128/README.md",
-      "bytes": 2530,
-      "sha256": "a006e9423aca614ff18b703becc207223880a22b007dc709ddeaa2bdf5c4c650"
+      "bytes": 2520,
+      "sha256": "0201a3f08dacb2c7d0424bdf5d43cd64c4f7a9ac689176bcc1514dc0e6ca0841"
     },
     {
       "path": "research/tools/check_joint_selector_zero.cpp",

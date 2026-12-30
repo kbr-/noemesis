@@ -33,8 +33,8 @@
     },
     {
       "path": "research/results/binary_frontier_lift_20261015/dependency-frontier.html",
-      "bytes": 24777,
-      "sha256": "1b8132cd355abb1ef1d5a505cf41c50a4b6d16b390e451585d72688ebc085468"
+      "bytes": 24767,
+      "sha256": "4cbaad4e765364056c5f72466320464884e1a255f98b437bc9b719b400a457ac"
     },
     {
       "path": "research/results/binary_frontier_lift_20261015/dependency-operator.html",
@@ -48,8 +48,8 @@
     },
     {
       "path": "research/results/binary_frontier_lift_20261015/dependency-unit-flag.html",
-      "bytes": 11884,
-      "sha256": "84251d673346f56d8854cf6d216c8d2daf7cca551d63614daa787c5f2e0297eb"
+      "bytes": 11879,
+      "sha256": "8f9f120a4f0ccea1c3d3fb4d2d6c284e7418673b9180c5b5093ed37440036e40"
     },
     {
       "path": "research/results/binary_frontier_lift_20261015/dependency-weighted.html",

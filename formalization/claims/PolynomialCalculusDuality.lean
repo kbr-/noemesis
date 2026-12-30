@@ -1,6 +1,6 @@
 /-
 Claim: lem:duality
-Source: https://kbr.is-a.dev/math-research/#lean-pc-finite-separation
+Source: https://kbr.dev/noemesis/#lean-pc-finite-separation
 Scope: Full historical finite-dimensional separation lemma: bounded-degree normalized NS designs iff no NS refutation, normalized PC annihilators iff no PC refutation, and NS≤PC. Functionals live on the ordinary bounded-total-degree subspace. No positivity or multiplicativity is assumed.
 Declarations: MathResearch.PolynomialCalculus.normalizedFunctional_iff MathResearch.PolynomialCalculus.ns_design_iff MathResearch.PolynomialCalculus.pc_annihilator_iff MathResearch.PolynomialCalculus.nsSpace_le_pcSpace
 -/

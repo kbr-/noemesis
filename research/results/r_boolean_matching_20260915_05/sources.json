@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "formalization/claims/CompactBitDecoder.lean",
-      "bytes": 3805,
-      "sha256": "6c9b5e15f828521378a85625ac9be9de6c16752114633548490d7360ff5f6888"
+      "bytes": 3795,
+      "sha256": "59b7be3226ee09a843ad205f14f3a2d6c4c220b1cc7eb5d25353a56460d70ec0"
     },
     {
       "path": "formalization/claims/DisjointCoordinatePairs.lean",
-      "bytes": 6554,
-      "sha256": "7e2245e533cd9b6a5ccc1c8d8fd4af62d869227ce52d4e8d78e00a0a210e731e"
+      "bytes": 6544,
+      "sha256": "abfdcb41b25260b9949a2c4aea0213f5f4f4d7a86041480ae5adde417e7bc79c"
     },
     {
       "path": "publications/drafts/bit-php-resolution-over-parities/sections/04-decoder-separation.tex",

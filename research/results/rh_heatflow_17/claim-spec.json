@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Polynomial strip contraction](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-polynomial-strip-contraction)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-polynomial-strip-contraction"],
+    "record": "[Polynomial strip contraction](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-polynomial-strip-contraction)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-polynomial-strip-contraction"],
     "label": "De Bruijn's contraction for real polynomials under the backward heat equation"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

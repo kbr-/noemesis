@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Caterpillar component count](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-caterpillar-component-count)",
+    "record": "[Caterpillar component count](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-caterpillar-component-count)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-caterpillar-component-count",
-      "https://github.com/kbr-/math-research/blob/main/research/results/bmd-20260929-z/provenance.json"
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-29-cube-caterpillar-component-count",
+      "https://github.com/kbr-/noemesis/blob/main/research/results/bmd-20260929-z/provenance.json"
     ],
     "label": "Caterpillar component count"
   },

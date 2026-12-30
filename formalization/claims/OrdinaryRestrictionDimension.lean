@@ -1,6 +1,6 @@
 /-
 Claim: lem:ordinary-restriction-dimension
-Source: https://kbr.is-a.dev/math-research/#lean-ordinary-restriction-dimension
+Source: https://kbr.dev/noemesis/#lean-ordinary-restriction-dimension
 Scope: Ordinary polynomial degree-space dimension bound and affine-substitution image bound; no Boolean quotient or pointwise-zero identification.
 Declarations: MathResearch.ordinary_degreeSpace_finrank_le MathResearch.affineSubstitution_totalDegree_le MathResearch.ordinary_affine_restriction_finrank_le
 -/

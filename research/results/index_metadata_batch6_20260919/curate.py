@@ -118,7 +118,7 @@ edge_specs=[
  ('thm:depth-four-ENS-query-obstruction','thm:succinct-ENS-rate-obstruction','refines','shallow-ENS-query-obstruction','Strengthens the same rate obstruction to the stated shallow formula description class.')]
 for source,target,kind,anchor,scope in edge_specs:
  key=source+'::'+kind+'::'+target
- edge={'id':key,'source':{'namespace':'current','id':source,'locator':None},'target':{'namespace':'current','id':target,'locator':None},'type':kind,'scope':scope,'evidence':['https://kbr.is-a.dev/math-research/#'+anchor],'review_status':'reviewed','review':{'revision':REV,'date':'2026-09-19','reviewer':'Codex GPT-6 Astra','note':'Recorded source scope and later correction/refinement reviewed; no new correctness audit.'}}
+ edge={'id':key,'source':{'namespace':'current','id':source,'locator':None},'target':{'namespace':'current','id':target,'locator':None},'type':kind,'scope':scope,'evidence':['https://kbr.dev/noemesis/#'+anchor],'review_status':'reviewed','review':{'revision':REV,'date':'2026-09-19','reviewer':'Codex GPT-6 Astra','note':'Recorded source scope and later correction/refinement reviewed; no new correctness audit.'}}
  prior=next((e for e in data['relationships'] if e['id']==key),None)
  if prior:assert prior==edge
  else:data['relationships'].append(edge)

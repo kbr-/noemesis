@@ -1,6 +1,6 @@
 # Residual covariance and higher-degree marginals
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-residual-covariance-and-marginals)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-residual-covariance-and-marginals)
 contains the complete moment law, probability proof, measure comparison, and
 boundary-filling criterion.
 

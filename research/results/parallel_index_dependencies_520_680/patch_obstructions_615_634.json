@@ -26,12 +26,12 @@
     {
       "id": "audit:depth-uniform-source-route",
       "position": 615,
-      "claim_sha256": "270b6589162feaaebdb1fe018ff24dc893376e32995f8a989f30666645597dca",
+      "claim_sha256": "1eebbbb25b8efcb1d0b8e5abf1dfa5f575a759605408d9d7d9a7c42bed75a291",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "note": "Historical audit quantitatively combines the named interfaces; its proposed unrestricted recurrence is an open next test, not an imported theorem.",
       "next_action": null
@@ -39,10 +39,10 @@
     {
       "id": "lem:all-field-approximate-majority-certifier-barrier",
       "position": 616,
-      "claim_sha256": "a56ece6b4a62b8abdc3e980727b428e70c316beecf09cabd7a7d92a57eab5fde",
+      "claim_sha256": "c2bfadd14b6d3ded8b7e22dbcf592083bcb1b7042bb972bd761b730f6cd34317",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#approximate-majority-all-field-certifiers"
+        "https://kbr.dev/noemesis/#approximate-majority-all-field-certifiers"
       ],
       "note": "Minimal nonzero monomial and complementary-variable arguments prove the all-field form directly. The binary certifier idea and definition are attributed externally below; not a new circuit lower bound.",
       "next_action": null
@@ -50,10 +50,10 @@
     {
       "id": "ex:three-level-approximate-majority-source",
       "position": 617,
-      "claim_sha256": "fd1e432b7b71c178e2c81f20d4f3c96e2e1d0d965b9cf759d6ef0aa9c7808ebe",
+      "claim_sha256": "b0ea127a008abc1a918f543cc431be0f707c09f346d3828b0f0040ad7b8f56c7",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#polynomial-size-three-level-majority-source"
+        "https://kbr.dev/noemesis/#polynomial-size-three-level-majority-source"
       ],
       "note": "Probabilistic DNF construction, union bound and exact three-level ENS truth evaluation are supplied explicitly. No essential occurrence in PHP proofs or nonstandard circuit theorem is assumed.",
       "next_action": null
@@ -61,10 +61,10 @@
     {
       "id": "thm:universal-Boolean-source-map-obstruction",
       "position": 618,
-      "claim_sha256": "e132f30fc8ce2983b1b5d0472ce32d7a6bcbd1fe832699caaf984b176ef43d3d",
+      "claim_sha256": "ec63027a3815e3e991dd86a40c0f02e3cfbc430147e538425c0edbeabe1c1f0e",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#universal-Boolean-source-map-obstruction"
+        "https://kbr.dev/noemesis/#universal-Boolean-source-map-obstruction"
       ],
       "note": "The substituted equations hold on weight support and degree substitution gives the ledger bound. PHP-relative witnesses are outside the Boolean-domain hypothesis.",
       "next_action": null
@@ -72,10 +72,10 @@
     {
       "id": "thm:Boolean-domain-affine-profile-cost-obstruction",
       "position": 619,
-      "claim_sha256": "2ac8d6d2d23196985cdf03e88a5aa854fbf8eb1f5486b91dd5e172fb5f4d8ebc",
+      "claim_sha256": "19f1c92261b320c23a4c50dd515dcf3625d041c70643e1f016eae04c3018c7bb",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-domain-realization-and-profile-barrier"
+        "https://kbr.dev/noemesis/#affine-domain-realization-and-profile-barrier"
       ],
       "note": "Domain-only realization is proved with full squarefree multiplier space; theorem scope excludes PHP-relative profile residuals.",
       "next_action": null
@@ -83,10 +83,10 @@
     {
       "id": "lem:free-parameter-profile-degree-barrier",
       "position": 620,
-      "claim_sha256": "8082cc0913456f86db392d01dc066c93d394a2b51cc34c43461d882c88bb4fb3",
+      "claim_sha256": "7340d2109e90f6beec497f77e33fffc45d02b735f3c1257bead6591b45d651ff",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bare-profile-free-parameter-obstruction"
+        "https://kbr.dev/noemesis/#bare-profile-free-parameter-obstruction"
       ],
       "note": "Coefficientwise normalized dual argument proves the lower bound and explicit product profile proves sharpness. Historical duality provenance is recorded separately.",
       "next_action": null
@@ -94,10 +94,10 @@
     {
       "id": "obs:selector-value-domain-and-flat-expansion",
       "position": 621,
-      "claim_sha256": "d8c8219884c3a08ded15da4eba1afce361538a27843f68f65c6616e733ad612c",
+      "claim_sha256": "5c987dd85bbf56f8306664f1fc47afdc1bf0629fd1f822ab50c033ea3b151b8e",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#selector-value-domain-and-flat-expansion"
+        "https://kbr.dev/noemesis/#selector-value-domain-and-flat-expansion"
       ],
       "note": "Semantic constancy on old-input fibers and expansion into XORs of flat indicators follow directly. It is not a DNF cover or degree-controlled elimination theorem.",
       "next_action": null
@@ -105,10 +105,10 @@
     {
       "id": "ex:profile-certifier-obstruction-checks",
       "position": 622,
-      "claim_sha256": "2c7a5916c6cc29a0abd6a53404caaa615cc52684d7749786f4a9141af632280d",
+      "claim_sha256": "ee5098d53b13b908ed8db8715d8de8cdc4313d4c2f17076358d7fefce2c1b8a4",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#Boolean-domain-obstruction-evidence-and-route"
+        "https://kbr.dev/noemesis/#Boolean-domain-obstruction-evidence-and-route"
       ],
       "note": "Finite exhaustive circuit checks and higher-degree positive controls are direct evidence; source coefficient assignment enumeration is not claimed.",
       "next_action": null
@@ -116,10 +116,10 @@
     {
       "id": "lem:formal-old-base-input-rigidity",
       "position": 623,
-      "claim_sha256": "65e40fd5e336922d8836b847ef7406ab06f0dd74cb5573a0424b75701ec5cfbb",
+      "claim_sha256": "d09a61a1730177ca03e11be6822c9814ab8c4fcf08c14cc4558664916eb519e0",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#formal-old-base-input-rigidity"
+        "https://kbr.dev/noemesis/#formal-old-base-input-rigidity"
       ],
       "note": "Two scalar selector assignments prove rigidity directly; right-inverse formal substitution proves forward projection. Raw coefficient witnesses are explicitly outside that lift.",
       "next_action": null
@@ -127,11 +127,11 @@
     {
       "id": "audit:PHP-relative-source-interface",
       "position": 624,
-      "claim_sha256": "5168b4072472445607b753f2701b681921ef16b844018da912c9e6c24aeb13e0",
+      "claim_sha256": "980c1a3ef9f97fdb9a278f72e975e4652e2a74469b8906e2a0eda034e70f39b9",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
-        "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict"
+        "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
+        "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict"
       ],
       "note": "Reuse/interface audit, not a new full-source compression theorem. No stronger normal-form or syntax preservation is silently assumed.",
       "next_action": null
@@ -139,10 +139,10 @@
     {
       "id": "lem:signed-row-trade-spanning",
       "position": 625,
-      "claim_sha256": "16c4e5afd682c3ee280af0c2cd6520bcc82107651616c803512020c62a5c9ff0",
+      "claim_sha256": "388e4c8b8763570d9433ab5cf4252884e70e7c4c7f77617d71ab789997351127",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#signed-row-trade-spanning"
+        "https://kbr.dev/noemesis/#signed-row-trade-spanning"
       ],
       "note": "Row and column inductions construct all disjoint-label trades, including the N=2r boundary. Thin-board countercontrols are explicit; no division or external spanning theorem is invoked.",
       "next_action": null
@@ -150,10 +150,10 @@
     {
       "id": "lem:matching-class-row-trade-detector",
       "position": 626,
-      "claim_sha256": "eaf4994ba57d84e0fda8aa2ee71807633f54306f30d0dd5e5024b46480d6ffec",
+      "claim_sha256": "fe5d87bbc72dbcd60a959d36f8f2bc4c50a3673ca17e1fc89d6ab8ea3e40e16b",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matching-class-row-trade-detector"
+        "https://kbr.dev/noemesis/#matching-class-row-trade-detector"
       ],
       "note": "Finite-dimensional kernel-image duality and top-degree descent are explicit; every representative change retains ordinary NS ceiling t.",
       "next_action": null
@@ -161,11 +161,11 @@
     {
       "id": "thm:affine-level-full-relative-old-preservation",
       "position": 627,
-      "claim_sha256": "b5726bcdf63f20fbf3a96347e08d70f4aac6bfeca7fbedaa136e102dc298cbf4",
+      "claim_sha256": "77ee6e26959f5cd9b0d8b1275522a22196bff68251dde4954903a7418ad2f465",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "note": "The old-target multiplier, transported ideal and clamp ledger are proved explicitly. The cutoff warning is separate and creates no dependency cycle.",
       "next_action": null
@@ -173,10 +173,10 @@
     {
       "id": "obs:rank-cutoff-selector-moment-failure",
       "position": 628,
-      "claim_sha256": "e014fbb53eb9e94a408d2f5229ad309ce15edb3ce41c8282a68e5a1b4f64806b",
+      "claim_sha256": "ae0b71e5cd050909615dc5d592b615a44faba8a65edc9a3dc8b94745165018b1",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-cutoff-selector-moment-failure"
+        "https://kbr.dev/noemesis/#rank-cutoff-selector-moment-failure"
       ],
       "note": "The explicit two-block prefix/companion identity certifies the violated flat comparison through 4h+1. No prior extension theorem is needed for this Boolean-domain counterexample.",
       "next_action": null
@@ -184,11 +184,11 @@
     {
       "id": "lem:elementary-matching-row-set-filling",
       "position": 629,
-      "claim_sha256": "6200dba6d67320403c749e92431308c265137f3bfbbcc0810ee1fa9b1ce83e57",
+      "claim_sha256": "985a56798454ab4d1d95ac9eb1ca30dfe3e5f4f6249a6e8756d8713d36b49894",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#elementary-matching-row-set-filling",
-        "https://kbr.is-a.dev/math-research/#elementary-filling-controls-and-consequence"
+        "https://kbr.dev/noemesis/#elementary-matching-row-set-filling",
+        "https://kbr.dev/noemesis/#elementary-filling-controls-and-consequence"
       ],
       "note": "Induction on rows, link fillings and the spare-column cone identity are supplied completely. Classical theorem attribution is retained; no new vanishing range is claimed.",
       "next_action": null
@@ -196,10 +196,10 @@
     {
       "id": "audit:mixed-selector-extension-quantifiers",
       "position": 630,
-      "claim_sha256": "fc8c8fb8798c0fd5b0b0265ce1972f0f0845e69f7887cbafb5d3475ce65e6f74",
+      "claim_sha256": "ac3ecee4e93c42eddab264ba5443c8ff3075ce9d6767b967b76cf9be1339b8b0",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers"
+        "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers"
       ],
       "note": "Audit distinguishes existential normalized choice from universal extension; no multilevel feasibility theorem is asserted.",
       "next_action": null
@@ -207,11 +207,11 @@
     {
       "id": "obs:source-module-functional-inverse-barrier",
       "position": 631,
-      "claim_sha256": "66fc1f6b1f3329d8858377ddedef4dcf39eb8bd692211ef47d23a96cab9f6ee3",
+      "claim_sha256": "3e34063525e3edf11db57c19bc5ab21e580d6872bb00bc797ace48f0bb1f432e",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-module-functional-inverse-barrier",
-        "https://kbr.is-a.dev/math-research/#source-module-functional-audit-verdict"
+        "https://kbr.dev/noemesis/#source-module-functional-inverse-barrier",
+        "https://kbr.dev/noemesis/#source-module-functional-audit-verdict"
       ],
       "note": "Fixed-field inverse uses Fermat and same-order tensor product; external functional-method limitation is attributed separately. Cheap inverse does not supply joint residual certificates.",
       "next_action": null
@@ -219,10 +219,10 @@
     {
       "id": "prop:full-costed-source-coupled-marginals",
       "position": 632,
-      "claim_sha256": "1a7266402a171d1ce3a7b49ba8b76e5400cec422cf51f00b1641a9b07b2d9937",
+      "claim_sha256": "e3cba77be29952057d1a9f5a8da12e7fbb51e528a2e4230db5e577d3fda860bc",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-costed-source-coupled-marginals"
+        "https://kbr.dev/noemesis/#full-costed-source-coupled-marginals"
       ],
       "note": "Selector support components and every legal module monomial cofactor are retained; separate old marginal solutions are not a joint solution.",
       "next_action": null
@@ -230,11 +230,11 @@
     {
       "id": "obs:no-conditioning-natural-moment-sections",
       "position": 633,
-      "claim_sha256": "381dfe2e38489c9e86689a74f10d30a17374a820624d7872c0466c13a35caa12",
+      "claim_sha256": "15a0f174b0f04e9bfcdf4c74f5cbe4417ad6b8eda1d2f1a01725d088c1996058",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#no-conditioning-natural-moment-sections",
-        "https://kbr.is-a.dev/math-research/#conditioning-moment-finite-controls"
+        "https://kbr.dev/noemesis/#no-conditioning-natural-moment-sections",
+        "https://kbr.dev/noemesis/#conditioning-moment-finite-controls"
       ],
       "note": "Summing conditioning identities would force injectivity; explicit signed top-trade kernel contradicts it. Complete finite degree-two control is supplied in place, not an assumed source-coupling theorem.",
       "next_action": null
@@ -256,9 +256,9 @@
       "type": "depends_on",
       "scope": "Supplies hypothetical compact binary source from ordinary proof.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -283,9 +283,9 @@
       "type": "depends_on",
       "scope": "Supplies exact compiled registry after virtual boundary.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -310,9 +310,9 @@
       "type": "depends_on",
       "scope": "Supplies sufficient common-system degree endpoint.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -337,9 +337,9 @@
       "type": "depends_on",
       "scope": "Supplies quantitative final affine exclusion budget.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -364,9 +364,9 @@
       "type": "depends_on",
       "scope": "Supplies path-product inflation whose cost is audited.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -391,9 +391,9 @@
       "type": "depends_on",
       "scope": "Supplies accuracy/rank tradeoff already proved.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -418,9 +418,9 @@
       "type": "depends_on",
       "scope": "Supplies first deletion cost for optimistic repeated-removal test.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -445,9 +445,9 @@
       "type": "depends_on",
       "scope": "Supplies conditioned old barrier, not a reset degree budget.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -472,9 +472,9 @@
       "type": "cites",
       "scope": "Shows the actual remaining inputs need not stay affine.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -499,9 +499,9 @@
       "type": "cites",
       "scope": "Illustrates fixed depth with large selector rank already handled by another method.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#depth-uniform-source-obligation",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-degree-budget-audit",
-        "https://kbr.is-a.dev/math-research/#depth-uniform-route-verdict"
+        "https://kbr.dev/noemesis/#depth-uniform-source-obligation",
+        "https://kbr.dev/noemesis/#depth-uniform-degree-budget-audit",
+        "https://kbr.dev/noemesis/#depth-uniform-route-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -526,7 +526,7 @@
       "type": "depends_on",
       "scope": "Partial representation consequence bounds weight plus output degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#universal-Boolean-source-map-obstruction"
+        "https://kbr.dev/noemesis/#universal-Boolean-source-map-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -551,7 +551,7 @@
       "type": "depends_on",
       "scope": "Complete evaluation source forces output correctness on every nonzero-weight point.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#universal-Boolean-source-map-obstruction"
+        "https://kbr.dev/noemesis/#universal-Boolean-source-map-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -576,7 +576,7 @@
       "type": "depends_on",
       "scope": "Uses only domain-valid affine kernel/packing construction, not old-PHP separation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-domain-realization-and-profile-barrier"
+        "https://kbr.dev/noemesis/#affine-domain-realization-and-profile-barrier"
       ],
       "review_status": "reviewed",
       "review": {
@@ -601,7 +601,7 @@
       "type": "depends_on",
       "scope": "Applies partial representation barrier after affine coefficient specialization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-domain-realization-and-profile-barrier"
+        "https://kbr.dev/noemesis/#affine-domain-realization-and-profile-barrier"
       ],
       "review_status": "reviewed",
       "review": {
@@ -626,7 +626,7 @@
       "type": "depends_on",
       "scope": "Supplies the evaluated approximate-majority source.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-domain-realization-and-profile-barrier"
+        "https://kbr.dev/noemesis/#affine-domain-realization-and-profile-barrier"
       ],
       "review_status": "reviewed",
       "review": {
@@ -651,7 +651,7 @@
       "type": "cites",
       "scope": "Existing profile construction remains valid but cannot universally meet the smaller domain-valid cost.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-domain-realization-and-profile-barrier"
+        "https://kbr.dev/noemesis/#affine-domain-realization-and-profile-barrier"
       ],
       "review_status": "reviewed",
       "review": {
@@ -676,7 +676,7 @@
       "type": "cites",
       "scope": "Explains why raw free coefficient directions are not genuine logical selector children.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bare-profile-free-parameter-obstruction"
+        "https://kbr.dev/noemesis/#bare-profile-free-parameter-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -701,7 +701,7 @@
       "type": "cites",
       "scope": "Retains the existing selector-versus-raw-coefficient scope warning.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bare-profile-free-parameter-obstruction"
+        "https://kbr.dev/noemesis/#bare-profile-free-parameter-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -726,7 +726,7 @@
       "type": "depends_on",
       "scope": "Supplies Booleanity certificate for matching upper-bound product profile.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bare-profile-free-parameter-obstruction"
+        "https://kbr.dev/noemesis/#bare-profile-free-parameter-obstruction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -751,7 +751,7 @@
       "type": "depends_on",
       "scope": "Ordinary degree reflection bounds formal weighted degree before Boolean expansion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#selector-value-domain-and-flat-expansion"
+        "https://kbr.dev/noemesis/#selector-value-domain-and-flat-expansion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -776,7 +776,7 @@
       "type": "applies",
       "scope": "Exact Hamming-ball matrices/inverses test certifier obstruction over three fields.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#Boolean-domain-obstruction-evidence-and-route"
+        "https://kbr.dev/noemesis/#Boolean-domain-obstruction-evidence-and-route"
       ],
       "review_status": "reviewed",
       "review": {
@@ -801,7 +801,7 @@
       "type": "applies",
       "scope": "Finite depth-three circuit is an explicit fixture for the complete source truth construction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#Boolean-domain-obstruction-evidence-and-route"
+        "https://kbr.dev/noemesis/#Boolean-domain-obstruction-evidence-and-route"
       ],
       "review_status": "reviewed",
       "review": {
@@ -826,7 +826,7 @@
       "type": "applies",
       "scope": "Compact-PHP corollary eliminates remaining nonzero old-affine difference.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#formal-old-base-input-rigidity"
+        "https://kbr.dev/noemesis/#formal-old-base-input-rigidity"
       ],
       "review_status": "reviewed",
       "review": {
@@ -851,7 +851,7 @@
       "type": "cites",
       "scope": "Explains why the forward old-target projection need not have a same-degree converse.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#formal-old-base-input-rigidity"
+        "https://kbr.dev/noemesis/#formal-old-base-input-rigidity"
       ],
       "review_status": "reviewed",
       "review": {
@@ -876,7 +876,7 @@
       "type": "applies",
       "scope": "Permits lifting identities confined to the genuine selector subring under its stated conditions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#formal-old-base-input-rigidity"
+        "https://kbr.dev/noemesis/#formal-old-base-input-rigidity"
       ],
       "review_status": "reviewed",
       "review": {
@@ -901,8 +901,8 @@
       "type": "depends_on",
       "scope": "Definition already permits PHP-relative residual certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
-        "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict"
+        "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
+        "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -927,8 +927,8 @@
       "type": "depends_on",
       "scope": "OR/product witnesses keep supplied residuals.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
-        "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict"
+        "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
+        "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -953,8 +953,8 @@
       "type": "depends_on",
       "scope": "Compiler charges actual witness costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
-        "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict"
+        "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
+        "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -979,8 +979,8 @@
       "type": "depends_on",
       "scope": "Existing relative-learning interface already permits base-ideal rather than Boolean residuals.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
-        "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict"
+        "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
+        "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1005,8 +1005,8 @@
       "type": "depends_on",
       "scope": "Records the still-open shared-class condition.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
-        "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict"
+        "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
+        "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1031,8 +1031,8 @@
       "type": "depends_on",
       "scope": "Supplies the already available certified input-replacement telescoping proof.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
-        "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict"
+        "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
+        "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1057,8 +1057,8 @@
       "type": "cites",
       "scope": "New formal-input rigidity rules out only the audited rewriting shortcut.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-relative-interface-already-available",
-        "https://kbr.is-a.dev/math-research/#PHP-relative-source-audit-verdict"
+        "https://kbr.dev/noemesis/#PHP-relative-interface-already-available",
+        "https://kbr.dev/noemesis/#PHP-relative-source-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1083,7 +1083,7 @@
       "type": "depends_on",
       "scope": "Supplies ordinary matching normal form and exact row-marginal top parts.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matching-class-row-trade-detector"
+        "https://kbr.dev/noemesis/#matching-class-row-trade-detector"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1108,7 +1108,7 @@
       "type": "depends_on",
       "scope": "Spans the top zero-marginal kernel by disjoint-label trades.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matching-class-row-trade-detector"
+        "https://kbr.dev/noemesis/#matching-class-row-trade-detector"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1133,8 +1133,8 @@
       "type": "depends_on",
       "scope": "Supplies representative with a nonzero constant signed row difference.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1159,8 +1159,8 @@
       "type": "depends_on",
       "scope": "Supplies complete simultaneous low/high weighted map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1185,8 +1185,8 @@
       "type": "depends_on",
       "scope": "Supplies row-excluded restriction-dimension estimate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1211,8 +1211,8 @@
       "type": "depends_on",
       "scope": "Transports old compact consequence to functional PHP.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1237,8 +1237,8 @@
       "type": "depends_on",
       "scope": "Supplies residual matching extension and old PC stability.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1263,8 +1263,8 @@
       "type": "depends_on",
       "scope": "Supplies signed residual functional construction, generalized here to arbitrary two-label supports.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1289,8 +1289,8 @@
       "type": "refines",
       "scope": "Preserves the full matching-compatible old window rather than only the smaller Boolean-ideal window.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1315,8 +1315,8 @@
       "type": "cites",
       "scope": "Warns against arbitrary rank-cutoff mixed-selector assignments, without invalidating existential extension.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-relative-old-preservation",
-        "https://kbr.is-a.dev/math-research/#full-relative-moment-extension-and-clamps"
+        "https://kbr.dev/noemesis/#affine-level-full-relative-old-preservation",
+        "https://kbr.dev/noemesis/#full-relative-moment-extension-and-clamps"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1341,8 +1341,8 @@
       "type": "depends_on",
       "scope": "Decomposes the last-row-free top cycle into signed trades that admit spare-column cones.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#elementary-matching-row-set-filling",
-        "https://kbr.is-a.dev/math-research/#elementary-filling-controls-and-consequence"
+        "https://kbr.dev/noemesis/#elementary-matching-row-set-filling",
+        "https://kbr.dev/noemesis/#elementary-filling-controls-and-consequence"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1367,8 +1367,8 @@
       "type": "applies",
       "scope": "Supplies an alternative elementary filling input to its old matching-extension construction; not a premise of the new filling proof.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#elementary-matching-row-set-filling",
-        "https://kbr.is-a.dev/math-research/#elementary-filling-controls-and-consequence"
+        "https://kbr.dev/noemesis/#elementary-matching-row-set-filling",
+        "https://kbr.dev/noemesis/#elementary-filling-controls-and-consequence"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1393,7 +1393,7 @@
       "type": "depends_on",
       "scope": "Supplies the actual one-level old-moment guarantee being audited.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers"
+        "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1418,7 +1418,7 @@
       "type": "depends_on",
       "scope": "Identifies the weaker sufficient costed-source-module endpoint.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers"
+        "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1443,7 +1443,7 @@
       "type": "cites",
       "scope": "Concrete failed rank-cutoff assignment.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers"
+        "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1468,7 +1468,7 @@
       "type": "cites",
       "scope": "Earlier different-degree extension counterexample, not a same-ceiling refutation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers"
+        "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1493,7 +1493,7 @@
       "type": "cites",
       "scope": "Singleton-band result does not cover the full compiler.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers"
+        "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1518,7 +1518,7 @@
       "type": "cites",
       "scope": "Factorial-inventory control blocks inventory-independent inference.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-selector-extension-quantifiers"
+        "https://kbr.dev/noemesis/#mixed-selector-extension-quantifiers"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1543,8 +1543,8 @@
       "type": "depends_on",
       "scope": "Supplies constant-width ROABP representation of the affine-factor OR module.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-module-functional-inverse-barrier",
-        "https://kbr.is-a.dev/math-research/#source-module-functional-audit-verdict"
+        "https://kbr.dev/noemesis/#source-module-functional-inverse-barrier",
+        "https://kbr.dev/noemesis/#source-module-functional-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1569,8 +1569,8 @@
       "type": "cites",
       "scope": "Source cofactor structure remains over selectors, without transferred old-variable certificate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-module-functional-inverse-barrier",
-        "https://kbr.is-a.dev/math-research/#source-module-functional-audit-verdict"
+        "https://kbr.dev/noemesis/#source-module-functional-inverse-barrier",
+        "https://kbr.dev/noemesis/#source-module-functional-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1595,8 +1595,8 @@
       "type": "cites",
       "scope": "Joint moment endpoint remains open.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-module-functional-inverse-barrier",
-        "https://kbr.is-a.dev/math-research/#source-module-functional-audit-verdict"
+        "https://kbr.dev/noemesis/#source-module-functional-inverse-barrier",
+        "https://kbr.dev/noemesis/#source-module-functional-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1621,8 +1621,8 @@
       "type": "cites",
       "scope": "Generic shallow query description alone is insufficient.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-module-functional-inverse-barrier",
-        "https://kbr.is-a.dev/math-research/#source-module-functional-audit-verdict"
+        "https://kbr.dev/noemesis/#source-module-functional-inverse-barrier",
+        "https://kbr.dev/noemesis/#source-module-functional-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1647,7 +1647,7 @@
       "type": "depends_on",
       "scope": "Supplies complete costed modular source and original witness ceilings.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-costed-source-coupled-marginals"
+        "https://kbr.dev/noemesis/#full-costed-source-coupled-marginals"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1672,7 +1672,7 @@
       "type": "depends_on",
       "scope": "Supplies old ordinary normal-form/marginal equivalence componentwise.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#full-costed-source-coupled-marginals"
+        "https://kbr.dev/noemesis/#full-costed-source-coupled-marginals"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1697,8 +1697,8 @@
       "type": "depends_on",
       "scope": "Supplies surjective old restriction maps and individual linear extension sections.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#no-conditioning-natural-moment-sections",
-        "https://kbr.is-a.dev/math-research/#conditioning-moment-finite-controls"
+        "https://kbr.dev/noemesis/#no-conditioning-natural-moment-sections",
+        "https://kbr.dev/noemesis/#conditioning-moment-finite-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1723,7 +1723,7 @@
       "type": "cites",
       "scope": "Binary certifier provenance; the all-field proof and partial-weight consequence are written in the notebook.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#approximate-majority-all-field-certifiers"
+        "https://kbr.dev/noemesis/#approximate-majority-all-field-certifiers"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1748,8 +1748,8 @@
       "type": "cites",
       "scope": "Classical vanishing theorem attribution; this record supplies its own elementary filling proof.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#elementary-matching-row-set-filling",
-        "https://kbr.is-a.dev/math-research/#elementary-filling-controls-and-consequence"
+        "https://kbr.dev/noemesis/#elementary-matching-row-set-filling",
+        "https://kbr.dev/noemesis/#elementary-filling-controls-and-consequence"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1774,8 +1774,8 @@
       "type": "cites",
       "scope": "Known fixed-field functional-method limitation; explicit constant-width inverse construction specializes the idea here.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-module-functional-inverse-barrier",
-        "https://kbr.is-a.dev/math-research/#source-module-functional-audit-verdict"
+        "https://kbr.dev/noemesis/#source-module-functional-inverse-barrier",
+        "https://kbr.dev/noemesis/#source-module-functional-audit-verdict"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1795,12 +1795,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:duality",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-duality"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-duality"
       },
       "type": "depends_on",
       "scope": "Supplies normalized bounded-degree annihilator from the explicit non-refutation hypothesis.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bare-profile-free-parameter-obstruction"
+        "https://kbr.dev/noemesis/#bare-profile-free-parameter-obstruction"
       ],
       "review_status": "reviewed",
       "review": {

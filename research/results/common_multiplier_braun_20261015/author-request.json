@@ -11,7 +11,7 @@
         "id": "thm:diagonal-observation-principle",
         "summary": "For finite F_p-spaces U,V, nonzero v0 in V and fixed symmetric p-linear beta_i:U^p->V, let d_i(u)=beta_i(u,...,u), which is F_p-linear, and C=intersection ker d_i. If beta_i(C,U,...,U)=0 for all i, a generic scalar form lambda(sum t_i beta_i) has radical exactly C after scalar extension. Over every finite extension of size>2r+1, r=rank stacked d_i, some coefficients and lambda(v0)=1 retain that radical. A finite fixed family shares lambda over size>1+2sum r_a. Independent bounds rank d_i<=R_i with sum R_i<dim U-dim L0, L0<=C, give a base-field vector in C outside L0. The previously proved paid-PC moment theorem follows at b+e+pK<=D; no abstract filtration cost or rank contraction is automatic.",
         "assessment": "Working structural extension of the common-moment theorem, passed by the sole fresh-context medium reviewer. The diagonal-to-radical condition is checked in each native algebra; a scalar symmetric-form control shows it cannot be omitted.",
-        "record": "[Ordinary restriction moments](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-ordinary-restriction-moments)",
+        "record": "[Ordinary restriction moments](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-ordinary-restriction-moments)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "cor:ordinary-restriction-moments",
         "summary": "For U<=F_p[x]_<=k and affine ordinary polynomial restrictions rho_a into d_a free variables, coefficient moments on products through pk give a symmetric p-linear scalar form with radical exactly intersection ker rho_a over any finite extension of size>2r+1, r the joint restriction rank. In Braun's binary row-linear setting H=sum_j<=k binom(m,j)ell^j, h=3ell, m log(4M)<=k², k<=m, the proper high-flat rank sum is <=one-quarter binom(m,k)ell^k<H. The recovered binary multiplier retains literal cofactor degree k-1 and the existing replay B=k(D+1); with D>=2h+1,4(k-1)<2^ell and2B-1<=2^ell it recovers the published affine exclusion without extra source degree. This is a matched representation calibration, not a stronger bound; pointwise and ordinary kernels remain distinct.",
         "assessment": "Working application using polynomial-ring Frobenius injectivity, the established ordinary restriction bound and original removal/separation ledger, passed by the sole fresh-context medium reviewer. The earlier Boolean-relative cofactor alternative is credited separately.",
-        "record": "[Ordinary restriction moments](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-ordinary-restriction-moments)",
+        "record": "[Ordinary restriction moments](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-ordinary-restriction-moments)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,7 +159,7 @@
         "id": "thm:common-moment-radical",
         "summary": "For prime p, proper F_p degree-D pseudoideal J containing old Boolean or F_p domain consequences, fixed w of degree<=b, U<=V_K and errors E_i of degree<=e, b+e+pK<=D gives a normalized old annihilator mu and scalar combination E=sum a_i E_i over any finite extension of size>2r+1 such that the symmetric p-linear form mu(w E u_1...u_p) has radical exactly ker(u->([wE_i u])_i), whose rank is r. A finite fixed family shares one mu over size>1+2 sum r_a. The form factors through the forbidden weight kernel and detects useful multipliers; finite specialization preserves flattening rank, not generic diagonal anisotropy. At p2 this is a bilinear form at b+e+2K, not the prior adjoint construction or a new rank deficit.",
         "assessment": "Working weighted-error extension of the recorded Frobenius moment mechanism, passed by the sole fresh-context medium reviewer, with generic p-power independence and finite-minor specialization. All maps fixed before choosing the common functional; no independent selection bound or matched Braun/Pang ledger.",
-        "record": "[Common moment radical](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-common-moment-radical)",
+        "record": "[Common moment radical](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-common-moment-radical)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -233,13 +233,13 @@
         "id": "prop:perfect-binary-moment-rank",
         "summary": "Over a perfect characteristic-two field, a symmetric bilinear form for which every zero-self-pairing vector is radical has rank at most one; in particular a nondegenerate anisotropic symmetric form has dimension at most one.",
         "assessment": "Working elementary proof after review. A genuine binary Boolean moment matrix of rank three has a zero-self-pairing nonradical vector. Imperfect extensions and isotropic nondegenerate pairings are not excluded.",
-        "record": "[Statement and proof](https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review)",
+        "record": "[Statement and proof](https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
             "results/near-half-kernel-architecture-20261009/review-stage2.txt"
           ],
           "artifacts": []
@@ -255,7 +255,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
             "results/near-half-kernel-architecture-20261009/review-stage2.txt"
           ],
           "next_action": null
@@ -266,7 +266,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
             "results/near-half-kernel-architecture-20261009/review-stage2.txt"
           ],
           "next_action": null
@@ -275,7 +275,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
             "results/near-half-kernel-architecture-20261009/review-stage2.txt"
           ],
           "next_action": null
@@ -284,7 +284,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
             "results/near-half-kernel-architecture-20261009/review-stage2.txt"
           ],
           "next_action": null
@@ -293,7 +293,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
             "results/near-half-kernel-architecture-20261009/review-stage2.txt"
           ],
           "next_action": null
@@ -302,7 +302,7 @@
           "state": "reviewed",
           "note": "All seven entry claims inventoried. Dependencies among compiler and applications recorded; product-map historical mechanism explicitly cited in the full record. Scope imports are not premises of the new ceilings. Common moment radical: new relationship with prop:moment-degree-limits. Ordinary restriction moments: new relationship with thm:diagonal-observation-principle.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
+            "https://kbr.dev/noemesis/branches/near-half-pc-degree/#entry-2026-10-09-kernel-architecture-review",
             "results/near-half-kernel-architecture-20261009/review-stage2.txt"
           ],
           "next_action": null
@@ -314,13 +314,13 @@
         "id": "lem:common-affine-restriction-kernel",
         "summary": "Nonzero row-linear common ordinary kernel at rank>3ℓ(k+1), concrete square/ceil-sqrt-log budget and literal degree-(k−1) witnesses; unit blocks separate",
         "assessment": "Full R15 Lean-verified, including proper-block and total-inventory bounds",
-        "record": "[Full proof](https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel), [Lean](../formalization/claims/CommonAffineRestrictionKernel.lean)",
+        "record": "[Full proof](https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel), [Lean](../formalization/claims/CommonAffineRestrictionKernel.lean)",
         "mathematical_status": "established",
         "formalization": {
           "status": "complete",
           "scope": "Nonzero row-linear common ordinary kernel at rank>3ℓ(k+1), concrete square/ceil-sqrt-log budget and literal degree-(k−1) witnesses; unit blocks separate. Recorded qualifications: Full R15 Lean-verified, including proper-block and total-inventory bounds",
           "references": [
-            "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+            "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
             "results/r15_assembly_20260915_02/kernel-verification-complete.txt",
             "../formalization/claims/CommonAffineRestrictionKernel.lean"
           ],
@@ -352,7 +352,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel"
+            "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel"
           ],
           "next_action": null
         }
@@ -362,7 +362,7 @@
           "state": "reviewed",
           "note": "Recorded status and scope: Common ordinary kernel construction supplies simultaneous witnesses; unit blocks remain separate. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel"
+            "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel"
           ],
           "next_action": null
         },
@@ -370,7 +370,7 @@
           "state": "reviewed",
           "note": "Matched indexed scope/qualifications against explicit Lean Claim/Scope/Declarations headers and linked notebook verification records. This is metadata extraction, not a new proof audit or kernel replay.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+            "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
             "results/r15_assembly_20260915_02/kernel-verification-complete.txt",
             "../formalization/claims/CommonAffineRestrictionKernel.lean"
           ],
@@ -380,7 +380,7 @@
           "state": "reviewed",
           "note": "Topic classification follows the object and method: Common ordinary kernel construction supplies simultaneous witnesses; unit blocks remain separate. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel"
+            "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel"
           ],
           "next_action": null
         },
@@ -388,7 +388,7 @@
           "state": "reviewed",
           "note": "Significance is methodological, not a fresh novelty audit: Common ordinary kernel construction supplies simultaneous witnesses; unit blocks remain separate. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel"
+            "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel"
           ],
           "next_action": null
         },
@@ -396,7 +396,7 @@
           "state": "reviewed",
           "note": "Kernel proof combines four mapped project interfaces; removal theorem is only the downstream application. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph. Integrated only after pinned core/source validation. Ordinary restriction moments: new relationship with cor:ordinary-restriction-moments.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+            "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
             "../formalization/claims/CommonAffineRestrictionKernel.lean"
           ],
           "next_action": null
@@ -408,13 +408,13 @@
         "id": "audit:ordinary-restriction-affine-family",
         "summary": "Finite-parameter affine-family exclusion and polynomial-inventory/polylogarithmic-degree consequence",
         "assessment": "Fully Lean verified with actual kernel/removal/separation, original ceiling and uniform square-condition versions; unit blocks included",
-        "record": "[Original audit](https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit), [Full formalization proof](https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion), [Lean](../formalization/claims/AffineFamilyExclusion.lean)",
+        "record": "[Original audit](https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit), [Full formalization proof](https://kbr.dev/noemesis/#lean-affine-family-exclusion), [Lean](../formalization/claims/AffineFamilyExclusion.lean)",
         "mathematical_status": "established",
         "formalization": {
           "status": "complete",
           "scope": "Finite-parameter affine-family exclusion and polynomial-inventory/polylogarithmic-degree consequence. Recorded qualifications: Fully Lean verified with actual kernel/removal/separation, original ceiling and uniform square-condition versions; unit blocks included",
           "references": [
-            "https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion",
+            "https://kbr.dev/noemesis/#lean-affine-family-exclusion",
             "results/r_parallel_assembly_review_20260915/exclusion-final.txt",
             "../formalization/claims/AffineFamilyExclusion.lean"
           ],
@@ -445,8 +445,8 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit",
-            "https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit",
+            "https://kbr.dev/noemesis/#lean-affine-family-exclusion"
           ],
           "next_action": null
         }
@@ -456,8 +456,8 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Verified ordinary restriction supplies both finite-parameter and asymptotic affine-family exclusion. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit",
-            "https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit",
+            "https://kbr.dev/noemesis/#lean-affine-family-exclusion"
           ],
           "next_action": null
         },
@@ -465,7 +465,7 @@
           "state": "reviewed",
           "note": "Matched indexed scope/qualifications against explicit Lean Claim/Scope/Declarations headers and linked notebook verification records. This is metadata extraction, not a new proof audit or kernel replay.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion",
+            "https://kbr.dev/noemesis/#lean-affine-family-exclusion",
             "results/r_parallel_assembly_review_20260915/exclusion-final.txt",
             "../formalization/claims/AffineFamilyExclusion.lean"
           ],
@@ -475,8 +475,8 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Verified ordinary restriction supplies both finite-parameter and asymptotic affine-family exclusion. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit",
-            "https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit",
+            "https://kbr.dev/noemesis/#lean-affine-family-exclusion"
           ],
           "next_action": null
         },
@@ -484,8 +484,8 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. Verified ordinary restriction supplies both finite-parameter and asymptotic affine-family exclusion. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit",
-            "https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit",
+            "https://kbr.dev/noemesis/#lean-affine-family-exclusion"
           ],
           "next_action": null
         },
@@ -493,8 +493,8 @@
           "state": "reviewed",
           "note": "Verified common kernel, complete removal, cube dual and parameter bounds prove finite and asymptotic exclusion; affine-polynomial/row-space bridges instantiate the actual systems. Integrated only after pinned core/source validation. Ordinary restriction moments: new relationship with cor:ordinary-restriction-moments.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#ordinary-restriction-affine-family-audit",
-            "https://kbr.is-a.dev/math-research/#lean-affine-family-exclusion",
+            "https://kbr.dev/noemesis/#ordinary-restriction-affine-family-audit",
+            "https://kbr.dev/noemesis/#lean-affine-family-exclusion",
             "../formalization/claims/AffineFamilyExclusion.lean"
           ],
           "next_action": null
@@ -506,7 +506,7 @@
         "id": "lem:affine-common-vanishing-learning",
         "summary": "A one-level affine ENS refutation learns every degree-k polynomial vanishing on all block-zero spaces from the old base through max(1,k-1)*D+k",
         "assessment": "Working simultaneous weighted specialization over F2; PC and NS versions, old Boolean axioms, D>=2h+1",
-        "record": "[Affine membership and complete degree ledger](https://kbr-.github.io/math-research/#affine-common-vanishing-learning)",
+        "record": "[Affine membership and complete degree ledger](https://kbr-.github.io/noemesis/#affine-common-vanishing-learning)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -527,7 +527,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#affine-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#affine-common-vanishing-learning"
           ],
           "next_action": null
         }
@@ -537,7 +537,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#affine-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#affine-common-vanishing-learning"
           ],
           "next_action": null
         },
@@ -553,7 +553,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#affine-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#affine-common-vanishing-learning"
           ],
           "next_action": null
         },
@@ -561,7 +561,7 @@
           "state": "reviewed",
           "note": "Recorded assessment and compact source qualifications reviewed; original wording, corrections and restricted scopes retained. No new proof or novelty verification.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#affine-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#affine-common-vanishing-learning"
           ],
           "next_action": null
         },
@@ -569,9 +569,9 @@
           "state": "reviewed",
           "note": "Read affine ideal-membership proof and weighted PC/NS replay separately; method refines historical one-block elimination with a shared vanishing target and original degree activity. Integrated only after pinned core/source validation. The unary support endpoint or quotient counterfamily uses the stated component with explicit board, support and degree scope; the dense middle-rank gap remains. The graph-synchronized binary unary-affine endpoint uses or applies this exact result; its one-level coverage is not a Frege depth recurrence. Ordinary restriction moments: new relationship with cor:ordinary-restriction-moments.",
           "targets": [
-            "https://kbr-.github.io/math-research/#affine-common-vanishing-learning",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-unary-support-quotient",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-graph-synchronized-affine-weights"
+            "https://kbr-.github.io/noemesis/#affine-common-vanishing-learning",
+            "https://kbr.dev/noemesis/#entry-2026-09-20-unary-support-quotient",
+            "https://kbr.dev/noemesis/#entry-2026-09-20-graph-synchronized-affine-weights"
           ],
           "next_action": null
         }
@@ -582,7 +582,7 @@
         "id": "lem:mixed-packing-common-vanishing-learning",
         "summary": "Pack ranks at most h(k+1) and learn a degree-k predicate vanishing only on the other affine zero spaces with one degree-k substitution",
         "assessment": "Working simultaneous one-level F2 lemma, learning f in old NS or PC through k(D+1); no multiplicative composition cost",
-        "record": "[Construction and full ledger](https://kbr-.github.io/math-research/#mixed-packing-common-vanishing-learning)",
+        "record": "[Construction and full ledger](https://kbr-.github.io/noemesis/#mixed-packing-common-vanishing-learning)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -603,7 +603,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#mixed-packing-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#mixed-packing-common-vanishing-learning"
           ],
           "next_action": null
         }
@@ -613,7 +613,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. One simultaneous packing/learning map charges k(D+1), avoiding repeated multiplicative losses. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#mixed-packing-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#mixed-packing-common-vanishing-learning"
           ],
           "next_action": null
         },
@@ -629,7 +629,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. One simultaneous packing/learning map charges k(D+1), avoiding repeated multiplicative losses. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#mixed-packing-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#mixed-packing-common-vanishing-learning"
           ],
           "next_action": null
         },
@@ -637,7 +637,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. One simultaneous packing/learning map charges k(D+1), avoiding repeated multiplicative losses. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#mixed-packing-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#mixed-packing-common-vanishing-learning"
           ],
           "next_action": null
         },
@@ -645,7 +645,7 @@
           "state": "reviewed",
           "note": "Combines factor packing and affine ideal learning under one common map with direct original-degree image accounting. Integrated only after pinned core/source validation. Independent feature transfer: new relationship with thm:independent-feature-transfer. Disjoint feature transfer: new relationship with thm:disjoint-feature-transfer. Mixed feature transfer: new relationship with thm:mixed-feature-transfer. Refresh citing article evidence after unchanged sibling follow-up declarations; application unchanged. Ordinary restriction moments: new relationship with cor:ordinary-restriction-moments.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#mixed-packing-common-vanishing-learning"
+            "https://kbr.dev/noemesis/#mixed-packing-common-vanishing-learning"
           ],
           "next_action": null
         }

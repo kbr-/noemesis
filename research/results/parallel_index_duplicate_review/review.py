@@ -36,7 +36,7 @@ write_json(P/'candidate-decisions.json',{'schema_version':1,'candidate_report_sh
 edges=[]
 def edge(source,kind,target,scope,evidence=None):
  assert source in cs and target in cs,(source,target)
- targets=evidence or [p['target'] for p in references(cs[source]) if 'math-research/#' in p['target']]
+ targets=evidence or [p['target'] for p in references(cs[source]) if 'noemesis/#' in p['target']]
  edges.append({'id':source+'::'+kind+'::'+target,'source':{'namespace':'current','id':source,'locator':None},'target':{'namespace':'current','id':target,'locator':None},'type':kind,'scope':scope,'evidence':targets,'review_status':'reviewed','review':{'revision':rev,'date':'2026-09-19','reviewer':'Codex duplicate/rediscovery reviewer','note':'Exact recorded hypothesis and cost distinctions reviewed; no mathematical equivalence inferred from lexical score.'}})
 edge('thm:transported-bit-low-degree-rigidity','refines','thm:transported-bit-quadratic-rigidity','Extends J2 Boolean rigidity at ell>=3 to every d<ell; original quadratic proof remains its historical record.')
 edge('thm:two-tier-column-switching','refines','thm:bipartite-full-column-switching','Heavy-round class coverage extends the all-dense bipartite case to dense-plus-sparse classes, with changed tree/constants and later rank-step correction. Original switching conclusion remains conditional.')

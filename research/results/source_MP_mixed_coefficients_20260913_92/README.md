@@ -1,6 +1,6 @@
 # Actual mixed coefficients in the affine MP-A identity
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-source-MP-mixed-coefficients)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-source-MP-mixed-coefficients)
 contains the full extraction proof, degree ledger, and remaining source
 obligation. This refines the existing MP prefix, identity, and composition
 results. It does not establish a new PHP lower bound.

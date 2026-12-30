@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Many-pair bound](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-many-pair-bound)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-many-pair-bound"],
+    "record": "[Many-pair bound](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-many-pair-bound)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-many-pair-bound"],
     "label": "Second moment of the complete-grid Gram form with several off-line pairs"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

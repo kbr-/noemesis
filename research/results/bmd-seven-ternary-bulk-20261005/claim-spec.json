@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[Complete ternary bulk normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-bulk)",
+    "record": "[Complete ternary bulk normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-bulk)",
     "label": "Complete ternary bulk normality",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-bulk",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-bulk",
       "tools/bmd_seven_first_remaining_states_20261005.sing",
       "tools/bmd_seven_first_remaining_control_20261005.gp",
       "results/bmd-seven-ternary-bulk-20261005/states.txt",

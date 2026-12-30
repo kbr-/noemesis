@@ -1,6 +1,6 @@
 /-
 Claim: lem:affine-literal-product-prefix
-Source: https://kbr.is-a.dev/math-research/#lean-affine-literal-product-prefix
+Source: https://kbr.dev/noemesis/#lean-affine-literal-product-prefix
 Scope: An indexed product of complements of degree-at-most-one ordinary polynomials has explicit telescoping coefficients of degree at most length−1, including the empty family.
 Declarations: MathResearch.PolynomialCalculus.affine_literal_product_prefix
 -/

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/affine_clause_lower_bound_audit_20260914_121/README.md",
-      "bytes": 2734,
-      "sha256": "15945082f8719483f6397131812663c2fd15e021874b2199a5374a2ff8e386a4"
+      "bytes": 2724,
+      "sha256": "7533f8e5a1c133b27dc4827df3c3226616727d15b9bc9f1e2d5a40f33a05f9d4"
     },
     {
       "path": "research/results/affine_clause_lower_bound_audit_20260914_121/cube-dual-moments.jsonl",

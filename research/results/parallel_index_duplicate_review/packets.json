@@ -12,18 +12,18 @@
       "references": [
         {
           "label": "Checks and statement",
-          "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-conjecture",
+          "target": "https://kbr.dev/noemesis/#level-one-conservativity-conjecture",
           "field": "record"
         },
         {
           "label": "dual raw-coefficient-moment form",
-          "target": "https://kbr.is-a.dev/math-research/#raw-coefficient-moment-dual",
+          "target": "https://kbr.dev/noemesis/#raw-coefficient-moment-dual",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
+          "target": "https://kbr.dev/noemesis/#level-one-conservativity-checks",
           "source_sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038",
           "widened": true,
           "excerpts": [
@@ -43,7 +43,7 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#raw-coefficient-moment-dual",
+          "target": "https://kbr.dev/noemesis/#raw-coefficient-moment-dual",
           "source_sha256": "b913a68de5b0808401a2c5ee413cfbd452fd9b15059f7ba8b462353efaec10f5",
           "widened": false,
           "excerpts": [
@@ -72,18 +72,18 @@
       "references": [
         {
           "label": "Statement, proofs, and rank-three contrast",
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
+          "target": "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
           "field": "record"
         },
         {
           "label": "PHP-base controls",
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls",
+          "target": "https://kbr.dev/noemesis/#rank-two-conservativity-controls",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
+          "target": "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
           "source_sha256": "a41ea2c878bca655352d978159b691bbac29ad6bf856e1c821a0637da2611e42",
           "widened": false,
           "excerpts": [
@@ -103,8 +103,8 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls",
-          "source_sha256": "6f741012844b1f3dd84f2c02c6f87f2c455c3ef1a8073d21510f77126fcce46d",
+          "target": "https://kbr.dev/noemesis/#rank-two-conservativity-controls",
+          "source_sha256": "8dae87f2711ab322a7ebe19ce9bca6ba8f4d4979e1cc57e8d40ab0a0622bdad9",
           "widened": false,
           "excerpts": [
             {
@@ -142,13 +142,13 @@
       "references": [
         {
           "label": "Corollary",
-          "target": "https://kbr.is-a.dev/math-research/#crowded-size-corollary",
+          "target": "https://kbr.dev/noemesis/#crowded-size-corollary",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#crowded-size-corollary",
+          "target": "https://kbr.dev/noemesis/#crowded-size-corollary",
           "source_sha256": "a79d7999c5cda160a5cf0c462020f623946d20062eaad381a06cf4b837b1ec2f",
           "widened": false,
           "excerpts": [
@@ -182,13 +182,13 @@
       "references": [
         {
           "label": "Corollary",
-          "target": "https://kbr.is-a.dev/math-research/#multirow-size-corollary",
+          "target": "https://kbr.dev/noemesis/#multirow-size-corollary",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#multirow-size-corollary",
+          "target": "https://kbr.dev/noemesis/#multirow-size-corollary",
           "source_sha256": "8f1b408df428b0dc568805eb2504fbe56ea2a14618dcac2cf2caadf99c3177b2",
           "widened": false,
           "excerpts": [
@@ -222,13 +222,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#positive-MOD-shared-probe-exclusion",
+          "target": "https://kbr.dev/noemesis/#positive-MOD-shared-probe-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#positive-MOD-shared-probe-exclusion",
+          "target": "https://kbr.dev/noemesis/#positive-MOD-shared-probe-exclusion",
           "source_sha256": "bd0a39952e864ebb853e823e96206552c41043868f495724ead7fd7c39a00cd0",
           "widened": false,
           "excerpts": [
@@ -267,13 +267,13 @@
       "references": [
         {
           "label": "Corollaries",
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-corollary",
+          "target": "https://kbr.dev/noemesis/#two-role-many-corollary",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-corollary",
+          "target": "https://kbr.dev/noemesis/#two-role-many-corollary",
           "source_sha256": "e0dbd62a226dd17b67a6c56a511f9e757b33382fa769d5a77923cddfdd033cf5",
           "widened": false,
           "excerpts": [
@@ -302,13 +302,13 @@
       "references": [
         {
           "label": "Full transfer and source-degree scope",
-          "target": "https://kbr-.github.io/math-research/#bit-affine-first-boundary-exclusion",
+          "target": "https://kbr-.github.io/noemesis/#bit-affine-first-boundary-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bit-affine-first-boundary-exclusion",
+          "target": "https://kbr.dev/noemesis/#bit-affine-first-boundary-exclusion",
           "source_sha256": "997f26abfea21e5322c795624abb631ceecfb7103ead40a6daf4f4318bf4db04",
           "widened": false,
           "excerpts": [
@@ -347,13 +347,13 @@
       "references": [
         {
           "label": "Lemma",
-          "target": "https://kbr.is-a.dev/math-research/#matching-lemma",
+          "target": "https://kbr.dev/noemesis/#matching-lemma",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#matching-lemma",
+          "target": "https://kbr.dev/noemesis/#matching-lemma",
           "source_sha256": "19fb0297d269d0c7aa11b857dc2bc5212b80cbe7ee5e1bb11414efad113cd7d5",
           "widened": false,
           "excerpts": [
@@ -387,13 +387,13 @@
       "references": [
         {
           "label": "Lemma",
-          "target": "https://kbr.is-a.dev/math-research/#two-tier-lemma",
+          "target": "https://kbr.dev/noemesis/#two-tier-lemma",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-tier-lemma",
+          "target": "https://kbr.dev/noemesis/#two-tier-lemma",
           "source_sha256": "19cde0f280d6914ad814ee247295f4f80a7a60782a6239d32b0053577b974189",
           "widened": false,
           "excerpts": [
@@ -427,13 +427,13 @@
       "references": [
         {
           "label": "Finite theorem and source corollary",
-          "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#arbitrary-cyclic-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#arbitrary-cyclic-complete-source-exclusion",
           "source_sha256": "d763115691f7f281f49bc9bcfe209b88c18fb4c67c5400520f44571dc8cd15c7",
           "widened": false,
           "excerpts": [
@@ -472,13 +472,13 @@
       "references": [
         {
           "label": "Finite theorem and source corollary",
-          "target": "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#binary-cyclic-sum-complete-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#binary-cyclic-sum-complete-source-exclusion",
           "source_sha256": "4cf818256c2dd6f68f0f1ef46663989bc05b957526ccf5314451122e64223938",
           "widened": false,
           "excerpts": [
@@ -508,7 +508,7 @@
     {
       "id": "thm:bipartite-full-column-switching",
       "summary": "Bipartite full-column readers (pinned rows A, light rows B with at most (n-2N-2)/2 rows, classes A x {x} with a single-row light tail on B) have fewer than N/24 heavy queries on every path of the hole-only tree before a 1-leaf except with probability 8n^(-c-1) for N at least 2^(2c+24)(c+3)^2 ln^2 n, and switch at every polynomial size within the height budget on that tree, whose decoder is verified",
-      "assessment": "Working theorem with full proof: heavy labels dormant or satisfied (negative association over columns and rows), survivor sets small (dormancy or rank), matching or cover, the flat's small light loading, matched and residual light rows; first mixed class with both the heavy and the light bound; holds on the both-endpoints tree with fewer than N/48 rounds ([transfer](https://kbr.is-a.dev/math-research/#both-endpoints-rule)); contained in the two-tier theorem; corrected 2026-09-18: step (F4) gives |X_theta cap Q| < 2^(2c+2), threshold N_0 = 2^(3c+24)(c+4)^2 ln^2 n, statement otherwise unchanged ([correction](https://kbr.is-a.dev/math-research/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
+      "assessment": "Working theorem with full proof: heavy labels dormant or satisfied (negative association over columns and rows), survivor sets small (dormancy or rank), matching or cover, the flat's small light loading, matched and residual light rows; first mixed class with both the heavy and the light bound; holds on the both-endpoints tree with fewer than N/48 rounds ([transfer](https://kbr.dev/noemesis/#both-endpoints-rule)); contained in the two-tier theorem; corrected 2026-09-18: step (F4) gives |X_theta cap Q| < 2^(2c+2), threshold N_0 = 2^(3c+24)(c+4)^2 ln^2 n, statement otherwise unchanged ([correction](https://kbr.dev/noemesis/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
       "proof_ready": false,
       "formalization_scope": {
         "status": "no_record",
@@ -517,28 +517,28 @@
       "references": [
         {
           "label": "transfer",
-          "target": "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
+          "target": "https://kbr.dev/noemesis/#both-endpoints-rule",
           "field": "assessment"
         },
         {
           "label": "correction",
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "field": "assessment"
         },
         {
           "label": "Theorem and proof",
-          "target": "https://kbr.is-a.dev/math-research/#bipartite-theorem",
+          "target": "https://kbr.dev/noemesis/#bipartite-theorem",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#bipartite-scope",
+          "target": "https://kbr.dev/noemesis/#bipartite-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
+          "target": "https://kbr.dev/noemesis/#both-endpoints-rule",
           "source_sha256": "21e7d08a82096e05e4f2124e966cd689fe97da4abcb71c9825ec89f408f59570",
           "widened": false,
           "excerpts": [
@@ -558,7 +558,7 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "source_sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557",
           "widened": false,
           "excerpts": [
@@ -573,7 +573,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#bipartite-theorem",
+          "target": "https://kbr.dev/noemesis/#bipartite-theorem",
           "source_sha256": "b18107b61b4463ad5ee4a9508c9179695b95f0518b3f3549e08df3c955f3c5af",
           "widened": false,
           "excerpts": [
@@ -598,7 +598,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#bipartite-scope",
+          "target": "https://kbr.dev/noemesis/#bipartite-scope",
           "source_sha256": "ccdf1e2771042fddcd4a9c9d67ff553f37c7ffa039adff476cbe743ad8d05262",
           "widened": false,
           "excerpts": [
@@ -637,23 +637,23 @@
       "references": [
         {
           "label": "Statement",
-          "target": "https://kbr-.github.io/math-research/#bit-affine-coherent-band-extension",
+          "target": "https://kbr-.github.io/noemesis/#bit-affine-coherent-band-extension",
           "field": "record"
         },
         {
           "label": "singleton proof",
-          "target": "https://kbr-.github.io/math-research/#coherent-low-singleton-extension",
+          "target": "https://kbr-.github.io/noemesis/#coherent-low-singleton-extension",
           "field": "record"
         },
         {
           "label": "pair assembly",
-          "target": "https://kbr-.github.io/math-research/#coherent-low-pair-extension",
+          "target": "https://kbr-.github.io/noemesis/#coherent-low-pair-extension",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bit-affine-coherent-band-extension",
+          "target": "https://kbr.dev/noemesis/#bit-affine-coherent-band-extension",
           "source_sha256": "065150f13bb3d112ed3b1aa90d6190d123aa349a85258da76cc88fe79fc1e5f5",
           "widened": false,
           "excerpts": [
@@ -678,7 +678,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#coherent-low-singleton-extension",
+          "target": "https://kbr.dev/noemesis/#coherent-low-singleton-extension",
           "source_sha256": "6bd3758b4dd1a1e99d96eec916ebfa0528ecd39eadad79acd2d51e2c93254143",
           "widened": false,
           "excerpts": [
@@ -703,8 +703,8 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#coherent-low-pair-extension",
-          "source_sha256": "6ee1e4700fa3351a3940581bfa34402cf16e2416c07ff6dea5f535650354e6a8",
+          "target": "https://kbr.dev/noemesis/#coherent-low-pair-extension",
+          "source_sha256": "99efe88e3ead3c927d5cee610b3fee12137c6ed1bd04bf6c0f213bf18b02d12c",
           "widened": false,
           "excerpts": [
             {
@@ -732,23 +732,23 @@
       "references": [
         {
           "label": "Setting",
-          "target": "https://kbr.is-a.dev/math-research/#crowded-setting",
+          "target": "https://kbr.dev/noemesis/#crowded-setting",
           "field": "record"
         },
         {
           "label": "theorem and proof",
-          "target": "https://kbr.is-a.dev/math-research/#crowded-theorem",
+          "target": "https://kbr.dev/noemesis/#crowded-theorem",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#crowded-scope",
+          "target": "https://kbr.dev/noemesis/#crowded-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#crowded-setting",
+          "target": "https://kbr.dev/noemesis/#crowded-setting",
           "source_sha256": "6cb557ade068074d51cd7c26a6f732d1b1f5dbf1ed28b71f2b808e48dfa5de14",
           "widened": false,
           "excerpts": [
@@ -763,7 +763,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#crowded-theorem",
+          "target": "https://kbr.dev/noemesis/#crowded-theorem",
           "source_sha256": "1086096b40c1cf53f43ca616eaa5c4a1d91f83bad2a0e24727c2a4a25b14069d",
           "widened": false,
           "excerpts": [
@@ -788,7 +788,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#crowded-scope",
+          "target": "https://kbr.dev/noemesis/#crowded-scope",
           "source_sha256": "e5a59241d66f2a597f2985542dae992158b7b0781ba012acefb03da62d427d68",
           "widened": false,
           "excerpts": [
@@ -827,13 +827,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer",
           "source_sha256": "7417d34981155f868c7743cd4b1660c7799c8b5fec9257e8fd2ad6e1d73884b1",
           "widened": false,
           "excerpts": [
@@ -872,23 +872,23 @@
       "references": [
         {
           "label": "Setting",
-          "target": "https://kbr.is-a.dev/math-research/#few-rows-setting",
+          "target": "https://kbr.dev/noemesis/#few-rows-setting",
           "field": "record"
         },
         {
           "label": "theorem and proof",
-          "target": "https://kbr.is-a.dev/math-research/#few-rows-theorem",
+          "target": "https://kbr.dev/noemesis/#few-rows-theorem",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#few-rows-scope",
+          "target": "https://kbr.dev/noemesis/#few-rows-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#few-rows-setting",
+          "target": "https://kbr.dev/noemesis/#few-rows-setting",
           "source_sha256": "4181d50191cdd27361295e02d41c2773ccf0906f5fdd9ebe36c59fcf77870993",
           "widened": false,
           "excerpts": [
@@ -908,7 +908,7 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#few-rows-theorem",
+          "target": "https://kbr.dev/noemesis/#few-rows-theorem",
           "source_sha256": "b718d9c8cbf155112d786ff0d56eddc80ca0d72cca43b314e21b86d5252d1629",
           "widened": false,
           "excerpts": [
@@ -933,7 +933,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#few-rows-scope",
+          "target": "https://kbr.dev/noemesis/#few-rows-scope",
           "source_sha256": "4e2899c4adbe0245e07f150a3c0d0530beb7e59224f65ba8837624ead396b994",
           "widened": false,
           "excerpts": [
@@ -972,23 +972,23 @@
       "references": [
         {
           "label": "Setting",
-          "target": "https://kbr.is-a.dev/math-research/#multirow-host-setting",
+          "target": "https://kbr.dev/noemesis/#multirow-host-setting",
           "field": "record"
         },
         {
           "label": "theorem and proof",
-          "target": "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
+          "target": "https://kbr.dev/noemesis/#multirow-mass-theorem",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#multirow-scope",
+          "target": "https://kbr.dev/noemesis/#multirow-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#multirow-host-setting",
+          "target": "https://kbr.dev/noemesis/#multirow-host-setting",
           "source_sha256": "d61a54acd0b9ef702a833bf2053952c45623998c62472c4edcc636b83d81984c",
           "widened": false,
           "excerpts": [
@@ -1008,7 +1008,7 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
+          "target": "https://kbr.dev/noemesis/#multirow-mass-theorem",
           "source_sha256": "7d6227f68e0d060206e5eae440e211a766cbe6e3cc56d8eedaca43c535d492bd",
           "widened": false,
           "excerpts": [
@@ -1033,7 +1033,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#multirow-scope",
+          "target": "https://kbr.dev/noemesis/#multirow-scope",
           "source_sha256": "823c6de23a25e2829e8560ec7d9a77361a5de8c146749bd87d65f29681a0d8b4",
           "widened": false,
           "excerpts": [
@@ -1072,13 +1072,13 @@
       "references": [
         {
           "label": "Construction and proof",
-          "target": "https://kbr-.github.io/math-research/#multiscale-affine-rank-family",
+          "target": "https://kbr-.github.io/noemesis/#multiscale-affine-rank-family",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#multiscale-affine-rank-family",
+          "target": "https://kbr.dev/noemesis/#multiscale-affine-rank-family",
           "source_sha256": "a6948cdb3a4b0a6113b7f6f29d95dd6ad492173b06452bbcfa3505cac162c8dd",
           "widened": false,
           "excerpts": [
@@ -1108,7 +1108,7 @@
     {
       "id": "thm:row-spread-column-switching",
       "summary": "Column readers whose light rows each host classes of fewer than n^(1/3) distinct labels have fewer than N/48 heavy rounds on every path of the both-endpoints tree before a 1-leaf except with probability 4n^(-c-1), for N >= 2^(c+11)(c+1) log n and 2^w <= n^(1/3)/(2^15 e(N+1)(c+1) ln n), and switch at every polynomial size within the height budget",
-      "assessment": "Working theorem with full proof and no density or loading hypothesis: labels with a large activated union are few (rank) or many (their occupants match many classes on many rows, satisfied by the light bijection); incomparable with the full-column and two-tier theorems; corrected 2026-09-18: the few-middle-labels case needs 2^(3c+4) and N >= 2^(3c+10)(c+1) log n ([correction](https://kbr.is-a.dev/math-research/#rank-step-correction)); contained in the pattern-bounded theorem; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
+      "assessment": "Working theorem with full proof and no density or loading hypothesis: labels with a large activated union are few (rank) or many (their occupants match many classes on many rows, satisfied by the light bijection); incomparable with the full-column and two-tier theorems; corrected 2026-09-18: the few-middle-labels case needs 2^(3c+4) and N >= 2^(3c+10)(c+1) log n ([correction](https://kbr.dev/noemesis/#rank-step-correction)); contained in the pattern-bounded theorem; switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
       "proof_ready": false,
       "formalization_scope": {
         "status": "no_record",
@@ -1117,23 +1117,23 @@
       "references": [
         {
           "label": "correction",
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "field": "assessment"
         },
         {
           "label": "Theorem and proof",
-          "target": "https://kbr.is-a.dev/math-research/#row-spread-theorem",
+          "target": "https://kbr.dev/noemesis/#row-spread-theorem",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#row-spread-scope",
+          "target": "https://kbr.dev/noemesis/#row-spread-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "source_sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557",
           "widened": false,
           "excerpts": [
@@ -1148,7 +1148,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-spread-theorem",
+          "target": "https://kbr.dev/noemesis/#row-spread-theorem",
           "source_sha256": "3ee85d838a69f8ce63f0b58c39a7c55404ff805117abaa0c9f05c2389529a7d2",
           "widened": false,
           "excerpts": [
@@ -1173,7 +1173,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-spread-scope",
+          "target": "https://kbr.dev/noemesis/#row-spread-scope",
           "source_sha256": "fdb84b49e80341fa134e8f7d73c39e6a5a46478ff607c4b7b42a2457eca01061",
           "widened": false,
           "excerpts": [
@@ -1212,13 +1212,13 @@
       "references": [
         {
           "label": "Full proof",
-          "target": "https://kbr-.github.io/math-research/#transported-bit-low-degree-rigidity",
+          "target": "https://kbr-.github.io/noemesis/#transported-bit-low-degree-rigidity",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#transported-bit-low-degree-rigidity",
+          "target": "https://kbr.dev/noemesis/#transported-bit-low-degree-rigidity",
           "source_sha256": "3d0afd1246d14d25e8aab402bee0c999ed21c800cfc0d00059a528fe7c31995a",
           "widened": false,
           "excerpts": [
@@ -1257,13 +1257,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#transported-bit-quadratic-rigidity",
+          "target": "https://kbr-.github.io/noemesis/#transported-bit-quadratic-rigidity",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#transported-bit-quadratic-rigidity",
+          "target": "https://kbr.dev/noemesis/#transported-bit-quadratic-rigidity",
           "source_sha256": "9f89eb42cb6dd267468ff473ae1bddfa1c6bd6ab54b2b184b2cc4f0b9efa2a8f",
           "widened": false,
           "excerpts": [
@@ -1302,23 +1302,23 @@
       "references": [
         {
           "label": "Setting",
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-setting",
+          "target": "https://kbr.dev/noemesis/#two-role-many-setting",
           "field": "record"
         },
         {
           "label": "theorem and proof",
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
+          "target": "https://kbr.dev/noemesis/#two-role-many-theorem",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-scope",
+          "target": "https://kbr.dev/noemesis/#two-role-many-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-setting",
+          "target": "https://kbr.dev/noemesis/#two-role-many-setting",
           "source_sha256": "74dd9f9d6a3cc1a11d6a2c88973973ab7d62986d5a05de250965787280d9b7b6",
           "widened": false,
           "excerpts": [
@@ -1333,7 +1333,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
+          "target": "https://kbr.dev/noemesis/#two-role-many-theorem",
           "source_sha256": "5c209636bfc76a6ea5dbafd3603a7d534b3aa2e142203e2f97d8d754cf230185",
           "widened": false,
           "excerpts": [
@@ -1358,7 +1358,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-many-scope",
+          "target": "https://kbr.dev/noemesis/#two-role-many-scope",
           "source_sha256": "f9a2f128221ddd7dfd292128612cf9588e3976825814777d38053ca90135dccf",
           "widened": false,
           "excerpts": [
@@ -1397,18 +1397,18 @@
       "references": [
         {
           "label": "Theorem and proof",
-          "target": "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
+          "target": "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#complete-term-scope",
+          "target": "https://kbr.dev/noemesis/#complete-term-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
+          "target": "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
           "source_sha256": "362512e145c1c217d6bd9756c58401d256dcfa279f5408f184868af5cd822ef6",
           "widened": false,
           "excerpts": [
@@ -1428,7 +1428,7 @@
           "included_blocks": 2
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#complete-term-scope",
+          "target": "https://kbr.dev/noemesis/#complete-term-scope",
           "source_sha256": "8af5795d1f46bce49f8fb87f7560d131550d1720e9f3ed846e973addcee7598e",
           "widened": false,
           "excerpts": [
@@ -1458,7 +1458,7 @@
     {
       "id": "thm:two-tier-column-switching",
       "summary": "Column readers (pinned rows A, light rows B, classes I x {x} with I in A and a single-row light tail on B) whose classes pin at least n/4 rows or are sparse with the sparse classes at each label pinning fewer than n/(400e(N+1)) rows in total have fewer than N/48 heavy rounds on every path of the both-endpoints tree before a 1-leaf except with probability 8n^(-c-1) for N at least 2^(2c+29)(c+4)^2 ln^2 n, and switch at every polynomial size within the height budget",
-      "assessment": "Working theorem with full proof: sparse rounds by the sparse lemma, dense rounds by the full-column steps with the occupant outside the class's rows in place of dormancy (heavy labels via rows where the dense loading is large, survivor sets, matching or cover, flat loading, matched and residual rows); contains the bipartite full-column theorem; the middle tier (labels whose sparse classes pin many rows) is the open case; corrected 2026-09-18: step (G4) gives 2^(2c+2), threshold N_1 = 2^(3c+28)(c+4)^2 ln^2 n ([correction](https://kbr.is-a.dev/math-research/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
+      "assessment": "Working theorem with full proof: sparse rounds by the sparse lemma, dense rounds by the full-column steps with the occupant outside the class's rows in place of dormancy (heavy labels via rows where the dense loading is large, survivor sets, matching or cover, flat loading, matched and residual rows); contains the bipartite full-column theorem; the middle tier (labels whose sparse classes pin many rows) is the open case; corrected 2026-09-18: step (G4) gives 2^(2c+2), threshold N_1 = 2^(3c+28)(c+4)^2 ln^2 n ([correction](https://kbr.dev/noemesis/#rank-step-correction)); switching clause conditional 2026-09-18: its composition with the light encoding is unproved (`obs:composition-gap`), the round bound stands",
       "proof_ready": false,
       "formalization_scope": {
         "status": "no_record",
@@ -1467,23 +1467,23 @@
       "references": [
         {
           "label": "correction",
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "field": "assessment"
         },
         {
           "label": "Theorem and proof",
-          "target": "https://kbr.is-a.dev/math-research/#two-tier-theorem",
+          "target": "https://kbr.dev/noemesis/#two-tier-theorem",
           "field": "record"
         },
         {
           "label": "scope",
-          "target": "https://kbr.is-a.dev/math-research/#two-tier-scope",
+          "target": "https://kbr.dev/noemesis/#two-tier-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "source_sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557",
           "widened": false,
           "excerpts": [
@@ -1498,7 +1498,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-tier-theorem",
+          "target": "https://kbr.dev/noemesis/#two-tier-theorem",
           "source_sha256": "fece624ab0ecbd46b1bd6a97cbc4b87e73c89c9110b84680de2535e313e2e300",
           "widened": false,
           "excerpts": [
@@ -1523,7 +1523,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-tier-scope",
+          "target": "https://kbr.dev/noemesis/#two-tier-scope",
           "source_sha256": "363d1b77702c07b2e4d186d82041aced8b861d86eab5553552fa4503707583b3",
           "widened": false,
           "excerpts": [
@@ -1562,13 +1562,13 @@
       "references": [
         {
           "label": "Construction and union bound",
-          "target": "https://kbr-.github.io/math-research/#joint-residual-affine-family",
+          "target": "https://kbr-.github.io/noemesis/#joint-residual-affine-family",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#joint-residual-affine-family",
+          "target": "https://kbr.dev/noemesis/#joint-residual-affine-family",
           "source_sha256": "fa15358d7aa9469b65e488b6fe7ea4f4e80ee3b4e6983f30358d1b44f76b6901",
           "widened": false,
           "excerpts": [
@@ -1607,13 +1607,13 @@
       "references": [
         {
           "label": "Finite conditions and proof",
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion",
           "source_sha256": "edd7ac0b568325f28b2c2060e62487ad4ea1296d1e8fe0648449f87420ce68b5",
           "widened": false,
           "excerpts": [
@@ -1652,13 +1652,13 @@
       "references": [
         {
           "label": "Proof and source exclusion",
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer",
+          "target": "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer",
           "source_sha256": "daaecfdc259655e91c9bb0acdc40d942472177412152d49f37ff00ed3020cfa5",
           "widened": false,
           "excerpts": [
@@ -1697,23 +1697,23 @@
       "references": [
         {
           "label": "Composition",
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-composition",
+          "target": "https://kbr.dev/noemesis/#wide-rows-composition",
           "field": "record"
         },
         {
           "label": "remaining",
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
+          "target": "https://kbr.dev/noemesis/#wide-rows-remaining",
           "field": "record"
         },
         {
           "label": "checks",
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-tool",
+          "target": "https://kbr.dev/noemesis/#wide-rows-tool",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-composition",
+          "target": "https://kbr.dev/noemesis/#wide-rows-composition",
           "source_sha256": "e56f0c1a9caec16a662e8c2fd2b9e36c8b49048f3ec75a117adc96774aec8a3c",
           "widened": false,
           "excerpts": [
@@ -1738,7 +1738,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-remaining",
+          "target": "https://kbr.dev/noemesis/#wide-rows-remaining",
           "source_sha256": "47cbbb9a02bf33436c53bd6bef252fa22826fd442feff7eb6caed01820938111",
           "widened": false,
           "excerpts": [
@@ -1753,8 +1753,8 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rows-tool",
-          "source_sha256": "0470943be1a398f38413a2e161c4bb32f123eafdc2094c7ffea83ebde87a9203",
+          "target": "https://kbr.dev/noemesis/#wide-rows-tool",
+          "source_sha256": "81bbe6ff26a2ac238ad6e7ce6cb86c0f5a968d3d523d55bb37b4936767cfc19b",
           "widened": false,
           "excerpts": [
             {
@@ -1792,18 +1792,18 @@
       "references": [
         {
           "label": "Theorem W",
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-composition",
           "field": "record"
         },
         {
           "label": "checks",
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-tool",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-tool",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-composition",
           "source_sha256": "af3280f1d761ec431db42f81faf9e6261ea7e9322824814e44b5d056f77a1244",
           "widened": false,
           "excerpts": [
@@ -1828,8 +1828,8 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-tool",
-          "source_sha256": "d748d89907df2a25280fdf0298f083767f7e083322845d056a1c46db3f9a79d7",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-tool",
+          "source_sha256": "ad53616692636b2eb1171f9ded135bd2571698b32591f8254ac169ddbaa3b2bd",
           "widened": false,
           "excerpts": [
             {

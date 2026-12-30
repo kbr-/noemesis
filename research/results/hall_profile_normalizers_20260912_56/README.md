@@ -1,6 +1,6 @@
 # Small Hall-deficiency normalizers
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-Hall-profile-normalizers)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-Hall-profile-normalizers)
 contains the full common-zero graph criterion, affine map, NS certificates,
 original-degree transfer, sparse family, and scope limitations.
 

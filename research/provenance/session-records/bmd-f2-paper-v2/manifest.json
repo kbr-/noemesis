@@ -22,12 +22,12 @@
   {
     "original_path": "logs/bmd-f2-paper-v2-85850999e4.output.txt",
     "canonical_path": "results/bmd-f2-paper-v2/lean-verification-minimum.txt",
-    "sha256": "9b9c1f06d97ee53301ef293b6f29caa7365c8df9fcf6e595f5caa6f7dbe4e554"
+    "sha256": "f8bc45a8f60d8a9ffedb3662c1f4847f3798c53cc45f113e59d9371e716467cf"
   },
   {
     "original_path": "logs/bmd-f2-paper-v2-b34891bf5b.output.txt",
     "canonical_path": "results/bmd-f2-paper-v2/lean-verification-paper2.txt",
-    "sha256": "486c1680bc6f8aded498aeed470c64ebc3b0f1177e8b5389c98011426dcbc4bf"
+    "sha256": "b3a193dc836d6a1dde188c90963667fceb9641bb4b9ae00ca9ea77c9d31e033b"
   },
   {
     "original_path": "logs/bmd-f2-paper-v2-b6750d751f.output.txt",

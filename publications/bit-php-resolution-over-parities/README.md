@@ -2,9 +2,9 @@
 
 **Preprint, revision 2 (19 September 2026); theorems and dependencies verified in Lean.**
 The whitepaper proves an exponential lower bound, more than exp(n/(32768 ℓ²)) nodes for every
-ℓ ≥ 32 ([Lean](https://github.com/kbr-/math-research/blob/8904bf09a5376f48a00d1c25d079bf0c6441502a/formalization/claims/BitPHPExponential.lean)),
-the [superpolynomial form of version 1](https://kbr.is-a.dev/math-research/#lean-publication-bit-PHP-superpolynomial)
-([Lean](https://github.com/kbr-/math-research/blob/8904bf09a5376f48a00d1c25d079bf0c6441502a/formalization/claims/BitPHPSuperpolynomial.lean)),
+ℓ ≥ 32 ([Lean](https://github.com/kbr-/noemesis/blob/8904bf09a5376f48a00d1c25d079bf0c6441502a/formalization/claims/BitPHPExponential.lean)),
+the [superpolynomial form of version 1](https://kbr.dev/noemesis/#lean-publication-bit-PHP-superpolynomial)
+([Lean](https://github.com/kbr-/noemesis/blob/8904bf09a5376f48a00d1c25d079bf0c6441502a/formalization/claims/BitPHPSuperpolynomial.lean)),
 and a generic sufficient condition for Res(⊕) size lower bounds. Each statement links to its Lean
 source at published revision `8904bf09`; version 1 (15 September 2026) corresponds to `54f0937`.
 The appendix includes all H01–H13 homological prerequisites and their proofs. External review

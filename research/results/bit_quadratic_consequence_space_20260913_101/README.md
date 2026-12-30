@@ -1,6 +1,6 @@
 # Transported bit quadratics and a source-family application
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-bit-quadratic-consequences)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-bit-quadratic-consequences)
 proves that J_2 contains only bit Booleanity consequences for ell>=3,
 identifies the exact ell=2 exception, and applies the existing faithful-pair
 theorem to every one-level affine-bit ENS family at D=3h+1.

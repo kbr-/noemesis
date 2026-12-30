@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_conditional_seed_cut_20261014/claim-spec.json",
-      "bytes": 4731,
-      "sha256": "965b9fc8c2eceb4e9c8d58605abd3dc62cd0507ec7c7fe44c63ce054f69643f0"
+      "bytes": 4721,
+      "sha256": "d7357a60e94e971d3348464c43b4308c5b3d7bafe0811457d2451590f77da70c"
     },
     {
       "path": "research/results/binary_conditional_seed_cut_20261014/draft-answers.txt",
@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/binary_conditional_seed_cut_20261014/entry.html",
-      "bytes": 21064,
-      "sha256": "9d2f359c32814f4ec9fc563cf2ceaf34a394d7289483f4d94f8e36ba16061750"
+      "bytes": 21024,
+      "sha256": "12b0797f94889ee31a54d0a292195b1518b53c94397826091c2aeb69c6c27b53"
     },
     {
       "path": "research/results/binary_conditional_seed_cut_20261014/next.html",
@@ -23,8 +23,8 @@
     },
     {
       "path": "research/results/binary_conditional_seed_cut_20261014/registry-report.json",
-      "bytes": 8902,
-      "sha256": "d4432c22f758cc268df92cc102ff4e87e72c334450b7cd9e7c6aa55ecde1cc14"
+      "bytes": 8897,
+      "sha256": "1fe4367af55bb079adb6f25107923c03e622f23ec49221bd5fc05d528c2f3bbd"
     },
     {
       "path": "research/results/binary_conditional_seed_cut_20261014/review.txt",

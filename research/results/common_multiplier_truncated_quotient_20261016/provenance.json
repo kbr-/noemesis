@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/common_multiplier_truncated_quotient_20261016/claim-spec.json",
-      "bytes": 3558,
-      "sha256": "4bac93ea95d43f293a55a47f0a591f8041ad1b7d89bf0b1f340c1f8ab1e77515"
+      "bytes": 3548,
+      "sha256": "57c1cdfbe53a54f45397132e71718b13e36cb61559e7cea99cff2a040cb995bd"
     },
     {
       "path": "research/results/common_multiplier_truncated_quotient_20261016/entry.html",

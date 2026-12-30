@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "formalization/claims/AffineClauseCompression.lean",
-      "bytes": 3521,
-      "sha256": "0d11b1d874772dab76e0e806a42ccc7f4bca29a7cf24be6843e0da85bd5f22bf"
+      "bytes": 3511,
+      "sha256": "e9ecaa4e1a2ff721a03dfd0190e76bad5d95fb4d5252cf7b2cc9ab17f2ad26aa"
     },
     {
       "path": "formalization/claims/BinaryAffineZeroCover.lean",
-      "bytes": 5827,
-      "sha256": "8dad7bde6f319b14e70edbbc235b31b69a7957fea3bbfca33e032278527c6ecb"
+      "bytes": 5817,
+      "sha256": "a62dce5d746f626299ab1e8dd644daad0b3867a25f411196847737573bd08551"
     },
     {
       "path": "formalization/claims/BinarySemanticAffineCover.lean",
-      "bytes": 7058,
-      "sha256": "7b744cbf171883e5b89b45ed203649fb8e8fceb500a7fd9f75487a2a2bcfd1dc"
+      "bytes": 7048,
+      "sha256": "e13b41281cf9ba404d9dc6351a974515454a32286711fd6ded1006c9b157b809"
     },
     {
       "path": "formalization/lake-manifest.json",
@@ -63,8 +63,8 @@
     },
     {
       "path": "research/results/lean_affine_cover_20260914_04/verification-final.txt",
-      "bytes": 13373,
-      "sha256": "41f089f006a9a5fbbb1cd505c93386982eb74c80cf03db9525186aa4dd6568b8"
+      "bytes": 13323,
+      "sha256": "1df872cf56cf69aa86bd365583fef6b0bc95da8f2b917be264332ab333f4559d"
     }
   ],
   "session": "lean_affine_cover_20260914_04"

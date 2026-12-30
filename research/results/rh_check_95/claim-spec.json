@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Tilted reach with a local count](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-tilted-local-count-reach)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-tilted-local-count-reach"],
+    "record": "[Tilted reach with a local count](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-tilted-local-count-reach)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-tilted-local-count-reach"],
     "label": "The tilted three-four-one function is nonnegative for every configuration with a local count, infinite ones included, under an explicit condition on the length, the tilt and the height"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

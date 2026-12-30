@@ -1,6 +1,6 @@
 # Restore the historical elimination baseline
 
-The [route review](https://kbr.is-a.dev/math-research/#entry-2026-09-20-iteration-route-review)
+The [route review](https://kbr.dev/noemesis/#entry-2026-09-20-iteration-route-review)
 records exact applications of historical PC elimination to the current affine
 endpoints. The bounded-rank unary application needs N >= 2TE-1, with
 E = D + (p-1) sum(delta_a). The arbitrary-rank compact-bit application uses the

@@ -1,7 +1,7 @@
 # Direct PHP theorem simulation and final-boundary removal
 
 11 September 2026. Session: `direct_php_simulation_20260911_09`.
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-direct-php-simulation)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-direct-php-simulation)
 contains the full proofs and limitations.
 
 The balanced source induction derives the PHP theorem's approximation Z without

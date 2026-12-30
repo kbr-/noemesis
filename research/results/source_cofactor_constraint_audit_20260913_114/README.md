@@ -1,6 +1,6 @@
 # Formal source cofactors and selector realization
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-source-cofactor-matrix-profile)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-source-cofactor-matrix-profile)
 contains the construction, source/degree scope, realization counterexample,
 and field audit. These fixtures are not complete PHP or Frege proofs.
 

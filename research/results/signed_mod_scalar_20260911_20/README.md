@@ -1,6 +1,6 @@
 # Signed MOD scalar invariants
 
-11 September 2026. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-signed-mod-scalars)
+11 September 2026. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-signed-mod-scalars)
 proves the finite-domain conversions, signed scalar interface, and direct MP
 recurrence. It preserves the inherited simulation bound without claiming that
 one scalar has small original block support.

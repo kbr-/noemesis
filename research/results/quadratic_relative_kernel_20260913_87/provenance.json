@@ -4,17 +4,17 @@
     {
       "path": "research/results/affine_NS_PC_bridge_20260913_84/provenance.json",
       "bytes": 1462,
-      "sha256": "fe4149d9b026d2970cf0e797808bfa3ba964fce5e6c3d1d993cee894c7b9b3a3"
+      "sha256": "d6d1495c14bf015f2a8f669337ba29ff87c873d2e40a362aececff2f8c5da05b"
     },
     {
       "path": "research/results/common_vanishing_degree_20260913_86/provenance.json",
       "bytes": 1290,
-      "sha256": "17af1167efed68372584caf3643601fa57cec1de02bcb5e191168f04a7d3950a"
+      "sha256": "ff4b80b1485c8b59f2a90bdce6b22bdbf1e9651377ac7b24df958c464968f984"
     },
     {
       "path": "research/results/quadratic_relative_kernel_20260913_87/README.md",
-      "bytes": 6890,
-      "sha256": "2b0782280f527971ed316c5795305bbc14cbb17dee728e4fc07792a4eb2a3273"
+      "bytes": 6885,
+      "sha256": "95fa9e55eb570dad62273387e4777360438ea10f82af1218828af129e6227696"
     },
     {
       "path": "research/results/quadratic_relative_kernel_20260913_87/relative-kernel-checks.jsonl",

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_paid_reference_rows_20261015/authoring-refresh-check.json",
-      "bytes": 5093,
-      "sha256": "802fb072da75c2600ef8016385e14a119432f80b9fcc9324670a92860f477333"
+      "bytes": 5088,
+      "sha256": "fbf4ce0de6e9b8b8e76c6e29cc1800ad1ac23acc221000dfa0a629126fb67ac6"
     },
     {
       "path": "research/results/binary_paid_reference_rows_20261015/check-final.txt",
@@ -13,13 +13,13 @@
     },
     {
       "path": "research/results/binary_paid_reference_rows_20261015/claim-refresh.json",
-      "bytes": 793,
-      "sha256": "b9f5c3947712e0689b723b0c27c9b6fa77dde0e51358d7ff547010e7058b7cdc"
+      "bytes": 783,
+      "sha256": "ef255e56c1ef092d905c7c5f48da07c7021a027ca0ebb2fffa50b928dbc5c57d"
     },
     {
       "path": "research/results/binary_paid_reference_rows_20261015/claim-spec.json",
-      "bytes": 7096,
-      "sha256": "d0b48b49ef89c9c724ac7adb9abf2afe50f7bb5cce3b370877a5e067dcff744d"
+      "bytes": 7086,
+      "sha256": "e95cab543869528a3cc8ef6dfc91d7761fe8562655756ce1f4f74db0ce29d684"
     },
     {
       "path": "research/results/binary_paid_reference_rows_20261015/entry.html",

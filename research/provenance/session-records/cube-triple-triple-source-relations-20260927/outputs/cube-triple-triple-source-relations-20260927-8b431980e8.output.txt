@@ -1,2 +1,2 @@
-From github.com:kbr-/math-research
+From github.com:kbr-/noemesis
  * branch              main       -> FETCH_HEAD

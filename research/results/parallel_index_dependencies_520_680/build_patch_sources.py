@@ -2,7 +2,7 @@ import json,subprocess,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[3];sys.path.insert(0,str(root/'tools'))
 from claim_reviews import claim_digest
-x=json.loads((root/'research/claims/index.json').read_text());cs={c['id']:c for c in x['claims']};rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();web='https://kbr.is-a.dev/math-research/#';rows=[];edges=[]
+x=json.loads((root/'research/claims/index.json').read_text());cs={c['id']:c for c in x['claims']};rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();web='https://kbr.dev/noemesis/#';rows=[];edges=[]
 def add(i,anchors,relations,note):
  c=x['claims'][i];ev=[web+a for a in anchors.split()];rows.append({'id':c['id'],'position':i,'claim_sha256':claim_digest(c),'state':'reviewed','evidence':ev,'note':note,'next_action':None})
  for typ,target,scope in relations:

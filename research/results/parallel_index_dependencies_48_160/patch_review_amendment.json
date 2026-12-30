@@ -18,9 +18,9 @@
       "type": "corrects",
       "scope": "Supplies the strict-support certificates missing from the original automatic application, preserving the corrected asymptotic result; the valid same-level obstruction audit is not retracted.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-leaf-pruning",
-        "https://kbr.is-a.dev/math-research/#levels-positive-support",
-        "https://kbr.is-a.dev/math-research/#levels-negative-support"
+        "https://kbr.dev/noemesis/#levels-leaf-pruning",
+        "https://kbr.dev/noemesis/#levels-positive-support",
+        "https://kbr.dev/noemesis/#levels-negative-support"
       ],
       "review_status": "reviewed",
       "review": {
@@ -45,9 +45,9 @@
       "type": "corrects",
       "scope": "Supplies the strict-support certificates missing from the original automatic application, preserving the corrected asymptotic result; the valid same-level obstruction audit is not retracted.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#levels-leaf-pruning",
-        "https://kbr.is-a.dev/math-research/#levels-positive-support",
-        "https://kbr.is-a.dev/math-research/#levels-negative-support"
+        "https://kbr.dev/noemesis/#levels-leaf-pruning",
+        "https://kbr.dev/noemesis/#levels-positive-support",
+        "https://kbr.dev/noemesis/#levels-negative-support"
       ],
       "review_status": "reviewed",
       "review": {

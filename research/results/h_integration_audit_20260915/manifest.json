@@ -3,48 +3,48 @@
   "files": [
     {
       "path": "formalization/claims/AffineClauseCompression.lean",
-      "bytes": 3521,
-      "sha256": "0d11b1d874772dab76e0e806a42ccc7f4bca29a7cf24be6843e0da85bd5f22bf"
+      "bytes": 3511,
+      "sha256": "e9ecaa4e1a2ff721a03dfd0190e76bad5d95fb4d5252cf7b2cc9ab17f2ad26aa"
     },
     {
       "path": "formalization/claims/AugmentedChainMaps.lean",
-      "bytes": 12086,
-      "sha256": "96accf99418c742eef46c564b9741a54e769fb566347c96be18c188d4a03018d"
+      "bytes": 12076,
+      "sha256": "5e7ec3b9c7fac6d530131ae552529203ceea397ce77cbf5d06db621b02a969ed"
     },
     {
       "path": "formalization/claims/AugmentedChains.lean",
-      "bytes": 5927,
-      "sha256": "ce0388b3c1e0917813daa2435e85795a8c9856e9acb5da62722277c5745963d6"
+      "bytes": 5917,
+      "sha256": "b8c309887b0aee1e907973f2fb1dbb75d8f88ec9d67318d38c67c8b2c7acb97d"
     },
     {
       "path": "formalization/claims/AugmentedCone.lean",
-      "bytes": 3409,
-      "sha256": "98a2348d11ec5ab9c129144228227993a61a195818881f9392449ca40be7fd7c"
+      "bytes": 3399,
+      "sha256": "015a73555097647a881de5cf15905623ccae37760cfb8240ad2a5e23a4535013"
     },
     {
       "path": "formalization/claims/AugmentedSubcomplexRelabeling.lean",
-      "bytes": 2793,
-      "sha256": "c94754063fc5b252592b87b785b3b177931f2706c11e4e061246392ed5266add"
+      "bytes": 2783,
+      "sha256": "f42a2ccfa6e98980d3760f9630e2843bad90206609f1ed9077d609a84d0716ee"
     },
     {
       "path": "formalization/claims/BinaryAffineZeroCover.lean",
-      "bytes": 5827,
-      "sha256": "8dad7bde6f319b14e70edbbc235b31b69a7957fea3bbfca33e032278527c6ecb"
+      "bytes": 5817,
+      "sha256": "a62dce5d746f626299ab1e8dd644daad0b3867a25f411196847737573bd08551"
     },
     {
       "path": "formalization/claims/BinarySemanticAffineCover.lean",
-      "bytes": 7058,
-      "sha256": "7b744cbf171883e5b89b45ed203649fb8e8fceb500a7fd9f75487a2a2bcfd1dc"
+      "bytes": 7048,
+      "sha256": "e13b41281cf9ba404d9dc6351a974515454a32286711fd6ded1006c9b157b809"
     },
     {
       "path": "formalization/claims/ChessboardParameterArithmetic.lean",
-      "bytes": 3637,
-      "sha256": "144799276ca694576bfa6fa76c633cf0772b9f695d875409bad55219230c0b89"
+      "bytes": 3627,
+      "sha256": "2f82e8fde3a232188a8d0fe95953d3f0c57062779ee59960215c873a7595de58"
     },
     {
       "path": "formalization/claims/CoverDoubleComplex.lean",
-      "bytes": 9402,
-      "sha256": "7e258485da2f12e437149783e3eed6f1b32eef9fd5c39861bfd5db36f2de92cd"
+      "bytes": 9392,
+      "sha256": "db44f3e58181c050c11d189bf788433bc04c9fe8c8483e59d9374a7be29a934d"
     },
     {
       "path": "formalization/claims/FiniteComplexCover.lean",
@@ -53,18 +53,18 @@
     },
     {
       "path": "formalization/claims/ModInterpolation.lean",
-      "bytes": 4092,
-      "sha256": "dbc29826c2aa12f734e3dd86e71cce47e05b1ed9b76e5e0256c31c7dca55f447"
+      "bytes": 4082,
+      "sha256": "fb853d37a4b71c04bfab7f9ca8fe8fa96ed7fe4ca83a9a19fdd6d5c6ac88a8ec"
     },
     {
       "path": "formalization/claims/MpTelescoping.lean",
-      "bytes": 4380,
-      "sha256": "05297281dacfb7ffad52b4d7cc7ce9be0d1838aeac468c69b643d56217527722"
+      "bytes": 4370,
+      "sha256": "982b782d07d92d474ddfc6b5241878e00de0ac55a1d80f17524cf7e088a99b98"
     },
     {
       "path": "formalization/third-party-claims/AugmentedBoundarySquared.lean",
-      "bytes": 2026,
-      "sha256": "63ff8bc913b5bfe883f7c711fc2ec354aa46a579e6589b253943b13b2154c783"
+      "bytes": 2016,
+      "sha256": "e86a99b59d7e4c3f9f41a2d40169e90e5b6981be39200cfdc879b38c90414690"
     },
     {
       "path": "formalization/third-party-claims/ChessboardFilling.lean",
@@ -73,28 +73,28 @@
     },
     {
       "path": "formalization/third-party-claims/ChessboardStarCover.lean",
-      "bytes": 3731,
-      "sha256": "dc03f0f6a5c81d75262e0648eb299d17e062a0a16f39e9b361cc16fb9e7150a8"
+      "bytes": 3721,
+      "sha256": "940ede5a1f7836669f64ac4f0339165ef694a4db242095c40372b815d050932a"
     },
     {
       "path": "formalization/third-party-claims/ChessboardStarIntersections.lean",
-      "bytes": 5706,
-      "sha256": "18fc4b569509256343ffe89b4df800eb4d65b62288dcaed747deb2620ad97617"
+      "bytes": 5696,
+      "sha256": "def131114f4d7e64aa49e22710d521d6c11ee48dc57996b8b8ac865c12df835b"
     },
     {
       "path": "formalization/third-party-claims/ChessboardStarNerve.lean",
-      "bytes": 4176,
-      "sha256": "04cee8de16f869567516d6c8018d663e21f0e0e843f316ba490312834166ef6f"
+      "bytes": 4166,
+      "sha256": "42866e9784e85fcfe72f6a79da5a0610ba6d0bb579597ded44107419b7c13a9a"
     },
     {
       "path": "formalization/third-party-claims/HomologicalCover.lean",
-      "bytes": 6525,
-      "sha256": "57c238354557275a7802d1e3d79763142f25331e98c019b68b51e8a4893679da"
+      "bytes": 6515,
+      "sha256": "f267647dbe9658e5158aafd02e76bc886b48b4dc484c15f9b676163524a97037"
     },
     {
       "path": "formalization/third-party-claims/SimplexBoundary.lean",
-      "bytes": 2174,
-      "sha256": "ea2877b0be765f9538333f0e6807c7284fee5de4342e2198d9753900a4da743f"
+      "bytes": 2164,
+      "sha256": "5bfbb9c098a27433d9159b772daebf200264fab4258a73564d22d61696e37831"
     },
     {
       "path": "research/results/h_integration_audit_20260915/claim-inventory.json",

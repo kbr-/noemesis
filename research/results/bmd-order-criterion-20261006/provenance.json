@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/bmd-order-criterion-20261006/claim-spec.json",
-      "bytes": 3523,
-      "sha256": "4c090fdb7dc0b34b87fe362602dac770cc4bedff6a9e1af2a1eead3b10e9c728"
+      "bytes": 3503,
+      "sha256": "dbf6b73af9ecaa13bd0895f1f14c00505c2d4bb7ed7882985e509d9b3e4ca2dd"
     },
     {
       "path": "research/results/bmd-order-criterion-20261006/control.txt",

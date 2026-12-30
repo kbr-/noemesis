@@ -10,216 +10,216 @@
       "id": "lem:matching-marginal-cycle",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-marginal-cycle",
+        "https://kbr.dev/noemesis/#lean-matching-marginal-cycle",
         "../formalization/claims/MatchingMomentCycles.lean"
       ],
       "note": "Reviewed cycle/filling calls and matching-marginal definitions; no completeness theorem is silently used for the local cycle. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "bb56bf9be0218f55a0833e12288889b95d1a0f094c09ec34f8dc60248d2a5174"
+      "source_fields_sha256": "6c0cadc8f63d3b5ef41a9b65f85775e4b14e6048e2724e6be29770b4771f4419"
     },
     {
       "position": 681,
       "id": "lem:matching-moment-row-relabeling",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-moment-row-relabeling",
+        "https://kbr.dev/noemesis/#lean-matching-moment-row-relabeling",
         "../formalization/claims/MatchingMomentRelabeling.lean"
       ],
       "note": "Read the short relabeling proof: the cycle module import is only a transitive interface carrier, and no cycle/filling theorem is called. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "00d16992cb90154e2cef433c2b4e6f8edf3fddd0451ac3d26d3e157d2200851b"
+      "source_fields_sha256": "08ce685a26e6ec4240745a2ff3e55c096efc70c669eeca236a106b878ce4b518"
     },
     {
       "position": 682,
       "id": "lem:prescribed-matching-moment-extension",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension",
+        "https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension",
         "../formalization/claims/MatchingMomentExtension.lean"
       ],
       "note": "Reviewed row-set filling and bounded-functional bridge. Exported theorem names colliding with the downstream MatchingFiltration audit are definitions here, not backward dependencies. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "8f3914042bfc8c028b738b423d9608d263ca9b8c99fdc99a80c784e09ecadeda"
+      "source_fields_sha256": "749bca515504391f26e6b1074d5f467d796798163401d68c3fe5e6a66e14aced"
     },
     {
       "position": 683,
       "id": "lem:affine-literal-product-prefix",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-literal-product-prefix",
+        "https://kbr.dev/noemesis/#lean-affine-literal-product-prefix",
         "../formalization/claims/AffineLiteralProduct.lean"
       ],
       "note": "Full short induction is self-contained beyond polynomial algebra; substitution import is unused as a theorem. Publication link is motivation. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "518887c9cfa2256b8faf8e7cc5c1cf7589a3c8b460f41fa5b04d3e13870b8d88"
+      "source_fields_sha256": "b33e647f71394479e6e0f38e1f47d1555ca47e96f553bcc9106090d784ab7921"
     },
     {
       "position": 684,
       "id": "lem:bit-PHP-initial-clause-bridge",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-bit-PHP-initial-clause-bridge",
+        "https://kbr.dev/noemesis/#lean-bit-PHP-initial-clause-bridge",
         "../formalization/claims/BitPHPInitialBridge.lean"
       ],
       "note": "Read actual initial-value proof and semantic clause bridge. Weakening import supplies interfaces, but no weakening theorem is called in this local bridge. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "67b1a1a4c1bca758697e8889b7dfa7c65758649510fa39c4792b5ae4c09b1f98"
+      "source_fields_sha256": "43aa51423f65de6362c908aea33caea64fc38b36b1e04968af40f8c64323c1bf"
     },
     {
       "position": 685,
       "id": "lem:affine-family-removal-with-unit-blocks",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-family-removal-with-unit-blocks",
+        "https://kbr.dev/noemesis/#lean-affine-family-removal-with-unit-blocks",
         "../formalization/claims/AffineFamilyRemovalWithUnits.lean"
       ],
       "note": "Reviewed all three local cases and final weighted replay, including an actual substitute_weighted call absent from automatic discovery. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "96e063fd717ea09e0d453f623ce51cc4d7bc25a4ef7cb80efa2fb52a5993c102"
+      "source_fields_sha256": "45e75034009bb216f9f69a0b2a081736025075406542e81e9481a72f49667135"
     },
     {
       "position": 686,
       "id": "lem:finite-affine-DAG-registry",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-DAG-registry",
+        "https://kbr.dev/noemesis/#lean-finite-affine-DAG-registry",
         "../formalization/claims/AffineDAGRegistry.lean"
       ],
       "note": "Reviewed plan construction and replay calls. Ambiguous resolve and mono tokens are constructors/PC methods, not extra dependency edges. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "b1f9e80959c8e25a249fc6c13169969236ddece2d6cdbebd3795d682877a8ca8"
+      "source_fields_sha256": "b05ce324c715d58e0aa2d62fea066e3e8eb40c49fcf251980205ee9d73f450e0"
     },
     {
       "position": 687,
       "id": "lem:finite-affine-coordinate-completion",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-coordinate-completion",
+        "https://kbr.dev/noemesis/#lean-finite-affine-coordinate-completion",
         "../formalization/claims/FiniteAffineCoordinates.lean"
       ],
       "note": "Coordinate proof invokes the unit-span/common-zero theorem then elementary dual-basis completion; predecessor completion is generalized, not used. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "0afd10ab18b4c3ab29f163276fd6edf7785cd4ca8a5b33291bd851ce77bce45b"
+      "source_fields_sha256": "765ab74a4fbc321c66c3ce22592b738621e105d8f5d289acec231c0f17948b21"
     },
     {
       "position": 688,
       "id": "lem:coordinate-restriction-ideal",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-coordinate-restriction-ideal",
+        "https://kbr.dev/noemesis/#lean-coordinate-restriction-ideal",
         "../formalization/claims/CoordinateRestrictionIdeal.lean"
       ],
       "note": "Coordinate-restriction proof is local monomial extraction and Mathlib polynomial algebra; no current claim theorem dependency is present. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "fe2db2154e4bd2a65db3eef9d58e562629229425a14402695f7bfa759a51a7af"
+      "source_fields_sha256": "66bc2a8dfa744cb2e507d2b23efbec9c1a8763733b9749fea61e90166e9168a2"
     },
     {
       "position": 689,
       "id": "lem:ordinary-affine-restriction-ideal",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-ordinary-affine-restriction-ideal",
+        "https://kbr.dev/noemesis/#lean-ordinary-affine-restriction-ideal",
         "../formalization/claims/AffineRestrictionIdeal.lean"
       ],
       "note": "Reviewed pullback and literal coefficient steps and image dimension call; supplied coordinates are hypotheses, not an invocation of completion. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "26eafcd467526cca924d23a7060c1be6e9d8115e43380fe91e17e2921d2b0cae"
+      "source_fields_sha256": "58c56233db0b3055401aa31919593ba10d11d001b043096adb8892058d095fd0"
     },
     {
       "position": 690,
       "id": "lem:ordinary-restriction-kernel-bound",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-ordinary-restriction-kernel-bound",
+        "https://kbr.dev/noemesis/#lean-ordinary-restriction-kernel-bound",
         "../formalization/claims/RestrictionKernelBounds.lean"
       ],
       "note": "Only Mathlib imports and local real/binomial arithmetic; no direct current or historical claim dependency. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "6cb2c08e57c1da34367df0adcabe0fd63a2f784ab3e518e5591e0c571ff83b71"
+      "source_fields_sha256": "9a09cd965add58aed1f8c58f09b9ad07288329116e52058e5e9da0fc3a700fde"
     },
     {
       "position": 691,
       "id": "lem:disjoint-binary-coordinate-pairs",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-disjoint-binary-coordinate-pairs",
+        "https://kbr.dev/noemesis/#lean-disjoint-binary-coordinate-pairs",
         "../formalization/claims/DisjointCoordinatePairs.lean"
       ],
       "note": "Coordinate flips use the actual bitLabelEquiv; the pair packing proof is local counting. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "b3733a5730cd26ea47f663a1ccdb9e401d2ca8b873fedcdd36dcb1c09361f7f2"
+      "source_fields_sha256": "4bdf0435d8c258f74715aafb6ff782779ec569d89a1006e05febca49e9c07a57"
     },
     {
       "position": 692,
       "id": "lem:binary-cube-degree-drop",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-binary-cube-degree-drop",
+        "https://kbr.dev/noemesis/#lean-binary-cube-degree-drop",
         "../formalization/claims/BinaryCubeDegreeDrop.lean"
       ],
       "note": "Cube cancellation, monomial support and degree-drop arguments are local; NS interface cited separately from proof prerequisites. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "46d5595bbc05f625c94154fb57ec1aca149a22f259e1be7e8c314d9af297e396"
+      "source_fields_sha256": "476c56729babb6e25fcef078bc3fb0d9c24a20697d72d30002206af8daff259e"
     },
     {
       "position": 693,
       "id": "lem:proper-affine-block-restriction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-proper-affine-block-restriction",
+        "https://kbr.dev/noemesis/#lean-proper-affine-block-restriction",
         "../formalization/claims/AffineBlockRestriction.lean"
       ],
       "note": "Actual basis completion and inverse pullback factorization calls identify the three direct interfaces. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "4efcb1cab89471f195159ba8d8f24010b6d7ace37054558f83d36b17bbc4e66d"
+      "source_fields_sha256": "244cb2877a5f4d4550d11cf2b3c2e69ae68745967ec6b622d338c89e728825e7"
     },
     {
       "position": 694,
       "id": "lem:common-affine-restriction-kernel",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+        "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
         "../formalization/claims/CommonAffineRestrictionKernel.lean"
       ],
       "note": "Kernel proof combines four mapped project interfaces; removal theorem is only the downstream application. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "6bb8d5b3fb3fc6847378d8665c6de286bcb9695bd4291c0b5eb923a78afd2f58"
+      "source_fields_sha256": "ee89cb8777ecc00423487c9fa0a2a3e3800414fad41d9ea92427bb377549f847"
     },
     {
       "position": 695,
       "id": "lem:row-cube-coefficient-isolation",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-coefficient-isolation",
+        "https://kbr.dev/noemesis/#lean-row-cube-coefficient-isolation",
         "../formalization/claims/RowCubeCoefficientIsolation.lean"
       ],
       "note": "Uses row-monomial geometry, cancellation and coordinate flip identity; the packing existence theorem is not assumed. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "813d53c76726f421302d78674fd92f9ca66f0c2b7e0dd8ac19996d92e136ea73"
+      "source_fields_sha256": "63edb3fea5f21f776f68e46bbae6d4f377cb234152573f01bfad9df0a74210d9"
     },
     {
       "position": 696,
       "id": "lem:row-cube-residual-restriction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-residual-restriction",
+        "https://kbr.dev/noemesis/#lean-row-cube-residual-restriction",
         "../formalization/claims/RowCubeRestriction.lean"
       ],
       "note": "Generator images are checked casewise before cube-difference transport; MatchingFiltration import is not itself a proof dependency. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "d0777990e387c4c5b5cd10e55b889356c7e436288e20dee28f14e7227bde638e"
+      "source_fields_sha256": "018f8fbd92e6b6d5ad28b49ca2786a9fb2fd1232c826769535c0e3368ceb82e7"
     },
     {
       "position": 697,
       "id": "lem:affine-exclusion-parameter-bounds",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-exclusion-parameter-bounds",
+        "https://kbr.dev/noemesis/#lean-affine-exclusion-parameter-bounds",
         "../formalization/claims/AffineParameterBounds.lean"
       ],
       "note": "Parameter closure proves its explicit geometric-growth inequalities locally with Mathlib limits; RestrictionKernelBounds import is unused as a project theorem. Inventory covers recorded direct project/historical proof dependencies and substantive comparisons; library internals are outside the claim graph.",
       "next_action": null,
-      "source_fields_sha256": "697cb3699e55762ce96429c7c9bea0fc52cb847bc427bce9ef99c1714b6c0664"
+      "source_fields_sha256": "f191c44546bdc0afa4ad23a8dbd15a0085f631353a8fc384dc252251533b79ea"
     }
   ],
   "relationships": [
@@ -237,7 +237,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-marginal-cycle",
+        "https://kbr.dev/noemesis/#lean-matching-marginal-cycle",
         "../formalization/claims/MatchingMomentCycles.lean"
       ],
       "review_status": "reviewed",
@@ -263,7 +263,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-marginal-cycle",
+        "https://kbr.dev/noemesis/#lean-matching-marginal-cycle",
         "../formalization/claims/MatchingMomentCycles.lean"
       ],
       "review_status": "reviewed",
@@ -289,7 +289,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-marginal-cycle",
+        "https://kbr.dev/noemesis/#lean-matching-marginal-cycle",
         "../formalization/claims/MatchingMomentCycles.lean"
       ],
       "review_status": "reviewed",
@@ -315,7 +315,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-marginal-cycle",
+        "https://kbr.dev/noemesis/#lean-matching-marginal-cycle",
         "../formalization/claims/MatchingMomentCycles.lean"
       ],
       "review_status": "reviewed",
@@ -341,7 +341,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-marginal-cycle",
+        "https://kbr.dev/noemesis/#lean-matching-marginal-cycle",
         "../formalization/claims/MatchingMomentCycles.lean"
       ],
       "review_status": "reviewed",
@@ -367,7 +367,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-moment-row-relabeling",
+        "https://kbr.dev/noemesis/#lean-matching-moment-row-relabeling",
         "../formalization/claims/MatchingMomentRelabeling.lean"
       ],
       "review_status": "reviewed",
@@ -393,7 +393,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-moment-row-relabeling",
+        "https://kbr.dev/noemesis/#lean-matching-moment-row-relabeling",
         "../formalization/claims/MatchingMomentRelabeling.lean"
       ],
       "review_status": "reviewed",
@@ -419,7 +419,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-matching-moment-row-relabeling",
+        "https://kbr.dev/noemesis/#lean-matching-moment-row-relabeling",
         "../formalization/claims/MatchingMomentRelabeling.lean"
       ],
       "review_status": "reviewed",
@@ -445,7 +445,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension",
+        "https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension",
         "../formalization/claims/MatchingMomentExtension.lean"
       ],
       "review_status": "reviewed",
@@ -471,7 +471,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension",
+        "https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension",
         "../formalization/claims/MatchingMomentExtension.lean"
       ],
       "review_status": "reviewed",
@@ -497,7 +497,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension",
+        "https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension",
         "../formalization/claims/MatchingMomentExtension.lean"
       ],
       "review_status": "reviewed",
@@ -523,7 +523,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension",
+        "https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension",
         "../formalization/claims/MatchingMomentExtension.lean"
       ],
       "review_status": "reviewed",
@@ -549,7 +549,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension",
+        "https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension",
         "../formalization/claims/MatchingMomentExtension.lean"
       ],
       "review_status": "reviewed",
@@ -575,7 +575,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension",
+        "https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension",
         "../formalization/claims/MatchingMomentExtension.lean"
       ],
       "review_status": "reviewed",
@@ -601,7 +601,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension",
+        "https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension",
         "../formalization/claims/MatchingMomentExtension.lean"
       ],
       "review_status": "reviewed",
@@ -627,7 +627,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-literal-product-prefix",
+        "https://kbr.dev/noemesis/#lean-affine-literal-product-prefix",
         "../formalization/claims/AffineLiteralProduct.lean"
       ],
       "review_status": "reviewed",
@@ -653,7 +653,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-bit-PHP-initial-clause-bridge",
+        "https://kbr.dev/noemesis/#lean-bit-PHP-initial-clause-bridge",
         "../formalization/claims/BitPHPInitialBridge.lean"
       ],
       "review_status": "reviewed",
@@ -679,7 +679,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-bit-PHP-initial-clause-bridge",
+        "https://kbr.dev/noemesis/#lean-bit-PHP-initial-clause-bridge",
         "../formalization/claims/BitPHPInitialBridge.lean"
       ],
       "review_status": "reviewed",
@@ -705,7 +705,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-bit-PHP-initial-clause-bridge",
+        "https://kbr.dev/noemesis/#lean-bit-PHP-initial-clause-bridge",
         "../formalization/claims/BitPHPInitialBridge.lean"
       ],
       "review_status": "reviewed",
@@ -731,7 +731,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-bit-PHP-initial-clause-bridge",
+        "https://kbr.dev/noemesis/#lean-bit-PHP-initial-clause-bridge",
         "../formalization/claims/BitPHPInitialBridge.lean"
       ],
       "review_status": "reviewed",
@@ -757,7 +757,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-bit-PHP-initial-clause-bridge",
+        "https://kbr.dev/noemesis/#lean-bit-PHP-initial-clause-bridge",
         "../formalization/claims/BitPHPInitialBridge.lean"
       ],
       "review_status": "reviewed",
@@ -783,7 +783,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-family-removal-with-unit-blocks",
+        "https://kbr.dev/noemesis/#lean-affine-family-removal-with-unit-blocks",
         "../formalization/claims/AffineFamilyRemovalWithUnits.lean"
       ],
       "review_status": "reviewed",
@@ -809,7 +809,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-family-removal-with-unit-blocks",
+        "https://kbr.dev/noemesis/#lean-affine-family-removal-with-unit-blocks",
         "../formalization/claims/AffineFamilyRemovalWithUnits.lean"
       ],
       "review_status": "reviewed",
@@ -835,7 +835,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-family-removal-with-unit-blocks",
+        "https://kbr.dev/noemesis/#lean-affine-family-removal-with-unit-blocks",
         "../formalization/claims/AffineFamilyRemovalWithUnits.lean"
       ],
       "review_status": "reviewed",
@@ -861,7 +861,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-family-removal-with-unit-blocks",
+        "https://kbr.dev/noemesis/#lean-affine-family-removal-with-unit-blocks",
         "../formalization/claims/AffineFamilyRemovalWithUnits.lean"
       ],
       "review_status": "reviewed",
@@ -887,7 +887,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-family-removal-with-unit-blocks",
+        "https://kbr.dev/noemesis/#lean-affine-family-removal-with-unit-blocks",
         "../formalization/claims/AffineFamilyRemovalWithUnits.lean"
       ],
       "review_status": "reviewed",
@@ -913,7 +913,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-family-removal-with-unit-blocks",
+        "https://kbr.dev/noemesis/#lean-affine-family-removal-with-unit-blocks",
         "../formalization/claims/AffineFamilyRemovalWithUnits.lean"
       ],
       "review_status": "reviewed",
@@ -939,7 +939,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-family-removal-with-unit-blocks",
+        "https://kbr.dev/noemesis/#lean-affine-family-removal-with-unit-blocks",
         "../formalization/claims/AffineFamilyRemovalWithUnits.lean"
       ],
       "review_status": "reviewed",
@@ -965,7 +965,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-DAG-registry",
+        "https://kbr.dev/noemesis/#lean-finite-affine-DAG-registry",
         "../formalization/claims/AffineDAGRegistry.lean"
       ],
       "review_status": "reviewed",
@@ -991,7 +991,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-DAG-registry",
+        "https://kbr.dev/noemesis/#lean-finite-affine-DAG-registry",
         "../formalization/claims/AffineDAGRegistry.lean"
       ],
       "review_status": "reviewed",
@@ -1017,7 +1017,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-DAG-registry",
+        "https://kbr.dev/noemesis/#lean-finite-affine-DAG-registry",
         "../formalization/claims/AffineDAGRegistry.lean"
       ],
       "review_status": "reviewed",
@@ -1043,7 +1043,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-DAG-registry",
+        "https://kbr.dev/noemesis/#lean-finite-affine-DAG-registry",
         "../formalization/claims/AffineDAGRegistry.lean"
       ],
       "review_status": "reviewed",
@@ -1069,7 +1069,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-DAG-registry",
+        "https://kbr.dev/noemesis/#lean-finite-affine-DAG-registry",
         "../formalization/claims/AffineDAGRegistry.lean"
       ],
       "review_status": "reviewed",
@@ -1095,7 +1095,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-coordinate-completion",
+        "https://kbr.dev/noemesis/#lean-finite-affine-coordinate-completion",
         "../formalization/claims/FiniteAffineCoordinates.lean"
       ],
       "review_status": "reviewed",
@@ -1121,7 +1121,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-coordinate-completion",
+        "https://kbr.dev/noemesis/#lean-finite-affine-coordinate-completion",
         "../formalization/claims/FiniteAffineCoordinates.lean"
       ],
       "review_status": "reviewed",
@@ -1147,7 +1147,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-ordinary-affine-restriction-ideal",
+        "https://kbr.dev/noemesis/#lean-ordinary-affine-restriction-ideal",
         "../formalization/claims/AffineRestrictionIdeal.lean"
       ],
       "review_status": "reviewed",
@@ -1173,7 +1173,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-ordinary-affine-restriction-ideal",
+        "https://kbr.dev/noemesis/#lean-ordinary-affine-restriction-ideal",
         "../formalization/claims/AffineRestrictionIdeal.lean"
       ],
       "review_status": "reviewed",
@@ -1199,7 +1199,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-ordinary-affine-restriction-ideal",
+        "https://kbr.dev/noemesis/#lean-ordinary-affine-restriction-ideal",
         "../formalization/claims/AffineRestrictionIdeal.lean"
       ],
       "review_status": "reviewed",
@@ -1225,7 +1225,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-ordinary-affine-restriction-ideal",
+        "https://kbr.dev/noemesis/#lean-ordinary-affine-restriction-ideal",
         "../formalization/claims/AffineRestrictionIdeal.lean"
       ],
       "review_status": "reviewed",
@@ -1251,7 +1251,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-disjoint-binary-coordinate-pairs",
+        "https://kbr.dev/noemesis/#lean-disjoint-binary-coordinate-pairs",
         "../formalization/claims/DisjointCoordinatePairs.lean"
       ],
       "review_status": "reviewed",
@@ -1277,7 +1277,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-binary-cube-degree-drop",
+        "https://kbr.dev/noemesis/#lean-binary-cube-degree-drop",
         "../formalization/claims/BinaryCubeDegreeDrop.lean"
       ],
       "review_status": "reviewed",
@@ -1303,7 +1303,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-proper-affine-block-restriction",
+        "https://kbr.dev/noemesis/#lean-proper-affine-block-restriction",
         "../formalization/claims/AffineBlockRestriction.lean"
       ],
       "review_status": "reviewed",
@@ -1329,7 +1329,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-proper-affine-block-restriction",
+        "https://kbr.dev/noemesis/#lean-proper-affine-block-restriction",
         "../formalization/claims/AffineBlockRestriction.lean"
       ],
       "review_status": "reviewed",
@@ -1355,7 +1355,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-proper-affine-block-restriction",
+        "https://kbr.dev/noemesis/#lean-proper-affine-block-restriction",
         "../formalization/claims/AffineBlockRestriction.lean"
       ],
       "review_status": "reviewed",
@@ -1381,7 +1381,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+        "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
         "../formalization/claims/CommonAffineRestrictionKernel.lean"
       ],
       "review_status": "reviewed",
@@ -1407,7 +1407,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+        "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
         "../formalization/claims/CommonAffineRestrictionKernel.lean"
       ],
       "review_status": "reviewed",
@@ -1433,7 +1433,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+        "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
         "../formalization/claims/CommonAffineRestrictionKernel.lean"
       ],
       "review_status": "reviewed",
@@ -1459,7 +1459,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+        "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
         "../formalization/claims/CommonAffineRestrictionKernel.lean"
       ],
       "review_status": "reviewed",
@@ -1485,7 +1485,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel",
+        "https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel",
         "../formalization/claims/CommonAffineRestrictionKernel.lean"
       ],
       "review_status": "reviewed",
@@ -1511,7 +1511,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-coefficient-isolation",
+        "https://kbr.dev/noemesis/#lean-row-cube-coefficient-isolation",
         "../formalization/claims/RowCubeCoefficientIsolation.lean"
       ],
       "review_status": "reviewed",
@@ -1537,7 +1537,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-coefficient-isolation",
+        "https://kbr.dev/noemesis/#lean-row-cube-coefficient-isolation",
         "../formalization/claims/RowCubeCoefficientIsolation.lean"
       ],
       "review_status": "reviewed",
@@ -1563,7 +1563,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-coefficient-isolation",
+        "https://kbr.dev/noemesis/#lean-row-cube-coefficient-isolation",
         "../formalization/claims/RowCubeCoefficientIsolation.lean"
       ],
       "review_status": "reviewed",
@@ -1589,7 +1589,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-coefficient-isolation",
+        "https://kbr.dev/noemesis/#lean-row-cube-coefficient-isolation",
         "../formalization/claims/RowCubeCoefficientIsolation.lean"
       ],
       "review_status": "reviewed",
@@ -1615,7 +1615,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-residual-restriction",
+        "https://kbr.dev/noemesis/#lean-row-cube-residual-restriction",
         "../formalization/claims/RowCubeRestriction.lean"
       ],
       "review_status": "reviewed",
@@ -1641,7 +1641,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-residual-restriction",
+        "https://kbr.dev/noemesis/#lean-row-cube-residual-restriction",
         "../formalization/claims/RowCubeRestriction.lean"
       ],
       "review_status": "reviewed",
@@ -1667,7 +1667,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-residual-restriction",
+        "https://kbr.dev/noemesis/#lean-row-cube-residual-restriction",
         "../formalization/claims/RowCubeRestriction.lean"
       ],
       "review_status": "reviewed",
@@ -1693,7 +1693,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-cube-residual-restriction",
+        "https://kbr.dev/noemesis/#lean-row-cube-residual-restriction",
         "../formalization/claims/RowCubeRestriction.lean"
       ],
       "review_status": "reviewed",

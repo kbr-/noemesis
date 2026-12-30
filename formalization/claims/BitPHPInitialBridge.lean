@@ -1,6 +1,6 @@
 /-
 Claim: lem:bit-PHP-initial-clause-bridge
-Source: https://kbr.is-a.dev/math-research/#lean-bit-PHP-initial-clause-bridge
+Source: https://kbr.dev/noemesis/#lean-bit-PHP-initial-clause-bridge
 Scope: The actual compact pair clause semantically entails each usual bit-PHP CNF axiom, and its fixed-registry value has an ordinary PC proof through2h+ℓ from the compact old base and actual companions.
 Declarations: MathResearch.PolynomialCalculus.usual_CNF_zero_iff MathResearch.PolynomialCalculus.compact_pair_zero_iff MathResearch.PolynomialCalculus.compact_clause_entails_CNF MathResearch.PolynomialCalculus.registry_compact_initial
 -/

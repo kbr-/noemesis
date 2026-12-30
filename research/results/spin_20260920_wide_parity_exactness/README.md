@@ -1,6 +1,6 @@
 # Wide-parity contraction complex
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-20-wide-parity-exactness)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-20-wide-parity-exactness)
 uses forced coded rows to establish characteristic-two exactness for a parity
 on more than d active rows, under the explicit robust-label budget. The MP
 application requires a supplied annihilator companion at its original cost.

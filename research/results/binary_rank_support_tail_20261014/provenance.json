@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_rank_support_tail_20261014/claim-spec.json",
-      "bytes": 3710,
-      "sha256": "1dc61e811a25b36c243e36fa9bcd1066533a3686295fea38dfa7e6dc821f21b2"
+      "bytes": 3700,
+      "sha256": "b164b4dad5b217b83032d09f11c62b10beaca8745cd4bcb2f5f6c278edf6aa67"
     },
     {
       "path": "research/results/binary_rank_support_tail_20261014/entry.html",
@@ -23,18 +23,18 @@
     },
     {
       "path": "research/results/binary_rank_support_tail_20261014/registry-report-checkpoint.json",
-      "bytes": 7219,
-      "sha256": "a17fd520ce2f63055ffe69ce983b5d8015cf6e3953fad4eb6fd72b6ca78427cc"
+      "bytes": 7214,
+      "sha256": "2d145e423d9ff01e3aa8c0e8eea8011f714db3210e122132b2fafc8096d69ebc"
     },
     {
       "path": "research/results/binary_rank_support_tail_20261014/registry-report-final.json",
-      "bytes": 7219,
-      "sha256": "a17fd520ce2f63055ffe69ce983b5d8015cf6e3953fad4eb6fd72b6ca78427cc"
+      "bytes": 7214,
+      "sha256": "2d145e423d9ff01e3aa8c0e8eea8011f714db3210e122132b2fafc8096d69ebc"
     },
     {
       "path": "research/results/binary_rank_support_tail_20261014/registry-report.json",
-      "bytes": 7219,
-      "sha256": "a17fd520ce2f63055ffe69ce983b5d8015cf6e3953fad4eb6fd72b6ca78427cc"
+      "bytes": 7214,
+      "sha256": "2d145e423d9ff01e3aa8c0e8eea8011f714db3210e122132b2fafc8096d69ebc"
     },
     {
       "path": "research/results/binary_rank_support_tail_20261014/review.txt",

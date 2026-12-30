@@ -11,7 +11,7 @@ for c in x['claims']:
  if not re.search(r'rediscover|refin',c['assessment'],re.I):continue
  row={'id':c['id'],'assessment':c['assessment'],'source_evidence':[]};print(c['id'])
  for r in references(c):
-  if 'math-research/#' not in r['target']:continue
+  if 'noemesis/#' not in r['target']:continue
   ex=d.source_excerpt(book,text,r['target'].split('#')[-1])[0];links=[]
   for target,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',ex,re.S):
    ids=owners.get(target.split('#')[-1],[])

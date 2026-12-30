@@ -11,7 +11,7 @@ Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Scope: claims.LinearFormAvoidance
 Claim file: claims/LinearFormAvoidance.lean
 Claim: lem:binary-linear-form-avoidance
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-09-24-lean-linear-form-avoidance
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-09-24-lean-linear-form-avoidance
 Scope: Over F_2 with a finite variable type σ, a nonzero polynomial of total degree below 2^|σ| - 1 is not
 divisible by some nonzero linear form Σ v_i x_i; and over any field, every nonzero linear form becomes any
 chosen variable x_{i0} under an invertible linear substitution x_i ↦ Σ_j A_ij x_j. Helper for the

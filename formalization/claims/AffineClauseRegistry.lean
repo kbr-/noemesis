@@ -1,6 +1,6 @@
 /-
 Claim: def:affine-clause-PC-system
-Source: https://kbr.is-a.dev/math-research/#lean-affine-clause-PC-system
+Source: https://kbr.dev/noemesis/#lean-affine-clause-PC-system
 Scope: One fixed finite registry of old-affine binary clauses, disjoint fresh accuracy-h coefficient blocks, complete companion and Boolean domains, empty-clause value one without coefficient variables, and full prefix/value/companion upper bounds for h≥1. Clause values are not added as axioms.
 Declarations: MathResearch.PolynomialCalculus.registry_fresh_value MathResearch.PolynomialCalculus.registry_coefficient_scope MathResearch.PolynomialCalculus.registry_input_degree MathResearch.PolynomialCalculus.registry_prefix_identity MathResearch.PolynomialCalculus.registry_value_degree MathResearch.PolynomialCalculus.registry_prefix_degree MathResearch.PolynomialCalculus.registry_companion_degree MathResearch.PolynomialCalculus.registry_empty_value MathResearch.PolynomialCalculus.registry_clause_data
 -/

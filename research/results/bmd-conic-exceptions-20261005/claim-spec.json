@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Dimension-five normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-five-normality)",
+    "record": "[Dimension-five normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-five-normality)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-five-normality",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-five-normality",
       "results/bmd-conic-exceptions-20261005/determinant-factors.txt",
       "results/bmd-20261009-kbt/conic-normality.txt",
       "tools/bmd_two_pair_conic_normality.gp"

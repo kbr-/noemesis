@@ -1,6 +1,6 @@
 # Weighted selectors and binary NS source modules
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-weighted-selector-interface)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-weighted-selector-interface)
 proves ordinary weighted-degree reflection for genuine leveled selectors over
 any field, then constructs a binary source NS identity with selector-valued
 outer coefficients. The PHP boundary map gives an old-target identity for one.

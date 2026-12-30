@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 from pathlib import Path
 exec((Path(__file__).parent/'batch1.py').read_text().split('\nadd(360,')[0])
-GH='https://github.com/kbr-/math-research/blob/main/'
+GH='https://github.com/kbr-/noemesis/blob/main/'
 rows=[
 (383,'Razborov-1998-Theorem-3.1',GH+'research/notes/SOURCE_AUDIT.md#razborov-base-and-residual-pc-lower-bound','depends_on','The audited functional row-exclusive PHP bound applies over every field at degree at least n/2+1; the recorded Boolean-quotient bridge handles ordinary PC.','compact-bit-PC-lower-bound'),
 (385,'BIKPRS-Theorem-6.7(1)',GH+'research/notes/SOURCE_AUDIT.md#bikprs-actual-simulation-structure','depends_on','The audited concluding proof supplies polynomial-size logarithmic-height balancing with constant formula-depth overhead; no selector sparsity is inferred.','ordinary-PHP-to-compact-bit-source'),

@@ -1,6 +1,6 @@
 /-
 Claim: lem:prescribed-matching-moment-extension
-Source: https://kbr.is-a.dev/math-research/#lean-prescribed-matching-moment-extension
+Source: https://kbr.dev/noemesis/#lean-prescribed-matching-moment-extension
 Scope: Extension of arbitrary prescribed binary matching moments across degrees by checked row-set fillings; constant moment preserved.
 Declarations: MathResearch.PolynomialCalculus.rowset_moment_filling MathResearch.PolynomialCalculus.supported_occupied_row_zero MathResearch.PolynomialCalculus.supported_row_boundary MathResearch.PolynomialCalculus.updateMoments_old MathResearch.PolynomialCalculus.updateMoments_top MathResearch.PolynomialCalculus.matching_moments_step MathResearch.PolynomialCalculus.matching_moments_extend MathResearch.PolynomialCalculus.matching_moments_normalized MathResearch.PolynomialCalculus.momentFunctional_congr MathResearch.PolynomialCalculus.matching_annihilator_extension MathResearch.PolynomialCalculus.bounded_matching_annihilator_extension MathResearch.PolynomialCalculus.matching_normalized_annihilator
 -/

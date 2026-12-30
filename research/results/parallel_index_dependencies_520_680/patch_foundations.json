@@ -28,10 +28,10 @@
     {
       "id": "def:ordinary-polynomial-proof-foundations",
       "position": 659,
-      "claim_sha256": "672dd1b23085740f6b1b181bdff72efceed795c8b49ddaa5df9166603bc38eff",
+      "claim_sha256": "bd0b4784576ad5bb16b757957970be20b02929844b5c5b0a49f28912b2cd0e51",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ordinary-polynomial-proof-foundations"
+        "https://kbr.dev/noemesis/#ordinary-polynomial-proof-foundations"
       ],
       "note": "Primitive rules, degree containment, monotonicity and the ordinary bases are defined and proved directly. Paper/base links are encoding provenance, not assumed PC/NS equivalence or lower bounds.",
       "next_action": null
@@ -39,10 +39,10 @@
     {
       "id": "lem:reuse",
       "position": 660,
-      "claim_sha256": "e0abb7750d9cc40b7ec02f0bcd9127d5a2c40e2bf4bb4e15762635708c6cf88e",
+      "claim_sha256": "abf1911c9d77cbd6d569064f3585fce47d4147239221ce78001b2e0ab44e51f7",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-completed-line-reuse"
+        "https://kbr.dev/noemesis/#lean-pc-completed-line-reuse"
       ],
       "note": "Monomial expansion, domain degree additivity and NS span induction prove all three statements directly; historical lemma is formalization provenance.",
       "next_action": null
@@ -50,10 +50,10 @@
     {
       "id": "lem:row-linear-polynomial-space",
       "position": 661,
-      "claim_sha256": "291faf162b1fd4bba3bfb3ab577048a7dc6c4a80d6213987b67ae02c823609b0",
+      "claim_sha256": "779f600176b722190ea4584e7305b87af5954f2c20ee20411ce9f68953575512",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-row-linear-polynomial-space"
+        "https://kbr.dev/noemesis/#lean-row-linear-polynomial-space"
       ],
       "note": "Explicit monomial indexing, coefficient basis and finite cardinalities supply dimension, support degree and maximal coefficient. No quotient injection or previous separation theorem is used.",
       "next_action": null
@@ -61,10 +61,10 @@
     {
       "id": "lem:ordinary-restriction-dimension",
       "position": 662,
-      "claim_sha256": "d9689b030d920ac119f96c94a71c78cc7bdb2455d7c5dd3c38783f218c7bdbef",
+      "claim_sha256": "f7b84e24deaa2ec1caa2506553b311cb38f4fb73880ef1b26818a03d27cd3ded",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-ordinary-restriction-dimension"
+        "https://kbr.dev/noemesis/#lean-ordinary-restriction-dimension"
       ],
       "note": "Stars-and-bars injection and direct substitution degree argument prove the general bound. Row-linear space is an optional example, not a premise; formal library basis/counting results remain library-level dependencies.",
       "next_action": null
@@ -72,10 +72,10 @@
     {
       "id": "lem:substitution",
       "position": 663,
-      "claim_sha256": "beea1abecf44ff0a51d6b85d2fad77727ff3909f3e5164669088d27a84c543b7",
+      "claim_sha256": "618948072cab8eb56ed3fa814038228c5560beb408e2d5a4434a4b5f8415397d",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-degree-substitution"
+        "https://kbr.dev/noemesis/#lean-pc-degree-substitution"
       ],
       "note": "Substitution degree is proved by monomials and replay induction is explicit. Historical substitution is source provenance, not an additional proof assumption.",
       "next_action": null
@@ -83,10 +83,10 @@
     {
       "id": "lem:binary-degree-controlled-Boolean-reduction",
       "position": 664,
-      "claim_sha256": "051fdf81c67a8cb012eda22471d5899b7befde4e1eb8f131d86b0ed880681cfb",
+      "claim_sha256": "375d25e119a5f4759b6af0411e4486ec9138cffa55892dcad8e1a00ddf4bdab3",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-boolean-reduction"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-boolean-reduction"
       ],
       "note": "Read the unanchored full certificate and grid-injectivity proof. Finite-field evaluation injectivity is a library ingredient explained in place; the broader historical mixed-domain lemma is only partially formalized here.",
       "next_action": null
@@ -94,10 +94,10 @@
     {
       "id": "third-party:linear-annihilator-extension",
       "position": 665,
-      "claim_sha256": "e1bab058c3da618b8e49a4aa1c634b2269131c6ad3bcea23f849be246caca3bd",
+      "claim_sha256": "638402c41c5b79138ad04c80b8273de098f192ad3045822ad255b41db3f75935",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-linear-annihilator-extension"
+        "https://kbr.dev/noemesis/#lean-linear-annihilator-extension"
       ],
       "note": "Basis extension and compatible gluing are standard linear algebra with the complete construction written out and Mathlib API identified. No polynomial calculus theorem is a premise of this independent interface.",
       "next_action": null
@@ -105,10 +105,10 @@
     {
       "id": "lem:duality",
       "position": 666,
-      "claim_sha256": "af945bfb183112345d8ccc9941843849719dffa6175feb93a330e224b8f3dea2",
+      "claim_sha256": "0874b56c7c5dc9d1f16c6b37ff5e17252eece6311f8113d39381b3211997eb6c",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-finite-separation"
+        "https://kbr.dev/noemesis/#lean-pc-finite-separation"
       ],
       "note": "The bounded-subspace preimage application is explicit; no positivity or same-degree PC=NS is introduced.",
       "next_action": null
@@ -116,10 +116,10 @@
     {
       "id": "lem:squarefree-forbidden-pair-certificate",
       "position": 667,
-      "claim_sha256": "b9d7989e916bf220531ed27a52534ba9f36117391d8fbc9f93a711739de06526",
+      "claim_sha256": "c44c9313dceffb8d1162e843d9e9b1b7aa73208a36d64a6b36027a2888b94849",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-squarefree-forbidden-pair-certificate"
+        "https://kbr.dev/noemesis/#lean-squarefree-forbidden-pair-certificate"
       ],
       "note": "Squarefree product factorization and cardinality degree bound are direct. The file may import Boolean support definitions, but no Boolean-reduction theorem is needed for this one-multiple identity.",
       "next_action": null
@@ -127,10 +127,10 @@
     {
       "id": "lem:affine-form-polynomial-interface",
       "position": 668,
-      "claim_sha256": "b90bf9cf5c1273d7ef7ea4cf3106eddff827adae141139bf1c74819953d73e18",
+      "claim_sha256": "a0cdbc61f496231f9893ebba2408f99e0c9565a326da7c2cfd444e8de38ec6ac",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-form-polynomial-interface"
+        "https://kbr.dev/noemesis/#lean-affine-form-polynomial-interface"
       ],
       "note": "Coefficient expansion, evaluation at zero/unit vectors, linearity and ordinary degree bound are direct; finite-field nonlinear interpolation is neither used nor claimed.",
       "next_action": null
@@ -138,10 +138,10 @@
     {
       "id": "lem:affine-system-linear-algebra",
       "position": 669,
-      "claim_sha256": "507f4c8855d9beaee6cf4d438e9299db3c8db07ba052cd49efaab0c4682ac4e3",
+      "claim_sha256": "5baced5cbf329139f271847aca2b5a1b81c38172cded6d3f4071b8f2132874a7",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-system-linear-algebra"
+        "https://kbr.dev/noemesis/#lean-affine-system-linear-algebra"
       ],
       "note": "Finite-coordinate annihilator duality is a standard library theorem spelled out in the proof; no project-specific normalized separation theorem is invoked. The t=0 direction case is handled explicitly.",
       "next_action": null
@@ -149,10 +149,10 @@
     {
       "id": "lem:affine-coordinate-completion",
       "position": 670,
-      "claim_sha256": "1d521b62221525191eee20eaa07af1a26b2d145803b6584d6d7d50015367ca27",
+      "claim_sha256": "21530be0b329be0359070631a3dc5f29b12674d0cc6518619f3e48bbf30c38c7",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-coordinate-completion"
+        "https://kbr.dev/noemesis/#lean-affine-coordinate-completion"
       ],
       "note": "Standard dual basis extension and double-dual coordinates are constructed explicitly; free-coordinate range/injectivity and cardinality follow locally.",
       "next_action": null
@@ -160,10 +160,10 @@
     {
       "id": "lem:compact-bit-decoder-coordinates",
       "position": 671,
-      "claim_sha256": "821f0699e348054b47ba9a4063c7aada965a17a80cc35696c230cfa9c2e7bfc9",
+      "claim_sha256": "e969487313f3f12b2bd040028ed092064711245c83727833ef16d00891f3e4e5",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-decoder-coordinates"
+        "https://kbr.dev/noemesis/#lean-compact-bit-decoder-coordinates"
       ],
       "note": "The unit-column retraction is proved directly. No compact collision image or lower bound is needed for coordinate injectivity.",
       "next_action": null
@@ -171,10 +171,10 @@
     {
       "id": "lem:compact-bit-ordinary-PC-decoder",
       "position": 672,
-      "claim_sha256": "af3155d4c960de9106ee69a6177f8e52c509305358c7eb92490bff9639b2d79d",
+      "claim_sha256": "709885db01cc66a6125a727905f388e3b84c6bb76c965ee2064359f9a502cbc6",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder"
+        "https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder"
       ],
       "note": "Original source axiom degrees and injective row relabeling are proved in the passage; no extra B>=ell premise is inserted.",
       "next_action": null
@@ -182,10 +182,10 @@
     {
       "id": "lem:functional-matching-normal-form",
       "position": 673,
-      "claim_sha256": "ad9d666db4c90e7dd585ac928932f5933940eee57147bf021a88858b820406e2",
+      "claim_sha256": "96bb5ca75ddc60d5153f767dea3c309ea4b77e740d1a654a4b45eed2a81c7035",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-functional-matching-normal-form"
+        "https://kbr.dev/noemesis/#lean-functional-matching-normal-form"
       ],
       "note": "Normal-form kernel and all row-generator identities were read, including the unanchored row-equation subsection. The subsequent bounded moment-functional theorem uses linear extension but is a different indexed result, not a premise of normal form.",
       "next_action": null
@@ -193,10 +193,10 @@
     {
       "id": "lem:fresh-ENS-block-degree",
       "position": 674,
-      "claim_sha256": "7f2e62c53ccdd38dd424b6fc1c955c65d1a337ea6cbdc37521b34f01b6dd2724",
+      "claim_sha256": "cc9b5cfd25a5a41fec8779a96a3c241911f2aa89c8d69c43ee7c455db1d872de",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-block-degree"
+        "https://kbr.dev/noemesis/#lean-fresh-ENS-block-degree"
       ],
       "note": "Fresh coefficient specialization supplies lower bounds and domain degree additivity supplies product equalities. Proper-span theory is only the stated application.",
       "next_action": null
@@ -204,10 +204,10 @@
     {
       "id": "lem:fresh-ENS-scalar-cleanup",
       "position": 675,
-      "claim_sha256": "f858e9aa716b3876b901656f763a7013008287abdeb2f818cba15c37163eb32d",
+      "claim_sha256": "3944ada93e22f10ba65eeda0bb85c63c8129e66ed0ee8055ba4b56e48e315782",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-scalar-cleanup"
+        "https://kbr.dev/noemesis/#lean-fresh-ENS-scalar-cleanup"
       ],
       "note": "The zero and binary unit assignments are explicit. General-field scalar idempotence and h>=1 in the unit case remain hypotheses.",
       "next_action": null
@@ -215,10 +215,10 @@
     {
       "id": "lem:finite-affine-map-polynomial-bridge",
       "position": 676,
-      "claim_sha256": "4c0a0334ef2cb6be6bf226e147bab3789c33f5ffba609a3a1a76eb75d970ee71",
+      "claim_sha256": "261fa7967f462c34400344e841d90d81a52f0cc18ffe84b074986ef499975f7a",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-polynomial-bridge"
+        "https://kbr.dev/noemesis/#lean-finite-affine-map-polynomial-bridge"
       ],
       "note": "The coefficient/evaluation/injectivity argument is direct. Compatibility with existing representation is checked rather than inferred from an import.",
       "next_action": null
@@ -226,10 +226,10 @@
     {
       "id": "lem:low-rank-ENS-specialization",
       "position": 677,
-      "claim_sha256": "790f3a453103c7ab6587c3a0447d3c807a4a53985493ae549d42c8d07d81b535",
+      "claim_sha256": "eb1c7cbf43190e597f0aa4e4b059dc62fa9063b941e14a175742a9257e4f238f",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-low-rank-ENS-specialization"
+        "https://kbr.dev/noemesis/#lean-low-rank-ENS-specialization"
       ],
       "note": "Basis partition and ordered telescoping are supplied directly with library product identities. The separately formalized ENS telescoping theorem is not a proof dependency.",
       "next_action": null
@@ -237,10 +237,10 @@
     {
       "id": "lem:finite-affine-map-span-witnesses",
       "position": 678,
-      "claim_sha256": "77df22aa39219f22e8593c2a8ab37b4dd7a35f37d17f2fa1eca7b08728bd207c",
+      "claim_sha256": "f565bad47bb186aef1bb832612ebd7e82edb86c55e8b12fdecc1e9389b216b91",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-span-witnesses"
+        "https://kbr.dev/noemesis/#lean-finite-affine-map-span-witnesses"
       ],
       "note": "The reindexing is surjective and linear; the proof does not infer nonlinear polynomial equality from pointwise equality.",
       "next_action": null
@@ -248,10 +248,10 @@
     {
       "id": "lem:simultaneous-affine-family-removal",
       "position": 679,
-      "claim_sha256": "4cdf4c62234bd101fc27baf5f5a146c6bc8c0af8ff9726c136ff95872451d161",
+      "claim_sha256": "ac56d9452a0b9acd0d3276374cf71aa0d7e19767463a5a0107d9b98a5fb83e66",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal"
+        "https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal"
       ],
       "note": "The explicit dependency-refinement paragraph excludes proper-span cleanup, affine coordinates and exact degree equality from the generalized removal theorem. Supplied high literal witnesses remain assumptions, not falsely closed dependencies.",
       "next_action": null
@@ -273,7 +273,7 @@
       "type": "depends_on",
       "scope": "Uses primitive derivations and individually charged NS spaces for multiplication/inclusion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-completed-line-reuse"
+        "https://kbr.dev/noemesis/#lean-pc-completed-line-reuse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -298,7 +298,7 @@
       "type": "depends_on",
       "scope": "Uses completed-line multiplication at actual predecessor degree in weighted replay.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-degree-substitution"
+        "https://kbr.dev/noemesis/#lean-pc-degree-substitution"
       ],
       "review_status": "reviewed",
       "review": {
@@ -323,7 +323,7 @@
       "type": "depends_on",
       "scope": "R02 NS multiplication closure charges the telescoping reduction error terms at their original ordinary degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-boolean-reduction"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-boolean-reduction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -348,7 +348,7 @@
       "type": "depends_on",
       "scope": "Supplies normalized separation within the actual bounded-degree vector space.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-finite-separation"
+        "https://kbr.dev/noemesis/#lean-pc-finite-separation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -373,7 +373,7 @@
       "type": "depends_on",
       "scope": "Supplies PC/NS containment in the bounded polynomial space.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-finite-separation"
+        "https://kbr.dev/noemesis/#lean-pc-finite-separation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -398,7 +398,7 @@
       "type": "depends_on",
       "scope": "Supplies NS-to-PC inclusion, the remaining assertion in the historical lemma.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-finite-separation"
+        "https://kbr.dev/noemesis/#lean-pc-finite-separation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -423,7 +423,7 @@
       "type": "depends_on",
       "scope": "Uses legal generator-multiple membership in the ordinary NS span.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-squarefree-forbidden-pair-certificate"
+        "https://kbr.dev/noemesis/#lean-squarefree-forbidden-pair-certificate"
       ],
       "review_status": "reviewed",
       "review": {
@@ -448,7 +448,7 @@
       "type": "depends_on",
       "scope": "Uses faithful coefficient-form polynomial representation for literal span identities and exact degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-system-linear-algebra"
+        "https://kbr.dev/noemesis/#lean-affine-system-linear-algebra"
       ],
       "review_status": "reviewed",
       "review": {
@@ -473,7 +473,7 @@
       "type": "depends_on",
       "scope": "Supplies common zero and independence of linear parts for a proper affine family.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-affine-coordinate-completion"
+        "https://kbr.dev/noemesis/#lean-affine-coordinate-completion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -498,7 +498,7 @@
       "type": "depends_on",
       "scope": "Uses its ordinary substitution degree inequality in both directions around the explicit linear left inverse.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-decoder-coordinates"
+        "https://kbr.dev/noemesis/#lean-compact-bit-decoder-coordinates"
       ],
       "review_status": "reviewed",
       "review": {
@@ -523,7 +523,7 @@
       "type": "cites",
       "scope": "Earlier decoder certificate proof is source context; this coordinate lemma gives an explicit alternative left inverse.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-decoder-coordinates"
+        "https://kbr.dev/noemesis/#lean-compact-bit-decoder-coordinates"
       ],
       "review_status": "reviewed",
       "review": {
@@ -548,7 +548,7 @@
       "type": "cites",
       "scope": "Earlier coordinate argument is provenance, not a prerequisite of the left-inverse calculation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-decoder-coordinates"
+        "https://kbr.dev/noemesis/#lean-compact-bit-decoder-coordinates"
       ],
       "review_status": "reviewed",
       "review": {
@@ -573,7 +573,7 @@
       "type": "depends_on",
       "scope": "Supplies the ordinary affine decoder map and degree bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder"
+        "https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder"
       ],
       "review_status": "reviewed",
       "review": {
@@ -598,7 +598,7 @@
       "type": "depends_on",
       "scope": "Supplies original-degree Boolean axiom image certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder"
+        "https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder"
       ],
       "review_status": "reviewed",
       "review": {
@@ -623,7 +623,7 @@
       "type": "depends_on",
       "scope": "Supplies collision image certificate on two one-hot rows.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder"
+        "https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder"
       ],
       "review_status": "reviewed",
       "review": {
@@ -648,7 +648,7 @@
       "type": "depends_on",
       "scope": "Supplies NS-to-PC image derivations.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder"
+        "https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder"
       ],
       "review_status": "reviewed",
       "review": {
@@ -673,7 +673,7 @@
       "type": "depends_on",
       "scope": "Supplies degree-preserving primitive replay after image certification.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-compact-bit-ordinary-PC-decoder"
+        "https://kbr.dev/noemesis/#lean-compact-bit-ordinary-PC-decoder"
       ],
       "review_status": "reviewed",
       "review": {
@@ -698,7 +698,7 @@
       "type": "depends_on",
       "scope": "Reduces powers within original degree before eliminating nonmatching monomials.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-functional-matching-normal-form"
+        "https://kbr.dev/noemesis/#lean-functional-matching-normal-form"
       ],
       "review_status": "reviewed",
       "review": {
@@ -723,7 +723,7 @@
       "type": "depends_on",
       "scope": "Kills each nonmatching squarefree monomial with one supplied collision multiple.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-functional-matching-normal-form"
+        "https://kbr.dev/noemesis/#lean-functional-matching-normal-form"
       ],
       "review_status": "reviewed",
       "review": {
@@ -748,7 +748,7 @@
       "type": "depends_on",
       "scope": "Supplies original Boolean/row/column functional-base encoding and NS spaces.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-functional-matching-normal-form"
+        "https://kbr.dev/noemesis/#lean-functional-matching-normal-form"
       ],
       "review_status": "reviewed",
       "review": {
@@ -773,7 +773,7 @@
       "type": "depends_on",
       "scope": "Degree-preserving injective renaming follows from a degree-one substitution left inverse.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-block-degree"
+        "https://kbr.dev/noemesis/#lean-fresh-ENS-block-degree"
       ],
       "review_status": "reviewed",
       "review": {
@@ -798,7 +798,7 @@
       "type": "applies",
       "scope": "The final proper-span application uses its exact degree-one input assertion; the generic degree theorem assumes that assertion directly.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-block-degree"
+        "https://kbr.dev/noemesis/#lean-fresh-ENS-block-degree"
       ],
       "review_status": "reviewed",
       "review": {
@@ -823,7 +823,7 @@
       "type": "depends_on",
       "scope": "Replays the scalar map at degree bound one with zero companion/domain images.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-scalar-cleanup"
+        "https://kbr.dev/noemesis/#lean-fresh-ENS-scalar-cleanup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -848,7 +848,7 @@
       "type": "depends_on",
       "scope": "Uses canonical fresh-block definition and renaming interface; not its exact-degree equality theorem.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-fresh-ENS-scalar-cleanup"
+        "https://kbr.dev/noemesis/#lean-fresh-ENS-scalar-cleanup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -873,7 +873,7 @@
       "type": "refines",
       "scope": "Generalizes the coordinate index to arbitrary finite types and checks agreement with the Fin n interface.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-polynomial-bridge"
+        "https://kbr.dev/noemesis/#lean-finite-affine-map-polynomial-bridge"
       ],
       "review_status": "reviewed",
       "review": {
@@ -898,7 +898,7 @@
       "type": "cites",
       "scope": "Motivating downstream registry accepts arbitrary finite old-coordinate types; no registry theorem is used to prove the bridge.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-polynomial-bridge"
+        "https://kbr.dev/noemesis/#lean-finite-affine-map-polynomial-bridge"
       ],
       "review_status": "reviewed",
       "review": {
@@ -923,7 +923,7 @@
       "type": "depends_on",
       "scope": "Converts companion vanishing to ordinary NS witnesses through r+1.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-low-rank-ENS-specialization"
+        "https://kbr.dev/noemesis/#lean-low-rank-ENS-specialization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -948,7 +948,7 @@
       "type": "depends_on",
       "scope": "Uses canonical block specialization/renaming interface for the actual product identity.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-low-rank-ENS-specialization"
+        "https://kbr.dev/noemesis/#lean-low-rank-ENS-specialization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -973,7 +973,7 @@
       "type": "depends_on",
       "scope": "Transports its vanishing and unit-span coefficient witnesses along a coordinate bijection.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-span-witnesses"
+        "https://kbr.dev/noemesis/#lean-finite-affine-map-span-witnesses"
       ],
       "review_status": "reviewed",
       "review": {
@@ -998,7 +998,7 @@
       "type": "depends_on",
       "scope": "Transfers affine-map coefficient identities into ordinary polynomials linearly.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-span-witnesses"
+        "https://kbr.dev/noemesis/#lean-finite-affine-map-span-witnesses"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1023,7 +1023,7 @@
       "type": "cites",
       "scope": "Motivating consumer, not a premise of the coordinate-transport theorem.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-span-witnesses"
+        "https://kbr.dev/noemesis/#lean-finite-affine-map-span-witnesses"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1048,7 +1048,7 @@
       "type": "cites",
       "scope": "Explains the finite-coordinate requirement, not an assumed simulation result.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-affine-map-span-witnesses"
+        "https://kbr.dev/noemesis/#lean-finite-affine-map-span-witnesses"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1073,7 +1073,7 @@
       "type": "depends_on",
       "scope": "Supplies low-rank coefficients and ordinary Boolean companion certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal"
+        "https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1098,7 +1098,7 @@
       "type": "depends_on",
       "scope": "Supplies f^2-f and all coefficient-domain image certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal"
+        "https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1123,7 +1123,7 @@
       "type": "depends_on",
       "scope": "Supplies old-axiom multiplication and NS-to-PC conversion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal"
+        "https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1148,7 +1148,7 @@
       "type": "depends_on",
       "scope": "Supplies one global fixed-weight primitive replay.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal"
+        "https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1173,7 +1173,7 @@
       "type": "depends_on",
       "scope": "Canonical fresh-product renaming identifies local and global registry images; exact companion degrees are only a source-scope application.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal"
+        "https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1193,12 +1193,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:reuse",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-reuse"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-reuse"
       },
       "type": "formalizes",
       "scope": "Full historical completed-line reuse statement, including NS multiplication/inclusion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-completed-line-reuse"
+        "https://kbr.dev/noemesis/#lean-pc-completed-line-reuse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1218,12 +1218,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:substitution",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-substitution"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-substitution"
       },
       "type": "formalizes",
       "scope": "Full historical substitution/replay statement with verified zero-boundary cases.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-degree-substitution"
+        "https://kbr.dev/noemesis/#lean-pc-degree-substitution"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1243,12 +1243,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:fieldreduction",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-fieldreduction"
       },
       "type": "formalizes",
       "scope": "Binary Boolean-domain scope only; not the full all-prime mixed-domain historical statement.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-boolean-reduction"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-boolean-reduction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1268,12 +1268,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:duality",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-duality"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/01_foundations.md#lem-duality"
       },
       "type": "formalizes",
       "scope": "Full historical polynomial separation/inclusion statement.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-pc-finite-separation"
+        "https://kbr.dev/noemesis/#lean-pc-finite-separation"
       ],
       "review_status": "reviewed",
       "review": {

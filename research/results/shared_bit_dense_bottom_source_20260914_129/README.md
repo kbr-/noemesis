@@ -1,6 +1,6 @@
 # Complete two-level shared-bit source transfer
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-dense-shared-bit-source)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-dense-shared-bit-source)
 maps bottom products on (x,y_i) to (1-x)(1-y_i), then renames the coefficients
 of parents reading those products to affine cores on 1-y_i. The parent value
 is x+(1-x)A. Every original NS/PC axiom image fits its original degree.

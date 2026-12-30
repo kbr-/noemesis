@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/affine_clause_pc_simulation_20260914_120/README.md",
-      "bytes": 3225,
-      "sha256": "5c4715e8565bfa542835aa35119a2c4219e6a12b9469add01041a3841635c89c"
+      "bytes": 3215,
+      "sha256": "9dbb7a86c4aeae386b9b88444d523c0bc4100510dfae9199ce88cc3cdf9877a5"
     },
     {
       "path": "research/results/affine_clause_pc_simulation_20260914_120/pc-traces-with-semantic-inference.jsonl",

@@ -1,6 +1,6 @@
 /-
 Claim: third-party:augmented-chain-naturality
-Source: https://kbr.is-a.dev/math-research/#lean-augmented-chain-naturality
+Source: https://kbr.dev/noemesis/#lean-augmented-chain-naturality
 Scope: Injective vertex relabeling and subcomplex inclusion commute with the finite augmented F₂ boundary; includes chessboard transpose and compatibility with the original incidence boundary.
 Declarations: MathResearch.ThirdParty.Augmented.boundary_extend MathResearch.ThirdParty.Augmented.boundary_push MathResearch.ThirdParty.Augmented.push_supported MathResearch.ThirdParty.Augmented.chainMap MathResearch.ThirdParty.Augmented.differential_chainMap MathResearch.ThirdParty.Augmented.inclusion MathResearch.ThirdParty.Augmented.differential_inclusion MathResearch.ThirdParty.Augmented.chessboard_boundary_coordinate MathResearch.ThirdParty.Augmented.chessboard_differential MathResearch.ThirdParty.Augmented.chessboard_boundary MathResearch.ThirdParty.Augmented.chessboard_cycle_iff MathResearch.ThirdParty.Augmented.push_apply_map MathResearch.ThirdParty.Augmented.push_injective MathResearch.ThirdParty.Augmented.push_equiv MathResearch.ThirdParty.Augmented.push_equiv_inverse MathResearch.ThirdParty.Augmented.transpose_faces MathResearch.ThirdParty.Augmented.transposeChain MathResearch.ThirdParty.Augmented.differential_transpose MathResearch.ThirdParty.Augmented.transposeChain_inverse
 -/

@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/binary_sparse_source_20261009/claim-request.json",
-      "bytes": 38692,
-      "sha256": "e8c115ffeb8537a0573e5e222b28847726d48923e29dac531d705f4924c5bbf2"
+      "bytes": 38212,
+      "sha256": "b6f0f7e977fddc686fd64d2c005da6c5d83a13d0b34eafa6bdec40e6ab1105fe"
     },
     {
       "path": "research/results/binary_sparse_source_20261009/claim-spec.json",
-      "bytes": 5253,
-      "sha256": "3540b3674a58be30689f38365f9a688941c21046665924298fc9a405dc70d4bc"
+      "bytes": 5243,
+      "sha256": "83724009722aa35919247c69c8174a57a96b45f610524e8eab287a4572416eda"
     },
     {
       "path": "research/results/binary_sparse_source_20261009/entry.html",

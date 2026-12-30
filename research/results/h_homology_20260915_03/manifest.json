@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "formalization/claims/CoverDoubleComplex.lean",
-      "bytes": 9402,
-      "sha256": "7e258485da2f12e437149783e3eed6f1b32eef9fd5c39861bfd5db36f2de92cd"
+      "bytes": 9392,
+      "sha256": "db44f3e58181c050c11d189bf788433bc04c9fe8c8483e59d9374a7be29a934d"
     },
     {
       "path": "research/results/h_homology_20260915_03/lean-verification-final.txt",
-      "bytes": 51934,
-      "sha256": "1e0bf57086873f5d6aaf8f6003c2d9fe509a20bcde462b3813b04e527d913a5e"
+      "bytes": 51784,
+      "sha256": "6923baf491e2a915189a427245f89d4ea167ba9c9b76b11b40fa1bcc6cc689ac"
     },
     {
       "path": "research/results/h_homology_20260915_03/scope.md",

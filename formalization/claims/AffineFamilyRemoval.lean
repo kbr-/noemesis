@@ -1,6 +1,6 @@
 /-
 Claim: lem:simultaneous-affine-family-removal
-Source: https://kbr.is-a.dev/math-research/#lean-simultaneous-affine-family-removal
+Source: https://kbr.dev/noemesis/#lean-simultaneous-affine-family-removal
 Scope: Complete finite dependent-registry low/high affine ENS removal with supplied literal high witnesses and ordinary weighted PC replay; all domains retained, no multilinearity requirement on the degree-bounded target.
 Declarations: MathResearch.affine_family_removal
 -/

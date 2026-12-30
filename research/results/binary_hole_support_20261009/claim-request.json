@@ -11,7 +11,7 @@
         "id": "prop:quadratic-hole-support",
         "summary": "For all pairwise quadratic bit monomials of one pigeon, representing them on the whole proper-hole domain Omega_B as arbitrary global old-affine baselines plus occupancy-only offsets requires |B|>=2^ell-ell-1. The bound is attained. Complete two-level rank-two-bottom sources realize the control at polynomial inventory and polylogarithmic original degree.",
         "assessment": "Sharp all-parameter coordinate-algebra proof: quadratic affinity on the outside labels makes affine functions an algebra, hence all functions on that label set, so it has at most ell+1 points. Sharpness uses labels 0,e_1,...,e_ell. Not a weighted-support or arbitrary-restriction obstruction; the actual control family is already handled by the recorded quadratic endpoint.",
-        "record": "[Hole support control](https://kbr.is-a.dev/math-research/#entry-2026-10-09-hole-support-control)",
+        "record": "[Hole support control](https://kbr.dev/noemesis/#entry-2026-10-09-hole-support-control)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -87,7 +87,7 @@
         "id": "cor:probe-hole-source-exclusion",
         "summary": "The nested compact binary hole-domain source theorem extends to offsets depending also on u_a arbitrary old-affine probes. With R=max_a(u_a+|B_a|*log2(n+2)), polynomial inventory, accuracy>=3ell, R<=n^eta polylog(n), D<=n^alpha polylog(n), and 2alpha+eta<1, degree-D PC/NS refutations are excluded at any source depth.",
         "assessment": "Derived composition: joint probe/occupancy selectors have degree at most R and reference inventory at most M*2^R. The finite affine common maps and nested-domain theorem give old ceiling ell*((k+t)*D+k)=o(n). Probe spaces need not be nested; domains do. This is existential degree control, not efficient expansion or proof-size preservation, and source coverage is still a hypothesis.",
-        "record": "[Hole support control](https://kbr.is-a.dev/math-research/#entry-2026-10-09-hole-support-control)",
+        "record": "[Hole support control](https://kbr.dev/noemesis/#entry-2026-10-09-hole-support-control)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -163,7 +163,7 @@
         "id": "cor:sublinear-hole-source-exclusion",
         "summary": "Complete binary compact-PHP product-only sources with polynomial block inventory, accuracies at least 3ell, nested proper hole bags of size q<=n^eta polylog(n), and induced inputs equal to old-affine baselines plus bag-occupancy offsets exclude degree-D PC/NS refutations for D<=n^alpha polylog(n), 2alpha+eta<1. No independent dependency-depth bound is needed.",
         "assessment": "Column-state selectors cost ell*q, reference inventory at most M*(n+2)^q, finite affine normalization gives k=T0=ceil(sqrt((n+1)*ln(4M0))), and the old ceiling ell*((k+ell*q)*D+k) is o(n). The same row-linear separator applies. This is an existence/degree theorem, with possibly exponential reference expansion; arbitrary compiler support is unproved.",
-        "record": "[Nested hole domains](https://kbr.is-a.dev/math-research/#entry-2026-10-09-nested-hole-domains)",
+        "record": "[Nested hole domains](https://kbr.dev/noemesis/#entry-2026-10-09-nested-hole-domains)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -239,13 +239,13 @@
         "id": "cor:arbitrary-rank-two-bottom-sums-exclusion",
         "summary": "Complete binary two-level families with old-affine bottoms of rank at most two and arbitrary parent sums plus affine offsets exclude polylog-degree NS/PC refutations, with arbitrary overlaps and positive block accuracies.",
         "assessment": "Normalize each reused bottom once through a degree-preserving map, leaving actual arbitrary quadratic parent inputs. No feature independence, fixed summand bound or tensor-shape assumption remains. Higher-rank bottoms, further uneliminated coefficient dependencies and odd primes remain outside scope; earlier narrower bounds can have stronger exponents.",
-        "record": "[Complete statement, proof and controls](https://kbr.is-a.dev/math-research/#entry-2026-09-20-general-quadratic-source)",
+        "record": "[Complete statement, proof and controls](https://kbr.dev/noemesis/#entry-2026-09-20-general-quadratic-source)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Human end-to-end binary NS/PC proof using the imported additive theorem; eight exact low-case Boolean certificates are controls, not Lean verification or a full PHP computation.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#arbitrary-rank-two-bottom-sums-exclusion"
+            "https://kbr.dev/noemesis/#arbitrary-rank-two-bottom-sums-exclusion"
           ],
           "artifacts": []
         },
@@ -262,7 +262,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#arbitrary-rank-two-bottom-sums-exclusion"
+            "https://kbr.dev/noemesis/#arbitrary-rank-two-bottom-sums-exclusion"
           ],
           "next_action": null
         }
@@ -272,7 +272,7 @@
           "state": "reviewed",
           "note": "Normalize each reused bottom once through a degree-preserving map, leaving actual arbitrary quadratic parent inputs. No feature independence, fixed summand bound or tensor-shape assumption remains. Higher-rank bottoms, further uneliminated coefficient dependencies and odd primes remain outside scope; earlier narrower bounds can have stronger exponents.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-general-quadratic-source"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-general-quadratic-source"
           ],
           "next_action": null
         },
@@ -280,7 +280,7 @@
           "state": "reviewed",
           "note": "Human end-to-end binary NS/PC proof using the imported additive theorem; eight exact low-case Boolean certificates are controls, not Lean verification or a full PHP computation.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-general-quadratic-source"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-general-quadratic-source"
           ],
           "next_action": null
         },
@@ -288,7 +288,7 @@
           "state": "reviewed",
           "note": "Complete binary ENS degree lower bounds, common-weight maps and actual rank-two-bottom source interfaces.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-general-quadratic-source"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-general-quadratic-source"
           ],
           "next_action": null
         },
@@ -296,7 +296,7 @@
           "state": "reviewed",
           "note": "Applies the general quadratic endpoint to the actual two-level source format while retaining every original field equation and arbitrary raw coefficient uses.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-general-quadratic-source"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-general-quadratic-source"
           ],
           "next_action": null
         },
@@ -304,8 +304,8 @@
           "state": "reviewed",
           "note": "Added the coherent-spread application and explicit shared-bit sum transfer. Earlier scopes and conditional later-block limitations remain. Presentation-only MathJax refresh; mathematical content and review disposition unchanged. Coupled Boolean packing: new relationship with cor:quadratic-row-optimum. Hole support control: new relationship with prop:quadratic-hole-support.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-general-quadratic-source",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-20-coherent-spread-and-shared-bit-sums"
+            "https://kbr.dev/noemesis/#entry-2026-09-20-general-quadratic-source",
+            "https://kbr.dev/noemesis/#entry-2026-09-20-coherent-spread-and-shared-bit-sums"
           ],
           "next_action": null
         }
@@ -316,7 +316,7 @@
         "id": "thm:nested-domain-interpolation",
         "summary": "A finite complete binary product-only DAG with block domains nested along dependencies, uniform old NS reduction cost mu*deg+lambda, degree-t local partitions and one common degree-k weight/reference maps of degree T0 transfers degree-D PC or NS proofs of old u to old proofs of fu through mu*((T0+t)*D+k)+lambda. No global domain intersection or depth multiplier is needed.",
         "assessment": "Explicit extension of the existing direct partition map, not a new interpolation mechanism. One old coefficient image per block, induction on each domain, weighted actual companion certificates and original cofactor/inference costs prove the bound. Inputs cannot read raw earlier coefficients; proof cofactors can. Different local weights cannot replace the common weight.",
-        "record": "[Nested hole domains](https://kbr.is-a.dev/math-research/#entry-2026-10-09-nested-hole-domains)",
+        "record": "[Nested hole domains](https://kbr.dev/noemesis/#entry-2026-10-09-nested-hole-domains)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -392,7 +392,7 @@
         "id": "lem:proper-hole-reduction",
         "summary": "For compact binary PHP with n=2^ell holes and n+1 rows, every polynomial vanishing on the nonempty domain forbidding collisions in a proper hole subset B has an ordinary old NS certificate through ell times its degree.",
         "assessment": "All-parameter pivot normal-form proof: eliminate a hole outside B in a satisfiable unary domain, use downward-closed standard monomials, then pull back by degree-ell label indicators. Row decoder composition is literal; quadratic generator images have degree-2ell certificates. All-hole B is excluded. Exact four-hole checks audit the encoding, not the general theorem.",
-        "record": "[Nested hole domains](https://kbr.is-a.dev/math-research/#entry-2026-10-09-nested-hole-domains)",
+        "record": "[Nested hole domains](https://kbr.dev/noemesis/#entry-2026-10-09-nested-hole-domains)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -468,7 +468,7 @@
         "id": "thm:all-prime-affine-family-exclusion",
         "summary": "At h=3(p-1)ell, polynomial-inventory one-level affine-bit ENS admits no polylog-degree PC refutation over the correct compact base",
         "assessment": "Working all-prime extension using ordinary restriction kernels and replay through k(D+1)",
-        "record": "[Proof](https://kbr.is-a.dev/math-research/#all-prime-affine-family-exclusion)",
+        "record": "[Proof](https://kbr.dev/noemesis/#all-prime-affine-family-exclusion)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "no_record",
@@ -489,7 +489,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#all-prime-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#all-prime-affine-family-exclusion"
           ],
           "next_action": null
         }
@@ -499,7 +499,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. All-prime one-level affine exclusion advances the endpoint but does not remove general nonlinear levels. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#all-prime-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#all-prime-affine-family-exclusion"
           ],
           "next_action": null
         },
@@ -515,7 +515,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. All-prime one-level affine exclusion advances the endpoint but does not remove general nonlinear levels. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#all-prime-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#all-prime-affine-family-exclusion"
           ],
           "next_action": null
         },
@@ -523,7 +523,7 @@
           "state": "reviewed",
           "note": "Reviewed indexed scope and compact source evidence. All-prime one-level affine exclusion advances the endpoint but does not remove general nonlinear levels. This is source-relative metadata, not a new proof or literature audit. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#all-prime-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#all-prime-affine-family-exclusion"
           ],
           "next_action": null
         },
@@ -531,7 +531,7 @@
           "state": "reviewed",
           "note": "Field-independent restriction dimensions, historical factor packing, explicit Frobenius image bounds and signed old separation prove the all-prime extension. Integrated only after pinned core/source validation. Nested hole domains: new relationship with cor:sublinear-hole-source-exclusion. Hole support control: new relationship with cor:probe-hole-source-exclusion.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#all-prime-affine-family-exclusion"
+            "https://kbr.dev/noemesis/#all-prime-affine-family-exclusion"
           ],
           "next_action": null
         }
@@ -542,13 +542,13 @@
         "id": "thm:sublinear-feature-two-level-endpoint",
         "summary": "Two-level unary sources with per-parent active old feature dimension N^eta polylog N exclude degree N^alpha polylog N proofs whenever 2alpha+eta<1; the low-polar consequence now allows every fixed eta<1 at polylogarithmic degree.",
         "assessment": "Working fixed-prime weak/functional unary PHP theorem with polynomial original inventory, arbitrary positive accuracies, old-affine bottoms and parent inputs L_old+sum alpha_c P_c. Features span the homogeneous old directions of all bottoms used by one parent; its own old-affine part is excluded from that dimension. Prepare at most M_b+sum p^u_a affine reference tuples before graph selection, then interpolate the completed common old maps by feature-cell polynomials of degree (p-1)u. The coefficient ceiling is T_0+(p-1)u, with T_0,k at power (1+eta)/2. The graph degree is chosen for eta, not held at 128 for all eta. No exponential family is enumerated or short transformed proof claimed. The private-bottom polar lemma gives u<=pR/(p-1), improving the earlier one-third endpoint without changing its hypotheses.",
-        "record": "[Feature budget and local-density review](https://kbr.is-a.dev/math-research/#sublinear-feature-two-level-endpoint)",
+        "record": "[Feature budget and local-density review](https://kbr.dev/noemesis/#sublinear-feature-two-level-endpoint)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Complete informal degree and functional arguments in the record; no Lean or new numerical computation.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-feature-budget-and-local-density-review"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-feature-budget-and-local-density-review"
           ],
           "artifacts": []
         },
@@ -564,7 +564,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-feature-budget-and-local-density-review"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-feature-budget-and-local-density-review"
           ],
           "next_action": null
         }
@@ -574,7 +574,7 @@
           "state": "reviewed",
           "note": "Working fixed-prime weak/functional unary PHP theorem with polynomial original inventory, arbitrary positive accuracies, old-affine bottoms and parent inputs L_old+sum alpha_c P_c. Features span the homogeneous old directions of all bottoms used by one parent; its own old-affine part is excluded from that dimension. Prepare at most M_b+sum p^u_a affine reference tuples before graph selection, then interpolate the completed common old maps by feature-cell polynomials of degree (p-1)u. The coefficient ceiling is T_0+(p-1)u, with T_0,k at power (1+eta)/2. The graph degree is chosen for eta, not held at 128 for all eta. No exponential family is enumerated or short transformed proof claimed. The private-bottom polar lemma gives u<=pR/(p-1), improving the earlier one-third endpoint without changing its hypotheses.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-feature-budget-and-local-density-review"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-feature-budget-and-local-density-review"
           ],
           "next_action": null
         },
@@ -582,7 +582,7 @@
           "state": "reviewed",
           "note": "No formalization assigned; all parameter, original-degree, normalization and base-system scopes are explicit.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-feature-budget-and-local-density-review"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-feature-budget-and-local-density-review"
           ],
           "next_action": null
         },
@@ -590,7 +590,7 @@
           "state": "reviewed",
           "note": "A review of retained source compatibility, direct feature interpolation and old affine conditioning.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-feature-budget-and-local-density-review"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-feature-budget-and-local-density-review"
           ],
           "next_action": null
         },
@@ -598,7 +598,7 @@
           "state": "reviewed",
           "note": "Removes an unnecessary multiplication of the feature transfer and affine-normalizer costs, substantially improving an existing sufficient source range. Nearly linear active feature dimension remains outside the fixed-power statement; the unrestricted recurrence is open.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-feature-budget-and-local-density-review"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-feature-budget-and-local-density-review"
           ],
           "next_action": null
         },
@@ -606,9 +606,9 @@
           "state": "reviewed",
           "note": "The positive feature improvement uses actual common maps; the generic density control preserves the difference between local and coherent overlap feasibility; old flat conditioning is not asserted for retained layers. Row-thinning refinement: Its common per-parent feature bound is not inferred from per-input row locality; the new thinning argument supplies a different sufficient mechanism. Odd-prime safe maps entry: new relationship with prop:odd-prime-safe-maps-local. Nested hole domains: new relationship with cor:sublinear-hole-source-exclusion. Hole support control: new relationship with cor:probe-hole-source-exclusion.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-feature-budget-and-local-density-review",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-intersection-span-strata",
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-21-row-thinning"
+            "https://kbr.dev/noemesis/#entry-2026-09-21-feature-budget-and-local-density-review",
+            "https://kbr.dev/noemesis/#entry-2026-09-21-intersection-span-strata",
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-21-row-thinning"
           ],
           "next_action": null
         }

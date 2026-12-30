@@ -4,12 +4,12 @@
     {
       "path": "research/results/chessboard_marginal_extension_20260912_78/provenance.json",
       "bytes": 1236,
-      "sha256": "fddd3b4fcd7a6425e4066557b6ac1a80d1dac2b6b7896d297af068d79906e4b3"
+      "sha256": "061892b8e294c49549daef75c2fad6e95eba773127582e1f9d3ebc878bc58967"
     },
     {
       "path": "research/results/nonuniform_low_covariance_20260912_79/README.md",
-      "bytes": 3988,
-      "sha256": "d961f819a427ce3fde436e2969e3b629af877b37971753a72d3d142a95385b74"
+      "bytes": 3983,
+      "sha256": "f01acfd7e2c5e4f3268ffd4c3b902bebd48a22e4018f84dc6cf9887b25366939"
     },
     {
       "path": "research/results/nonuniform_low_covariance_20260912_79/collision-checks.jsonl",
@@ -19,7 +19,7 @@
     {
       "path": "research/results/residual_covariance_designs_20260912_77/provenance.json",
       "bytes": 1069,
-      "sha256": "98f1acf5f3393375ed0fb4df8cbdfe8e29b4dcb49b753abe8943cd68bd18291f"
+      "sha256": "964484e0e727a0142787453c15c7755e4c785f249538c5a28b1efc95a6fe9ed3"
     },
     {
       "path": "research/tools/check_low_covariance_collision.cpp",

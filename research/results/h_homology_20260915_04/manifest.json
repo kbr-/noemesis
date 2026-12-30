@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "formalization/third-party-claims/HomologicalCover.lean",
-      "bytes": 6525,
-      "sha256": "57c238354557275a7802d1e3d79763142f25331e98c019b68b51e8a4893679da"
+      "bytes": 6515,
+      "sha256": "f267647dbe9658e5158aafd02e76bc886b48b4dc484c15f9b676163524a97037"
     },
     {
       "path": "research/results/h_homology_20260915_04/handoff.md",
@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/h_homology_20260915_04/lean-verification.txt",
-      "bytes": 53156,
-      "sha256": "f80a354d6feb2c6acbe208fd525ceb5e3619fbdd4666ebd7a997741d4b4ee88a"
+      "bytes": 52996,
+      "sha256": "c52e98bb37e0da234806c4274e744eeccfe5acbc1473395ca7231ca358f94948"
     },
     {
       "path": "research/results/h_homology_20260915_04/scope.md",

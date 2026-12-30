@@ -7,7 +7,7 @@ from claim_registry import load,validate,write_json,REGISTRY,references
 from claim_reviews import make_review,Evidence,FIELDS
 data=load(); claims={c['id']:c for c in data['claims']}; ev=Evidence()
 revision=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-URL='https://kbr.is-a.dev/math-research/#'
+URL='https://kbr.dev/noemesis/#'
 audit='audit:permutation-NA-source-error'; premise='imp:permutation-matrix-negative-association'; bound='lem:matched-pair-exponential-avoidance'
 scope=URL+'permutation-audit-scope'
 def review(c,field,targets,note,state='reviewed',next_action=None):

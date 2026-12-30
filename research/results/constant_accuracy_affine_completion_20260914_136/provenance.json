@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/constant_accuracy_affine_completion_20260914_136/README.md",
-      "bytes": 2795,
-      "sha256": "50f17352bebd0a71ce34cee5190619be48580c7e3c115406c5a6c2bcac4baba8"
+      "bytes": 2785,
+      "sha256": "2a50f737ff8a02e45287b457d621ef3d899958486658c8724fc8e773dada37ed"
     },
     {
       "path": "research/results/constant_accuracy_affine_completion_20260914_136/coefficient-and-dimension-checks.jsonl",

@@ -1,6 +1,6 @@
 # PHP row-state density correction
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-PHP-row-density-correction)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-PHP-row-density-correction)
 contains the prescribed-row Gram refinement, full input-ideal argument,
 complete PHP-based source correction, original-degree accounting, and scope.
 

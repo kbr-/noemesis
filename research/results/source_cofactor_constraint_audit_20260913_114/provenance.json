@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/source_cofactor_constraint_audit_20260913_114/README.md",
-      "bytes": 3378,
-      "sha256": "be2c0f11a4b9b532cb1205eafc7891c8378a052eacda756eb343c135bfd24670"
+      "bytes": 3368,
+      "sha256": "6478304fc023f89295d3f1ec417b8d303161f6676c6a250caada6eac57fc200c"
     },
     {
       "path": "research/results/source_cofactor_constraint_audit_20260913_114/matrix-checks-with-nested-controls.jsonl",

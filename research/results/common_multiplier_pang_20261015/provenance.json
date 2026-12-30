@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/common_multiplier_pang_20261015/claim-spec.json",
-      "bytes": 5166,
-      "sha256": "18b0c000cac93eea24b0baed4364df7f1c35da6626e3a2892b676bfb63370bb3"
+      "bytes": 5156,
+      "sha256": "52bd5536a43d4a4091743e768ad207ea6d8c4e2f9facfe9e02cab58e825605d4"
     },
     {
       "path": "research/results/common_multiplier_pang_20261015/entry.html",

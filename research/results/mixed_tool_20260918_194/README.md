@@ -1,6 +1,6 @@
 # Mixed-term tree with hole queries: encoding round-trip tests
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-mixed-tool) records the
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-mixed-tool) records the
 results. `roundtrip.jsonl` holds ten exact runs of `research/tools/check_mixed_term_encoding.py`
 (one JSON record per run; the reader, the flat `Q`, and the pinned-row set `A` are listed):
 

@@ -81,7 +81,7 @@ design, exact ordinary-PHP proof transfer, and final quantified parameter closur
 ## Follow-up source reading: ordinary-PHP transfer, 11 September 2026
 
 For the notebook entry
-[The ordinary-PHP simulation bridge](https://kbr-.github.io/math-research/#entry-2026-09-11-ordinary-php-transfer),
+[The ordinary-PHP simulation bridge](https://kbr-.github.io/noemesis/#entry-2026-09-11-ordinary-php-transfer),
 read additional BIKPRS extracted lines 166–218 and 254–269: the fixed Frege
 basis, MOD recursion axioms, flattened-disjunction depth convention, and the
 TRUE-by-zero translation, including its input convention.
@@ -100,7 +100,7 @@ separate that source's functionality-containing equivalence from this argument.
 ## New source reading: matching switching lemma, 18 September 2026
 
 For the notebook entry
-[Importing the matching switching lemma](https://kbr-.github.io/math-research/#entry-2026-09-18-switching-lemma-import),
+[Importing the matching switching lemma](https://kbr-.github.io/noemesis/#entry-2026-09-18-switching-lemma-import),
 read Paul Beame, *A Switching Lemma Primer*, technical report (University of Toronto / University of
 Washington, 1994), from the author-course copy at
 http://www.cs.utoronto.ca/~toni/Courses/Complexity2015/handouts/primer.pdf (also hosted at
@@ -117,7 +117,7 @@ and KPW 1995 were not obtainable (see the Git-ignored user_requests note).
 ## New source reading: polynomial calculus with extension variables, 18 September 2026
 
 For the notebook entry
-[Plain exact elimination on the functional PHP cannot reach the recorded second-level loss](https://kbr.is-a.dev/math-research/#entry-2026-09-18-level-two-feasibility),
+[Plain exact elimination on the functional PHP cannot reach the recorded second-level loss](https://kbr.dev/noemesis/#entry-2026-09-18-level-two-feasibility),
 two papers were retrieved and read in part. Their statements are imported as context only;
 no notebook result depends on them.
 
@@ -156,7 +156,7 @@ no notebook result depends on them.
 ## New source reading: the PHP under linear constraints, 18 September 2026
 
 For the notebook entry
-[The PHP under linear constraints](https://kbr.is-a.dev/math-research/#entry-2026-09-18-parity-subspace),
+[The PHP under linear constraints](https://kbr.dev/noemesis/#entry-2026-09-18-parity-subspace),
 two papers were retrieved and read in part. Their statements are imported as context; the
 definition of a safe linear system is used in the entry's Lemma SL with attribution, and the
 lemma's proof uses recorded notebook tools only.

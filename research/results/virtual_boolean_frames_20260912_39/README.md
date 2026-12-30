@@ -1,7 +1,7 @@
 # Conditional Boolean-frame compilation from PC interfaces
 
 This is an analytic cycle. The complete statements and proofs appear in the
-[12 September notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-virtual-boolean-frames).
+[12 September notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-virtual-boolean-frames).
 No new mathematical computation or numerical suite was needed.
 
 ## Exact scope

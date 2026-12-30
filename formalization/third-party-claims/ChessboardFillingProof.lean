@@ -1,6 +1,6 @@
 /-
 Claim: third-party:BLVZ-chessboard-filling
-Source: https://kbr.is-a.dev/math-research/#lean-chessboard-filling
+Source: https://kbr.dev/noemesis/#lean-chessboard-filling
 Scope: Complete proof of the original ChessboardFilling proposition H over F₂, including s=2 augmentation, with no additional hypotheses or unproved dependencies.
 Declarations: MathResearch.ThirdParty.chessboard_filling
 -/

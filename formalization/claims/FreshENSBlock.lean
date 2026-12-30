@@ -1,6 +1,6 @@
 /-
 Claim: lem:fresh-ENS-block-degree
-Source: https://kbr.is-a.dev/math-research/#lean-fresh-ENS-block-degree
+Source: https://kbr.dev/noemesis/#lean-fresh-ENS-block-degree
 Scope: Canonical disjoint fresh-variable ENS factors, products and companions with exact ordinary total degrees and injective-registry renaming compatibility.
 Declarations: MathResearch.totalDegree_rename_injective MathResearch.freshENSFactor_degree MathResearch.freshENSProduct_degree MathResearch.freshENSCompanion_degree MathResearch.freshENSProduct_rename MathResearch.freshENSFactor_degree_le MathResearch.freshENSProduct_degree_le MathResearch.freshENSCompanion_degree_le
 -/

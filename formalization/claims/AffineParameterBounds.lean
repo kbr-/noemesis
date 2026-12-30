@@ -1,6 +1,6 @@
 /-
 Claim: lem:affine-exclusion-parameter-bounds
-Source: https://kbr.is-a.dev/math-research/#lean-affine-exclusion-parameter-bounds
+Source: https://kbr.dev/noemesis/#lean-affine-exclusion-parameter-bounds
 Scope: Uniform square-condition and degree/board room for polynomial inventories and arbitrary fixed polynomial bounds in the bit length.
 Declarations: MathResearch.eventually_affine_parameters
 -/

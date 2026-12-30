@@ -5,27 +5,27 @@
     {
       "id": "ex:bit-hybrid-affine-checks",
       "position": 420,
-      "baseline_claim_sha256": "76db0712b82b26e61eab4c67c6daa6ec10a7feb0b31056d70b26fff6d997bc46",
+      "baseline_claim_sha256": "52d9e0709cde02047fc6a91f167ba0baedc494563108a4b3bc7a22073db54f51",
       "state": "reviewed",
       "note": "Saved hybrid certificates, directions and parameter controls apply the three identified ingredients.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bit-hybrid-affine-checks",
-          "sha256": "685a980567197252743ee2826bc6b4e1529067441bd84f10054d0398f10a1510"
+          "target": "https://kbr.dev/noemesis/#bit-hybrid-affine-checks",
+          "sha256": "16100dcad4cbea301518c7de383a459322556340891cb44e7a0289453e2d45d8"
         }
       ]
     },
     {
       "id": "lem:compact-source-bottom-selector-profile",
       "position": 421,
-      "baseline_claim_sha256": "d55831b17d7f0cc9f2e91ee7e643640a0f1877cf7080fbcab28b85b664945e4f",
+      "baseline_claim_sha256": "57f49079b4b0e87eed2b6a8c6113b53eaff871fc607134b83c0df321c21f7956",
       "state": "reviewed",
       "note": "The compact boundary map, binary syntax and genuine degree reflection give the stage-specific profile.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-source-bottom-selector-profile",
+          "target": "https://kbr.dev/noemesis/#compact-source-bottom-selector-profile",
           "sha256": "d8801a3b013f2434f4f0c1964ae2b632d3e36a1382f3209ce7c5c8884b0b5c21"
         }
       ]
@@ -33,13 +33,13 @@
     {
       "id": "lem:weighted-bottom-selector-deletion",
       "position": 422,
-      "baseline_claim_sha256": "4abbfd88a9dab936ed77d92fd4e0629677ebc67f4527bff2f1fbda7283f926a3",
+      "baseline_claim_sha256": "039c5acdf251e26a090f3dcb8e44fda249eaa1918e6e0c7c1db90015f0edbb48",
       "state": "reviewed",
       "note": "The bottom dimension witness and actual hybrid coefficient map support a new weighted selector comparison.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#weighted-bottom-selector-deletion",
+          "target": "https://kbr.dev/noemesis/#weighted-bottom-selector-deletion",
           "sha256": "c5abe22f8494fa9f15383c7cd7e0d579107897a42e1d99a62696688e1946d1d2"
         }
       ]
@@ -47,13 +47,13 @@
     {
       "id": "thm:conditioned-bottom-level-removal",
       "position": 423,
-      "baseline_claim_sha256": "611759113abd3a88137711dd14e49af77a7aa1b1a402684cedbe0f77e666a325",
+      "baseline_claim_sha256": "d6dad262fd3adf0c7de5097f6af3a7bfffb209c9fa6bf387343c557bcb6f55b3",
       "state": "reviewed",
       "note": "Conditioning converts the weighted comparison into certified later companions, with direct NS/PC replay and original degrees.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#conditioned-bottom-level-removal",
+          "target": "https://kbr.dev/noemesis/#conditioned-bottom-level-removal",
           "sha256": "7cc681d4eeac9533fc6c9739cf6de42d92e312007e11b209d4173f20690d9f4d"
         }
       ]
@@ -61,13 +61,13 @@
     {
       "id": "thm:conditioned-compact-bit-filtration",
       "position": 424,
-      "baseline_claim_sha256": "84c099163d25c4a7394de09e2bd776ff6064c6dbad49340af8cbd22b4fd1f63e",
+      "baseline_claim_sha256": "60aab07d734d89887e1b3e5032771dc854272895e38a37a7865c801adc03da56",
       "state": "reviewed",
       "note": "A direct conditioned truncated-closure proof uses original transported stability; selected-weight nonmembership applies row-linear injection.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#conditioned-compact-bit-filtration",
+          "target": "https://kbr.dev/noemesis/#conditioned-compact-bit-filtration",
           "sha256": "b7065b15596cdd84055d585beb429e923ff3fc91f7ade0b5d13a0345acac5586"
         }
       ]
@@ -75,13 +75,13 @@
     {
       "id": "obs:second-level-affine-flat-indicator-inputs",
       "position": 425,
-      "baseline_claim_sha256": "3c74e36dd9eeea500bb33e8c3012ec117b7b796ad82c66b3d7d1fcb2405fdf27",
+      "baseline_claim_sha256": "ae292f4a759d71fcba88127ea74c6fbf3758d50840072012885dc6b6d9d3fab0",
       "state": "reviewed",
       "note": "The exact post-removal input formula yields the flat-indicator sum class; the nonlinear-rank control is direct.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#second-level-affine-flat-indicator-inputs",
+          "target": "https://kbr.dev/noemesis/#second-level-affine-flat-indicator-inputs",
           "sha256": "4434e974b561b772de1ed112a8a51eb53e50630e26a34552da0786fa5525da4e"
         }
       ]
@@ -89,27 +89,27 @@
     {
       "id": "ex:second-level-hybrid-image-checks",
       "position": 426,
-      "baseline_claim_sha256": "fa9ad11a4576e7ba9b4ad79ad8e76c983097ea9e8409999693661b63b369a81b",
+      "baseline_claim_sha256": "a7ab25b59890dfe06d3be1497b68c4f712c8aa50fc3c2fbb83269d176d1b2b14",
       "state": "reviewed",
       "note": "Complete saved source images and rank tables apply the preceding deletion, conditioned-transfer and input-class statements.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#second-level-hybrid-image-checks",
-          "sha256": "66a62947239d26bbe28a55abc6b3d31245c50af2e7acd8f061cc026adff06683"
+          "target": "https://kbr.dev/noemesis/#second-level-hybrid-image-checks",
+          "sha256": "ca171a9a5fca63c17737c112a04bf8b2c2145cd688ba684850d769ef9ff56e65"
         }
       ]
     },
     {
       "id": "lem:bounded-row-degree-bit-quotient-injection",
       "position": 427,
-      "baseline_claim_sha256": "088801286454bbc26cf2f4b07e1d2c288c1e7bf691e869b9dcf87ed611b2d567",
+      "baseline_claim_sha256": "beeb202e6e0f3bfcacabdf37c29d7e80c40986f4fb3e97992fe99f7f325214d4",
       "state": "reviewed",
       "note": "Reuses matching normal form and old stability with new cube sizes; refines the row-linear case.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bounded-row-degree-bit-quotient-injection",
+          "target": "https://kbr.dev/noemesis/#bounded-row-degree-bit-quotient-injection",
           "sha256": "3813551430729905b21e73a546c6add93c76cab3d8e17a103b869ed71853a197"
         }
       ]
@@ -117,13 +117,13 @@
     {
       "id": "lem:conditioned-row-linear-kernel",
       "position": 428,
-      "baseline_claim_sha256": "aa429d5c77b420be5be8b3b7f07cf4fc2a7024ad20d64c874e231e5652a917e1",
+      "baseline_claim_sha256": "804400256a82e9aecccf8548127d35ac252e08e8223c12410111e20a06dda3f9",
       "state": "reviewed",
       "note": "Bounded-row injection detects the Boolean product, and conditioned stability gives the larger-budget kernel identity.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#conditioned-row-linear-kernel",
+          "target": "https://kbr.dev/noemesis/#conditioned-row-linear-kernel",
           "sha256": "13c0e0567b9a84745e91df9cd5a4c371edc9df5ea32b8c57ffe581a151118aab"
         }
       ]
@@ -131,13 +131,13 @@
     {
       "id": "thm:conditioned-row-linear-quotient-dimension",
       "position": 429,
-      "baseline_claim_sha256": "24f52badeea011234d45b2a9f948a70ef0e9cb9b004509c3583bda3f513e2040",
+      "baseline_claim_sha256": "39bd85c7cc4ce0e0530a3f7931e02a650d835a07419d9c74702818b08ff4bd9b",
       "state": "reviewed",
       "note": "Direct leading-monomial injectivity combines with the preceding kernel equivalence.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#conditioned-row-linear-quotient-dimension",
+          "target": "https://kbr.dev/noemesis/#conditioned-row-linear-quotient-dimension",
           "sha256": "e637391447a7888d863c3f9510b8faf1102d636c7298d9b07919fc286c21438a"
         }
       ]
@@ -145,13 +145,13 @@
     {
       "id": "ex:bounded-row-degree-injection-control",
       "position": 430,
-      "baseline_claim_sha256": "5012c0dfc7b95685e9bb67ee3462b022e6dd08808fb3719b2bff3527ffdb32e4",
+      "baseline_claim_sha256": "26dd5e3b6b2e9bc71a587b740ad25d56113b377da45ab63d78948b058683cde9",
       "state": "reviewed",
       "note": "An explicit equality sum is a finite range countercontrol, not evidence against valid bounded-row injection.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bounded-row-degree-injection-control",
+          "target": "https://kbr.dev/noemesis/#bounded-row-degree-injection-control",
           "sha256": "97c80a8c8395fedbf2368f8fb61b5a095d93adaa459d6cc963864cd7999dc84d"
         }
       ]
@@ -159,27 +159,27 @@
     {
       "id": "ex:conditioned-bit-quotient-checks",
       "position": 431,
-      "baseline_claim_sha256": "d6b9f10366d6e50132bae35cdbe403e4faf5132de0c583836bca7124cb66c7f5",
+      "baseline_claim_sha256": "21984c37f4442c024bc09aa53c9b41c09da2ac627530cb0c4c69574694bb9435",
       "state": "reviewed",
       "note": "Saved Boolean multiplication and cube-dual evidence instantiate the recorded kernel and dimension constructions.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#conditioned-bit-quotient-checks",
-          "sha256": "9197b246fc69f0f8f4fd8c8bc10e762d0e5900038c22865a018d4ca94a3385e6"
+          "target": "https://kbr.dev/noemesis/#conditioned-bit-quotient-checks",
+          "sha256": "85f76dcb7e882326628ddb37583606b7264274512476efce80fb609fa3496f16"
         }
       ]
     },
     {
       "id": "prop:retained-label-parent-source",
       "position": 432,
-      "baseline_claim_sha256": "8baac2cf0bf68f3c4d1ee31d7943e9d5fbb4f3ef1aa5d28c91d262ed349ecaa9",
+      "baseline_claim_sha256": "631b193e2c1bc45418d05eb2324bbe35426ab5fab1aa6110ffe52de3e1129104",
       "state": "reviewed",
       "note": "The prior indicator-basis result is applied to actual compact label-parent syntax; no essential proof occurrence.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#retained-label-parent-source",
+          "target": "https://kbr.dev/noemesis/#retained-label-parent-source",
           "sha256": "73b520149de86981da96b32178cc6118fd527ed07175e5765170d9f43404ce36"
         }
       ]
@@ -187,13 +187,13 @@
     {
       "id": "lem:label-decoder-interpolation-certificate",
       "position": 433,
-      "baseline_claim_sha256": "d074601811127f305807093a62cd901a9d7a198343f85dc3296a762c664952e5",
+      "baseline_claim_sha256": "2dae67ecbce1a897ec791b1602b6cab46b51b4bf9ae5f32fb028b18c437b8b6f",
       "state": "reviewed",
       "note": "The ordinary telescoping certificate is given directly and refines the earlier interpolation use.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#label-decoder-interpolation-certificate",
+          "target": "https://kbr.dev/noemesis/#label-decoder-interpolation-certificate",
           "sha256": "23ca6e64fae71a70e6d2d74c8cf0d3cbfe743b5960419a6c70f9770a55ea0658"
         }
       ]
@@ -201,13 +201,13 @@
     {
       "id": "thm:label-parent-unary-normalization",
       "position": 434,
-      "baseline_claim_sha256": "3be883b01235d7d1e741e3d26a071da16b04c857325203078468118591ab3a89",
+      "baseline_claim_sha256": "5f39ad118b67494e20b0f7651203b4e052a653cf1d16aa969b0b78502d315d68",
       "state": "reviewed",
       "note": "Decoder images and exact label interpolation certify one global affine map with unchanged old and source budgets.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#label-parent-unary-normalization",
+          "target": "https://kbr.dev/noemesis/#label-parent-unary-normalization",
           "sha256": "d84024c955a021b248524838680e03079878bfdb9763adcf112118ed890c289e"
         }
       ]
@@ -215,13 +215,13 @@
     {
       "id": "obs:retained-label-multiscale-family",
       "position": 435,
-      "baseline_claim_sha256": "347b18ff4ba348e98fa40b0bfa7f4e7d9783e0b83e31bc34f3c8edbf66f89520",
+      "baseline_claim_sha256": "37dfb3176c31d4184b6e61c65ac204530abbb7770e439c9e9be34edf436061b5",
       "state": "reviewed",
       "note": "The earlier residual-rank family and numerical criterion gap survive constant normalization and the label-source bridge.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#retained-label-multiscale-family",
+          "target": "https://kbr.dev/noemesis/#retained-label-multiscale-family",
           "sha256": "9d091c47b60f9f46e64abf4cbec996a356805a5ab6add26861ecd6b5f402f0b5"
         }
       ]
@@ -229,13 +229,13 @@
     {
       "id": "prop:conditioned-label-rank-collapse",
       "position": 436,
-      "baseline_claim_sha256": "385cb73d35289bdd3d276b03513b58884c110d6440aebf5e2ab00eeca4512a69",
+      "baseline_claim_sha256": "8bd24f5c72404f2d27b38eee764fd507fe6cac0e79f616d95c8ac31b41a61b42",
       "state": "reviewed",
       "note": "Label decoding and old/conditioned stability identify exactly which half of the row indicators is killed.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#conditioned-label-rank-collapse",
+          "target": "https://kbr.dev/noemesis/#conditioned-label-rank-collapse",
           "sha256": "e844be2ffffd0350314708a2bbab750354a631738a850d6a4bfe8162798e20e7"
         }
       ]
@@ -243,13 +243,13 @@
     {
       "id": "lem:functional-row-state-degree-completeness",
       "position": 437,
-      "baseline_claim_sha256": "0f7f95175fc52f97deee0d2e613fa5818c123ed748f0769f8934f362168521ac",
+      "baseline_claim_sha256": "ab3d5614e60723ff8edbeb21cf0089599410079a50748d30764869e7f493d83b",
       "state": "reviewed",
       "note": "A direct degree-preserving row-state normal form extends the earlier state-algebra technique; pivot coordinates are a presentation citation.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#functional-row-state-degree-completeness",
+          "target": "https://kbr.dev/noemesis/#functional-row-state-degree-completeness",
           "sha256": "6ca205461b694b4f1bf6ff97a9cdbd326ee1cf0d3db66e98da89787fa6151fa0"
         }
       ]
@@ -257,13 +257,13 @@
     {
       "id": "prop:row-state-first-success-profiles",
       "position": 438,
-      "baseline_claim_sha256": "74df94a1d0a1cc926a4abac07c79354faa81c720d210b6296ec5aed8c440f8d6",
+      "baseline_claim_sha256": "b681fed0a1faa9ee19381d434d4277d4d0d3e1f106568d1b31c083e4d8aa7964",
       "state": "reviewed",
       "note": "Finite-state interpolation directly builds the first-success profiles; degree-complete certificates are used later.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-state-first-success-profiles",
+          "target": "https://kbr.dev/noemesis/#row-state-first-success-profiles",
           "sha256": "52ab9e69f0886b7d6753fae6fedaab4b7eb4700d2d6af51fd82f981200632d33"
         }
       ]
@@ -271,13 +271,13 @@
     {
       "id": "thm:row-supported-multilevel-normalization",
       "position": 439,
-      "baseline_claim_sha256": "0884e525dc7d5a4aaa55964fa4a8f0c677f67d4188ae1e54ff3f2a170ba5697f",
+      "baseline_claim_sha256": "f1edbd5cad45ef875a7eeb563103323cc245f59d5f4ef060445153d64da0d7f3",
       "state": "reviewed",
       "note": "Recursive profiles and row-state completeness certify the actual simultaneous coefficient substitution; column-statistic freezing is merely contrasted.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-supported-multilevel-normalization",
+          "target": "https://kbr.dev/noemesis/#row-supported-multilevel-normalization",
           "sha256": "ca1e88794620db61c381d6a88eefa89fd28b20304eacb10170f083171cb84958"
         }
       ]
@@ -285,13 +285,13 @@
     {
       "id": "cor:row-profile-compact-and-conditioned-scope",
       "position": 440,
-      "baseline_claim_sha256": "43fa221fef74eb97ffb38b83051b21b1f7d0a2163566e7eacffa9dfce008f19c",
+      "baseline_claim_sha256": "fa98c569240b7caf5e8215bffb314ec803f7d72e371c22eaa799ac741cda0330",
       "state": "reviewed",
       "note": "Applies row profiles through the compact decoder and preserves the conditioned incoming cost and barrier.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-profile-compact-and-conditioned-scope",
+          "target": "https://kbr.dev/noemesis/#row-profile-compact-and-conditioned-scope",
           "sha256": "c0140614c938f751ec16ccead373ad7f3556afcfd09fe39735c98bc1775a397b"
         }
       ]
@@ -299,13 +299,13 @@
     {
       "id": "obs:row-profile-support-scope-control",
       "position": 441,
-      "baseline_claim_sha256": "78afa4fa251ec77f2380e700c00991b0aad2a933b2c9374a5f735490a4a3c2c3",
+      "baseline_claim_sha256": "004dd4fb1aee565b5517b94bf86c2b0d0917eb143fac54d296d4ba5ba7e442c1",
       "state": "reviewed",
       "note": "The explicit policy polynomial and row normal form prove the support-control lower bound; alternative policies are outside it.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-profile-support-scope-control",
+          "target": "https://kbr.dev/noemesis/#row-profile-support-scope-control",
           "sha256": "80ee7e6d4800cedd49cb71ff55c2854d60155709b24a576af03ecfe83dfd1ec9"
         }
       ]
@@ -313,27 +313,27 @@
     {
       "id": "ex:row-profile-multilevel-checks",
       "position": 442,
-      "baseline_claim_sha256": "2cffaaf514ba9d65c2d2e4ccfaab49dc240cb281730f65cc5d3afaaf4af63e71",
+      "baseline_claim_sha256": "0b8e530cab39c396cb9fc4ee07a6a98249cfb79dcb9ca7e9fb524fab257b8ba9",
       "state": "reviewed",
       "note": "Complete saved row-state profiles and NS certificates instantiate the nonlinear multilevel construction.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-profile-multilevel-checks",
-          "sha256": "1fe7d239f88aca7b6e82053f823725d4c016b1b4021253d9bd7b19b374d6926c"
+          "target": "https://kbr.dev/noemesis/#row-profile-multilevel-checks",
+          "sha256": "f22b19a3d6aeb1d889bc590d169d81e4ef0c8f6b20b89c2ba416a3d66276f206"
         }
       ]
     },
     {
       "id": "prop:compact-source-affine-old-part",
       "position": 443,
-      "baseline_claim_sha256": "0abf6f4b3136efa6d5f509e00a1776e3fbaa7e76829b829ea443395aa769b3ba",
+      "baseline_claim_sha256": "6d5821b114e3404a76fd1e3ab1bf09dae44ba7210109758d6458b0e969819208",
       "state": "reviewed",
       "note": "The actual compact syntax refines the previous old-degree bound, and weighted reflection certifies original-budget deletion.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-source-affine-old-part",
+          "target": "https://kbr.dev/noemesis/#compact-source-affine-old-part",
           "sha256": "3639990ad2858710cf44d42fe85afda121a3a636e6a5b9a35e3e5d9501e5c715"
         }
       ]
@@ -341,13 +341,13 @@
     {
       "id": "lem:row-local-dependency-package",
       "position": 444,
-      "baseline_claim_sha256": "8b33238ae35f65031b8159adb6c8f832309e7b64f02cb2b38bc117786c3acc32",
+      "baseline_claim_sha256": "495443406a66304c38c52e635a448f0558e953f8cd61df9f8e95d2a3e8e07738",
       "state": "reviewed",
       "note": "Direct support propagation proves closure, then row-profile normalization removes the selected package.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-local-dependency-package",
+          "target": "https://kbr.dev/noemesis/#row-local-dependency-package",
           "sha256": "1df01984d57a94dbcff7f04abf9753499008abdcebaca9401ae535a7701780fb"
         }
       ]
@@ -355,13 +355,13 @@
     {
       "id": "lem:canonical-row-local-selector-values",
       "position": 445,
-      "baseline_claim_sha256": "f36868135399f2947ebccb03623b9828709cb68861b1c41da69ac42f79b8a29b",
+      "baseline_claim_sha256": "ebc9b65bf0eddd660e9ad1bf2a9d4285056462e97e0d2541ba5ce806c2b16b3c",
       "state": "reviewed",
       "note": "Row-state degree completeness certifies the canonical value comparison for the actual closed package.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#canonical-row-local-selector-values",
+          "target": "https://kbr.dev/noemesis/#canonical-row-local-selector-values",
           "sha256": "ff20118ba6da378225513a2cc4902caafd1923603d07bfcf601365bd84dfb5e8"
         }
       ]
@@ -369,13 +369,13 @@
     {
       "id": "thm:row-local-canonical-source-transfer",
       "position": 446,
-      "baseline_claim_sha256": "a306eb039a9b52efe5bb274b47071f5c476a09783d4068a128b4652a691a5e39",
+      "baseline_claim_sha256": "e54d75ad4fd36e47d15b55a09058eea119c5195fe05fb9a26348d24bf0a934e1",
       "state": "reviewed",
       "note": "Composes certified compact-equality deletion, closed-package normalization and canonical value comparisons.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-local-canonical-source-transfer",
+          "target": "https://kbr.dev/noemesis/#row-local-canonical-source-transfer",
           "sha256": "1f81236cfa2594d489a1b2f5fc4211bd1a16d0dec4027eb7d0fd004e6ae504e7"
         }
       ]
@@ -383,13 +383,13 @@
     {
       "id": "obs:row-local-preprocessing-order-scope",
       "position": 447,
-      "baseline_claim_sha256": "99c5a50146e39fb6ab3b333e5f7c61b608aee0fd8c3677a06d30f1a268bd3342",
+      "baseline_claim_sha256": "815fc14535649135dbf2e3cdc3eebd2be958b9567bb72b0cc711b447bc468415",
       "state": "reviewed",
       "note": "Compares two separately proved preprocessing endpoints without asserting composability.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-local-preprocessing-order-scope",
+          "target": "https://kbr.dev/noemesis/#row-local-preprocessing-order-scope",
           "sha256": "046773ae12c03d236762e9a4c7a212d2412d183f540428b7250b62af3a27e3bf"
         }
       ]
@@ -397,27 +397,27 @@
     {
       "id": "ex:row-local-source-compression-checks",
       "position": 448,
-      "baseline_claim_sha256": "6b902086713e0eef6e5311d697eca7b9805fe2ce02af8b6ce63c8bf8a5e437d6",
+      "baseline_claim_sha256": "735d04ea497dbd5eb47e301c94f078c706aae95764d6fd759aa1f23ff54c6feb",
       "state": "reviewed",
       "note": "Saved complete local replacements and raw-cofactor control instantiate the source pass.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-local-source-compression-checks",
-          "sha256": "46d5464181b5f06d460836af33767f38930c6f526e7c56ba6f3f5196bd8ffdcf"
+          "target": "https://kbr.dev/noemesis/#row-local-source-compression-checks",
+          "sha256": "4fcf6eb5e92a55cb245e80de3c4f794bf1fe8d4b3893f828df35b8656033c9eb"
         }
       ]
     },
     {
       "id": "thm:source-outer-linear-factor-normal-form",
       "position": 449,
-      "baseline_claim_sha256": "340c0021a3a65ed753d4691a6ed518976c99593cbb39cf90a9774667b981e2dc",
+      "baseline_claim_sha256": "70c1346e163f3a2c358e07cf457309b789355e94e53a567dcb7728a32cf189b7",
       "state": "reviewed",
       "note": "The modular source recurrence is unrolled after the certified row-local and equality comparisons; witness coefficients are not expanded.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-outer-linear-factor-normal-form",
+          "target": "https://kbr.dev/noemesis/#source-outer-linear-factor-normal-form",
           "sha256": "f2b00da804acb447effbf65da60135dc6993a4ad8c5ccbb9d4aeaaa3d6fc83ae"
         }
       ]
@@ -425,13 +425,13 @@
     {
       "id": "lem:linear-factor-subset-matrix-program",
       "position": 450,
-      "baseline_claim_sha256": "40775e39b643932168ffaf933bcd187aeaf56f42586f94c7e5cf9eb6190be2be",
+      "baseline_claim_sha256": "c5c0f460960cfa726b3d4ccb0ece9d26443fae758825e01fcf64196d85b9b379",
       "state": "reviewed",
       "note": "Self-contained subset-state matrix construction represents every affine-factor product; standard ROABP terminology is not a theorem dependency.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#linear-factor-subset-matrix-program",
+          "target": "https://kbr.dev/noemesis/#linear-factor-subset-matrix-program",
           "sha256": "619a9db0b78adffb7106f3a5b2dedadd30fdcb97efa8cdc9d1edcd9fcccb4919"
         }
       ]
@@ -439,13 +439,13 @@
     {
       "id": "cor:source-formal-roabp-certificate",
       "position": 451,
-      "baseline_claim_sha256": "7e6f9a04bfd300980c16a3ba98c7763fcfba27b4e57502b15a23304ce9fee8db",
+      "baseline_claim_sha256": "79e90fc10f1512e7c2f42a8f24956286152f8c70054748510c18b7c43ea60f7f",
       "state": "reviewed",
       "note": "Combines the factor-count normal form with the subset-state matrix construction.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-formal-roabp-certificate",
+          "target": "https://kbr.dev/noemesis/#source-formal-roabp-certificate",
           "sha256": "1de740267cbf6b43274aa1d91763b570634195764389f99e3c6c62f8c4de7b69"
         }
       ]
@@ -453,13 +453,13 @@
     {
       "id": "lem:weighted-cofactor-Booleanization",
       "position": 452,
-      "baseline_claim_sha256": "83f76ed86230daba1edcb5843ba4c711a3b411b2599aa5fef2847d7acff14916",
+      "baseline_claim_sha256": "62034310dc03dff6eae8da047ef104c0119b074b5e220b4fa45c35ff05af37cd",
       "state": "reviewed",
       "note": "Direct univariate matrix division proves width preservation and weighted corrections; subset matrices are an application.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#weighted-cofactor-Booleanization",
+          "target": "https://kbr.dev/noemesis/#weighted-cofactor-Booleanization",
           "sha256": "dc29d264ccf69329d0aaf6b13e0130558d1b232d164dba9e6b3a2a5fc05eb58e"
         }
       ]
@@ -467,13 +467,13 @@
     {
       "id": "obs:two-level-selector-realization-rank",
       "position": 453,
-      "baseline_claim_sha256": "cdb7ac7d889231df518b02a6873d2d3fbb1a2ea6886eab2df83b25e2bee9bd0f",
+      "baseline_claim_sha256": "2ed24af598618e2210314ca63e60b6b820f974b1ef7f8d272a83ee30d1bb318c",
       "state": "reviewed",
       "note": "Explicit scalar specialization yields the fixed-order rank obstruction; it only limits transfer of the formal-width theorem.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-level-selector-realization-rank",
+          "target": "https://kbr.dev/noemesis/#two-level-selector-realization-rank",
           "sha256": "f9a61a304b54227318b73e421d0f26dc52c6ab9eae07c729eb7852100a2a4e65"
         }
       ]
@@ -481,41 +481,41 @@
     {
       "id": "audit:roabp-PHP-field-scope",
       "position": 454,
-      "baseline_claim_sha256": "e03f5a057eeb37645183f86a4c561d61bbb09cadbfdef942690b15b4b2fb1052",
+      "baseline_claim_sha256": "d634b030f247170d9cab0d35a190df20686bb135f0d4ae60a22d7e5cbec9da10",
       "state": "pending",
       "note": "The field-scope countermodel is explicit, but the precise external bibliographic locator for HLT2026v1 Proposition 21 remains to be linked.",
       "next_action": "Record exact HLT2026v1 Proposition 21 bibliographic locator and the scope of the existing characteristic audit.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#roabp-PHP-field-scope-audit",
-          "sha256": "49edad07b6b21470985c7d6df98e4cf23861c18c1e3eb9321501a3e13303ee6e"
+          "target": "https://kbr.dev/noemesis/#roabp-PHP-field-scope-audit",
+          "sha256": "045c7593d0559164e672965acd86b970bbe0b8459ac60ff82f2528883d8fb82e"
         }
       ]
     },
     {
       "id": "ex:source-cofactor-matrix-checks",
       "position": 455,
-      "baseline_claim_sha256": "3ac3b2c1c9b40fdc0d3140f9f8bf760e2f08ee0bc45acfb4a542ed837829a780",
+      "baseline_claim_sha256": "21cd2fb13ee2f555ecffecc4477689bcb961b8d513fb3e3ecbd13281b7268fd0",
       "state": "reviewed",
       "note": "Complete saved matrices, images and field tables test the preceding constructions; no fresh checks.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-cofactor-matrix-checks",
-          "sha256": "8dcf4109580c30c3a9dbca0914848d0f612aa2b557c700893378478b047bc148"
+          "target": "https://kbr.dev/noemesis/#source-cofactor-matrix-checks",
+          "sha256": "3f2ad15d25153da89d4017ad33e29c9beb33b077920f7fcdeedb641f602346a0"
         }
       ]
     },
     {
       "id": "lem:affine-flat-evaluation-cut-rank",
       "position": 456,
-      "baseline_claim_sha256": "9edb728483584759f92bc39691e6e597ad26d6c8eb6387cec02bcae0edc6b55f",
+      "baseline_claim_sha256": "246316b8626d7b97c5e13b32e71378859aa890d90789fa3bb53d699f1d8ed020",
       "state": "reviewed",
       "note": "Self-contained syndrome-block rank and invertible evaluation transform; the ROABP lower bound follows by a width-many product decomposition.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-flat-evaluation-cut-rank",
+          "target": "https://kbr.dev/noemesis/#affine-flat-evaluation-cut-rank",
           "sha256": "f3302d0787e2d5fed7ed9387efc82da3d13a9887af80e14b2c456cd034501f42"
         }
       ]
@@ -523,13 +523,13 @@
     {
       "id": "lem:balanced-code-half-coordinate-rank",
       "position": 457,
-      "baseline_claim_sha256": "12fbaecd8b9d14dbbe02d79ef8ed3b80a4de7ff118a6b80480ccbbcd7d487e02",
+      "baseline_claim_sha256": "37bc8cb70c2e42990d9308646cadf58bfa2a5f0ebebf7a6858071f0aa16f58ee",
       "state": "reviewed",
       "note": "The code existence and half-rank argument are direct; the cut-rank formula is used only for its stated width consequence.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#balanced-code-half-coordinate-rank",
+          "target": "https://kbr.dev/noemesis/#balanced-code-half-coordinate-rank",
           "sha256": "0483d45cad4fd6034f04fde79cc108505f43a7c8d238b8579d43eb60875834c5"
         }
       ]
@@ -537,13 +537,13 @@
     {
       "id": "obs:all-order-source-selector-realization",
       "position": 458,
-      "baseline_claim_sha256": "82737a1057b1dca8997c651301c09180ffc9bd8e1ad67d4d94ac63349c7b6589",
+      "baseline_claim_sha256": "47093facd049611e8a3c10441ea18d03db27f427b9fbb62e211edc12c16ba5b0",
       "state": "reviewed",
       "note": "Balanced codes, exact flat rank and width-preserving Booleanization make the fixed-order source example hard in every order.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#all-order-source-selector-realization",
+          "target": "https://kbr.dev/noemesis/#all-order-source-selector-realization",
           "sha256": "af5eae735d1e7afc75dc8427d1ef96a10b2301ac72fd7f926874f7d893291a31"
         }
       ]
@@ -551,13 +551,13 @@
     {
       "id": "prop:all-order-hard-selector-degree-normalization",
       "position": 459,
-      "baseline_claim_sha256": "cd74ebb90e801e2ba736b75661de63c4191322d52404c9f7dc2c633f84ba9838",
+      "baseline_claim_sha256": "eb8cc3e557358d26b916e3b89f5c6c4514a39aec18bcfe3e38ab9c6b9463c5e3",
       "state": "reviewed",
       "note": "The actual identity coefficient map and every companion image are supplied directly for the same hard package.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#all-order-hard-selector-degree-normalization",
+          "target": "https://kbr.dev/noemesis/#all-order-hard-selector-degree-normalization",
           "sha256": "0031485905df605f29e05d483c4dfe2a8ba22e2331a5dc0067d504b10eeab18f"
         }
       ]
@@ -565,27 +565,27 @@
     {
       "id": "ex:all-order-selector-code-checks",
       "position": 460,
-      "baseline_claim_sha256": "deddc4cc690f0e40aac32fd3ba892cbef0ae677d9e28d517621ce62bf024a9de",
+      "baseline_claim_sha256": "bfec2eb574b46c2704cc3d41e79045fbad45add60fbdccfb424f20056adabc36",
       "state": "reviewed",
       "note": "Saved cut matrices, codeword tables and factored NS templates instantiate the code/normalization constructions.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#all-order-selector-code-checks",
-          "sha256": "542b1b90de485be47f42330e4225c5b5ba5a313ae5eeffed94cd7c6119040a59"
+          "target": "https://kbr.dev/noemesis/#all-order-selector-code-checks",
+          "sha256": "2ab6b5cdf26dad180307e4f023b2e88509397d96f17a55ce311ce3a86d143274"
         }
       ]
     },
     {
       "id": "obs:retained-or-code-family",
       "position": 461,
-      "baseline_claim_sha256": "757c1f23b4d55064725e43b122ced5f08da452590e44579d4e2b412529c85296",
+      "baseline_claim_sha256": "3fe968db712f9bdae188ddfa8534560db75f5f897ef07f4e9e762144c5fdecbe",
       "state": "reviewed",
       "note": "Balanced code forms and the existing three-value witness ceiling specify an actual retained source-shaped family.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#retained-or-code-family",
+          "target": "https://kbr.dev/noemesis/#retained-or-code-family",
           "sha256": "a84bddf8966abdc1d8076f231a7dd83406a4e1368b1156316065da67fdd3f77f"
         }
       ]
@@ -593,13 +593,13 @@
     {
       "id": "obs:retained-or-collected-cofactor-width",
       "position": 462,
-      "baseline_claim_sha256": "e6b58fdb67b14c48a9ea45db7edbdb180aee12adf042eaf6b7a015ccc5450ded",
+      "baseline_claim_sha256": "59af64c5cf0321251a4c03294ec0e7bb298f6a8bd45f742fdad7c521965b1639",
       "state": "reviewed",
       "note": "The exact proper-OR collected coefficient isolates the previously proved every-order hard selector.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#retained-or-collected-cofactor-width",
+          "target": "https://kbr.dev/noemesis/#retained-or-collected-cofactor-width",
           "sha256": "986c5d5ed135cddffeb28377b7b60179ebbc3a01e55060b799e96208ebcf59ab"
         }
       ]
@@ -607,13 +607,13 @@
     {
       "id": "prop:retained-or-after-child-normalization",
       "position": 463,
-      "baseline_claim_sha256": "9fb3acf3eb1a5d9c219e1bca4ca25e1f018ca7908ec8702bde50fd331d64bd2a",
+      "baseline_claim_sha256": "537a5335672c8a3d7a107a7609d046f0f42dc892310cdc581b98ddb72fac086e",
       "state": "reviewed",
       "note": "Certified child normalization preserves the isolated coefficient; the separate quotient nonzero assertion uses row-linear injection and transported stability.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#retained-or-after-child-normalization",
+          "target": "https://kbr.dev/noemesis/#retained-or-after-child-normalization",
           "sha256": "04da7a8c185bf6b1b5f428ca34b8cb039ddf86c85bf14b4d5a52b251cc0be77f"
         }
       ]
@@ -621,27 +621,27 @@
     {
       "id": "audit:retained-or-witness-scope",
       "position": 464,
-      "baseline_claim_sha256": "c6465d498f4ce2c5740ba778fe3cd8f3c4d24c2b66226d1c69dc0bad3e4e8fe5",
+      "baseline_claim_sha256": "0c345b7a012b654e605291aa1bca5ac7bcee006fa8caa6d3451ab88dd6722828",
       "state": "reviewed",
       "note": "The audit combines the supplied hard witness and its normalization, leaving formal-width validity and alternative witnesses untouched.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#retained-or-witness-scope",
-          "sha256": "53a51466860f3e9a3bc3fb77e861a940bfddcd0fe7450afc4c69738484c20f22"
+          "target": "https://kbr.dev/noemesis/#retained-or-witness-scope",
+          "sha256": "0cb827a1b259abd4d8da45daac2915abc51dcb18e4b83451ca18ca56177d2928"
         }
       ]
     },
     {
       "id": "def:costed-ns-value-profile",
       "position": 465,
-      "baseline_claim_sha256": "1653fc13031458ab39c8db362db80cb153b5cc24096a3d73f30316ec947d142b",
+      "baseline_claim_sha256": "d0cdfef32b0ac5253a84bccb7196143d6c3c87d4d790595c82a45d0aab217ad4",
       "state": "reviewed",
       "note": "Defines complete costed data and applies it retrospectively to canonical source comparisons; no new global transfer is inferred.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#costed-ns-value-profile",
+          "target": "https://kbr.dev/noemesis/#costed-ns-value-profile",
           "sha256": "b23723240f6fd6298cd2eb73f89f3ebc6f78399fe4e15285bdf35ffb30ab3b6e"
         }
       ]
@@ -649,13 +649,13 @@
     {
       "id": "lem:costed-profile-product-closure",
       "position": 466,
-      "baseline_claim_sha256": "a1cc77c053be0371ed9841dc0a89f05defd704b8f583cc6013fa7ee1fd12690f",
+      "baseline_claim_sha256": "c0759ea62ec6d667c3e7f5f7b2a2ba7cebe3149d46b829beac6ece9aa3be6f93",
       "state": "reviewed",
       "note": "Explicit profile identities prove product and OR closure under every condition in the definition.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#costed-profile-product-closure",
+          "target": "https://kbr.dev/noemesis/#costed-profile-product-closure",
           "sha256": "bf9bd7c1a9a0c46cd720a491f3d8b04eed82789c3487b388df14b1b392eb670e"
         }
       ]
@@ -669,7 +669,7 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#costed-virtual-or-source-transfer",
+          "target": "https://kbr.dev/noemesis/#costed-virtual-or-source-transfer",
           "sha256": "fed12a2fb09401340f27112f5b1f87e0d2d2fdec237a99f3df62ec554a956a95"
         }
       ]
@@ -677,13 +677,13 @@
     {
       "id": "cor:code-union-folding-application",
       "position": 468,
-      "baseline_claim_sha256": "ebc4c7f7e5e7bae4922e8bd492ea93bd5d8278a699a660f098f0b62d9fdadb22",
+      "baseline_claim_sha256": "f986696f668e60ac1f527f590952abce19a1efafa9ba2a88cdfb2a9a39633ea9",
       "state": "reviewed",
       "note": "The certified normalized code family meets the fold cost inequality; a concrete coefficient assignment is supplemental and raw transfer remains separate.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#code-union-folding-application",
+          "target": "https://kbr.dev/noemesis/#code-union-folding-application",
           "sha256": "01c4379f5b3364a546922d4bbc26d6addc8f7d4179aa7398d00f2971074b319e"
         }
       ]
@@ -691,27 +691,27 @@
     {
       "id": "ex:virtual-or-folding-checks",
       "position": 469,
-      "baseline_claim_sha256": "1b31d8bbae30d293bec952652580187e16c57321afacd745f2a27848f3ab71f7",
+      "baseline_claim_sha256": "0351c1a09272026046b5c69d37a20d4314f97feab2b50ac27cf9f1b75280f518",
       "state": "reviewed",
       "note": "Saved ordinary NS certificates test the fold and necessary nonzero residual correction.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#virtual-or-folding-checks",
-          "sha256": "8c0a0a76c97c11d5fd108b39ca235a7f789db95e5c04bbb19404ad6c85de6c0d"
+          "target": "https://kbr.dev/noemesis/#virtual-or-folding-checks",
+          "sha256": "cfa086f8f21dd1c0872c5315a3996349464c7b1716a92db13baefedfb3986662"
         }
       ]
     },
     {
       "id": "prop:compact-virtual-zero-clause-source",
       "position": 470,
-      "baseline_claim_sha256": "73c04f283a012fcbbef35c775b6316c4a6a26615043cb0f8d9606dd48203dd77",
+      "baseline_claim_sha256": "0bafd33df3048c28d1937646dd257620c69552cee1559de1f43e89c1e61eac05",
       "state": "reviewed",
       "note": "The compact source clause has an explicit zero value and collision residual satisfying the costed profile.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-virtual-zero-clause-source",
+          "target": "https://kbr.dev/noemesis/#compact-virtual-zero-clause-source",
           "sha256": "b2ad331acc7b7ab411dd0022afa5e5895e97789aabaf4b15b321432ae7b5c998"
         }
       ]
@@ -719,13 +719,13 @@
     {
       "id": "lem:affine-backbone-exact-tail-profile",
       "position": 471,
-      "baseline_claim_sha256": "76a93a1fb8a6f2a75ec2ca85d7d5a82fb17dde7d3eed167b6067efc91e939384",
+      "baseline_claim_sha256": "200d6e78e0fe41615e813cbbbd4b31e0fe4e15778ab0679ea9e8dfba9f47804b",
       "state": "reviewed",
       "note": "Combines the affine block with an exact dependent-tail profile using product closure.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-backbone-exact-tail-profile",
+          "target": "https://kbr.dev/noemesis/#affine-backbone-exact-tail-profile",
           "sha256": "afbf53b2e97d28f7e4a31e8c4a3e7fbb2e82b96b539b06400fbb5f1b5d9ceed8"
         }
       ]
@@ -733,13 +733,13 @@
     {
       "id": "thm:sparse-selector-source-collapse",
       "position": 472,
-      "baseline_claim_sha256": "5756221410d3ede7db2e6adcec9d44b55e32dee96ddaf8e05069ae73593d1919",
+      "baseline_claim_sha256": "aa488c1a79269a8edf1a671c23a5617368added0f953dd2c4ee34a38d2c055c6",
       "state": "reviewed",
       "note": "Strict-order induction uses actual source presentation, weighted reflection, affine-tail profiles and modular reconstruction.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#sparse-selector-source-collapse",
+          "target": "https://kbr.dev/noemesis/#sparse-selector-source-collapse",
           "sha256": "f43f3831b4183fa7a0dbd88c2e2531c31cbdde411e3a9dbace2907d38db4a802"
         }
       ]
@@ -747,13 +747,13 @@
     {
       "id": "cor:sparse-selector-compiled-source-exclusion",
       "position": 473,
-      "baseline_claim_sha256": "ba20f38df1b2a2a1537de5a57c0e558dafb4d911217d55bd732b436b9dab00b7",
+      "baseline_claim_sha256": "6aa0ce2df5a29cb2bb8fa4493aa995fc18e6475cbc6a004c6f77d22b8a006f8c",
       "state": "reviewed",
       "note": "Sparse collapse contradicts affine exclusion, with the old-base barrier for the empty family.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#sparse-selector-compiled-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#sparse-selector-compiled-source-exclusion",
           "sha256": "e99a8f3aa105cd45aaf618f0ecc24b345b212864ff9a70ceb795a9f76a6d3499"
         }
       ]
@@ -761,27 +761,27 @@
     {
       "id": "obs:source-fold-coverage-controls",
       "position": 474,
-      "baseline_claim_sha256": "28c088ac48ac795d6a370fb4399f5d628a0470b38c1f9f2c53a3200cee0dff82",
+      "baseline_claim_sha256": "aada47976a75448120a4cd7a819570a11f83118d71e910bc7e9e92218549b052",
       "state": "reviewed",
       "note": "Analytic cost substitutions test coverage, with no new computation or universal lower-bound assertion.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-fold-coverage-controls",
-          "sha256": "755687189937ab5d3733bd41a889017105d7e75f5a905f8ba57e8f63fbbfdfe3"
+          "target": "https://kbr.dev/noemesis/#source-fold-coverage-controls",
+          "sha256": "cc6e38c0e66420a27dcaf2c0fb3153822e7cc37b5c801fa2b201fb3984fbfbb9"
         }
       ]
     },
     {
       "id": "cor:costed-profile-unbalanced-PC-compiler",
       "position": 475,
-      "baseline_claim_sha256": "0f53dc7605cbb6fd6961440b5a64ad8c95a5c3b127622f7cb08dcb6e13944047",
+      "baseline_claim_sha256": "3857312adaba286864a1fcc85f947a2fb66ba0bac6a4e62143cb959b2693bdb1",
       "state": "reviewed",
       "note": "Costed data feeds established Boolean-frame, aligned MOD and copy compilers; PC line reuse is the existing mechanism.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler",
+          "target": "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler",
           "sha256": "aea7b0cbdfa5ebf8325e37e0bd49a6f69c4ddb4efcc5385bc20c26fa676af44d"
         }
       ]
@@ -789,13 +789,13 @@
     {
       "id": "cor:unbalanced-sparse-compact-source-exclusion",
       "position": 476,
-      "baseline_claim_sha256": "9dfc4a0fbcde35d5b5f58a6bbf0ade5bb00128ec517f2fc01fa045824ce5340b",
+      "baseline_claim_sha256": "99f789a1508d85a0cc1ec730c6a9d64ecde15fbce98c6115738dd7bbd69a75e7",
       "state": "reviewed",
       "note": "The same local profiles are compiled directly on the unbalanced DAG, then affine exclusion applies.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unbalanced-sparse-compact-source-exclusion",
+          "target": "https://kbr.dev/noemesis/#unbalanced-sparse-compact-source-exclusion",
           "sha256": "0327f4f947384a2d6dce0477c2b1a4f9baeefb8a95783e687534b5243094a665"
         }
       ]
@@ -803,13 +803,13 @@
     {
       "id": "obs:label-substitution-selector-count-failure",
       "position": 477,
-      "baseline_claim_sha256": "433a909b1279bf20fa1c2d401cbbef1aca37e5d7425428c1c4ec444be4d660ea",
+      "baseline_claim_sha256": "e710c1c1d2056cba02083c26b36802e50ba56c089cae5d219835e4bc24c6a72d",
       "state": "reviewed",
       "note": "The existing label-parent construction gives an explicit failure of preserving sparse dependent positions under substitution.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#label-substitution-selector-count-failure",
+          "target": "https://kbr.dev/noemesis/#label-substitution-selector-count-failure",
           "sha256": "707014bad87d072ffd56924da00f7e45b1b219f605c483ab2cd1b94d87349797"
         }
       ]
@@ -817,13 +817,13 @@
     {
       "id": "obs:label-packing-keeps-nonlinear-old-inputs",
       "position": 478,
-      "baseline_claim_sha256": "0866f2a87160ded0c24a3448938376e206ca4cdfeea5c08f6b7c617de3b042ff",
+      "baseline_claim_sha256": "9993044be4ccead425edeb5a12e467ce8f9141c87200ed253062716eb82deea9",
       "state": "reviewed",
       "note": "The preceding label family becomes high-degree old inputs under packing; direct Boolean-domain degree control does not imply a PHP-relative lower bound.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#label-packing-keeps-nonlinear-old-inputs",
+          "target": "https://kbr.dev/noemesis/#label-packing-keeps-nonlinear-old-inputs",
           "sha256": "229121cb7a9016de4010280ab0c81cbd8a47dc0a822ca437d31fea33ebd3df49"
         }
       ]
@@ -831,14 +831,14 @@
     {
       "id": "audit:sparsity-source-audit-and-endpoint-choice",
       "position": 479,
-      "baseline_claim_sha256": "4b0829497bbdacf834d6d96df713cd0e305764cb78892d05ba8113601b525e8a",
+      "baseline_claim_sha256": "1b66d30fcc46562c13cd096d11bd12fe62817f753f4250ec1496f112435cc739",
       "state": "pending",
       "note": "The audit distinguishes the actually read balancing passage from an unread cited book proof; exact source provenance needs a linked dependency/citation record.",
       "next_action": "Link the audited BIKPRS Theorem 6.7(1) balancing passage and distinguish its Krajicek citation from directly read evidence.",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#sparsity-source-audit-and-endpoint-choice",
-          "sha256": "23f38a0c6e146f8fb7046b958d5ec06fa2aae54863379b213502b1bc18a8ac7e"
+          "target": "https://kbr.dev/noemesis/#sparsity-source-audit-and-endpoint-choice",
+          "sha256": "54af30a752a37a99ef2b1ce72fe8152f11043ed3d721c149d4c52481768db7f7"
         }
       ]
     }
@@ -859,7 +859,7 @@
       "type": "applies",
       "scope": "Complete low/high image certificates and omitted-component controls instantiate the simultaneous hybrid map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-hybrid-affine-checks"
+        "https://kbr.dev/noemesis/#bit-hybrid-affine-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -884,7 +884,7 @@
       "type": "applies",
       "scope": "Line-direction duals and a boundary relation test row-linear injection.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-hybrid-affine-checks"
+        "https://kbr.dev/noemesis/#bit-hybrid-affine-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -909,7 +909,7 @@
       "type": "applies",
       "scope": "Exact large-board dimension cases distinguish dimension and degree failures.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bit-hybrid-affine-checks"
+        "https://kbr.dev/noemesis/#bit-hybrid-affine-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -934,7 +934,7 @@
       "type": "depends_on",
       "scope": "Starts with the actual compact boundary substitution and its degree-ell old parts.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-source-bottom-selector-profile"
+        "https://kbr.dev/noemesis/#compact-source-bottom-selector-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -959,7 +959,7 @@
       "type": "depends_on",
       "scope": "Binary structural syntax supplies product-only input dependence.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-source-bottom-selector-profile"
+        "https://kbr.dev/noemesis/#compact-source-bottom-selector-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -984,7 +984,7 @@
       "type": "depends_on",
       "scope": "Weighted reflection controls genuine bottom selectors even with independent later coefficients.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-source-bottom-selector-profile"
+        "https://kbr.dev/noemesis/#compact-source-bottom-selector-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1009,7 +1009,7 @@
       "type": "depends_on",
       "scope": "The dimension argument supplies the nonzero common vanishing polynomial.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-bottom-selector-deletion"
+        "https://kbr.dev/noemesis/#weighted-bottom-selector-deletion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1034,7 +1034,7 @@
       "type": "depends_on",
       "scope": "Uses its actual low/high coefficient assignments and old Boolean certificates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-bottom-selector-deletion"
+        "https://kbr.dev/noemesis/#weighted-bottom-selector-deletion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1059,7 +1059,7 @@
       "type": "depends_on",
       "scope": "Product-only bottom dependence permits formal selector deletion without restricting raw cofactors.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-bottom-selector-deletion"
+        "https://kbr.dev/noemesis/#weighted-bottom-selector-deletion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1084,7 +1084,7 @@
       "type": "depends_on",
       "scope": "The same selector comparison becomes unweighted after adding 1-f and certifies actual later images.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-bottom-level-removal"
+        "https://kbr.dev/noemesis/#conditioned-bottom-level-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1109,7 +1109,7 @@
       "type": "depends_on",
       "scope": "Low/high companions and removed field images reuse the hybrid assignments and costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-bottom-level-removal"
+        "https://kbr.dev/noemesis/#conditioned-bottom-level-removal"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1134,7 +1134,7 @@
       "type": "depends_on",
       "scope": "Original transported stability and multiplication closure give the conditioned class and PC containment.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-compact-bit-filtration"
+        "https://kbr.dev/noemesis/#conditioned-compact-bit-filtration"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1159,7 +1159,7 @@
       "type": "applies",
       "scope": "Supplies nonmembership for the selected row-linear hybrid weight; the general conditioned theorem assumes nonmembership.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-compact-bit-filtration"
+        "https://kbr.dev/noemesis/#conditioned-compact-bit-filtration"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1184,7 +1184,7 @@
       "type": "depends_on",
       "scope": "The actual conditioned later-input formula identifies sums of low affine-flat indicators.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#second-level-affine-flat-indicator-inputs"
+        "https://kbr.dev/noemesis/#second-level-affine-flat-indicator-inputs"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1209,7 +1209,7 @@
       "type": "applies",
       "scope": "Complete weighted source images test the selector deletion comparison.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#second-level-hybrid-image-checks"
+        "https://kbr.dev/noemesis/#second-level-hybrid-image-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1234,7 +1234,7 @@
       "type": "applies",
       "scope": "Conditioned later companions and field images include third-level and omitted-weight controls.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#second-level-hybrid-image-checks"
+        "https://kbr.dev/noemesis/#second-level-hybrid-image-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1259,7 +1259,7 @@
       "type": "applies",
       "scope": "A finite nonlinear restriction-rank example defeats the affine dimension prediction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#second-level-hybrid-image-checks"
+        "https://kbr.dev/noemesis/#second-level-hybrid-image-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1284,7 +1284,7 @@
       "type": "depends_on",
       "scope": "Uses row-support matching normal form and missing-row coefficient potentials with larger coordinate cubes.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-row-degree-bit-quotient-injection"
+        "https://kbr.dev/noemesis/#bounded-row-degree-bit-quotient-injection"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1309,7 +1309,7 @@
       "type": "refines",
       "scope": "Extends row-linear injection to bounded degree per row with a changed board bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-row-degree-bit-quotient-injection"
+        "https://kbr.dev/noemesis/#bounded-row-degree-bit-quotient-injection"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1334,7 +1334,7 @@
       "type": "depends_on",
       "scope": "Drops the old matching-normal-form degree before applying the coefficient detector.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-row-degree-bit-quotient-injection"
+        "https://kbr.dev/noemesis/#bounded-row-degree-bit-quotient-injection"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1359,7 +1359,7 @@
       "type": "depends_on",
       "scope": "The Boolean product has row degree at most two, so bounded-row injection tests whether it vanishes.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-row-linear-kernel"
+        "https://kbr.dev/noemesis/#conditioned-row-linear-kernel"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1384,7 +1384,7 @@
       "type": "depends_on",
       "scope": "Conditioned stability extends the kernel equivalence to higher available budgets.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-row-linear-kernel"
+        "https://kbr.dev/noemesis/#conditioned-row-linear-kernel"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1409,7 +1409,7 @@
       "type": "depends_on",
       "scope": "The kernel identity converts injectivity of multiplication on unused rows into a quotient dimension bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-row-linear-quotient-dimension"
+        "https://kbr.dev/noemesis/#conditioned-row-linear-quotient-dimension"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1434,7 +1434,7 @@
       "type": "obstructs",
       "scope": "The explicit eight-hole equality sum refutes dropping the stated board range, not the theorem within its range.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-row-degree-injection-control"
+        "https://kbr.dev/noemesis/#bounded-row-degree-injection-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1459,7 +1459,7 @@
       "type": "applies",
       "scope": "Complete multiplication matrices test the conditioned Boolean kernel.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-bit-quotient-checks"
+        "https://kbr.dev/noemesis/#conditioned-bit-quotient-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1484,7 +1484,7 @@
       "type": "applies",
       "scope": "Independent columns verify the proposed quotient target-space construction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-bit-quotient-checks"
+        "https://kbr.dev/noemesis/#conditioned-bit-quotient-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1509,7 +1509,7 @@
       "type": "applies",
       "scope": "Saved cube duals and old-relation controls test bounded-row separation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-bit-quotient-checks"
+        "https://kbr.dev/noemesis/#conditioned-bit-quotient-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1534,7 +1534,7 @@
       "type": "applies",
       "scope": "Specializes the indicator-basis characterization to retained compact label parents.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-label-parent-source"
+        "https://kbr.dev/noemesis/#retained-label-parent-source"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1559,7 +1559,7 @@
       "type": "cites",
       "scope": "Uses the compact preprocessing stage as source syntax, without a proof-essentiality claim.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-label-parent-source"
+        "https://kbr.dev/noemesis/#retained-label-parent-source"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1584,7 +1584,7 @@
       "type": "refines",
       "scope": "Gives explicit label telescoping at degree ell, refining the earlier row-state interpolation use.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-decoder-interpolation-certificate"
+        "https://kbr.dev/noemesis/#label-decoder-interpolation-certificate"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1609,7 +1609,7 @@
       "type": "depends_on",
       "scope": "Label decoder interpolation controls replacement of each parent input at its original budget.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-parent-unary-normalization"
+        "https://kbr.dev/noemesis/#label-parent-unary-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1634,7 +1634,7 @@
       "type": "depends_on",
       "scope": "Compact primitive decoder images preserve original old-base degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-parent-unary-normalization"
+        "https://kbr.dev/noemesis/#label-parent-unary-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1659,7 +1659,7 @@
       "type": "cites",
       "scope": "Identifies the exact label-parent input class being normalized.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-parent-unary-normalization"
+        "https://kbr.dev/noemesis/#label-parent-unary-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1684,7 +1684,7 @@
       "type": "depends_on",
       "scope": "Reuses the residual linear-rank inventory while changing constants only.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-label-multiscale-family"
+        "https://kbr.dev/noemesis/#retained-label-multiscale-family"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1709,7 +1709,7 @@
       "type": "depends_on",
       "scope": "The same residual ranks preserve failure of the two recorded unary numerical criteria.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-label-multiscale-family"
+        "https://kbr.dev/noemesis/#retained-label-multiscale-family"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1734,7 +1734,7 @@
       "type": "applies",
       "scope": "Degree-preserving label-parent normalization locates these examples in retained source syntax.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-label-multiscale-family"
+        "https://kbr.dev/noemesis/#retained-label-multiscale-family"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1759,7 +1759,7 @@
       "type": "depends_on",
       "scope": "Decodes label combinations through degree ell into unary row indicators.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-label-rank-collapse"
+        "https://kbr.dev/noemesis/#conditioned-label-rank-collapse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1784,7 +1784,7 @@
       "type": "depends_on",
       "scope": "Old stability identifies the row-equation span in the relevant range.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-label-rank-collapse"
+        "https://kbr.dev/noemesis/#conditioned-label-rank-collapse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1809,7 +1809,7 @@
       "type": "depends_on",
       "scope": "Conditioned transported membership turns one bit into deletion of half the labels.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#conditioned-label-rank-collapse"
+        "https://kbr.dev/noemesis/#conditioned-label-rank-collapse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1834,7 +1834,7 @@
       "type": "refines",
       "scope": "Extends state-algebra reduction to products of functional row states over every prime.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#functional-row-state-degree-completeness"
+        "https://kbr.dev/noemesis/#functional-row-state-degree-completeness"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1859,7 +1859,7 @@
       "type": "cites",
       "scope": "Uses the affine row-pivot presentation; the complete degree-preserving reduction is given locally.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#functional-row-state-degree-completeness"
+        "https://kbr.dev/noemesis/#functional-row-state-degree-completeness"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1884,7 +1884,7 @@
       "type": "cites",
       "scope": "Uses the same satisfiable row-state domain; the coefficient interpolants and support degree are explicit.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-state-first-success-profiles"
+        "https://kbr.dev/noemesis/#row-state-first-success-profiles"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1909,7 +1909,7 @@
       "type": "depends_on",
       "scope": "Degree completeness certifies every companion and coefficient-field image at its actual substituted degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-supported-multilevel-normalization"
+        "https://kbr.dev/noemesis/#row-supported-multilevel-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1934,7 +1934,7 @@
       "type": "depends_on",
       "scope": "First-success row profiles supply a simultaneous recursive coefficient map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-supported-multilevel-normalization"
+        "https://kbr.dev/noemesis/#row-supported-multilevel-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1959,7 +1959,7 @@
       "type": "refines",
       "scope": "Extends state-profile normalization to a dependency-closed multilevel package over products of row states.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-supported-multilevel-normalization"
+        "https://kbr.dev/noemesis/#row-supported-multilevel-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1984,7 +1984,7 @@
       "type": "cites",
       "scope": "Contrasts a distinct earlier column-statistic method, not a proof input.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-supported-multilevel-normalization"
+        "https://kbr.dev/noemesis/#row-supported-multilevel-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2009,7 +2009,7 @@
       "type": "depends_on",
       "scope": "Applies the row-profile transfer to the incoming compact or conditioned source without resetting its degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-compact-and-conditioned-scope"
+        "https://kbr.dev/noemesis/#row-profile-compact-and-conditioned-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2034,7 +2034,7 @@
       "type": "depends_on",
       "scope": "Affine decoder certificates preserve original compact primitive degrees.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-compact-and-conditioned-scope"
+        "https://kbr.dev/noemesis/#row-profile-compact-and-conditioned-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2059,7 +2059,7 @@
       "type": "depends_on",
       "scope": "The same weight-and-stability argument retains the conditioned old barrier.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-compact-and-conditioned-scope"
+        "https://kbr.dev/noemesis/#row-profile-compact-and-conditioned-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2084,7 +2084,7 @@
       "type": "depends_on",
       "scope": "Degree-preserving row normal form proves the displayed first-success policy cannot have lower-degree representatives.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-support-scope-control"
+        "https://kbr.dev/noemesis/#row-profile-support-scope-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2109,7 +2109,7 @@
       "type": "obstructs",
       "scope": "Shows individual one-row inputs need not give a common one-row prefix support; it does not refute the actual common-support hypothesis.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-support-scope-control"
+        "https://kbr.dev/noemesis/#row-profile-support-scope-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2134,7 +2134,7 @@
       "type": "cites",
       "scope": "Alternative factor policies are explicitly outside this fixed-policy lower bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-support-scope-control"
+        "https://kbr.dev/noemesis/#row-profile-support-scope-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2159,7 +2159,7 @@
       "type": "applies",
       "scope": "Complete row-domain certificates test the degree-complete interpretation over F2 and F3.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-multilevel-checks"
+        "https://kbr.dev/noemesis/#row-profile-multilevel-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2184,7 +2184,7 @@
       "type": "applies",
       "scope": "A three-level nonlinear fixture checks the simultaneous old coefficient map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-multilevel-checks"
+        "https://kbr.dev/noemesis/#row-profile-multilevel-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2209,7 +2209,7 @@
       "type": "applies",
       "scope": "Missing-row controls test the support qualification.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-profile-multilevel-checks"
+        "https://kbr.dev/noemesis/#row-profile-multilevel-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2234,7 +2234,7 @@
       "type": "refines",
       "scope": "Strengthens old-degree-at-most-ell to affine bits plus compact equality terms for the chosen source.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-source-affine-old-part"
+        "https://kbr.dev/noemesis/#compact-source-affine-old-part"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2259,7 +2259,7 @@
       "type": "depends_on",
       "scope": "Reflection shows equality deletions fit each original input budget.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-source-affine-old-part"
+        "https://kbr.dev/noemesis/#compact-source-affine-old-part"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2284,7 +2284,7 @@
       "type": "depends_on",
       "scope": "The compact source construction supplies the equality terms and their primitive residuals.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-source-affine-old-part"
+        "https://kbr.dev/noemesis/#compact-source-affine-old-part"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2309,7 +2309,7 @@
       "type": "depends_on",
       "scope": "The row-profile theorem makes a syntactically closed one-row package simultaneously affine-normalizable.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-local-dependency-package"
+        "https://kbr.dev/noemesis/#row-local-dependency-package"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2334,7 +2334,7 @@
       "type": "depends_on",
       "scope": "Row-state degree completeness supplies old-only comparison certificates through original product weight.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#canonical-row-local-selector-values"
+        "https://kbr.dev/noemesis/#canonical-row-local-selector-values"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2359,7 +2359,7 @@
       "type": "depends_on",
       "scope": "The dependency-closed package supplies the actual affine coefficient map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#canonical-row-local-selector-values"
+        "https://kbr.dev/noemesis/#canonical-row-local-selector-values"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2384,7 +2384,7 @@
       "type": "depends_on",
       "scope": "Compact equality old parts are deleted with original-budget witnesses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-local-canonical-source-transfer"
+        "https://kbr.dev/noemesis/#row-local-canonical-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2409,7 +2409,7 @@
       "type": "depends_on",
       "scope": "The syntactically one-row dependency package determines which blocks are removed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-local-canonical-source-transfer"
+        "https://kbr.dev/noemesis/#row-local-canonical-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2434,7 +2434,7 @@
       "type": "depends_on",
       "scope": "Canonical row-local comparisons certify replacement in every retained input.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-local-canonical-source-transfer"
+        "https://kbr.dev/noemesis/#row-local-canonical-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2459,7 +2459,7 @@
       "type": "cites",
       "scope": "The retained multiscale label family demonstrates the remaining affine unary scope, not a premise of the map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-local-canonical-source-transfer"
+        "https://kbr.dev/noemesis/#row-local-canonical-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2484,7 +2484,7 @@
       "type": "cites",
       "scope": "Records the endpoint guaranteed by the row-local-first pass.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-local-preprocessing-order-scope"
+        "https://kbr.dev/noemesis/#row-local-preprocessing-order-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2509,7 +2509,7 @@
       "type": "cites",
       "scope": "Contrasts the compact-first conditioned endpoint and its different cost/input class.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-local-preprocessing-order-scope"
+        "https://kbr.dev/noemesis/#row-local-preprocessing-order-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2534,7 +2534,7 @@
       "type": "applies",
       "scope": "Complete finite comparisons instantiate four removals and a retained affine unary parent with raw cofactors.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-local-source-compression-checks"
+        "https://kbr.dev/noemesis/#row-local-source-compression-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2559,7 +2559,7 @@
       "type": "depends_on",
       "scope": "The row-local-first pass supplies affine formal values in unary coordinates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-outer-linear-factor-normal-form"
+        "https://kbr.dev/noemesis/#source-outer-linear-factor-normal-form"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2584,7 +2584,7 @@
       "type": "depends_on",
       "scope": "Compact-equality comparison witnesses justify specialized local modules.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-outer-linear-factor-normal-form"
+        "https://kbr.dev/noemesis/#source-outer-linear-factor-normal-form"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2609,7 +2609,7 @@
       "type": "depends_on",
       "scope": "Canonical row-local comparisons preserve supplied witness ceilings.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-outer-linear-factor-normal-form"
+        "https://kbr.dev/noemesis/#source-outer-linear-factor-normal-form"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2634,7 +2634,7 @@
       "type": "depends_on",
       "scope": "The earlier modular NS frame/MP recurrence supplies source coefficients before unrolling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-outer-linear-factor-normal-form"
+        "https://kbr.dev/noemesis/#source-outer-linear-factor-normal-form"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2659,7 +2659,7 @@
       "type": "depends_on",
       "scope": "Uses the polynomial number and logarithmic factor count of source contributions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-formal-roabp-certificate"
+        "https://kbr.dev/noemesis/#source-formal-roabp-certificate"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2684,7 +2684,7 @@
       "type": "depends_on",
       "scope": "Subset-state matrices represent each affine-factor product in any variable order.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-formal-roabp-certificate"
+        "https://kbr.dev/noemesis/#source-formal-roabp-certificate"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2709,7 +2709,7 @@
       "type": "applies",
       "scope": "The univariate reduction specializes the subset-state programs; the general width-preserving division argument is direct.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#weighted-cofactor-Booleanization"
+        "https://kbr.dev/noemesis/#weighted-cofactor-Booleanization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2734,7 +2734,7 @@
       "type": "obstructs",
       "scope": "Exponential genuine-selector cut rank shows formal-coordinate width need not survive substitution; it does not contradict the formal theorem.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-level-selector-realization-rank"
+        "https://kbr.dev/noemesis/#two-level-selector-realization-rank"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2759,7 +2759,7 @@
       "type": "applies",
       "scope": "Exact MP fixtures test source factor representations.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-cofactor-matrix-checks"
+        "https://kbr.dev/noemesis/#source-cofactor-matrix-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2784,7 +2784,7 @@
       "type": "applies",
       "scope": "Complete matrices check subset-state products over F2 and F3.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-cofactor-matrix-checks"
+        "https://kbr.dev/noemesis/#source-cofactor-matrix-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2809,7 +2809,7 @@
       "type": "applies",
       "scope": "Boolean reductions and companion controls test width-preserving corrections.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-cofactor-matrix-checks"
+        "https://kbr.dev/noemesis/#source-cofactor-matrix-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2834,7 +2834,7 @@
       "type": "applies",
       "scope": "Finite selector controls test the realization-rank separation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-cofactor-matrix-checks"
+        "https://kbr.dev/noemesis/#source-cofactor-matrix-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2859,7 +2859,7 @@
       "type": "applies",
       "scope": "Finite field-scope tables instantiate the displayed satisfiable subset-sum control.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-cofactor-matrix-checks"
+        "https://kbr.dev/noemesis/#source-cofactor-matrix-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2884,7 +2884,7 @@
       "type": "applies",
       "scope": "The half-coordinate rank result combines with the cut-rank formula for the supplemental every-order width consequence.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#balanced-code-half-coordinate-rank"
+        "https://kbr.dev/noemesis/#balanced-code-half-coordinate-rank"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2909,7 +2909,7 @@
       "type": "depends_on",
       "scope": "Balanced-code half-rank retention supplies a hard cut in every variable order.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-order-source-selector-realization"
+        "https://kbr.dev/noemesis/#all-order-source-selector-realization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2934,7 +2934,7 @@
       "type": "depends_on",
       "scope": "Exact affine-flat rank gives the exponential width lower bound.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-order-source-selector-realization"
+        "https://kbr.dev/noemesis/#all-order-source-selector-realization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2959,7 +2959,7 @@
       "type": "depends_on",
       "scope": "Boolean reduction cannot increase width, allowing transfer from the flat indicator to the ordinary realized selector.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-order-source-selector-realization"
+        "https://kbr.dev/noemesis/#all-order-source-selector-realization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -2984,7 +2984,7 @@
       "type": "refines",
       "scope": "Strengthens the source-shaped fixed-order example to all variable orders.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-order-source-selector-realization"
+        "https://kbr.dev/noemesis/#all-order-source-selector-realization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3009,7 +3009,7 @@
       "type": "cites",
       "scope": "Uses the same hard selector package; all coefficient images and degree bounds are certified explicitly.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-order-hard-selector-degree-normalization"
+        "https://kbr.dev/noemesis/#all-order-hard-selector-degree-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3034,7 +3034,7 @@
       "type": "applies",
       "scope": "Full cut matrices verify the exact affine-flat formula.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-order-selector-code-checks"
+        "https://kbr.dev/noemesis/#all-order-selector-code-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3059,7 +3059,7 @@
       "type": "applies",
       "scope": "Complete codeword tables verify finite balanced code witnesses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-order-selector-code-checks"
+        "https://kbr.dev/noemesis/#all-order-selector-code-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3084,7 +3084,7 @@
       "type": "applies",
       "scope": "Factored NS templates check the degree-preserving normalization of the hard package.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#all-order-selector-code-checks"
+        "https://kbr.dev/noemesis/#all-order-selector-code-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3109,7 +3109,7 @@
       "type": "depends_on",
       "scope": "Uses the balanced full-rank code forms in the actual retained family.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-code-family"
+        "https://kbr.dev/noemesis/#retained-or-code-family"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3134,7 +3134,7 @@
       "type": "depends_on",
       "scope": "The three-value source witness bound supplies the retained local NS ceiling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-code-family"
+        "https://kbr.dev/noemesis/#retained-or-code-family"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3159,7 +3159,7 @@
       "type": "depends_on",
       "scope": "The actual proper OR family determines the target companion and coefficient scopes.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-collected-cofactor-width"
+        "https://kbr.dev/noemesis/#retained-or-collected-cofactor-width"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3184,7 +3184,7 @@
       "type": "depends_on",
       "scope": "The exact collected proper-union coefficient is isolated by scalar restrictions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-collected-cofactor-width"
+        "https://kbr.dev/noemesis/#retained-or-collected-cofactor-width"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3209,7 +3209,7 @@
       "type": "depends_on",
       "scope": "The restricted coefficient is the every-order hard code selector.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-collected-cofactor-width"
+        "https://kbr.dev/noemesis/#retained-or-collected-cofactor-width"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3234,7 +3234,7 @@
       "type": "depends_on",
       "scope": "Complete child-package image certificates justify the actual coefficient normalization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-after-child-normalization"
+        "https://kbr.dev/noemesis/#retained-or-after-child-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3259,7 +3259,7 @@
       "type": "depends_on",
       "scope": "Carries the original family witness ceiling through the normalization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-after-child-normalization"
+        "https://kbr.dev/noemesis/#retained-or-after-child-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3284,7 +3284,7 @@
       "type": "depends_on",
       "scope": "The isolated hard collected coefficient survives unchanged.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-after-child-normalization"
+        "https://kbr.dev/noemesis/#retained-or-after-child-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3309,7 +3309,7 @@
       "type": "depends_on",
       "scope": "The supplemental old-quotient nonzero check uses row-linear injection.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-after-child-normalization"
+        "https://kbr.dev/noemesis/#retained-or-after-child-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3334,7 +3334,7 @@
       "type": "depends_on",
       "scope": "Transported stability extends that nonzero check to the specified higher budget.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-after-child-normalization"
+        "https://kbr.dev/noemesis/#retained-or-after-child-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3359,7 +3359,7 @@
       "type": "depends_on",
       "scope": "The supplied witness expansion exhibits every-order high width.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-witness-scope"
+        "https://kbr.dev/noemesis/#retained-or-witness-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3384,7 +3384,7 @@
       "type": "depends_on",
       "scope": "The same obstruction survives the specified child normalization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-witness-scope"
+        "https://kbr.dev/noemesis/#retained-or-witness-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3409,7 +3409,7 @@
       "type": "cites",
       "scope": "The small formal-width theorem is retained; its extension to these supplied genuine witnesses is the failed step.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#retained-or-witness-scope"
+        "https://kbr.dev/noemesis/#retained-or-witness-scope"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3434,7 +3434,7 @@
       "type": "applies",
       "scope": "Shows earlier canonical comparisons retain costed prefix data despite residuals; the profile definition itself is new notation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-ns-value-profile"
+        "https://kbr.dev/noemesis/#costed-ns-value-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3459,7 +3459,7 @@
       "type": "depends_on",
       "scope": "Product and OR witnesses use all costed prefix, residual, companion and Booleanity conditions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-profile-product-closure"
+        "https://kbr.dev/noemesis/#costed-profile-product-closure"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3484,7 +3484,7 @@
       "type": "depends_on",
       "scope": "Product closure and residual-corrected OR identities rebuild local supplied witnesses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-virtual-or-source-transfer"
+        "https://kbr.dev/noemesis/#costed-virtual-or-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3509,7 +3509,7 @@
       "type": "depends_on",
       "scope": "The established modular NS composition is reconstructed through the original global ceiling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-virtual-or-source-transfer"
+        "https://kbr.dev/noemesis/#costed-virtual-or-source-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3534,7 +3534,7 @@
       "type": "cites",
       "scope": "Uses the audited mixed code union as the concrete input family.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#code-union-folding-application"
+        "https://kbr.dev/noemesis/#code-union-folding-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3559,7 +3559,7 @@
       "type": "depends_on",
       "scope": "Certified child normalization supplies the lower nonlinear side and its cost.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#code-union-folding-application"
+        "https://kbr.dev/noemesis/#code-union-folding-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3584,7 +3584,7 @@
       "type": "depends_on",
       "scope": "Products add costs and reconstruct other affected OR witnesses.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#code-union-folding-application"
+        "https://kbr.dev/noemesis/#code-union-folding-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3609,7 +3609,7 @@
       "type": "depends_on",
       "scope": "Cost eligibility removes the union block within its original weight.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#code-union-folding-application"
+        "https://kbr.dev/noemesis/#code-union-folding-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3634,7 +3634,7 @@
       "type": "applies",
       "scope": "The paired-factor assignment gives a supplemental concrete realization of the same value.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#code-union-folding-application"
+        "https://kbr.dev/noemesis/#code-union-folding-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3659,7 +3659,7 @@
       "type": "cites",
       "scope": "The untouched wide-union obstruction remains outside this cost-reduced example.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#code-union-folding-application"
+        "https://kbr.dev/noemesis/#code-union-folding-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3684,7 +3684,7 @@
       "type": "applies",
       "scope": "The nonzero prefix residual control tests the complete OR witness formula.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-or-folding-checks"
+        "https://kbr.dev/noemesis/#virtual-or-folding-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3709,7 +3709,7 @@
       "type": "applies",
       "scope": "Full finite certificates reconstruct an affected comparison within its original ceiling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-or-folding-checks"
+        "https://kbr.dev/noemesis/#virtual-or-folding-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3734,7 +3734,7 @@
       "type": "depends_on",
       "scope": "Uses the exact original compact clause syntax and collision residual.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-virtual-zero-clause-source"
+        "https://kbr.dev/noemesis/#compact-virtual-zero-clause-source"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3759,7 +3759,7 @@
       "type": "applies",
       "scope": "The virtual zero clause satisfies the defined costed profile including its nonzero prefix residual.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#compact-virtual-zero-clause-source"
+        "https://kbr.dev/noemesis/#compact-virtual-zero-clause-source"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3784,7 +3784,7 @@
       "type": "cites",
       "scope": "Uses its affine-plus-selector source input presentation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-backbone-exact-tail-profile"
+        "https://kbr.dev/noemesis/#affine-backbone-exact-tail-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3809,7 +3809,7 @@
       "type": "depends_on",
       "scope": "Combines the affine-core profile with the exact dependent-tail product at the sum of costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-backbone-exact-tail-profile"
+        "https://kbr.dev/noemesis/#affine-backbone-exact-tail-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3834,7 +3834,7 @@
       "type": "depends_on",
       "scope": "Iterates the affine-backbone/tail construction along strict source dependency order.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#sparse-selector-source-collapse"
+        "https://kbr.dev/noemesis/#sparse-selector-source-collapse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3859,7 +3859,7 @@
       "type": "depends_on",
       "scope": "Virtual clauses give the required old-affine source presentation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#sparse-selector-source-collapse"
+        "https://kbr.dev/noemesis/#sparse-selector-source-collapse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3884,7 +3884,7 @@
       "type": "depends_on",
       "scope": "Weighted reflection lower-bounds degrees of retained selector-dependent inputs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#sparse-selector-source-collapse"
+        "https://kbr.dev/noemesis/#sparse-selector-source-collapse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3909,7 +3909,7 @@
       "type": "depends_on",
       "scope": "Modular reconstruction preserves the original global NS identity and carried ceilings.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#sparse-selector-source-collapse"
+        "https://kbr.dev/noemesis/#sparse-selector-source-collapse"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3934,7 +3934,7 @@
       "type": "depends_on",
       "scope": "Sparse source collapse supplies one affine-bit family with unchanged degree/inventory.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#sparse-selector-compiled-source-exclusion"
+        "https://kbr.dev/noemesis/#sparse-selector-compiled-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3959,7 +3959,7 @@
       "type": "depends_on",
       "scope": "Polynomial-inventory affine exclusion contradicts that endpoint.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#sparse-selector-compiled-source-exclusion"
+        "https://kbr.dev/noemesis/#sparse-selector-compiled-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -3984,7 +3984,7 @@
       "type": "depends_on",
       "scope": "The compact old-base barrier covers the empty final family.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#sparse-selector-compiled-source-exclusion"
+        "https://kbr.dev/noemesis/#sparse-selector-compiled-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4009,7 +4009,7 @@
       "type": "applies",
       "scope": "The explicit three-level numerical ledger substitutes costs in the affine-tail formula.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-fold-coverage-controls"
+        "https://kbr.dev/noemesis/#source-fold-coverage-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4034,7 +4034,7 @@
       "type": "applies",
       "scope": "Compares the sum-of-child-cost eligibility for ordinary wide affine unions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-fold-coverage-controls"
+        "https://kbr.dev/noemesis/#source-fold-coverage-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4059,7 +4059,7 @@
       "type": "cites",
       "scope": "The affine exclusion is the endpoint of the preceding restricted theorem, not a premise of the arithmetic ledger.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#source-fold-coverage-controls"
+        "https://kbr.dev/noemesis/#source-fold-coverage-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4084,7 +4084,7 @@
       "type": "depends_on",
       "scope": "Complete costed profiles supply companion, prefix and Booleanity proof ceilings.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+        "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4109,7 +4109,7 @@
       "type": "depends_on",
       "scope": "Supplies common-system copy interfaces when coherent copies are not literally identified.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+        "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4134,7 +4134,7 @@
       "type": "depends_on",
       "scope": "Compiles fixed Boolean frames at the stated PC ceiling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+        "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4159,7 +4159,7 @@
       "type": "depends_on",
       "scope": "Compiles the aligned MOD recursion rather than treating gate values independently.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+        "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4184,7 +4184,7 @@
       "type": "depends_on",
       "scope": "The fixed recorded frame ceiling and control conditions instantiate the abstract compiler.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+        "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4209,7 +4209,7 @@
       "type": "cites",
       "scope": "Shows the endpoint accepts PC; no same-degree PC-to-NS conversion is required.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#costed-profile-unbalanced-PC-compiler"
+        "https://kbr.dev/noemesis/#costed-profile-unbalanced-PC-compiler"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4234,7 +4234,7 @@
       "type": "depends_on",
       "scope": "Compiles directly on the original unbalanced proof DAG.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unbalanced-sparse-compact-source-exclusion"
+        "https://kbr.dev/noemesis/#unbalanced-sparse-compact-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4259,7 +4259,7 @@
       "type": "depends_on",
       "scope": "Virtual clause profiles supply correct assumption and target values.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unbalanced-sparse-compact-source-exclusion"
+        "https://kbr.dev/noemesis/#unbalanced-sparse-compact-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4284,7 +4284,7 @@
       "type": "depends_on",
       "scope": "Only the strict-order local profile construction is used, not a balanced NS identity.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unbalanced-sparse-compact-source-exclusion"
+        "https://kbr.dev/noemesis/#unbalanced-sparse-compact-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4309,7 +4309,7 @@
       "type": "depends_on",
       "scope": "The resulting affine family is excluded at polynomial inventory and polylogarithmic degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unbalanced-sparse-compact-source-exclusion"
+        "https://kbr.dev/noemesis/#unbalanced-sparse-compact-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4334,7 +4334,7 @@
       "type": "depends_on",
       "scope": "The label-parent construction gives m retained dependent input positions after substitution.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-substitution-selector-count-failure"
+        "https://kbr.dev/noemesis/#label-substitution-selector-count-failure"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4359,7 +4359,7 @@
       "type": "cites",
       "scope": "The sparse-position hypothesis is the proposed invariant that this compiler operation need not preserve.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-substitution-selector-count-failure"
+        "https://kbr.dev/noemesis/#label-substitution-selector-count-failure"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4384,7 +4384,7 @@
       "type": "cites",
       "scope": "Unary decoding restores affine incidence inputs but gives a different terminal family.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-packing-keeps-nonlinear-old-inputs"
+        "https://kbr.dev/noemesis/#label-packing-keeps-nonlinear-old-inputs"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4409,7 +4409,7 @@
       "type": "obstructs",
       "scope": "Packing all labels does not preserve the old-affine presentation needed by the sparse-source application; the original clause profile remains valid.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-packing-keeps-nonlinear-old-inputs"
+        "https://kbr.dev/noemesis/#label-packing-keeps-nonlinear-old-inputs"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4434,7 +4434,7 @@
       "type": "depends_on",
       "scope": "Uses the preceding independent-row label-substitution family.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#label-packing-keeps-nonlinear-old-inputs"
+        "https://kbr.dev/noemesis/#label-packing-keeps-nonlinear-old-inputs"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4459,7 +4459,7 @@
       "type": "cites",
       "scope": "The unbalanced PC endpoint removes the need to invoke a sparsity-preserving balancing conversion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#sparsity-source-audit-and-endpoint-choice"
+        "https://kbr.dev/noemesis/#sparsity-source-audit-and-endpoint-choice"
       ],
       "review_status": "reviewed",
       "review": {

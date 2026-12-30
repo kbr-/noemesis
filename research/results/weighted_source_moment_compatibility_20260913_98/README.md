@@ -1,6 +1,6 @@
 # Exact moments for canonical affine-flat source modules
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-flat-source-module-moments)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-flat-source-module-moments)
 proves an exact reduction of formal module-design extension to singleton
 low-rank join equations in the band D=6h+u, 0<=u<2h. Pair moments extend by
 old-base filtration stability once those equations are feasible. Canonical

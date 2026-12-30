@@ -1,6 +1,6 @@
 /-
 Claim: lem:disjoint-binary-coordinate-pairs
-Source: https://kbr.is-a.dev/math-research/#lean-disjoint-binary-coordinate-pairs
+Source: https://kbr.dev/noemesis/#lean-disjoint-binary-coordinate-pairs
 Scope: Pairwise disjoint binary coordinate edges for any finite family of directions under 4(t−1)<2^ℓ; exact used-label cardinality, bit differences, and sufficient positive residual-board parameters for the R14 range.
 Declarations: MathResearch.PolynomialCalculus.flipColumn_label MathResearch.PolynomialCalculus.flipColumn_involutive MathResearch.PolynomialCalculus.flipColumn_ne MathResearch.PolynomialCalculus.coordinatePair_card MathResearch.PolynomialCalculus.coordinate_pair_avoiding MathResearch.PolynomialCalculus.coordinatePairs_card MathResearch.PolynomialCalculus.exists_disjoint_coordinate_pairs MathResearch.PolynomialCalculus.coordinatePair_bit_sum MathResearch.PolynomialCalculus.cube_residual_parameters
 -/

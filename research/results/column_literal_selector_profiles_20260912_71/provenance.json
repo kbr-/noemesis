@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/column_literal_selector_profiles_20260912_71/README.md",
-      "bytes": 2384,
-      "sha256": "f5d55fb0d4fa6ac56548e0ea8670a9a2fb79fac6dd3d228403e1cbf7dfd7ea2e"
+      "bytes": 2364,
+      "sha256": "ffc92b85b0021e84fad8d331c8100fe63bb992049b32e850c3f1219e25266e62"
     },
     {
       "path": "research/results/selector_only_source_profiles_20260912_70/provenance.json",
       "bytes": 501,
-      "sha256": "c13e75729961398789f899832f153168405f6643e765600982183811b8ecf933"
+      "sha256": "2135d1b4270ea899398ea941129f3c9576997e1de4a2f66f765a751124bb81cf"
     },
     {
       "path": "tools/verify-checkout.py",

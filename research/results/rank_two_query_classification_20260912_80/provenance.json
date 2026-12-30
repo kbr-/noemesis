@@ -9,12 +9,12 @@
     {
       "path": "research/results/nonuniform_low_covariance_20260912_79/provenance.json",
       "bytes": 1103,
-      "sha256": "30b73de2f964ac128f372bb73b2c5e93ace00f701e3d01029499f0225c4a28e1"
+      "sha256": "d9f875a5c130be6ef7e7b55a6b9900fcf1b0f4a4336e57d19be6557f1bd9a149"
     },
     {
       "path": "research/results/rank_two_query_classification_20260912_80/README.md",
-      "bytes": 5799,
-      "sha256": "0e07047330bd088fd4c983d56884d42822023461248e6e96f50e44c95eb70efc"
+      "bytes": 5794,
+      "sha256": "9439c405ce6f1062262c2672a6fec787573e74b4d6833057deb271022bf891f2"
     },
     {
       "path": "research/results/rank_two_query_classification_20260912_80/moment-rank-checks.jsonl",

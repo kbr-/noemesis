@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[RH source import](https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-openai-rh-import)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/openai-math-import/#entry-2026-10-11-openai-rh-import"],
+    "record": "[RH source import](https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-openai-rh-import)",
+    "targets": ["https://kbr.dev/noemesis/branches/openai-math-import/#entry-2026-10-11-openai-rh-import"],
     "label": "Attributed OpenAI RH source import"
   },
   "reviewer": "Codex source-scope assessment; one fresh medium reviewer",

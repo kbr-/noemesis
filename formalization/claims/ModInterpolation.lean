@@ -1,6 +1,6 @@
 /-
 Claim: lem:mod-interpolation
-Source: https://kbr.is-a.dev/math-research/#mod-pruned-polynomial
+Source: https://kbr.dev/noemesis/#mod-pruned-polynomial
 Scope: Full interpolation identity, zero case p = 2, and joint total-degree bound p - 3 for p ≥ 3; generalized to every nontrivial commutative coefficient ring and every natural number p ≥ 3. Does not formalize the surrounding MOD axiom certificate or source substitution.
 Declarations: MathResearch.mod_interpolation MathResearch.mod_interpolation_two
 -/

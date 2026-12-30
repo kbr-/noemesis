@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "formalization/claims/MpTelescoping.lean",
-      "bytes": 4380,
-      "sha256": "05297281dacfb7ffad52b4d7cc7ce9be0d1838aeac468c69b643d56217527722"
+      "bytes": 4370,
+      "sha256": "982b782d07d92d474ddfc6b5241878e00de0ac55a1d80f17524cf7e088a99b98"
     },
     {
       "path": "formalization/lake-manifest.json",
@@ -38,13 +38,13 @@
     },
     {
       "path": "research/results/lean_mp_telescoping_20260914_02/verification-01.txt",
-      "bytes": 4756,
-      "sha256": "c5f669f99a68fa82eecb92bfcb42e3186ea61780bb287160112db2049983c363"
+      "bytes": 4736,
+      "sha256": "3f0beb3d45d4f914f9b3ae95d36f2064b46ff48612d5427cac6f98359a77a433"
     },
     {
       "path": "research/results/lean_mp_telescoping_20260914_02/verification-final.txt",
-      "bytes": 4822,
-      "sha256": "d7ea59701317a7902fc944e579541d582dfccda950688231b01cd2b1394028d4"
+      "bytes": 4802,
+      "sha256": "eed160ac4dc86f0cd56a493e73b99500240f95f45e5580a56dd1d9d0c1ac37fb"
     }
   ],
   "session": "lean_mp_telescoping_20260914_02"

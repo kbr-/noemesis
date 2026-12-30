@@ -1,6 +1,6 @@
 /-
 Claim: lem:row-cube-residual-restriction
-Source: https://kbr.is-a.dev/math-research/#lean-row-cube-residual-restriction
+Source: https://kbr.dev/noemesis/#lean-row-cube-residual-restriction
 Scope: Concrete selected-row one-hot cube restrictions send every ordinary functional-unary generator to zero or a fixed residual generator; exact decoder coordinate compatibility and bounded NS transport.
 Declarations: MathResearch.PolynomialCalculus.rowCube_generators MathResearch.PolynomialCalculus.rowCubeDifference_degree MathResearch.PolynomialCalculus.rowCubeDifference_ns MathResearch.PolynomialCalculus.coordinateRowCube_cols_card MathResearch.PolynomialCalculus.rowCube_decoder_selected MathResearch.PolynomialCalculus.rowCube_decoder_outside MathResearch.PolynomialCalculus.rowCube_decoder_comp
 -/

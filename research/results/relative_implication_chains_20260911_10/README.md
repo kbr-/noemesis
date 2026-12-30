@@ -2,7 +2,7 @@
 
 11 September 2026. Session: `relative_implication_chains_20260911_10`.
 Full proofs, hypotheses, and limitations are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-relative-core-cover).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-relative-core-cover).
 
 ## Results
 

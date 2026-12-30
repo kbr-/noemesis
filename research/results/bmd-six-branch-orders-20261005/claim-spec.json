@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Dimension-six branch certificate](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-branch-certificate)",
+    "record": "[Dimension-six branch certificate](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-branch-certificate)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-branch-certificate",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-branch-certificate",
       "tools/bmd_six_catalan_units_20261005.gp",
       "results/bmd-six-branch-orders-20261005/units.txt"
     ],

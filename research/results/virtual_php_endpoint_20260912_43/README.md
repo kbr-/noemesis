@@ -1,7 +1,7 @@
 # Ordinary-PHP endpoint for the new value interpretation
 
 The complete proof and ledger are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-virtual-php-endpoint).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-virtual-php-endpoint).
 This analytic cycle applies the existing affine endpoint to the new completed
 PC value proof. It does not assert a base-only refutation.
 

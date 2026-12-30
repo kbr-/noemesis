@@ -1,7 +1,7 @@
 # Leaf support under flattened source depth
 
 11 September 2026. This cycle began an occurrence-scoped MP audit and first
-corrected a prerequisite. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-leaf-support-repair)
+corrected a prerequisite. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-leaf-support-repair)
 records the invalid proper-descendant inference and the constructive support
 repair. A stronger occurrence-scoped MP transfer was not completed in this cycle.
 

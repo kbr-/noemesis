@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/binary_source_code_review_20261010/claim-spec.json",
-      "bytes": 2829,
-      "sha256": "df9feb4dedb90bf9be2a7fa7cdc265541d54cd816a9060984ddcaa7d1fad3fcd"
+      "bytes": 2819,
+      "sha256": "4c0f853243d18a99f08a1bb2b4e6c10918593577f1cb2637861e3f09ae191202"
     },
     {
       "path": "research/results/binary_source_code_review_20261010/entry.html",

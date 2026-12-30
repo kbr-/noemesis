@@ -1,6 +1,6 @@
 # PHP-relative source-interface audit
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-PHP-relative-source-audit)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-PHP-relative-source-audit)
 records the full argument and its limitations. It finds no new general source
 compression. Existing profile, input-replacement, and learning theorems already
 permit old PHP residuals; the missing work is constructing useful witnesses at

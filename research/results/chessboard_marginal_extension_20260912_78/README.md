@@ -1,6 +1,6 @@
 # Chessboard extension and the uniform design candidate
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-chessboard-extension-and-uniform-candidate)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-chessboard-extension-and-uniform-candidate)
 contains the exact source application and complete probability argument.
 
 BLVZ Theorem 1.1 gives (k-2)-connectivity for the k-by-N chessboard complex

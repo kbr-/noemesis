@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Source coverage review](https://kbr.is-a.dev/math-research/#entry-2026-10-08-source-coverage-review)",
-    "targets": ["https://kbr.is-a.dev/math-research/#entry-2026-10-08-source-coverage-review"],
+    "record": "[Source coverage review](https://kbr.dev/noemesis/#entry-2026-10-08-source-coverage-review)",
+    "targets": ["https://kbr.dev/noemesis/#entry-2026-10-08-source-coverage-review"],
     "label": "Source coverage review"
   },
   "reviewer": "Codex with isolated medium correctness reviewer",

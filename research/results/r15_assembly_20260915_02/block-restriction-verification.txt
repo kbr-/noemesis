@@ -11,7 +11,7 @@ Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Scope: claims.AffineBlockRestriction
 Claim file: claims/AffineBlockRestriction.lean
 Claim: lem:proper-affine-block-restriction
-Source: https://kbr.is-a.dev/math-research/#lean-proper-affine-block-restriction
+Source: https://kbr.dev/noemesis/#lean-proper-affine-block-restriction
 Scope: Polynomial/affine span rank and unit equivalence, and actual rank-sized affine restriction data with literal original-input coefficients.
 Declarations: MathResearch.affineInputRank_eq MathResearch.affinePolynomial_unit_span_iff MathResearch.blockRestrictionData_exists MathResearch.affineInputRank_le
 $ lake --wfail build claims.AffineBlockRestriction

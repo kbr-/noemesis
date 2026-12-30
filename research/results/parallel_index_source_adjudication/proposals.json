@@ -12,11 +12,11 @@
       "reason": "The three controls already have individually indexed paragraph anchors; the surrounding heading is not a fourth result.",
       "existing_claims": [],
       "new_claims": [],
-      "source_sha256": "ecd773af0a87ffe543d26245674e60f65c304e3df77d0e82710559f475f9c420",
+      "source_sha256": "8d976533434a86258fab40380b8db5ae575ed4feb8d9e32e718f8b1fd580ce52",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#boundary-controls",
-          "sha256": "ecd773af0a87ffe543d26245674e60f65c304e3df77d0e82710559f475f9c420"
+          "target": "https://kbr.dev/noemesis/#boundary-controls",
+          "sha256": "8d976533434a86258fab40380b8db5ae575ed4feb8d9e32e718f8b1fd580ce52"
         }
       ]
     },
@@ -34,7 +34,7 @@
       "source_sha256": "a736fe3ef3d42a94541b1df4bf8313ea3e4ee858e608a65ab7d160e29b113aed",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#annihilation-two-input-control",
+          "target": "https://kbr.dev/noemesis/#annihilation-two-input-control",
           "sha256": "a736fe3ef3d42a94541b1df4bf8313ea3e4ee858e608a65ab7d160e29b113aed"
         }
       ]
@@ -51,7 +51,7 @@
       "source_sha256": "155145aae0207d36ceccbba11858a441d36237b410637fb0a8f5097940e5bfb5",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#php-truth-convention",
+          "target": "https://kbr.dev/noemesis/#php-truth-convention",
           "sha256": "155145aae0207d36ceccbba11858a441d36237b410637fb0a8f5097940e5bfb5"
         }
       ]
@@ -67,11 +67,11 @@
       "new_claims": [
         "check:source-template-normalization-certificates"
       ],
-      "source_sha256": "44ec721f9ff5cd670bb7b4f4e663207efa94d733a3051c63ce024d3bada4c23d",
+      "source_sha256": "a0d61edad95887f44c66bfdbfc8e8735c7c19cdf2faf9c6c72a0059f1ea1087d",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks",
-          "sha256": "44ec721f9ff5cd670bb7b4f4e663207efa94d733a3051c63ce024d3bada4c23d"
+          "target": "https://kbr.dev/noemesis/#axiom-normalizer-checks",
+          "sha256": "a0d61edad95887f44c66bfdbfc8e8735c7c19cdf2faf9c6c72a0059f1ea1087d"
         }
       ]
     },
@@ -86,11 +86,11 @@
       "new_claims": [
         "check:MOD-schema-pruning-certificates"
       ],
-      "source_sha256": "e2f37944eb642b00bc6ff4234f8840d5d3ac640fcb1c8e900e75977a2e92ce19",
+      "source_sha256": "afbd8b1a2ed1107dc7f1307e087ce5f6dfa88f7f660081bfe9f0cf77684354b0",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mod-pruning-checks",
-          "sha256": "e2f37944eb642b00bc6ff4234f8840d5d3ac640fcb1c8e900e75977a2e92ce19"
+          "target": "https://kbr.dev/noemesis/#mod-pruning-checks",
+          "sha256": "afbd8b1a2ed1107dc7f1307e087ce5f6dfa88f7f660081bfe9f0cf77684354b0"
         }
       ]
     },
@@ -108,7 +108,7 @@
       "source_sha256": "c8c921560561e65941633ca132a8189828d477281cfb2cadae1067ad152e73a8",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#signed-fixture-support",
+          "target": "https://kbr.dev/noemesis/#signed-fixture-support",
           "sha256": "c8c921560561e65941633ca132a8189828d477281cfb2cadae1067ad152e73a8"
         }
       ]
@@ -127,7 +127,7 @@
       "source_sha256": "a4b3114d84b7f0efd233b4c7a0efc0a30847cdf1728d753d6361e7f0137beaee",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#frontier-exposed-requests",
+          "target": "https://kbr.dev/noemesis/#frontier-exposed-requests",
           "sha256": "a4b3114d84b7f0efd233b4c7a0efc0a30847cdf1728d753d6361e7f0137beaee"
         }
       ]
@@ -143,11 +143,11 @@
       "new_claims": [
         "check:survivor-sharing-certificates"
       ],
-      "source_sha256": "f8ac84d211ef25da91d39a278e6169caf963119755e8f14fd14de487c251f7e7",
+      "source_sha256": "1a3431f344d5c7b2cd55c8339ef0c76a0e07720f5b7fb67979a6f6442c5437f1",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#share-checks",
-          "sha256": "f8ac84d211ef25da91d39a278e6169caf963119755e8f14fd14de487c251f7e7"
+          "target": "https://kbr.dev/noemesis/#share-checks",
+          "sha256": "1a3431f344d5c7b2cd55c8339ef0c76a0e07720f5b7fb67979a6f6442c5437f1"
         }
       ]
     },
@@ -162,11 +162,11 @@
       "new_claims": [
         "check:mixed-mode-pruning-certificates"
       ],
-      "source_sha256": "c3251facb0490463e886d054c4f8f69f69ec670a377a643e4c1732d4888db2f0",
+      "source_sha256": "ae4119ef70e1cd91b6fb9d09cd74ee82de847375eca4744577af439b83ffc589",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-checks",
-          "sha256": "c3251facb0490463e886d054c4f8f69f69ec670a377a643e4c1732d4888db2f0"
+          "target": "https://kbr.dev/noemesis/#mixed-checks",
+          "sha256": "ae4119ef70e1cd91b6fb9d09cd74ee82de847375eca4744577af439b83ffc589"
         }
       ]
     },
@@ -181,11 +181,11 @@
       "new_claims": [
         "check:goal-MOD-replay-certificates"
       ],
-      "source_sha256": "5e7ade73de3b63998063eac2bb9695f3a2a80b55e3c8bf45c79532ce6279ace4",
+      "source_sha256": "5a31edd99f786fb32504a144df40d6a8edd3260fde03cff3b15711e62d8a2cb4",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mod-goal-checks",
-          "sha256": "5e7ade73de3b63998063eac2bb9695f3a2a80b55e3c8bf45c79532ce6279ace4"
+          "target": "https://kbr.dev/noemesis/#mod-goal-checks",
+          "sha256": "5a31edd99f786fb32504a144df40d6a8edd3260fde03cff3b15711e62d8a2cb4"
         }
       ]
     },
@@ -203,7 +203,7 @@
       "source_sha256": "5ef2c5a1bbc53a2dde0c7b1ea4f774a40a72405c8d8779d8d98da09727741c9e",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#virtual-strict-positive",
+          "target": "https://kbr.dev/noemesis/#virtual-strict-positive",
           "sha256": "5ef2c5a1bbc53a2dde0c7b1ea4f774a40a72405c8d8779d8d98da09727741c9e"
         }
       ]
@@ -220,7 +220,7 @@
       "source_sha256": "951a84409c06411a1aa97955a2bcd545f64fe57810edfc67a2bf5f3322dbb843",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#virtual-strict-negative",
+          "target": "https://kbr.dev/noemesis/#virtual-strict-negative",
           "sha256": "951a84409c06411a1aa97955a2bcd545f64fe57810edfc67a2bf5f3322dbb843"
         }
       ]
@@ -237,7 +237,7 @@
       "source_sha256": "d19e0f4c9a0bccf7a8554c22f118315bb36a79bf81b8953170ff97a1c4acdfdc",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#virtual-strict-next",
+          "target": "https://kbr.dev/noemesis/#virtual-strict-next",
           "sha256": "d19e0f4c9a0bccf7a8554c22f118315bb36a79bf81b8953170ff97a1c4acdfdc"
         }
       ]
@@ -256,7 +256,7 @@
       "source_sha256": "107d8ab87ea3903371ff2cbb4f6299078d958f99c3d23328110f75b57b50884d",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#virtual-axiom-structural-degree",
+          "target": "https://kbr.dev/noemesis/#virtual-axiom-structural-degree",
           "sha256": "107d8ab87ea3903371ff2cbb4f6299078d958f99c3d23328110f75b57b50884d"
         }
       ]
@@ -273,7 +273,7 @@
       "source_sha256": "f2a02d5166f68368f62f53176cf0cc38e13c50cbe0d93c9fdf2f1ceda6ffc4eb",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#virtual-axiom-applications",
+          "target": "https://kbr.dev/noemesis/#virtual-axiom-applications",
           "sha256": "f2a02d5166f68368f62f53176cf0cc38e13c50cbe0d93c9fdf2f1ceda6ffc4eb"
         }
       ]
@@ -292,7 +292,7 @@
       "source_sha256": "3b55bf34a65a3e9e15dc6919321227f478fe99b65b0b4471f0296e8261525879",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-projection-Booleanity",
+          "target": "https://kbr.dev/noemesis/#row-projection-Booleanity",
           "sha256": "3b55bf34a65a3e9e15dc6919321227f478fe99b65b0b4471f0296e8261525879"
         }
       ]
@@ -311,7 +311,7 @@
       "source_sha256": "877a1140752dea41a84cf45f35e193189179e9f322bfe5a884a35965cc555ad7",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#categorical-profile-setup",
+          "target": "https://kbr.dev/noemesis/#categorical-profile-setup",
           "sha256": "877a1140752dea41a84cf45f35e193189179e9f322bfe5a884a35965cc555ad7"
         }
       ]
@@ -328,7 +328,7 @@
       "source_sha256": "2ddf41cf5507509eb50c408f7ca6ded9e875567bd1b9871374ba0236b87f6630",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#PHP-target-strategic-check",
+          "target": "https://kbr.dev/noemesis/#PHP-target-strategic-check",
           "sha256": "2ddf41cf5507509eb50c408f7ca6ded9e875567bd1b9871374ba0236b87f6630"
         }
       ]
@@ -348,7 +348,7 @@
       "source_sha256": "2cc4ae65b56b0db972ea5715be7facbafed86dbcfd725245dc479804da709cab",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#affine-extension-audit",
+          "target": "https://kbr.dev/noemesis/#affine-extension-audit",
           "sha256": "2cc4ae65b56b0db972ea5715be7facbafed86dbcfd725245dc479804da709cab"
         }
       ]
@@ -368,7 +368,7 @@
       "source_sha256": "0a0a28f763d57fd5e12ee00cdbf576db29c15b95bd363b08620d8f04cac5536e",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#extension-field-proof-ledger",
+          "target": "https://kbr.dev/noemesis/#extension-field-proof-ledger",
           "sha256": "0a0a28f763d57fd5e12ee00cdbf576db29c15b95bd363b08620d8f04cac5536e"
         }
       ]
@@ -388,7 +388,7 @@
       "source_sha256": "16165999715ec6b3d9cb4237d409da71c61442889017731f94b624fcbaa5f4b2",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#column-literal-scope-and-reuse",
+          "target": "https://kbr.dev/noemesis/#column-literal-scope-and-reuse",
           "sha256": "16165999715ec6b3d9cb4237d409da71c61442889017731f94b624fcbaa5f4b2"
         }
       ]
@@ -407,7 +407,7 @@
       "source_sha256": "6e83878b233e6f306fb393224e5279110b9801f3fdbf0500e7453de36e6e32c1",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#route-audit-obstructions",
+          "target": "https://kbr.dev/noemesis/#route-audit-obstructions",
           "sha256": "6e83878b233e6f306fb393224e5279110b9801f3fdbf0500e7453de36e6e32c1"
         }
       ]
@@ -426,7 +426,7 @@
       "source_sha256": "fd2dbf8f3c5478b99f8e8f974c528fd6f36c59e0fb4d730bc166124b66c45dff",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#batching-attempt-composition",
+          "target": "https://kbr.dev/noemesis/#batching-attempt-composition",
           "sha256": "fd2dbf8f3c5478b99f8e8f974c528fd6f36c59e0fb4d730bc166124b66c45dff"
         }
       ]
@@ -445,7 +445,7 @@
       "source_sha256": "88103b7d58ad78781b16f6e0392afee54167f5c9dd504197139f55087e4ac1aa",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control",
+          "target": "https://kbr.dev/noemesis/#batching-attempt-cross-block-control",
           "sha256": "88103b7d58ad78781b16f6e0392afee54167f5c9dd504197139f55087e4ac1aa"
         }
       ]
@@ -464,7 +464,7 @@
       "source_sha256": "14fdf03a23536447468f279cbb5ebb52a863424284730c734182e5cf83a08f83",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers",
+          "target": "https://kbr.dev/noemesis/#literal-star-cover-normalizers",
           "sha256": "14fdf03a23536447468f279cbb5ebb52a863424284730c734182e5cf83a08f83"
         }
       ]
@@ -483,7 +483,7 @@
       "source_sha256": "42b4182a2688466ca720a7f5ed5f209f48db5528c56e94d5f61d0ba5d3d45216",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#product-sampler-preliminary-bound",
+          "target": "https://kbr.dev/noemesis/#product-sampler-preliminary-bound",
           "sha256": "42b4182a2688466ca720a7f5ed5f209f48db5528c56e94d5f61d0ba5d3d45216"
         }
       ]
@@ -502,7 +502,7 @@
       "source_sha256": "b0d53f00b6f5c110d3fe2d9118535bc10f5b743e524259243a38acd4aab68cad",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-mod-interpolation-statement",
+          "target": "https://kbr.dev/noemesis/#lean-mod-interpolation-statement",
           "sha256": "b0d53f00b6f5c110d3fe2d9118535bc10f5b743e524259243a38acd4aab68cad"
         }
       ]
@@ -521,7 +521,7 @@
       "source_sha256": "b40c4ace82c19259d2a16037ce0043f8224d1747836a541d6583d40e09ecdb21",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-mp-telescoping-statement",
+          "target": "https://kbr.dev/noemesis/#lean-mp-telescoping-statement",
           "sha256": "b40c4ace82c19259d2a16037ce0043f8224d1747836a541d6583d40e09ecdb21"
         }
       ]
@@ -540,7 +540,7 @@
       "source_sha256": "561b4cf33fb205c495a316c3ad079c55555ddc68bd63443fb6981c78acec1a20",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#lean-binary-semantic-rule-reduction",
+          "target": "https://kbr.dev/noemesis/#lean-binary-semantic-rule-reduction",
           "sha256": "561b4cf33fb205c495a316c3ad079c55555ddc68bd63443fb6981c78acec1a20"
         }
       ]
@@ -560,7 +560,7 @@
       "source_sha256": "c86d3428db86544752ca2970954b8b6749a8978ccd1680d6ae0810b2e622e35e",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#relative-column-control-is-reuse",
+          "target": "https://kbr.dev/noemesis/#relative-column-control-is-reuse",
           "sha256": "c86d3428db86544752ca2970954b8b6749a8978ccd1680d6ae0810b2e622e35e"
         }
       ]
@@ -579,7 +579,7 @@
       "source_sha256": "20f694e7121e4811113b0f1a423cbcba58176d8bdfb7730d121feb9e7d13666d",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts",
+          "target": "https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts",
           "sha256": "20f694e7121e4811113b0f1a423cbcba58176d8bdfb7730d121feb9e7d13666d"
         }
       ]
@@ -595,11 +595,11 @@
         "third-party:BLVZ-chessboard-filling"
       ],
       "new_claims": [],
-      "source_sha256": "4b741df8b6428e6cbdd8f2f9123014b59a0a1a7c9fa93f55c8f7111643b35039",
+      "source_sha256": "bae852f6a18ed9c074281c098a42d38aa8f47a492806a7772bd2c37fa3dffe2c",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#third-party-chessboard-filling-interface",
-          "sha256": "4b741df8b6428e6cbdd8f2f9123014b59a0a1a7c9fa93f55c8f7111643b35039"
+          "target": "https://kbr.dev/noemesis/#third-party-chessboard-filling-interface",
+          "sha256": "bae852f6a18ed9c074281c098a42d38aa8f47a492806a7772bd2c37fa3dffe2c"
         }
       ]
     },
@@ -615,7 +615,7 @@
       "source_sha256": "69c05182ac0b61e220a4dca3ae61df7ded851df28ac81bc754698c8f51c8862d",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#third-party-chessboard-route",
+          "target": "https://kbr.dev/noemesis/#third-party-chessboard-route",
           "sha256": "69c05182ac0b61e220a4dca3ae61df7ded851df28ac81bc754698c8f51c8862d"
         }
       ]
@@ -634,7 +634,7 @@
       "source_sha256": "c987f1ebf9302c6a2b1cb8034c48ba18f42ba18a55b1d6f5f8e93798e662c471",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#constant-coefficient-fillings-and-source-conditioning",
+          "target": "https://kbr.dev/noemesis/#constant-coefficient-fillings-and-source-conditioning",
           "sha256": "c987f1ebf9302c6a2b1cb8034c48ba18f42ba18a55b1d6f5f8e93798e662c471"
         }
       ]
@@ -654,8 +654,8 @@
       "source_sha256": "467ecb0741363639630685db9cc5797f8dab2133ad1f9457b2cc3b3434288eef",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-chessboard-star-intersections",
-          "sha256": "359d3aa99f2c11635eb33ad06bf662bed9c9424168d088c84eb3e64843f9f6ef"
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-chessboard-star-intersections",
+          "sha256": "93591fa482e35067d3dce0b1d5659fd629362a77ea4bf97bfe43ea9470ea8e7f"
         }
       ]
     },
@@ -671,7 +671,7 @@
       "source_sha256": "80baa87556b4c673e1906c8acf64161203e9fe3d8017a52c1c998e61e1071433",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-retired-research-log",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-retired-research-log",
           "sha256": "5ae4171b067aebdf4cab3e538ace414286d0e10b58cdaa59be2fb3aa08f6aad5"
         }
       ]
@@ -690,7 +690,7 @@
       "source_sha256": "baef7ce8fee65cbef09ec3ca1d66aa925a74b2d19bf11b3830848921db71782e",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bounded-arity-extension-scope-audit",
+          "target": "https://kbr.dev/noemesis/#bounded-arity-extension-scope-audit",
           "sha256": "baef7ce8fee65cbef09ec3ca1d66aa925a74b2d19bf11b3830848921db71782e"
         }
       ]
@@ -709,8 +709,8 @@
       "source_sha256": "d8e043a4d870ba8f171c521c9a60df5c8c2bd53737ef44c2aded3d8093157819",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-boolean-reduction",
-          "sha256": "57e3045990ba70375e97c7e46c4438ab6c016cc3c67363e58e60731bf2fc2248"
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-boolean-reduction",
+          "sha256": "f896387a90ec8c7158cf9742e2de25ff06d1be4f6703fa15e59e233f69daeb1a"
         }
       ]
     },
@@ -726,8 +726,8 @@
       "source_sha256": "1bbf51f0e1ac2344a91f3d868080012e813001c4ea0e1c199211b7c2a6816ce0",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-boolean-reduction",
-          "sha256": "57e3045990ba70375e97c7e46c4438ab6c016cc3c67363e58e60731bf2fc2248"
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-boolean-reduction",
+          "sha256": "f896387a90ec8c7158cf9742e2de25ff06d1be4f6703fa15e59e233f69daeb1a"
         }
       ]
     },
@@ -746,7 +746,7 @@
       "source_sha256": "acb5890f19a31b39a7f6dad76069eaf7804df510eb51bbd62c0aeb5aac9d50d4",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-matching-moment-completeness",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-matching-moment-completeness",
           "sha256": "ffaba041a33ab5daf375bbff213deff8497860608e40e5e48de276a4658c633a"
         }
       ]
@@ -765,7 +765,7 @@
       "source_sha256": "b754e24e2692772a1b7d214c7f9b9b4e82ea6e7a989eb762796f2a2c31c846c0",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-matching-moment-completeness",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-matching-moment-completeness",
           "sha256": "ffaba041a33ab5daf375bbff213deff8497860608e40e5e48de276a4658c633a"
         }
       ]
@@ -784,7 +784,7 @@
       "source_sha256": "7658c641284c3aca1b284f2c262d71a902dbc9b4a5e644ab5a43558aa998e5f3",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-matching-extension-filtration",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-matching-extension-filtration",
           "sha256": "aef2f0671351c992413b2a60e9f4dcc842b191ff9fc8e023337c891b42aeb96b"
         }
       ]
@@ -803,7 +803,7 @@
       "source_sha256": "36e37e51e7fd10902008fda1b3d318974cce898c48ed8bf18494d25c9b3d695d",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-disjoint-coordinate-pairs",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-disjoint-coordinate-pairs",
           "sha256": "0efe42ed6507e14d407e66cb13cfeb1e9610ff370ee2fccc3a77979494986518"
         }
       ]
@@ -822,7 +822,7 @@
       "source_sha256": "2dab04d50e03da5df7c104326b36a74fdbb21a5097debc84621b2ebd5fe3f7cb",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-binary-cube-degree-drop",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-binary-cube-degree-drop",
           "sha256": "710431177e46f62d158aae19398eadf13304a06dd912ba9a87ec4a24b7539c5a"
         }
       ]
@@ -841,7 +841,7 @@
       "source_sha256": "1876acd1dee7844afa90cb86f567002f714c7f6b34cb94c538b89393a38a8b7b",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-prefix-original-degree-witnesses",
+          "target": "https://kbr.dev/noemesis/#mixed-prefix-original-degree-witnesses",
           "sha256": "1876acd1dee7844afa90cb86f567002f714c7f6b34cb94c538b89393a38a8b7b"
         }
       ]
@@ -860,7 +860,7 @@
       "source_sha256": "7dbe0b9bae9616a1d4cdd39b9c40957ed4dbb8cd89c5c35db1c36899c64aa7b8",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#row-density-new-query-control",
+          "target": "https://kbr.dev/noemesis/#row-density-new-query-control",
           "sha256": "7dbe0b9bae9616a1d4cdd39b9c40957ed4dbb8cd89c5c35db1c36899c64aa7b8"
         }
       ]
@@ -880,7 +880,7 @@
       "source_sha256": "7fa2a310e2d222f162a790901d0b87a29830a36471335b0692ac5242ebffbc96",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-16-fable-transfer-assessment",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-16-fable-transfer-assessment",
           "sha256": "f54953eb98cfb4dab1d0adb0109a9836f7589f0f07d14a8abd71e27ccac8eef6"
         }
       ]
@@ -899,7 +899,7 @@
       "source_sha256": "7dd9b2b8c3741277537d247f3e4df187a191feb1ba701715c97a9cbbf40526be",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#preprint-revision-1-changes",
+          "target": "https://kbr.dev/noemesis/#preprint-revision-1-changes",
           "sha256": "7dd9b2b8c3741277537d247f3e4df187a191feb1ba701715c97a9cbbf40526be"
         }
       ]
@@ -918,7 +918,7 @@
       "source_sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
+          "target": "https://kbr.dev/noemesis/#level-one-conservativity-checks",
           "sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038"
         }
       ]
@@ -937,7 +937,7 @@
       "source_sha256": "cf5d90d40f6c1f2c71455d9c75d17682d5395979f811730d8efdb77a6e48c48c",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#subcube-switching-family",
+          "target": "https://kbr.dev/noemesis/#subcube-switching-family",
           "sha256": "cf5d90d40f6c1f2c71455d9c75d17682d5395979f811730d8efdb77a6e48c48c"
         }
       ]
@@ -956,7 +956,7 @@
       "source_sha256": "b8636ab85bf0e91538677beb3047d7f34784fcf0e1643a81e2997974d9ffb9a3",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#random-flat-family",
+          "target": "https://kbr.dev/noemesis/#random-flat-family",
           "sha256": "b8636ab85bf0e91538677beb3047d7f34784fcf0e1643a81e2997974d9ffb9a3"
         }
       ]
@@ -975,7 +975,7 @@
       "source_sha256": "ed3ce2c18073f4ff99bf32a873999d6cbccd97d928d636bac60a95099c870076",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#random-flat-light-lemma",
+          "target": "https://kbr.dev/noemesis/#random-flat-light-lemma",
           "sha256": "ed3ce2c18073f4ff99bf32a873999d6cbccd97d928d636bac60a95099c870076"
         }
       ]
@@ -994,7 +994,7 @@
       "source_sha256": "0cd34f0e9fbc336d82fa89b140aa4e48f131df6a791c3b1d762aec467901823e",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#random-flat-parameters",
+          "target": "https://kbr.dev/noemesis/#random-flat-parameters",
           "sha256": "0cd34f0e9fbc336d82fa89b140aa4e48f131df6a791c3b1d762aec467901823e"
         }
       ]
@@ -1013,7 +1013,7 @@
       "source_sha256": "20d17d4ae43a3d9056ffc3d9ab005b54ded2a491510270614e017b4d513d982e",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#heavy-bound-refined",
+          "target": "https://kbr.dev/noemesis/#heavy-bound-refined",
           "sha256": "20d17d4ae43a3d9056ffc3d9ab005b54ded2a491510270614e017b4d513d982e"
         }
       ]
@@ -1033,7 +1033,7 @@
       "source_sha256": "a28ddd3669a1a727fdb2efed58af3319b0c2566175b116982d6f69432177dd5a",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#window-obligation-corrected",
+          "target": "https://kbr.dev/noemesis/#window-obligation-corrected",
           "sha256": "a28ddd3669a1a727fdb2efed58af3319b0c2566175b116982d6f69432177dd5a"
         }
       ]
@@ -1050,7 +1050,7 @@
       "source_sha256": "9f52981c7e8ce63bf7094ffc134ea42dba170dce66b0b976522c62b0855cb819",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#window-failed-constructions",
+          "target": "https://kbr.dev/noemesis/#window-failed-constructions",
           "sha256": "9f52981c7e8ce63bf7094ffc134ea42dba170dce66b0b976522c62b0855cb819"
         }
       ]
@@ -1067,7 +1067,7 @@
       "source_sha256": "781d92d619f887ea908dd2b98c2d7786f680dfab1015f9d3c567916444880b89",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#unary-reader-setup",
+          "target": "https://kbr.dev/noemesis/#unary-reader-setup",
           "sha256": "781d92d619f887ea908dd2b98c2d7786f680dfab1015f9d3c567916444880b89"
         }
       ]
@@ -1086,7 +1086,7 @@
       "source_sha256": "50dbfd90cde426f395166ad82355b4054509b82c18ad3b07d2c652be49f9d7b1",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails",
+          "target": "https://kbr.dev/noemesis/#occupant-counterexample-fails",
           "sha256": "50dbfd90cde426f395166ad82355b4054509b82c18ad3b07d2c652be49f9d7b1"
         }
       ]
@@ -1103,7 +1103,7 @@
       "source_sha256": "f8f7d791b4b6389e8db4b022a967af2d4672d9a57fb94c15e6ef54397029dcfc",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-remaining-step",
+          "target": "https://kbr.dev/noemesis/#mixed-remaining-step",
           "sha256": "f8f7d791b4b6389e8db4b022a967af2d4672d9a57fb94c15e6ef54397029dcfc"
         }
       ]
@@ -1122,7 +1122,7 @@
       "source_sha256": "e4cad40f560c731721fca4aff63cde1309866b3e45d91e9fb81862dcfbcff10f",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened",
+          "target": "https://kbr.dev/noemesis/#mixed-obligation-sharpened",
           "sha256": "e4cad40f560c731721fca4aff63cde1309866b3e45d91e9fb81862dcfbcff10f"
         }
       ]
@@ -1141,7 +1141,7 @@
       "source_sha256": "bc09e23887a1c245da74c2a4b60836005e88c08b8a1515e35ae81414c1fc1cae",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#exposure-obstacle",
+          "target": "https://kbr.dev/noemesis/#exposure-obstacle",
           "sha256": "bc09e23887a1c245da74c2a4b60836005e88c08b8a1515e35ae81414c1fc1cae"
         }
       ]
@@ -1160,7 +1160,7 @@
       "source_sha256": "d398ae2130cd52ab149e7b17d09cd6bbe2c3797f9be54350919c67b4592da38f",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#single-row-full-setting",
+          "target": "https://kbr.dev/noemesis/#single-row-full-setting",
           "sha256": "d398ae2130cd52ab149e7b17d09cd6bbe2c3797f9be54350919c67b4592da38f"
         }
       ]
@@ -1177,7 +1177,7 @@
       "source_sha256": "8f59d4f7004f729bea764b8be64e58efd3e09e0b256f79aae6a0c962985b1139",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#loading-definitions",
+          "target": "https://kbr.dev/noemesis/#loading-definitions",
           "sha256": "8f59d4f7004f729bea764b8be64e58efd3e09e0b256f79aae6a0c962985b1139"
         }
       ]
@@ -1194,7 +1194,7 @@
       "source_sha256": "0ae8436e10d7ae05f4d3b764330fd95e14233054bb7f42a502bb73df8c9cd56b",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#loading-gap",
+          "target": "https://kbr.dev/noemesis/#loading-gap",
           "sha256": "0ae8436e10d7ae05f4d3b764330fd95e14233054bb7f42a502bb73df8c9cd56b"
         }
       ]
@@ -1213,7 +1213,7 @@
       "source_sha256": "93e7aa3e69c01a88c4cdc3a17de2dca0e2a74042a0da9e0726225cc5a06e469f",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#many-out-rows-lemma",
+          "target": "https://kbr.dev/noemesis/#many-out-rows-lemma",
           "sha256": "93e7aa3e69c01a88c4cdc3a17de2dca0e2a74042a0da9e0726225cc5a06e469f"
         }
       ]
@@ -1230,7 +1230,7 @@
       "source_sha256": "e0be1d877318d1d06988fd8510c7e8348f774a0b982679d959d30fd8eedd584a",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#residual-case-sharpened",
+          "target": "https://kbr.dev/noemesis/#residual-case-sharpened",
           "sha256": "e0be1d877318d1d06988fd8510c7e8348f774a0b982679d959d30fd8eedd584a"
         }
       ]
@@ -1249,7 +1249,7 @@
       "source_sha256": "76cfcc964ef00970879ad0581dad243ccaacd160e7d3ccdfd9b4099242bc7e24",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#srf-self-pairs",
+          "target": "https://kbr.dev/noemesis/#srf-self-pairs",
           "sha256": "76cfcc964ef00970879ad0581dad243ccaacd160e7d3ccdfd9b4099242bc7e24"
         }
       ]
@@ -1266,7 +1266,7 @@
       "source_sha256": "7631c9167b4153ee3eb5e6683ba19a709a59ed72d28f9249f692e5ed0f9c21a6",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#srf-threshold",
+          "target": "https://kbr.dev/noemesis/#srf-threshold",
           "sha256": "7631c9167b4153ee3eb5e6683ba19a709a59ed72d28f9249f692e5ed0f9c21a6"
         }
       ]
@@ -1283,7 +1283,7 @@
       "source_sha256": "d86930973b65b2232bc38daa8c252c489cecb28c27aa5b49f3d33eeb4c251fae",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#srf-assigned",
+          "target": "https://kbr.dev/noemesis/#srf-assigned",
           "sha256": "d86930973b65b2232bc38daa8c252c489cecb28c27aa5b49f3d33eeb4c251fae"
         }
       ]
@@ -1300,7 +1300,7 @@
       "source_sha256": "e61586bc2122fdfda8a3311e14cd54f03c6983e4e5a47a647f4610c6c161e386",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#general-pairs-obstacle",
+          "target": "https://kbr.dev/noemesis/#general-pairs-obstacle",
           "sha256": "e61586bc2122fdfda8a3311e14cd54f03c6983e4e5a47a647f4610c6c161e386"
         }
       ]
@@ -1319,7 +1319,7 @@
       "source_sha256": "547729a5a1daab2d449952e07942329d659b90fa5bedfa90e7c83f66f2ccdf91",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bipartite-target",
+          "target": "https://kbr.dev/noemesis/#bipartite-target",
           "sha256": "547729a5a1daab2d449952e07942329d659b90fa5bedfa90e7c83f66f2ccdf91"
         }
       ]
@@ -1338,7 +1338,7 @@
       "source_sha256": "74b3df5e9f72558b2e7f92fbe6fa3a3573a64d1c8f548ebd2d52251a53dbb80f",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-tool-scope",
+          "target": "https://kbr.dev/noemesis/#mixed-tool-scope",
           "sha256": "74b3df5e9f72558b2e7f92fbe6fa3a3573a64d1c8f548ebd2d52251a53dbb80f"
         }
       ]
@@ -1355,7 +1355,7 @@
       "source_sha256": "f4d45ddc82bf3769b40764104259febf5b09c4090e7296c8959f69887cfecaea",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#bipartite-setting",
+          "target": "https://kbr.dev/noemesis/#bipartite-setting",
           "sha256": "f4d45ddc82bf3769b40764104259febf5b09c4090e7296c8959f69887cfecaea"
         }
       ]
@@ -1374,7 +1374,7 @@
       "source_sha256": "5d7da2490dd7de266dff59ae6b7e64d08ebad01ff6d77a7e2ce771e6f5b4268c",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-tier-setting",
+          "target": "https://kbr.dev/noemesis/#two-tier-setting",
           "sha256": "5d7da2490dd7de266dff59ae6b7e64d08ebad01ff6d77a7e2ce771e6f5b4268c"
         }
       ]
@@ -1393,7 +1393,7 @@
       "source_sha256": "cd02c92935e42b66f97d6a160ccd9025b9d857568ea24fa27cfc23ba5f2d8815",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-recorded",
+          "target": "https://kbr.dev/noemesis/#composition-gap-recorded",
           "sha256": "cd02c92935e42b66f97d6a160ccd9025b9d857568ea24fa27cfc23ba5f2d8815"
         }
       ]
@@ -1412,7 +1412,7 @@
       "source_sha256": "b88af9672c812977088ff84057cfe88f9711268769ad08e853e8f2e81fdd61c0",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#compact-composition-setting",
+          "target": "https://kbr.dev/noemesis/#compact-composition-setting",
           "sha256": "b88af9672c812977088ff84057cfe88f9711268769ad08e853e8f2e81fdd61c0"
         }
       ]
@@ -1431,7 +1431,7 @@
       "source_sha256": "4e6dc2d0a7a1bbb80130457ef531022a017acb0135e4f6781714f48c43d04743",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-compact-setting",
+          "target": "https://kbr.dev/noemesis/#two-role-compact-setting",
           "sha256": "4e6dc2d0a7a1bbb80130457ef531022a017acb0135e4f6781714f48c43d04743"
         }
       ]
@@ -1448,7 +1448,7 @@
       "source_sha256": "fec9df9b8adb05ab70bcac22ce8ee8092c6f2338fb5cfdfc00abd15ac56d07c6",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-compact-remaining",
+          "target": "https://kbr.dev/noemesis/#two-role-compact-remaining",
           "sha256": "fec9df9b8adb05ab70bcac22ce8ee8092c6f2338fb5cfdfc00abd15ac56d07c6"
         }
       ]
@@ -1464,11 +1464,11 @@
       "new_claims": [
         "check:two-role-compact-encoding-controls"
       ],
-      "source_sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+      "source_sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#two-role-compact-tool",
-          "sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05"
+          "target": "https://kbr.dev/noemesis/#two-role-compact-tool",
+          "sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb"
         }
       ]
     },
@@ -1484,7 +1484,7 @@
       "source_sha256": "5d46acdb031be02fb16dd3f03c242d18b66a23607e9837231bf7ead1b0aefc94",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-exposed-remaining",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-exposed-remaining",
           "sha256": "5d46acdb031be02fb16dd3f03c242d18b66a23607e9837231bf7ead1b0aefc94"
         }
       ]
@@ -1504,7 +1504,7 @@
       "source_sha256": "45758a2f0a602044d0a456c9803cb790c9a0c402b33c919e186eb610d604134a",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#route-review-literal-line",
+          "target": "https://kbr.dev/noemesis/#route-review-literal-line",
           "sha256": "45758a2f0a602044d0a456c9803cb790c9a0c402b33c919e186eb610d604134a"
         }
       ]
@@ -1521,7 +1521,7 @@
       "source_sha256": "3f07b4ea3d7872cb344dcc9fa1755411c1aef5b80e6f44f156d49fd045e2efac",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dense-forms-setup",
+          "target": "https://kbr.dev/noemesis/#dense-forms-setup",
           "sha256": "3f07b4ea3d7872cb344dcc9fa1755411c1aef5b80e6f44f156d49fd045e2efac"
         }
       ]
@@ -1540,7 +1540,7 @@
       "source_sha256": "f511fc606d0daa0d90f55df808505c88c235f47fd5b2d823bbddf38aa9fa55fe",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#php-relative-images-tool",
+          "target": "https://kbr.dev/noemesis/#php-relative-images-tool",
           "sha256": "f511fc606d0daa0d90f55df808505c88c235f47fd5b2d823bbddf38aa9fa55fe"
         }
       ]
@@ -1559,7 +1559,7 @@
       "source_sha256": "e0f093223ee08b91b08b2d39dc6013a81fb0110e441d1443ea485839ca7e7867",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#level-two-remaining",
+          "target": "https://kbr.dev/noemesis/#level-two-remaining",
           "sha256": "e0f093223ee08b91b08b2d39dc6013a81fb0110e441d1443ea485839ca7e7867"
         }
       ]
@@ -1576,7 +1576,7 @@
       "source_sha256": "bff84f8c42882f69e912dc09ae912c8b78f357bc8648397f267c9efa3ef8ac36",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dense-review-produced",
+          "target": "https://kbr.dev/noemesis/#dense-review-produced",
           "sha256": "bff84f8c42882f69e912dc09ae912c8b78f357bc8648397f267c9efa3ef8ac36"
         }
       ]
@@ -1596,7 +1596,7 @@
       "source_sha256": "e6180bd11e05241ebfcaa2af1ccfc54936f729509ba0425e775c63ad1883b1cf",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wall-review-claim",
+          "target": "https://kbr.dev/noemesis/#wall-review-claim",
           "sha256": "e6180bd11e05241ebfcaa2af1ccfc54936f729509ba0425e775c63ad1883b1cf"
         }
       ]
@@ -1616,7 +1616,7 @@
       "source_sha256": "3ed869e7fe9bdfe65db22837e76dce12c35daff3129efa0ce4d8a50be396eb2d",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wall-review-extension-variables",
+          "target": "https://kbr.dev/noemesis/#wall-review-extension-variables",
           "sha256": "3ed869e7fe9bdfe65db22837e76dce12c35daff3129efa0ce4d8a50be396eb2d"
         }
       ]
@@ -1633,7 +1633,7 @@
       "source_sha256": "31d5ea0bdd0359e535edb2183f0607b3f64ade1e56d4675e3f577eeae18f95ea",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wall-review-selection",
+          "target": "https://kbr.dev/noemesis/#wall-review-selection",
           "sha256": "31d5ea0bdd0359e535edb2183f0607b3f64ade1e56d4675e3f577eeae18f95ea"
         }
       ]
@@ -1650,7 +1650,7 @@
       "source_sha256": "011bd4361d653a97ac9f9e33e4e275be2a44cff131dc37f7c8c0fe360aedc3a3",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-19-short-route-assessment",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-19-short-route-assessment",
           "sha256": "18ca8ab9cb8303ba6a5591a39ee9e56c63c6be44cce75918e027af2194663afa"
         }
       ]
@@ -1667,7 +1667,7 @@
       "source_sha256": "de80e176f4d3a33289007aa301bcaa51778f513dab605c1f32a0fa0b40b95367",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-19-index-packet-research-review",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-19-index-packet-research-review",
           "sha256": "4ddd0ac9adc2d2356888c3b0505be7939b75d64cdc14709b6fdbea21d5eb8ffc"
         }
       ]
@@ -1684,7 +1684,7 @@
       "source_sha256": "c8a097f140e729723343f92d4ef9ee890288e4799bab6ad4777626096b90c3dd",
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-19-index-dependency-route-review",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-19-index-dependency-route-review",
           "sha256": "d527d0ad87c012495f8cad1e617d1865d70dbf6e4be2dd7b0d1e43870d45d5c4"
         }
       ]
@@ -1695,7 +1695,7 @@
       "id": "prop:two-input-companion-factor-gap",
       "summary": "For two binary affine inputs f,g, coefficients 1+g and 1 give factor H=(1+f)(1+g) whose companion products have Boolean NS certificates through three; on the saved first spread pair H is outside the base degree-two space.",
       "assessment": "Recorded analytic positive control plus a previously certified spread obstruction; not a claim of low-degree annihilation for all inputs of the larger spread tuple.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#annihilation-two-input-control)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#annihilation-two-input-control)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -1714,7 +1714,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#annihilation-two-input-control"
+          "https://kbr.dev/noemesis/#annihilation-two-input-control"
         ],
         "next_action": null
       },
@@ -1726,11 +1726,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "1e5a77c4074658aa118be3e336084aeabf732e4bdf431b1a75525edd81fff669",
+          "claim_sha256": "4685a17ee6bd7d5c053f805a2acbc3e8cab912b2771aae6de1abd6946f3a5c39",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#annihilation-two-input-control",
+              "target": "https://kbr.dev/noemesis/#annihilation-two-input-control",
               "sha256": "a736fe3ef3d42a94541b1df4bf8313ea3e4ee858e608a65ab7d160e29b113aed",
               "normalization": "notebook-fragment-v1"
             },
@@ -1747,11 +1747,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "1e5a77c4074658aa118be3e336084aeabf732e4bdf431b1a75525edd81fff669",
+          "claim_sha256": "4685a17ee6bd7d5c053f805a2acbc3e8cab912b2771aae6de1abd6946f3a5c39",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#annihilation-two-input-control",
+              "target": "https://kbr.dev/noemesis/#annihilation-two-input-control",
               "sha256": "a736fe3ef3d42a94541b1df4bf8313ea3e4ee858e608a65ab7d160e29b113aed",
               "normalization": "notebook-fragment-v1"
             },
@@ -1769,11 +1769,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "1e5a77c4074658aa118be3e336084aeabf732e4bdf431b1a75525edd81fff669",
+          "claim_sha256": "4685a17ee6bd7d5c053f805a2acbc3e8cab912b2771aae6de1abd6946f3a5c39",
           "value_sha256": "65f8d6164bed85984ce28372c18320f6da56a4a739e3fcc45042f63b051cbbb3",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#annihilation-two-input-control",
+              "target": "https://kbr.dev/noemesis/#annihilation-two-input-control",
               "sha256": "a736fe3ef3d42a94541b1df4bf8313ea3e4ee858e608a65ab7d160e29b113aed",
               "normalization": "notebook-fragment-v1"
             },
@@ -1790,11 +1790,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "1e5a77c4074658aa118be3e336084aeabf732e4bdf431b1a75525edd81fff669",
-          "value_sha256": "c8dc50e4549283d119243178912fca11fea124a241ad001aa1cdb3d05f950c7a",
+          "claim_sha256": "4685a17ee6bd7d5c053f805a2acbc3e8cab912b2771aae6de1abd6946f3a5c39",
+          "value_sha256": "9eef0090dc05cb4ae66e04a2aa8ca701014514c8ebff165c985270111eec2a72",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#annihilation-two-input-control",
+              "target": "https://kbr.dev/noemesis/#annihilation-two-input-control",
               "sha256": "a736fe3ef3d42a94541b1df4bf8313ea3e4ee858e608a65ab7d160e29b113aed",
               "normalization": "notebook-fragment-v1"
             },
@@ -1811,11 +1811,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "1e5a77c4074658aa118be3e336084aeabf732e4bdf431b1a75525edd81fff669",
-          "value_sha256": "ebb58f8340a98ba1f4ff973c838e457960460503a84e74f815b1cd60fb771e13",
+          "claim_sha256": "4685a17ee6bd7d5c053f805a2acbc3e8cab912b2771aae6de1abd6946f3a5c39",
+          "value_sha256": "63f557f1004fc1f192493a9a7fea18c3cd0a9ca3f7b27db7bcabab196fb9ab86",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#annihilation-two-input-control",
+              "target": "https://kbr.dev/noemesis/#annihilation-two-input-control",
               "sha256": "a736fe3ef3d42a94541b1df4bf8313ea3e4ee858e608a65ab7d160e29b113aed",
               "normalization": "notebook-fragment-v1"
             },
@@ -1831,7 +1831,7 @@
       "id": "check:source-template-normalization-certificates",
       "summary": "Eight complementary-disjunction and thirty-six distribution fixtures over p=2,3,5,7 verify complete normalization identities and controls; four compositions check the earlier-variable recursion.",
       "assessment": "Finite exact symbolic evidence; sixteen accuracy-one distribution witnesses exceed their original factor budgets, so their local identities do not satisfy the global theorem as supplied.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#axiom-normalizer-checks)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#axiom-normalizer-checks)",
       "mathematical_status": "finite_check",
       "formalization": {
         "status": "no_record",
@@ -1850,7 +1850,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks"
+          "https://kbr.dev/noemesis/#axiom-normalizer-checks"
         ],
         "next_action": null
       },
@@ -1862,12 +1862,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "8f302e952dae103a052028847fa84474764e4bb0174d76ffd8887b740ffa671a",
+          "claim_sha256": "121acc5c8a3331490b85f530b2b57b2543b90d86f4f54b10161adef8c83e46aa",
           "value_sha256": "a6ab08995eeffae38a89f21c4eea84fba50199999c564290d60fb80fb685556d",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks",
-              "sha256": "44ec721f9ff5cd670bb7b4f4e663207efa94d733a3051c63ce024d3bada4c23d",
+              "target": "https://kbr.dev/noemesis/#axiom-normalizer-checks",
+              "sha256": "a0d61edad95887f44c66bfdbfc8e8735c7c19cdf2faf9c6c72a0059f1ea1087d",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -1883,12 +1883,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "8f302e952dae103a052028847fa84474764e4bb0174d76ffd8887b740ffa671a",
+          "claim_sha256": "121acc5c8a3331490b85f530b2b57b2543b90d86f4f54b10161adef8c83e46aa",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks",
-              "sha256": "44ec721f9ff5cd670bb7b4f4e663207efa94d733a3051c63ce024d3bada4c23d",
+              "target": "https://kbr.dev/noemesis/#axiom-normalizer-checks",
+              "sha256": "a0d61edad95887f44c66bfdbfc8e8735c7c19cdf2faf9c6c72a0059f1ea1087d",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -1905,12 +1905,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "8f302e952dae103a052028847fa84474764e4bb0174d76ffd8887b740ffa671a",
+          "claim_sha256": "121acc5c8a3331490b85f530b2b57b2543b90d86f4f54b10161adef8c83e46aa",
           "value_sha256": "8ecd6a32272c72e8c2494d2d5cede9ed1515b6bf2da2f5a9b4f772b532cc33f5",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks",
-              "sha256": "44ec721f9ff5cd670bb7b4f4e663207efa94d733a3051c63ce024d3bada4c23d",
+              "target": "https://kbr.dev/noemesis/#axiom-normalizer-checks",
+              "sha256": "a0d61edad95887f44c66bfdbfc8e8735c7c19cdf2faf9c6c72a0059f1ea1087d",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -1926,12 +1926,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "8f302e952dae103a052028847fa84474764e4bb0174d76ffd8887b740ffa671a",
-          "value_sha256": "84734bae4820e7c5b83f07c3021f4fcaa3e21599936fee65fc2ac8c873db4652",
+          "claim_sha256": "121acc5c8a3331490b85f530b2b57b2543b90d86f4f54b10161adef8c83e46aa",
+          "value_sha256": "d97fb81b2bd29ab7a262330d56c1af0336cdb9adbea9254f77789f5c7bf071e0",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks",
-              "sha256": "44ec721f9ff5cd670bb7b4f4e663207efa94d733a3051c63ce024d3bada4c23d",
+              "target": "https://kbr.dev/noemesis/#axiom-normalizer-checks",
+              "sha256": "a0d61edad95887f44c66bfdbfc8e8735c7c19cdf2faf9c6c72a0059f1ea1087d",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -1947,12 +1947,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "8f302e952dae103a052028847fa84474764e4bb0174d76ffd8887b740ffa671a",
-          "value_sha256": "cd322644c7dc8268e0cf27a0d6cdfdf0a5d6b416120c03c92dd28d86aa3ea4b0",
+          "claim_sha256": "121acc5c8a3331490b85f530b2b57b2543b90d86f4f54b10161adef8c83e46aa",
+          "value_sha256": "d4ba6f15b4c0596f1b4177abe659a902c69ff03c2d7c59b3ab5b7ce73a3c773e",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks",
-              "sha256": "44ec721f9ff5cd670bb7b4f4e663207efa94d733a3051c63ce024d3bada4c23d",
+              "target": "https://kbr.dev/noemesis/#axiom-normalizer-checks",
+              "sha256": "a0d61edad95887f44c66bfdbfc8e8735c7c19cdf2faf9c6c72a0059f1ea1087d",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -1967,7 +1967,7 @@
       "id": "check:MOD-schema-pruning-certificates",
       "summary": "Twelve nonlinear field-selector cases, eight earlier-Boolean packing cases, a complete MOD-recursion AST and four specialized MOD-axiom polynomials have saved exact certificates and omitted-selector/domain controls.",
       "assessment": "Finite checks over the stated small prime fields; earlier companions are essential in odd-prime controls, argument blocks remain, and no PHP refutation is claimed.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#mod-pruning-checks)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#mod-pruning-checks)",
       "mathematical_status": "finite_check",
       "formalization": {
         "status": "no_record",
@@ -1986,7 +1986,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#mod-pruning-checks"
+          "https://kbr.dev/noemesis/#mod-pruning-checks"
         ],
         "next_action": null
       },
@@ -1998,12 +1998,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "f5de36682264e4d690c15085158b1be47926c44e081f8f1bf94b7e99db9aa4d1",
+          "claim_sha256": "76d8f64c9b6f2639a76ff3a422d3f1cf2186289eafa6b2bf4f7bd242461e618b",
           "value_sha256": "a6ab08995eeffae38a89f21c4eea84fba50199999c564290d60fb80fb685556d",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-pruning-checks",
-              "sha256": "e2f37944eb642b00bc6ff4234f8840d5d3ac640fcb1c8e900e75977a2e92ce19",
+              "target": "https://kbr.dev/noemesis/#mod-pruning-checks",
+              "sha256": "afbd8b1a2ed1107dc7f1307e087ce5f6dfa88f7f660081bfe9f0cf77684354b0",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2019,12 +2019,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "f5de36682264e4d690c15085158b1be47926c44e081f8f1bf94b7e99db9aa4d1",
+          "claim_sha256": "76d8f64c9b6f2639a76ff3a422d3f1cf2186289eafa6b2bf4f7bd242461e618b",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-pruning-checks",
-              "sha256": "e2f37944eb642b00bc6ff4234f8840d5d3ac640fcb1c8e900e75977a2e92ce19",
+              "target": "https://kbr.dev/noemesis/#mod-pruning-checks",
+              "sha256": "afbd8b1a2ed1107dc7f1307e087ce5f6dfa88f7f660081bfe9f0cf77684354b0",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2041,12 +2041,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "f5de36682264e4d690c15085158b1be47926c44e081f8f1bf94b7e99db9aa4d1",
+          "claim_sha256": "76d8f64c9b6f2639a76ff3a422d3f1cf2186289eafa6b2bf4f7bd242461e618b",
           "value_sha256": "9f62513356708a72058d7075f0455220095ceb30dcc85daccd52379036765e2c",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-pruning-checks",
-              "sha256": "e2f37944eb642b00bc6ff4234f8840d5d3ac640fcb1c8e900e75977a2e92ce19",
+              "target": "https://kbr.dev/noemesis/#mod-pruning-checks",
+              "sha256": "afbd8b1a2ed1107dc7f1307e087ce5f6dfa88f7f660081bfe9f0cf77684354b0",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2062,12 +2062,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "f5de36682264e4d690c15085158b1be47926c44e081f8f1bf94b7e99db9aa4d1",
-          "value_sha256": "59adc31839b1642c278c5fc825c4113335d4e61a01cf2c425ceabec593c8f9ff",
+          "claim_sha256": "76d8f64c9b6f2639a76ff3a422d3f1cf2186289eafa6b2bf4f7bd242461e618b",
+          "value_sha256": "88b8aea3f269867ec42358e955654c554254b05007cfb72a4fcd3f5b94cf5923",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-pruning-checks",
-              "sha256": "e2f37944eb642b00bc6ff4234f8840d5d3ac640fcb1c8e900e75977a2e92ce19",
+              "target": "https://kbr.dev/noemesis/#mod-pruning-checks",
+              "sha256": "afbd8b1a2ed1107dc7f1307e087ce5f6dfa88f7f660081bfe9f0cf77684354b0",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2083,12 +2083,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "f5de36682264e4d690c15085158b1be47926c44e081f8f1bf94b7e99db9aa4d1",
-          "value_sha256": "a5615589b369fe8c47278066a9ba8dd5182260d23ca4694b62cee95f08b732fd",
+          "claim_sha256": "76d8f64c9b6f2639a76ff3a422d3f1cf2186289eafa6b2bf4f7bd242461e618b",
+          "value_sha256": "d0e6e8939e018a21ee60bc37c42dfb9c091093b09f128ed11c2d7558e5665e16",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-pruning-checks",
-              "sha256": "e2f37944eb642b00bc6ff4234f8840d5d3ac640fcb1c8e900e75977a2e92ce19",
+              "target": "https://kbr.dev/noemesis/#mod-pruning-checks",
+              "sha256": "afbd8b1a2ed1107dc7f1307e087ce5f6dfa88f7f660081bfe9f0cf77684354b0",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2103,7 +2103,7 @@
       "id": "lem:OR-free-frontier-degree",
       "summary": "Replacing maximal OR products by formal variables leaves a MOD/negation frame of degree at most (p-1)^r when each path has at most r MOD gates; in characteristic two it is affine and separated-copy differences aggregate frontier product differences.",
       "assessment": "Working source-syntax observation, not a bound on how many original companions prove the exposed targets.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#frontier-exposed-requests)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#frontier-exposed-requests)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -2122,7 +2122,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#frontier-exposed-requests"
+          "https://kbr.dev/noemesis/#frontier-exposed-requests"
         ],
         "next_action": null
       },
@@ -2134,11 +2134,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "11f103f84fa6a50e71c298c605136fe5a6db322c9e02abf0623583fde9e8f941",
+          "claim_sha256": "187b9a130d0245cdfefcee374c9fe54bab7c52c6e364ea05c9831551adde9b96",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#frontier-exposed-requests",
+              "target": "https://kbr.dev/noemesis/#frontier-exposed-requests",
               "sha256": "a4b3114d84b7f0efd233b4c7a0efc0a30847cdf1728d753d6361e7f0137beaee",
               "normalization": "notebook-fragment-v1"
             },
@@ -2155,11 +2155,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "11f103f84fa6a50e71c298c605136fe5a6db322c9e02abf0623583fde9e8f941",
+          "claim_sha256": "187b9a130d0245cdfefcee374c9fe54bab7c52c6e364ea05c9831551adde9b96",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#frontier-exposed-requests",
+              "target": "https://kbr.dev/noemesis/#frontier-exposed-requests",
               "sha256": "a4b3114d84b7f0efd233b4c7a0efc0a30847cdf1728d753d6361e7f0137beaee",
               "normalization": "notebook-fragment-v1"
             },
@@ -2177,11 +2177,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "11f103f84fa6a50e71c298c605136fe5a6db322c9e02abf0623583fde9e8f941",
+          "claim_sha256": "187b9a130d0245cdfefcee374c9fe54bab7c52c6e364ea05c9831551adde9b96",
           "value_sha256": "c8e553e87cade2b675d1a9e6f873123dd22100516828ae868a1daecedc807f69",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#frontier-exposed-requests",
+              "target": "https://kbr.dev/noemesis/#frontier-exposed-requests",
               "sha256": "a4b3114d84b7f0efd233b4c7a0efc0a30847cdf1728d753d6361e7f0137beaee",
               "normalization": "notebook-fragment-v1"
             },
@@ -2198,11 +2198,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "11f103f84fa6a50e71c298c605136fe5a6db322c9e02abf0623583fde9e8f941",
-          "value_sha256": "c3d0d4dfdced7b2e62c01359fa81c9bbaa70889936029bb75ef55605166e319d",
+          "claim_sha256": "187b9a130d0245cdfefcee374c9fe54bab7c52c6e364ea05c9831551adde9b96",
+          "value_sha256": "0395bb1d1743794cc722d567e209026d7d6df00891875986dd1ed5568247ab60",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#frontier-exposed-requests",
+              "target": "https://kbr.dev/noemesis/#frontier-exposed-requests",
               "sha256": "a4b3114d84b7f0efd233b4c7a0efc0a30847cdf1728d753d6361e7f0137beaee",
               "normalization": "notebook-fragment-v1"
             },
@@ -2219,11 +2219,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "11f103f84fa6a50e71c298c605136fe5a6db322c9e02abf0623583fde9e8f941",
-          "value_sha256": "6a2e8f18bd4e90671b85df606724df1a54f69be8d3e5752ed9e53e2f20cece05",
+          "claim_sha256": "187b9a130d0245cdfefcee374c9fe54bab7c52c6e364ea05c9831551adde9b96",
+          "value_sha256": "af8c92a793836445723e1e466f0734184157cd433bd0807d3ecbfc64e6083033",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#frontier-exposed-requests",
+              "target": "https://kbr.dev/noemesis/#frontier-exposed-requests",
               "sha256": "a4b3114d84b7f0efd233b4c7a0efc0a30847cdf1728d753d6361e7f0137beaee",
               "normalization": "notebook-fragment-v1"
             },
@@ -2239,7 +2239,7 @@
       "id": "check:survivor-sharing-certificates",
       "summary": "Eight canonical survivor-quotient cases and eight private-root cases over p=2,3,5,7 at accuracies one and two check recursive inputs, products, companion/field images, multiplicity cancellation and nonconstant controls.",
       "assessment": "Finite exact fixtures distinguish sharing surviving subtrees from forbidden outer-only or different-formula merges; no general gapped-family quotient is asserted.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#share-checks)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#share-checks)",
       "mathematical_status": "finite_check",
       "formalization": {
         "status": "no_record",
@@ -2258,7 +2258,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#share-checks"
+          "https://kbr.dev/noemesis/#share-checks"
         ],
         "next_action": null
       },
@@ -2270,12 +2270,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "33801bf81cbc57479e395a7f0a6c9fa65f4e0e74ec49d92bc05bae3adfdce0be",
+          "claim_sha256": "fd43243b67b2dff7d5b44d8aecefb39bbe648d82b26969c38ba21549bc28cad4",
           "value_sha256": "a6ab08995eeffae38a89f21c4eea84fba50199999c564290d60fb80fb685556d",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#share-checks",
-              "sha256": "f8ac84d211ef25da91d39a278e6169caf963119755e8f14fd14de487c251f7e7",
+              "target": "https://kbr.dev/noemesis/#share-checks",
+              "sha256": "1a3431f344d5c7b2cd55c8339ef0c76a0e07720f5b7fb67979a6f6442c5437f1",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2291,12 +2291,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "33801bf81cbc57479e395a7f0a6c9fa65f4e0e74ec49d92bc05bae3adfdce0be",
+          "claim_sha256": "fd43243b67b2dff7d5b44d8aecefb39bbe648d82b26969c38ba21549bc28cad4",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#share-checks",
-              "sha256": "f8ac84d211ef25da91d39a278e6169caf963119755e8f14fd14de487c251f7e7",
+              "target": "https://kbr.dev/noemesis/#share-checks",
+              "sha256": "1a3431f344d5c7b2cd55c8339ef0c76a0e07720f5b7fb67979a6f6442c5437f1",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2313,12 +2313,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "33801bf81cbc57479e395a7f0a6c9fa65f4e0e74ec49d92bc05bae3adfdce0be",
+          "claim_sha256": "fd43243b67b2dff7d5b44d8aecefb39bbe648d82b26969c38ba21549bc28cad4",
           "value_sha256": "8ecd6a32272c72e8c2494d2d5cede9ed1515b6bf2da2f5a9b4f772b532cc33f5",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#share-checks",
-              "sha256": "f8ac84d211ef25da91d39a278e6169caf963119755e8f14fd14de487c251f7e7",
+              "target": "https://kbr.dev/noemesis/#share-checks",
+              "sha256": "1a3431f344d5c7b2cd55c8339ef0c76a0e07720f5b7fb67979a6f6442c5437f1",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2334,12 +2334,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "33801bf81cbc57479e395a7f0a6c9fa65f4e0e74ec49d92bc05bae3adfdce0be",
-          "value_sha256": "2407938aa7c17eb083ca84bd87550950ee6e038fa06ce73ad96dcd3f40868e60",
+          "claim_sha256": "fd43243b67b2dff7d5b44d8aecefb39bbe648d82b26969c38ba21549bc28cad4",
+          "value_sha256": "edcffc481f293037097663062400d4dfad43db77b8088de916e1e802323f50c1",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#share-checks",
-              "sha256": "f8ac84d211ef25da91d39a278e6169caf963119755e8f14fd14de487c251f7e7",
+              "target": "https://kbr.dev/noemesis/#share-checks",
+              "sha256": "1a3431f344d5c7b2cd55c8339ef0c76a0e07720f5b7fb67979a6f6442c5437f1",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2355,12 +2355,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "33801bf81cbc57479e395a7f0a6c9fa65f4e0e74ec49d92bc05bae3adfdce0be",
-          "value_sha256": "2f6688458b3dcf16bab5b2ae73b1630b6bf32fcb705aabd06e2dd67fa24a129b",
+          "claim_sha256": "fd43243b67b2dff7d5b44d8aecefb39bbe648d82b26969c38ba21549bc28cad4",
+          "value_sha256": "7982f55e958bddd94f1f05e7fbc49138cfa38ce87eae1055aac958fd62948099",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#share-checks",
-              "sha256": "f8ac84d211ef25da91d39a278e6169caf963119755e8f14fd14de487c251f7e7",
+              "target": "https://kbr.dev/noemesis/#share-checks",
+              "sha256": "1a3431f344d5c7b2cd55c8339ef0c76a0e07720f5b7fb67979a6f6442c5437f1",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2375,7 +2375,7 @@
       "id": "check:mixed-mode-pruning-certificates",
       "summary": "Twelve binary/ternary mixed-mode fixtures verify complete NS Booleanity and image certificates for retained, unit and base-zero arguments with two nested packed blocks.",
       "assessment": "Finite complete factored certificates and satisfiable countermodels; the row cases use only the indicated row equation, not an inconsistent PHP base.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#mixed-checks)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#mixed-checks)",
       "mathematical_status": "finite_check",
       "formalization": {
         "status": "no_record",
@@ -2394,7 +2394,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#mixed-checks"
+          "https://kbr.dev/noemesis/#mixed-checks"
         ],
         "next_action": null
       },
@@ -2406,12 +2406,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "dc449e0791754e19e92772d7f8cf09f1c7c39cb587cfe822323dc41801241a53",
+          "claim_sha256": "76c50cb3b798afe5cac3f7755a04e4e195d47cb7cdebb4df2b978fb54edd8fa5",
           "value_sha256": "a6ab08995eeffae38a89f21c4eea84fba50199999c564290d60fb80fb685556d",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-checks",
-              "sha256": "c3251facb0490463e886d054c4f8f69f69ec670a377a643e4c1732d4888db2f0",
+              "target": "https://kbr.dev/noemesis/#mixed-checks",
+              "sha256": "ae4119ef70e1cd91b6fb9d09cd74ee82de847375eca4744577af439b83ffc589",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2427,12 +2427,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "dc449e0791754e19e92772d7f8cf09f1c7c39cb587cfe822323dc41801241a53",
+          "claim_sha256": "76c50cb3b798afe5cac3f7755a04e4e195d47cb7cdebb4df2b978fb54edd8fa5",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-checks",
-              "sha256": "c3251facb0490463e886d054c4f8f69f69ec670a377a643e4c1732d4888db2f0",
+              "target": "https://kbr.dev/noemesis/#mixed-checks",
+              "sha256": "ae4119ef70e1cd91b6fb9d09cd74ee82de847375eca4744577af439b83ffc589",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2449,12 +2449,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "dc449e0791754e19e92772d7f8cf09f1c7c39cb587cfe822323dc41801241a53",
+          "claim_sha256": "76c50cb3b798afe5cac3f7755a04e4e195d47cb7cdebb4df2b978fb54edd8fa5",
           "value_sha256": "8ecd6a32272c72e8c2494d2d5cede9ed1515b6bf2da2f5a9b4f772b532cc33f5",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-checks",
-              "sha256": "c3251facb0490463e886d054c4f8f69f69ec670a377a643e4c1732d4888db2f0",
+              "target": "https://kbr.dev/noemesis/#mixed-checks",
+              "sha256": "ae4119ef70e1cd91b6fb9d09cd74ee82de847375eca4744577af439b83ffc589",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2470,12 +2470,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "dc449e0791754e19e92772d7f8cf09f1c7c39cb587cfe822323dc41801241a53",
-          "value_sha256": "9b3296a4f87714e4d586f968ef44a4600cf3a359a1407c95d3a99f8269e80586",
+          "claim_sha256": "76c50cb3b798afe5cac3f7755a04e4e195d47cb7cdebb4df2b978fb54edd8fa5",
+          "value_sha256": "698eb4d4c8d5f00ad3e5677f0855e5d2e02efc9db2f08d45a4427ceff5d72ed3",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-checks",
-              "sha256": "c3251facb0490463e886d054c4f8f69f69ec670a377a643e4c1732d4888db2f0",
+              "target": "https://kbr.dev/noemesis/#mixed-checks",
+              "sha256": "ae4119ef70e1cd91b6fb9d09cd74ee82de847375eca4744577af439b83ffc589",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2491,12 +2491,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "dc449e0791754e19e92772d7f8cf09f1c7c39cb587cfe822323dc41801241a53",
-          "value_sha256": "a37984a5423e02f7ac451c0834421c16c55b3c9ba98b13e86c2525a24adc14e4",
+          "claim_sha256": "76c50cb3b798afe5cac3f7755a04e4e195d47cb7cdebb4df2b978fb54edd8fa5",
+          "value_sha256": "fec5c7d6bd9a5451441a4967438df0044e75b8e5f5abe1ed3e7c27516ce2a42d",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-checks",
-              "sha256": "c3251facb0490463e886d054c4f8f69f69ec670a377a643e4c1732d4888db2f0",
+              "target": "https://kbr.dev/noemesis/#mixed-checks",
+              "sha256": "ae4119ef70e1cd91b6fb9d09cd74ee82de847375eca4744577af439b83ffc589",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2511,7 +2511,7 @@
       "id": "check:goal-MOD-replay-certificates",
       "summary": "Fourteen prime-field MOD goal-normalizer cases save complete source/replay PC traces, companion/field images, original degrees and corruption controls, including four independent earlier-copy cases.",
       "assessment": "Finite evidence over p=2,3,5; two selector fixtures explicitly use field-valued domains, and retained consumers use their actually specialized inputs.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#mod-goal-checks)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#mod-goal-checks)",
       "mathematical_status": "finite_check",
       "formalization": {
         "status": "no_record",
@@ -2530,7 +2530,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#mod-goal-checks"
+          "https://kbr.dev/noemesis/#mod-goal-checks"
         ],
         "next_action": null
       },
@@ -2542,12 +2542,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "f904357cfd2e4d4af188495b1513c5fdb0236b4ede5066f31a5f909b83bb9620",
+          "claim_sha256": "4cca6873b909f6fe10b03581d0cb7f47c3ded2f618ef359d0161e3301cade554",
           "value_sha256": "a6ab08995eeffae38a89f21c4eea84fba50199999c564290d60fb80fb685556d",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-goal-checks",
-              "sha256": "5e7ade73de3b63998063eac2bb9695f3a2a80b55e3c8bf45c79532ce6279ace4",
+              "target": "https://kbr.dev/noemesis/#mod-goal-checks",
+              "sha256": "5a31edd99f786fb32504a144df40d6a8edd3260fde03cff3b15711e62d8a2cb4",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2563,12 +2563,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "f904357cfd2e4d4af188495b1513c5fdb0236b4ede5066f31a5f909b83bb9620",
+          "claim_sha256": "4cca6873b909f6fe10b03581d0cb7f47c3ded2f618ef359d0161e3301cade554",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-goal-checks",
-              "sha256": "5e7ade73de3b63998063eac2bb9695f3a2a80b55e3c8bf45c79532ce6279ace4",
+              "target": "https://kbr.dev/noemesis/#mod-goal-checks",
+              "sha256": "5a31edd99f786fb32504a144df40d6a8edd3260fde03cff3b15711e62d8a2cb4",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2585,12 +2585,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "f904357cfd2e4d4af188495b1513c5fdb0236b4ede5066f31a5f909b83bb9620",
+          "claim_sha256": "4cca6873b909f6fe10b03581d0cb7f47c3ded2f618ef359d0161e3301cade554",
           "value_sha256": "812c94afb73446cb33dc9f0153df19597394ff4c8e449e8a19cf31f12bd380c9",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-goal-checks",
-              "sha256": "5e7ade73de3b63998063eac2bb9695f3a2a80b55e3c8bf45c79532ce6279ace4",
+              "target": "https://kbr.dev/noemesis/#mod-goal-checks",
+              "sha256": "5a31edd99f786fb32504a144df40d6a8edd3260fde03cff3b15711e62d8a2cb4",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2606,12 +2606,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "f904357cfd2e4d4af188495b1513c5fdb0236b4ede5066f31a5f909b83bb9620",
-          "value_sha256": "b3fbd633427b5fcb7c05a27aa29694940380c8529c4e97898b49fd474f6b90d6",
+          "claim_sha256": "4cca6873b909f6fe10b03581d0cb7f47c3ded2f618ef359d0161e3301cade554",
+          "value_sha256": "49cad7a2863bc258acd280a1322b37acc3d3da42257f891b2490d40964101b74",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-goal-checks",
-              "sha256": "5e7ade73de3b63998063eac2bb9695f3a2a80b55e3c8bf45c79532ce6279ace4",
+              "target": "https://kbr.dev/noemesis/#mod-goal-checks",
+              "sha256": "5a31edd99f786fb32504a144df40d6a8edd3260fde03cff3b15711e62d8a2cb4",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2627,12 +2627,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "f904357cfd2e4d4af188495b1513c5fdb0236b4ede5066f31a5f909b83bb9620",
-          "value_sha256": "a8c93b7a56aec5e507cd61ccbda11eaa821884cd014985bc577d1958c8d6c3e0",
+          "claim_sha256": "4cca6873b909f6fe10b03581d0cb7f47c3ded2f618ef359d0161e3301cade554",
+          "value_sha256": "f425693a37e19224ae8d54415d9ee276abbf4b6ed94b9266c550f4e3548c8f49",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mod-goal-checks",
-              "sha256": "5e7ade73de3b63998063eac2bb9695f3a2a80b55e3c8bf45c79532ce6279ace4",
+              "target": "https://kbr.dev/noemesis/#mod-goal-checks",
+              "sha256": "5a31edd99f786fb32504a144df40d6a8edd3260fde03cff3b15711e62d8a2cb4",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -2647,7 +2647,7 @@
       "id": "obs:balanced-elimination-retains-additive-cost",
       "summary": "Scheduling the existing one-block elimination transformations in a balanced tree still certifies total degree charge (p-1) times the sum of input-degree bounds, rather than their maximum.",
       "assessment": "Audit of the supplied sequential transformations; not a lower bound on optimal elimination or on a different joint argument.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#batching-attempt-composition)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#batching-attempt-composition)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -2666,7 +2666,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#batching-attempt-composition"
+          "https://kbr.dev/noemesis/#batching-attempt-composition"
         ],
         "next_action": null
       },
@@ -2678,11 +2678,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "b7433aa5174995fce64cdc8010fe37f74f781e8b06e6e97a6919a72da2243060",
+          "claim_sha256": "41870a61bc762f8a8e2e716240357040cf9f27d1f1c173394fa1fef8beab04d3",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-composition",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-composition",
               "sha256": "fd2dbf8f3c5478b99f8e8f974c528fd6f36c59e0fb4d730bc166124b66c45dff",
               "normalization": "notebook-fragment-v1"
             },
@@ -2699,11 +2699,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "b7433aa5174995fce64cdc8010fe37f74f781e8b06e6e97a6919a72da2243060",
+          "claim_sha256": "41870a61bc762f8a8e2e716240357040cf9f27d1f1c173394fa1fef8beab04d3",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-composition",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-composition",
               "sha256": "fd2dbf8f3c5478b99f8e8f974c528fd6f36c59e0fb4d730bc166124b66c45dff",
               "normalization": "notebook-fragment-v1"
             },
@@ -2721,11 +2721,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "b7433aa5174995fce64cdc8010fe37f74f781e8b06e6e97a6919a72da2243060",
+          "claim_sha256": "41870a61bc762f8a8e2e716240357040cf9f27d1f1c173394fa1fef8beab04d3",
           "value_sha256": "9feccec766291a0503c1885097227a7ebd8d8c2335dca08a1be9b0fe4b32f98a",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-composition",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-composition",
               "sha256": "fd2dbf8f3c5478b99f8e8f974c528fd6f36c59e0fb4d730bc166124b66c45dff",
               "normalization": "notebook-fragment-v1"
             },
@@ -2742,11 +2742,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "b7433aa5174995fce64cdc8010fe37f74f781e8b06e6e97a6919a72da2243060",
-          "value_sha256": "ea09ad758c82fef9f7b7597e6083a8c952b1f697571d709227f1fb34eaf074b2",
+          "claim_sha256": "41870a61bc762f8a8e2e716240357040cf9f27d1f1c173394fa1fef8beab04d3",
+          "value_sha256": "1da08859535e86d284dbb2bec72d67c119f80bc3cd96437e1526bf8e7a488f10",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-composition",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-composition",
               "sha256": "fd2dbf8f3c5478b99f8e8f974c528fd6f36c59e0fb4d730bc166124b66c45dff",
               "normalization": "notebook-fragment-v1"
             },
@@ -2763,11 +2763,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "b7433aa5174995fce64cdc8010fe37f74f781e8b06e6e97a6919a72da2243060",
+          "claim_sha256": "41870a61bc762f8a8e2e716240357040cf9f27d1f1c173394fa1fef8beab04d3",
           "value_sha256": "b1c338244582aa4e4143342afd9e2ce35813ed2ed1dca09f0f04b78ce6bb2757",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-composition",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-composition",
               "sha256": "fd2dbf8f3c5478b99f8e8f974c528fd6f36c59e0fb4d730bc166124b66c45dff",
               "normalization": "notebook-fragment-v1"
             },
@@ -2783,7 +2783,7 @@
       "id": "obs:unrelated-block-scalar-selector-obstruction",
       "summary": "Over independent Boolean x,y_1,...,y_t, the branch weight x cannot make all second-block companions xy_i product_u(1-sum_j beta_uj y_j) vanish for scalar beta when h<t; h=t has the coordinate construction.",
       "assessment": "Working satisfiable two-block control; excludes only that scalar simultaneous-image premise, not polynomial coefficients, extra old equations or proof-dependent elimination.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#batching-attempt-cross-block-control)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -2802,7 +2802,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control"
+          "https://kbr.dev/noemesis/#batching-attempt-cross-block-control"
         ],
         "next_action": null
       },
@@ -2814,11 +2814,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "2a7f4a8bc5c4121c6472c24eaa58de389f49b3fe3d22e46794f982ee7efecc6b",
+          "claim_sha256": "bb972ea89a9a72f4d774d22d2f3822e1ab7aded6dca23ee4a82c3ceb7c6cda77",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-cross-block-control",
               "sha256": "88103b7d58ad78781b16f6e0392afee54167f5c9dd504197139f55087e4ac1aa",
               "normalization": "notebook-fragment-v1"
             },
@@ -2835,11 +2835,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "2a7f4a8bc5c4121c6472c24eaa58de389f49b3fe3d22e46794f982ee7efecc6b",
+          "claim_sha256": "bb972ea89a9a72f4d774d22d2f3822e1ab7aded6dca23ee4a82c3ceb7c6cda77",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-cross-block-control",
               "sha256": "88103b7d58ad78781b16f6e0392afee54167f5c9dd504197139f55087e4ac1aa",
               "normalization": "notebook-fragment-v1"
             },
@@ -2857,11 +2857,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "2a7f4a8bc5c4121c6472c24eaa58de389f49b3fe3d22e46794f982ee7efecc6b",
+          "claim_sha256": "bb972ea89a9a72f4d774d22d2f3822e1ab7aded6dca23ee4a82c3ceb7c6cda77",
           "value_sha256": "81906d22ac0117b39baf550b6ed6fa874e5273fc5927977e0b571d33176efe63",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-cross-block-control",
               "sha256": "88103b7d58ad78781b16f6e0392afee54167f5c9dd504197139f55087e4ac1aa",
               "normalization": "notebook-fragment-v1"
             },
@@ -2878,11 +2878,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "2a7f4a8bc5c4121c6472c24eaa58de389f49b3fe3d22e46794f982ee7efecc6b",
-          "value_sha256": "2836848a77829a5c3ae4b516ac9aeb9932ea80fe77f28e11279e958d2f4554d4",
+          "claim_sha256": "bb972ea89a9a72f4d774d22d2f3822e1ab7aded6dca23ee4a82c3ceb7c6cda77",
+          "value_sha256": "e40386752c7a0a72a76f721b4f5329ba8a39c34c6a851497d09d2ddd3ca08bf2",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-cross-block-control",
               "sha256": "88103b7d58ad78781b16f6e0392afee54167f5c9dd504197139f55087e4ac1aa",
               "normalization": "notebook-fragment-v1"
             },
@@ -2899,11 +2899,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "2a7f4a8bc5c4121c6472c24eaa58de389f49b3fe3d22e46794f982ee7efecc6b",
-          "value_sha256": "2dfc6a7a7e0432085ce7842122a7b10e25fce5fa0ac24a6e8e80648391aa0c3a",
+          "claim_sha256": "bb972ea89a9a72f4d774d22d2f3822e1ab7aded6dca23ee4a82c3ceb7c6cda77",
+          "value_sha256": "66a097783eaf3ef0e724f746362ed5effbdf1ce7ed878726486e2233b87f5b26",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control",
+              "target": "https://kbr.dev/noemesis/#batching-attempt-cross-block-control",
               "sha256": "88103b7d58ad78781b16f6e0392afee54167f5c9dd504197139f55087e4ac1aa",
               "normalization": "notebook-fragment-v1"
             },
@@ -2919,7 +2919,7 @@
       "id": "lem:literal-star-cover-normalization",
       "summary": "A signed-cell-literal tuple whose support graph has a row/column vertex cover of k<=h admits a simultaneous constant/cell coefficient assignment over the functional residual PHP base with every companion image certified through 2k+1<=2h+1.",
       "assessment": "Working reusable construction using Booleanity and exclusions within each covering star; coefficient-field images cost at most p and all-zero/constant-one cases are explicit.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#literal-star-cover-normalizers)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -2938,7 +2938,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers"
+          "https://kbr.dev/noemesis/#literal-star-cover-normalizers"
         ],
         "next_action": null
       },
@@ -2950,11 +2950,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "3272cd01f5bbf9448fbd7470afd81de8afc10bd00652b3d26766442e7e6b4ef4",
+          "claim_sha256": "fed8f53c7fb3954281ae7f22c72ff5e984569258cc27d177d0c487bcd9f01470",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers",
+              "target": "https://kbr.dev/noemesis/#literal-star-cover-normalizers",
               "sha256": "14fdf03a23536447468f279cbb5ebb52a863424284730c734182e5cf83a08f83",
               "normalization": "notebook-fragment-v1"
             },
@@ -2971,11 +2971,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "3272cd01f5bbf9448fbd7470afd81de8afc10bd00652b3d26766442e7e6b4ef4",
+          "claim_sha256": "fed8f53c7fb3954281ae7f22c72ff5e984569258cc27d177d0c487bcd9f01470",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers",
+              "target": "https://kbr.dev/noemesis/#literal-star-cover-normalizers",
               "sha256": "14fdf03a23536447468f279cbb5ebb52a863424284730c734182e5cf83a08f83",
               "normalization": "notebook-fragment-v1"
             },
@@ -2993,11 +2993,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "3272cd01f5bbf9448fbd7470afd81de8afc10bd00652b3d26766442e7e6b4ef4",
+          "claim_sha256": "fed8f53c7fb3954281ae7f22c72ff5e984569258cc27d177d0c487bcd9f01470",
           "value_sha256": "4f78c9c40cc7c1e7dc97d3146c91a0467be96920cb77766d830da9a1a1d8556a",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers",
+              "target": "https://kbr.dev/noemesis/#literal-star-cover-normalizers",
               "sha256": "14fdf03a23536447468f279cbb5ebb52a863424284730c734182e5cf83a08f83",
               "normalization": "notebook-fragment-v1"
             },
@@ -3014,11 +3014,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "3272cd01f5bbf9448fbd7470afd81de8afc10bd00652b3d26766442e7e6b4ef4",
-          "value_sha256": "0d060ba6e3bfb9edff7caef0abbe03daae2356e334b61e94e7ace2d005d5a547",
+          "claim_sha256": "fed8f53c7fb3954281ae7f22c72ff5e984569258cc27d177d0c487bcd9f01470",
+          "value_sha256": "92fd29a926d802cd25d84855f94802f9ca1a7673b8eb66c44ba3e962d05c47c6",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers",
+              "target": "https://kbr.dev/noemesis/#literal-star-cover-normalizers",
               "sha256": "14fdf03a23536447468f279cbb5ebb52a863424284730c734182e5cf83a08f83",
               "normalization": "notebook-fragment-v1"
             },
@@ -3035,11 +3035,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "3272cd01f5bbf9448fbd7470afd81de8afc10bd00652b3d26766442e7e6b4ef4",
-          "value_sha256": "c3ceef2ac4d22ecc0515e98f339492585c73a0daab63eb64167db634636f62de",
+          "claim_sha256": "fed8f53c7fb3954281ae7f22c72ff5e984569258cc27d177d0c487bcd9f01470",
+          "value_sha256": "c0e86c1440255f4631fa5b871e05ac70d1a4cb1c7a4dad2daa6acb52ce4bdfbe",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers",
+              "target": "https://kbr.dev/noemesis/#literal-star-cover-normalizers",
               "sha256": "14fdf03a23536447468f279cbb5ebb52a863424284730c734182e5cf83a08f83",
               "normalization": "notebook-fragment-v1"
             },
@@ -3055,7 +3055,7 @@
       "id": "lem:random-affine-product-sampler-bias",
       "summary": "For a nonzero linear functional on degree-at-most-t polynomials over F_p, one product of t independent uniform affine forms has nontrivial additive-character average in [0,1-(1-1/p)^(t-1)]; summing L independent products gives error at most exp(-L(1-1/p)^(t-1)).",
       "assessment": "Working elementary tensor-conditioning argument for t>=1; achieving error epsilon uses L>= (1-1/p)^(1-t) log(1/epsilon) and circuit cost O(vtL), exponential in t.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#product-sampler-preliminary-bound)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#product-sampler-preliminary-bound)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -3073,7 +3073,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#product-sampler-preliminary-bound"
+          "https://kbr.dev/noemesis/#product-sampler-preliminary-bound"
         ],
         "next_action": null
       },
@@ -3085,11 +3085,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "630fc5bac1955d034121eb63946f3b93c185e17361dc739f6afaa2d7a82f0890",
+          "claim_sha256": "6653af49766aeba0974517181139a0634243914e06acdb803b2e4ec29e16a453",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#product-sampler-preliminary-bound",
+              "target": "https://kbr.dev/noemesis/#product-sampler-preliminary-bound",
               "sha256": "42b4182a2688466ca720a7f5ed5f209f48db5528c56e94d5f61d0ba5d3d45216",
               "normalization": "notebook-fragment-v1"
             },
@@ -3106,11 +3106,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "630fc5bac1955d034121eb63946f3b93c185e17361dc739f6afaa2d7a82f0890",
+          "claim_sha256": "6653af49766aeba0974517181139a0634243914e06acdb803b2e4ec29e16a453",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#product-sampler-preliminary-bound",
+              "target": "https://kbr.dev/noemesis/#product-sampler-preliminary-bound",
               "sha256": "42b4182a2688466ca720a7f5ed5f209f48db5528c56e94d5f61d0ba5d3d45216",
               "normalization": "notebook-fragment-v1"
             },
@@ -3128,11 +3128,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "630fc5bac1955d034121eb63946f3b93c185e17361dc739f6afaa2d7a82f0890",
+          "claim_sha256": "6653af49766aeba0974517181139a0634243914e06acdb803b2e4ec29e16a453",
           "value_sha256": "9c4002d78a41f03e98eb1471f3335316f0218a2a09e90efa5381919abf5892e2",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#product-sampler-preliminary-bound",
+              "target": "https://kbr.dev/noemesis/#product-sampler-preliminary-bound",
               "sha256": "42b4182a2688466ca720a7f5ed5f209f48db5528c56e94d5f61d0ba5d3d45216",
               "normalization": "notebook-fragment-v1"
             },
@@ -3149,11 +3149,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "630fc5bac1955d034121eb63946f3b93c185e17361dc739f6afaa2d7a82f0890",
-          "value_sha256": "fa0fa7092ce0a5ad60f5d77af50adbf95f3a5c8e8698c3c95e183cca93fa33bf",
+          "claim_sha256": "6653af49766aeba0974517181139a0634243914e06acdb803b2e4ec29e16a453",
+          "value_sha256": "707c099e6c73fb073ff958141f0db68f276ec663662ab1b3ede2e88c4897ffd9",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#product-sampler-preliminary-bound",
+              "target": "https://kbr.dev/noemesis/#product-sampler-preliminary-bound",
               "sha256": "42b4182a2688466ca720a7f5ed5f209f48db5528c56e94d5f61d0ba5d3d45216",
               "normalization": "notebook-fragment-v1"
             },
@@ -3170,11 +3170,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "630fc5bac1955d034121eb63946f3b93c185e17361dc739f6afaa2d7a82f0890",
+          "claim_sha256": "6653af49766aeba0974517181139a0634243914e06acdb803b2e4ec29e16a453",
           "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#product-sampler-preliminary-bound",
+              "target": "https://kbr.dev/noemesis/#product-sampler-preliminary-bound",
               "sha256": "42b4182a2688466ca720a7f5ed5f209f48db5528c56e94d5f61d0ba5d3d45216",
               "normalization": "notebook-fragment-v1"
             },
@@ -3190,7 +3190,7 @@
       "id": "obs:sparse-collision-residual-profile-barrier",
       "summary": "If all collision residuals of a source profile package involve q<=n pigeon rows, a matching restriction killing those residuals leaves a Boolean-domain-valid package on v-q ell bits; for q=o(n) the restricted approximate-majority obstruction remains linear.",
       "assessment": "Recorded scoped obstruction to sparse-support repair; the actual compact source boundary already uses all pigeon pairs, so this does not exclude full PHP-relative profiles.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -3209,7 +3209,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts"
+          "https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts"
         ],
         "next_action": null
       },
@@ -3221,11 +3221,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "466fa6c8e164a68f752766fd28e711957985e037fff9e87aac5f475525ea7994",
+          "claim_sha256": "7fd18516d4988a9079d7639e05d449c23c048d8f43db402223d0822824bf6630",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts",
+              "target": "https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts",
               "sha256": "20f694e7121e4811113b0f1a423cbcba58176d8bdfb7730d121feb9e7d13666d",
               "normalization": "notebook-fragment-v1"
             },
@@ -3242,11 +3242,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "466fa6c8e164a68f752766fd28e711957985e037fff9e87aac5f475525ea7994",
+          "claim_sha256": "7fd18516d4988a9079d7639e05d449c23c048d8f43db402223d0822824bf6630",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts",
+              "target": "https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts",
               "sha256": "20f694e7121e4811113b0f1a423cbcba58176d8bdfb7730d121feb9e7d13666d",
               "normalization": "notebook-fragment-v1"
             },
@@ -3264,11 +3264,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "466fa6c8e164a68f752766fd28e711957985e037fff9e87aac5f475525ea7994",
+          "claim_sha256": "7fd18516d4988a9079d7639e05d449c23c048d8f43db402223d0822824bf6630",
           "value_sha256": "f23309e01fca53e478b93d3c44b057549f88dca502d5da966416d7450c898223",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts",
+              "target": "https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts",
               "sha256": "20f694e7121e4811113b0f1a423cbcba58176d8bdfb7730d121feb9e7d13666d",
               "normalization": "notebook-fragment-v1"
             },
@@ -3285,11 +3285,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "466fa6c8e164a68f752766fd28e711957985e037fff9e87aac5f475525ea7994",
-          "value_sha256": "902a881567924d6b65747a7f0516221161b792669d119e440d9b08d0981f9683",
+          "claim_sha256": "7fd18516d4988a9079d7639e05d449c23c048d8f43db402223d0822824bf6630",
+          "value_sha256": "c2bb1f0220c118fd2b66218819fe662815a35d23ec065d700115bdc57377b946",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts",
+              "target": "https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts",
               "sha256": "20f694e7121e4811113b0f1a423cbcba58176d8bdfb7730d121feb9e7d13666d",
               "normalization": "notebook-fragment-v1"
             },
@@ -3306,11 +3306,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "466fa6c8e164a68f752766fd28e711957985e037fff9e87aac5f475525ea7994",
-          "value_sha256": "d9e56358d036ff16d19a1e75762f34b6856c9881866f49c816eb7cfc49e8ff6d",
+          "claim_sha256": "7fd18516d4988a9079d7639e05d449c23c048d8f43db402223d0822824bf6630",
+          "value_sha256": "30e21e057af99edfb9ae45f7d4236abb965fb5f6803549d93abb99c9baea5878",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts",
+              "target": "https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts",
               "sha256": "20f694e7121e4811113b0f1a423cbcba58176d8bdfb7730d121feb9e7d13666d",
               "normalization": "notebook-fragment-v1"
             },
@@ -3326,7 +3326,7 @@
       "id": "check:level-one-conservativity-recorded-cases",
       "summary": "Twenty recorded rank-three/four fresh-helper tests over Boolean level-one bases showed no new existing-variable consequence in their tested degree windows, preserving the whole-product interface.",
       "assessment": "Finite exact evidence only; it supports but does not prove conj:level-one-fresh-block-conservativity, and does not settle higher-level bases.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#level-one-conservativity-checks)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#level-one-conservativity-checks)",
       "mathematical_status": "finite_check",
       "formalization": {
         "status": "no_record",
@@ -3345,7 +3345,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks"
+          "https://kbr.dev/noemesis/#level-one-conservativity-checks"
         ],
         "next_action": null
       },
@@ -3357,11 +3357,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "6fff8ca31e4f37821e9de482210385f870509ab975e68df7c8d7d48111d88e7d",
+          "claim_sha256": "a711658cb7616b5ba9e05c53f1f29a8d7f57caab53d9cbd83dd4e5eecde34021",
           "value_sha256": "a6ab08995eeffae38a89f21c4eea84fba50199999c564290d60fb80fb685556d",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
+              "target": "https://kbr.dev/noemesis/#level-one-conservativity-checks",
               "sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038",
               "normalization": "notebook-fragment-v1"
             },
@@ -3378,11 +3378,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "6fff8ca31e4f37821e9de482210385f870509ab975e68df7c8d7d48111d88e7d",
+          "claim_sha256": "a711658cb7616b5ba9e05c53f1f29a8d7f57caab53d9cbd83dd4e5eecde34021",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
+              "target": "https://kbr.dev/noemesis/#level-one-conservativity-checks",
               "sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038",
               "normalization": "notebook-fragment-v1"
             },
@@ -3400,11 +3400,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "6fff8ca31e4f37821e9de482210385f870509ab975e68df7c8d7d48111d88e7d",
+          "claim_sha256": "a711658cb7616b5ba9e05c53f1f29a8d7f57caab53d9cbd83dd4e5eecde34021",
           "value_sha256": "bcf89e324ed665540a3cda5b230839f4ce076912f960cae3adb01d25f2dc48d6",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
+              "target": "https://kbr.dev/noemesis/#level-one-conservativity-checks",
               "sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038",
               "normalization": "notebook-fragment-v1"
             },
@@ -3421,11 +3421,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "6fff8ca31e4f37821e9de482210385f870509ab975e68df7c8d7d48111d88e7d",
-          "value_sha256": "28c984ff54dc3a8bdb3b5ec378b4ac823c9811916fb8abfd9a1c76118b218dc5",
+          "claim_sha256": "a711658cb7616b5ba9e05c53f1f29a8d7f57caab53d9cbd83dd4e5eecde34021",
+          "value_sha256": "b3bd39d0d2f87e452b177df7fce2eb4893144e13baf4183e1b49c0efd4d82461",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
+              "target": "https://kbr.dev/noemesis/#level-one-conservativity-checks",
               "sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038",
               "normalization": "notebook-fragment-v1"
             },
@@ -3442,11 +3442,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "6fff8ca31e4f37821e9de482210385f870509ab975e68df7c8d7d48111d88e7d",
-          "value_sha256": "0de0b50052c12ffb6bf01e9bc6bd64d5aec59a6527a614ede4197a4526374438",
+          "claim_sha256": "a711658cb7616b5ba9e05c53f1f29a8d7f57caab53d9cbd83dd4e5eecde34021",
+          "value_sha256": "437583169a134be5905c1de19718eb58e81b4b4e156071072a2962a38a25129a",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
+              "target": "https://kbr.dev/noemesis/#level-one-conservativity-checks",
               "sha256": "5de2351df7ec78d53e4d81db9fb7eca53a7ec5cc7466f319dd0e8a30bf827038",
               "normalization": "notebook-fragment-v1"
             },
@@ -3462,7 +3462,7 @@
       "id": "ex:matched-first-occupant-reader-control",
       "summary": "The family F^(j)=OR_x OR_i ([i pinned to x] AND tail p_x on row j) can have large alive unmatched matching when j is residual, but matched outside-flat classes prevent treating that fact alone as a counterexample to the preferred tree.",
       "assessment": "Recorded analytic failed-counterexample control, with a rank argument for the specified prefix survivor-set variant; not a universal mixed-reader switching proof.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#occupant-counterexample-fails)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#occupant-counterexample-fails)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -3480,7 +3480,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails"
+          "https://kbr.dev/noemesis/#occupant-counterexample-fails"
         ],
         "next_action": null
       },
@@ -3492,11 +3492,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "6b45a99bb3bf2019cb4428d7036613787407a98c0fd1efab090a5d3309c63238",
+          "claim_sha256": "9df5297307dd1808bd8a6b84879b4c027606b4425a1768d8bab27e978cf35f94",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails",
+              "target": "https://kbr.dev/noemesis/#occupant-counterexample-fails",
               "sha256": "50dbfd90cde426f395166ad82355b4054509b82c18ad3b07d2c652be49f9d7b1",
               "normalization": "notebook-fragment-v1"
             },
@@ -3513,11 +3513,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "6b45a99bb3bf2019cb4428d7036613787407a98c0fd1efab090a5d3309c63238",
+          "claim_sha256": "9df5297307dd1808bd8a6b84879b4c027606b4425a1768d8bab27e978cf35f94",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails",
+              "target": "https://kbr.dev/noemesis/#occupant-counterexample-fails",
               "sha256": "50dbfd90cde426f395166ad82355b4054509b82c18ad3b07d2c652be49f9d7b1",
               "normalization": "notebook-fragment-v1"
             },
@@ -3535,11 +3535,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "6b45a99bb3bf2019cb4428d7036613787407a98c0fd1efab090a5d3309c63238",
+          "claim_sha256": "9df5297307dd1808bd8a6b84879b4c027606b4425a1768d8bab27e978cf35f94",
           "value_sha256": "aa9b7535ea6614e47a6e3ca2a3713121fa78246eb938f4bc50c3b4f51e39f93a",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails",
+              "target": "https://kbr.dev/noemesis/#occupant-counterexample-fails",
               "sha256": "50dbfd90cde426f395166ad82355b4054509b82c18ad3b07d2c652be49f9d7b1",
               "normalization": "notebook-fragment-v1"
             },
@@ -3556,11 +3556,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "6b45a99bb3bf2019cb4428d7036613787407a98c0fd1efab090a5d3309c63238",
-          "value_sha256": "eecf7789e21f2e989797ff677de5f027d9480ff83b5253b44b574d30da1958bb",
+          "claim_sha256": "9df5297307dd1808bd8a6b84879b4c027606b4425a1768d8bab27e978cf35f94",
+          "value_sha256": "82cbfd9717a572b81abb61f170698fbea89e5e9ece0d1fb6873b8a4f4414ec5c",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails",
+              "target": "https://kbr.dev/noemesis/#occupant-counterexample-fails",
               "sha256": "50dbfd90cde426f395166ad82355b4054509b82c18ad3b07d2c652be49f9d7b1",
               "normalization": "notebook-fragment-v1"
             },
@@ -3577,11 +3577,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "6b45a99bb3bf2019cb4428d7036613787407a98c0fd1efab090a5d3309c63238",
-          "value_sha256": "98f06ff0a264e8157f65545ed37510f8665046a022d13c8b0842fbf2cf6fa8a1",
+          "claim_sha256": "9df5297307dd1808bd8a6b84879b4c027606b4425a1768d8bab27e978cf35f94",
+          "value_sha256": "e97a472b8ef4ea7570401d28b413ed243e561ada082351da062ba8e1ba8b7342",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails",
+              "target": "https://kbr.dev/noemesis/#occupant-counterexample-fails",
               "sha256": "50dbfd90cde426f395166ad82355b4054509b82c18ad3b07d2c652be49f9d7b1",
               "normalization": "notebook-fragment-v1"
             },
@@ -3597,7 +3597,7 @@
       "id": "obs:light-answer-enumeration-budget-gap",
       "summary": "For the recorded mixed-reader approach, enumerating O(k+c) light answers has about n^(k+c+o(k)) possibilities, while the available one-survivor-set flat-rank tail decays only as (N^2/n)^(log2 k+1); that naive union bound does not close the heavy-query obligation.",
       "assessment": "Recorded strategy-specific budget obstruction, not impossibility of correlated charging or the general switching statement; later recording-rule corrections remain separate.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#mixed-obligation-sharpened)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -3616,7 +3616,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened"
+          "https://kbr.dev/noemesis/#mixed-obligation-sharpened"
         ],
         "next_action": null
       },
@@ -3628,11 +3628,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "4b6cba3d173e3415b30ed08735099b5952d702014ca8b73ce8d46bdad8d73933",
+          "claim_sha256": "35020e60306b9a25bfec662929b8d882de127c447cc5218a67d36cf454db1440",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened",
+              "target": "https://kbr.dev/noemesis/#mixed-obligation-sharpened",
               "sha256": "e4cad40f560c731721fca4aff63cde1309866b3e45d91e9fb81862dcfbcff10f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3649,11 +3649,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "4b6cba3d173e3415b30ed08735099b5952d702014ca8b73ce8d46bdad8d73933",
+          "claim_sha256": "35020e60306b9a25bfec662929b8d882de127c447cc5218a67d36cf454db1440",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened",
+              "target": "https://kbr.dev/noemesis/#mixed-obligation-sharpened",
               "sha256": "e4cad40f560c731721fca4aff63cde1309866b3e45d91e9fb81862dcfbcff10f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3671,11 +3671,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "4b6cba3d173e3415b30ed08735099b5952d702014ca8b73ce8d46bdad8d73933",
+          "claim_sha256": "35020e60306b9a25bfec662929b8d882de127c447cc5218a67d36cf454db1440",
           "value_sha256": "57ccd9a5977c13cd33ac8eae820605986f755bde37fcf40fda304bc120272356",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened",
+              "target": "https://kbr.dev/noemesis/#mixed-obligation-sharpened",
               "sha256": "e4cad40f560c731721fca4aff63cde1309866b3e45d91e9fb81862dcfbcff10f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3692,11 +3692,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "4b6cba3d173e3415b30ed08735099b5952d702014ca8b73ce8d46bdad8d73933",
-          "value_sha256": "18004d254913750e1a4bba435cec4c97f465ffa47f7c2f67639560fbd66197d5",
+          "claim_sha256": "35020e60306b9a25bfec662929b8d882de127c447cc5218a67d36cf454db1440",
+          "value_sha256": "32d7ee8c2a5acb7eb180be3471ad000c02c1ce81518a9c50cb0ea245421e557e",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened",
+              "target": "https://kbr.dev/noemesis/#mixed-obligation-sharpened",
               "sha256": "e4cad40f560c731721fca4aff63cde1309866b3e45d91e9fb81862dcfbcff10f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3713,11 +3713,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "4b6cba3d173e3415b30ed08735099b5952d702014ca8b73ce8d46bdad8d73933",
-          "value_sha256": "8bf81e3d834f15a9c8e6cd4d4466a3cb18ad1bdc383c9b3822e81eacd841cf61",
+          "claim_sha256": "35020e60306b9a25bfec662929b8d882de127c447cc5218a67d36cf454db1440",
+          "value_sha256": "5873a7f5818adfa92120ee1db1c53c5f99dbb5bde65f6c72e5c166b2621cc50e",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened",
+              "target": "https://kbr.dev/noemesis/#mixed-obligation-sharpened",
               "sha256": "e4cad40f560c731721fca4aff63cde1309866b3e45d91e9fb81862dcfbcff10f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3733,7 +3733,7 @@
       "id": "obs:tail-exposure-determines-flat",
       "summary": "In the compact random-flat restriction, revealing all tail-row assignments may reveal the entire outside-label image and hence determine Q, so conditioning on all tails cannot retain the unconditional random-flat rank estimate.",
       "assessment": "Deterministic conditioning obstruction for readers whose tails may include every row; does not refute limited/path-dependent exposure, and supplies no new probability bound.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#exposure-obstacle)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#exposure-obstacle)",
       "mathematical_status": "working_proof",
       "formalization": {
         "status": "no_record",
@@ -3751,7 +3751,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#exposure-obstacle"
+          "https://kbr.dev/noemesis/#exposure-obstacle"
         ],
         "next_action": null
       },
@@ -3763,11 +3763,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "a235d30d4b153ec7651801ce1c85e91933f16560c411a45403a235d1de484952",
+          "claim_sha256": "76c06f73d1d5d41585b1a69b431b758c93a919fce7e7ccabf9b7c9d0911d018a",
           "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#exposure-obstacle",
+              "target": "https://kbr.dev/noemesis/#exposure-obstacle",
               "sha256": "bc09e23887a1c245da74c2a4b60836005e88c08b8a1515e35ae81414c1fc1cae",
               "normalization": "notebook-fragment-v1"
             },
@@ -3784,11 +3784,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "a235d30d4b153ec7651801ce1c85e91933f16560c411a45403a235d1de484952",
+          "claim_sha256": "76c06f73d1d5d41585b1a69b431b758c93a919fce7e7ccabf9b7c9d0911d018a",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#exposure-obstacle",
+              "target": "https://kbr.dev/noemesis/#exposure-obstacle",
               "sha256": "bc09e23887a1c245da74c2a4b60836005e88c08b8a1515e35ae81414c1fc1cae",
               "normalization": "notebook-fragment-v1"
             },
@@ -3806,11 +3806,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "a235d30d4b153ec7651801ce1c85e91933f16560c411a45403a235d1de484952",
+          "claim_sha256": "76c06f73d1d5d41585b1a69b431b758c93a919fce7e7ccabf9b7c9d0911d018a",
           "value_sha256": "aa9b7535ea6614e47a6e3ca2a3713121fa78246eb938f4bc50c3b4f51e39f93a",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#exposure-obstacle",
+              "target": "https://kbr.dev/noemesis/#exposure-obstacle",
               "sha256": "bc09e23887a1c245da74c2a4b60836005e88c08b8a1515e35ae81414c1fc1cae",
               "normalization": "notebook-fragment-v1"
             },
@@ -3827,11 +3827,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "a235d30d4b153ec7651801ce1c85e91933f16560c411a45403a235d1de484952",
-          "value_sha256": "635cf2eca5830f5d557a9c3527405c6711ee088bf39487708de268171dad9962",
+          "claim_sha256": "76c06f73d1d5d41585b1a69b431b758c93a919fce7e7ccabf9b7c9d0911d018a",
+          "value_sha256": "2777e913e76054dc6141659ac3040d3c4843b128a96ce73fe2398ad188035f4f",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#exposure-obstacle",
+              "target": "https://kbr.dev/noemesis/#exposure-obstacle",
               "sha256": "bc09e23887a1c245da74c2a4b60836005e88c08b8a1515e35ae81414c1fc1cae",
               "normalization": "notebook-fragment-v1"
             },
@@ -3848,11 +3848,11 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "a235d30d4b153ec7651801ce1c85e91933f16560c411a45403a235d1de484952",
-          "value_sha256": "9ba9fbe8d2c0c4095efa9580a89026cdb76d29cb48869550a9fe3962acc8be85",
+          "claim_sha256": "76c06f73d1d5d41585b1a69b431b758c93a919fce7e7ccabf9b7c9d0911d018a",
+          "value_sha256": "f913c257a4e3c7198783050fe8da699416bf4be26e2f0f25b55d1914b8abd8c7",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#exposure-obstacle",
+              "target": "https://kbr.dev/noemesis/#exposure-obstacle",
               "sha256": "bc09e23887a1c245da74c2a4b60836005e88c08b8a1515e35ae81414c1fc1cae",
               "normalization": "notebook-fragment-v1"
             },
@@ -3868,7 +3868,7 @@
       "id": "lem:many-out-rows-satisfaction",
       "summary": "For full single-row classes with light width w, the recorded out-loading estimate would give Pr[no term satisfied | Q]<=exp(-|J_out(Q)| 2^(-w)/3), hence threshold 3(c+1)2^w ln n for failure probability at most n^(-c-1).",
       "assessment": "Conditional on lem:out-loading-satisfaction in the stated n,N,w regime. The generic permutation negative-association proof premise has been refuted in the coordinator audit; no independent proof or counterexample to this structured conclusion is asserted here.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#many-out-rows-lemma)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#many-out-rows-lemma)",
       "mathematical_status": "conditional",
       "formalization": {
         "status": "no_record",
@@ -3886,7 +3886,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#many-out-rows-lemma"
+          "https://kbr.dev/noemesis/#many-out-rows-lemma"
         ],
         "next_action": null
       },
@@ -3902,7 +3902,7 @@
           "value_sha256": "c1e2aa5c07548e5df4c6ae909941b717e3bc08e407168cba2d01c9d2f9dde7a6",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#many-out-rows-lemma",
+              "target": "https://kbr.dev/noemesis/#many-out-rows-lemma",
               "sha256": "93e7aa3e69c01a88c4cdc3a17de2dca0e2a74042a0da9e0726225cc5a06e469f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3911,7 +3911,7 @@
               "sha256": "2ee72141d7a2700fe1b87718be708e43c2e8a2156e0ffda470cc47ea0d1a7333"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-19-permutation-probability-audit",
+              "target": "https://kbr.dev/noemesis/#entry-2026-09-19-permutation-probability-audit",
               "sha256": "69b037ee993b91cb2eacfb4d5e48f6081aa2b212b5cf56800cac4d2ecf0e4817",
               "normalization": "notebook-article-v1"
             }
@@ -3928,7 +3928,7 @@
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#many-out-rows-lemma",
+              "target": "https://kbr.dev/noemesis/#many-out-rows-lemma",
               "sha256": "93e7aa3e69c01a88c4cdc3a17de2dca0e2a74042a0da9e0726225cc5a06e469f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3937,7 +3937,7 @@
               "sha256": "2ee72141d7a2700fe1b87718be708e43c2e8a2156e0ffda470cc47ea0d1a7333"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-19-permutation-probability-audit",
+              "target": "https://kbr.dev/noemesis/#entry-2026-09-19-permutation-probability-audit",
               "sha256": "69b037ee993b91cb2eacfb4d5e48f6081aa2b212b5cf56800cac4d2ecf0e4817",
               "normalization": "notebook-article-v1"
             }
@@ -3955,7 +3955,7 @@
           "value_sha256": "7bfa117025dc25ca253f4e90b43084656a32fe2b32b5816fcf1c43c23800268e",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#many-out-rows-lemma",
+              "target": "https://kbr.dev/noemesis/#many-out-rows-lemma",
               "sha256": "93e7aa3e69c01a88c4cdc3a17de2dca0e2a74042a0da9e0726225cc5a06e469f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3964,7 +3964,7 @@
               "sha256": "2ee72141d7a2700fe1b87718be708e43c2e8a2156e0ffda470cc47ea0d1a7333"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-19-permutation-probability-audit",
+              "target": "https://kbr.dev/noemesis/#entry-2026-09-19-permutation-probability-audit",
               "sha256": "69b037ee993b91cb2eacfb4d5e48f6081aa2b212b5cf56800cac4d2ecf0e4817",
               "normalization": "notebook-article-v1"
             }
@@ -3981,7 +3981,7 @@
           "value_sha256": "4a475d4121fb466fbd212af3ca7eca84543e1627317be5da42d0afab8637cfe3",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#many-out-rows-lemma",
+              "target": "https://kbr.dev/noemesis/#many-out-rows-lemma",
               "sha256": "93e7aa3e69c01a88c4cdc3a17de2dca0e2a74042a0da9e0726225cc5a06e469f",
               "normalization": "notebook-fragment-v1"
             },
@@ -3990,7 +3990,7 @@
               "sha256": "2ee72141d7a2700fe1b87718be708e43c2e8a2156e0ffda470cc47ea0d1a7333"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-19-permutation-probability-audit",
+              "target": "https://kbr.dev/noemesis/#entry-2026-09-19-permutation-probability-audit",
               "sha256": "69b037ee993b91cb2eacfb4d5e48f6081aa2b212b5cf56800cac4d2ecf0e4817",
               "normalization": "notebook-article-v1"
             }
@@ -4007,7 +4007,7 @@
           "value_sha256": "ab6121bde48050289b7bef862b613050cbd1e3df4fafac17719fbb4fbca54b19",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#many-out-rows-lemma",
+              "target": "https://kbr.dev/noemesis/#many-out-rows-lemma",
               "sha256": "93e7aa3e69c01a88c4cdc3a17de2dca0e2a74042a0da9e0726225cc5a06e469f",
               "normalization": "notebook-fragment-v1"
             },
@@ -4016,7 +4016,7 @@
               "sha256": "2ee72141d7a2700fe1b87718be708e43c2e8a2156e0ffda470cc47ea0d1a7333"
             },
             {
-              "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-19-permutation-probability-audit",
+              "target": "https://kbr.dev/noemesis/#entry-2026-09-19-permutation-probability-audit",
               "sha256": "69b037ee993b91cb2eacfb4d5e48f6081aa2b212b5cf56800cac4d2ecf0e4817",
               "normalization": "notebook-article-v1"
             }
@@ -4028,7 +4028,7 @@
       "id": "check:two-role-compact-encoding-controls",
       "summary": "Recorded compact pair-space two-role decoder runs test the own-row and filling-row pin exclusions, with complete rich-bad-pair checks and a nonvacuous outside-pin control for the wrong code rule.",
       "assessment": "Finite saved decoder evidence only; does not verify asymptotic satisfaction/negative-association bounds or establish the full switching theorem independently.",
-      "record": "[Historical statement and evidence](https://kbr.is-a.dev/math-research/#two-role-compact-tool)",
+      "record": "[Historical statement and evidence](https://kbr.dev/noemesis/#two-role-compact-tool)",
       "mathematical_status": "finite_check",
       "formalization": {
         "status": "no_record",
@@ -4046,7 +4046,7 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/#two-role-compact-tool"
+          "https://kbr.dev/noemesis/#two-role-compact-tool"
         ],
         "next_action": null
       },
@@ -4058,12 +4058,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Historical source scope reviewed; no strengthening beyond its stated hypotheses or finite evidence.",
           "next_action": null,
-          "claim_sha256": "57a5e8f9983e9f8e54c333131ea8727c675a1483285d1ea2176b8444ee4df62c",
+          "claim_sha256": "8a7ecb53b956e8bca7367c4d9507edfff7f4b255137898da183e1ec42a8b1814",
           "value_sha256": "a6ab08995eeffae38a89f21c4eea84fba50199999c564290d60fb80fb685556d",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-compact-tool",
-              "sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+              "target": "https://kbr.dev/noemesis/#two-role-compact-tool",
+              "sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -4079,12 +4079,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "No explicit per-claim mapping for this newly extracted scope in the existing index artifact inventory; implicit formal consequence is not ruled out.",
           "next_action": null,
-          "claim_sha256": "57a5e8f9983e9f8e54c333131ea8727c675a1483285d1ea2176b8444ee4df62c",
+          "claim_sha256": "8a7ecb53b956e8bca7367c4d9507edfff7f4b255137898da183e1ec42a8b1814",
           "value_sha256": "861b78d278f6dfca5c6eb46d32419206cf76b48489f11799cd81ebd7241ca775",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-compact-tool",
-              "sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+              "target": "https://kbr.dev/noemesis/#two-role-compact-tool",
+              "sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -4101,12 +4101,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Tags classify the mathematical object/model independently of active route membership.",
           "next_action": null,
-          "claim_sha256": "57a5e8f9983e9f8e54c333131ea8727c675a1483285d1ea2176b8444ee4df62c",
+          "claim_sha256": "8a7ecb53b956e8bca7367c4d9507edfff7f4b255137898da183e1ec42a8b1814",
           "value_sha256": "861387cfa3acc3aba173fe711874661add726659657df4fc94d1917c99f3f636",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-compact-tool",
-              "sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+              "target": "https://kbr.dev/noemesis/#two-role-compact-tool",
+              "sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -4122,12 +4122,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Useful source-relative result or evidence, with no independent novelty/publication claim.",
           "next_action": null,
-          "claim_sha256": "57a5e8f9983e9f8e54c333131ea8727c675a1483285d1ea2176b8444ee4df62c",
-          "value_sha256": "0c34ddd6b62a21b751f8f37c31ed48d8aeadfc9cbb7b04e8b85076ecabd1b4f4",
+          "claim_sha256": "8a7ecb53b956e8bca7367c4d9507edfff7f4b255137898da183e1ec42a8b1814",
+          "value_sha256": "d456824cce5861949acff0659b79793ea9e90a4c93a578f61023abbd9da9c5f4",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-compact-tool",
-              "sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+              "target": "https://kbr.dev/noemesis/#two-role-compact-tool",
+              "sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -4143,12 +4143,12 @@
           "reviewer": "Codex full-record source adjudication",
           "note": "Direct prerequisites, applications and scope citations resolved from the exact historical passage; an empty set means the local elementary argument has no separately indexed prerequisite.",
           "next_action": null,
-          "claim_sha256": "57a5e8f9983e9f8e54c333131ea8727c675a1483285d1ea2176b8444ee4df62c",
-          "value_sha256": "f9fbd9b977f3f76dae945e4a5e98671dd6f40d89b7bc58cf4e2394c3601be337",
+          "claim_sha256": "8a7ecb53b956e8bca7367c4d9507edfff7f4b255137898da183e1ec42a8b1814",
+          "value_sha256": "60850e17d3d275eee6bffa0443833eff27160115658f9814db26d2a34ec4812c",
           "evidence": [
             {
-              "target": "https://kbr.is-a.dev/math-research/#two-role-compact-tool",
-              "sha256": "fd85ec9c36f546fec6219737871d66e726cd66b178731018a29ebe3954916e05",
+              "target": "https://kbr.dev/noemesis/#two-role-compact-tool",
+              "sha256": "a30b9d973da3696d5def30d8b1251056f407ae8c818966b8d97d4f81328800eb",
               "normalization": "notebook-fragment-v1"
             },
             {
@@ -4176,7 +4176,7 @@
       "type": "depends_on",
       "scope": "The saved pair factor is nonzero modulo the old degree-two space by the previously certified normalization obstruction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#annihilation-two-input-control"
+        "https://kbr.dev/noemesis/#annihilation-two-input-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4201,7 +4201,7 @@
       "type": "applies",
       "scope": "Its explicit two-input choice instantiates cheap companion-product substitution.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#annihilation-two-input-control"
+        "https://kbr.dev/noemesis/#annihilation-two-input-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4226,7 +4226,7 @@
       "type": "applies",
       "scope": "Exact fixtures test the source-template assignments and original-budget eligibility.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks"
+        "https://kbr.dev/noemesis/#axiom-normalizer-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4251,7 +4251,7 @@
       "type": "applies",
       "scope": "Four recursive compositions test actual earlier-variable substitution.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#axiom-normalizer-checks"
+        "https://kbr.dev/noemesis/#axiom-normalizer-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4276,7 +4276,7 @@
       "type": "applies",
       "scope": "The field-selector fixtures retain all required residue selectors.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mod-pruning-checks"
+        "https://kbr.dev/noemesis/#mod-pruning-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4301,7 +4301,7 @@
       "type": "applies",
       "scope": "The Boolean-packing fixtures distinguish domain-only from companion-supported identities.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mod-pruning-checks"
+        "https://kbr.dev/noemesis/#mod-pruning-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4326,7 +4326,7 @@
       "type": "applies",
       "scope": "The complete schema AST and specialized axiom certificates check actual source conventions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mod-pruning-checks"
+        "https://kbr.dev/noemesis/#mod-pruning-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4351,7 +4351,7 @@
       "type": "cites",
       "scope": "The same copied MOD frame is considered, but the formal outer-degree induction is supplied directly.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#frontier-exposed-requests"
+        "https://kbr.dev/noemesis/#frontier-exposed-requests"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4376,7 +4376,7 @@
       "type": "applies",
       "scope": "Complete recursive maps and deliberate wrong merges test the quotient.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#share-checks"
+        "https://kbr.dev/noemesis/#share-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4401,7 +4401,7 @@
       "type": "applies",
       "scope": "Private-root fixtures test surviving inner sharing without removing freshness.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#share-checks"
+        "https://kbr.dev/noemesis/#share-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4426,7 +4426,7 @@
       "type": "applies",
       "scope": "Actual unit/packed/base-zero fixtures test the combined role-compatible transfer.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-checks"
+        "https://kbr.dev/noemesis/#mixed-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4451,7 +4451,7 @@
       "type": "applies",
       "scope": "The saved Booleanity certificates use actual specialized degrees.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-checks"
+        "https://kbr.dev/noemesis/#mixed-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4476,7 +4476,7 @@
       "type": "applies",
       "scope": "The complete traces use actual aggregate goal normalizers and distinguish field-valued fixtures.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mod-goal-checks"
+        "https://kbr.dev/noemesis/#mod-goal-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4501,7 +4501,7 @@
       "type": "obstructs",
       "scope": "Balancing the available transformation schedule does not close the required source-family degree implication.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#batching-attempt-composition"
+        "https://kbr.dev/noemesis/#batching-attempt-composition"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4526,7 +4526,7 @@
       "type": "applies",
       "scope": "Reuses the forced Boolean-grid selector degree argument for a distinct two-block simultaneous-image claim.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#batching-attempt-cross-block-control"
+        "https://kbr.dev/noemesis/#batching-attempt-cross-block-control"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4551,7 +4551,7 @@
       "type": "depends_on",
       "scope": "Explicit one-star coefficient formulas are applied to every covering row/column star in the functional base.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#literal-star-cover-normalizers"
+        "https://kbr.dev/noemesis/#literal-star-cover-normalizers"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4576,7 +4576,7 @@
       "type": "depends_on",
       "scope": "After a matching restriction kills all sparse collision residuals, the remaining complete package falls under the Boolean-domain obstruction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#relative-source-audit-rejected-shortcuts"
+        "https://kbr.dev/noemesis/#relative-source-audit-rejected-shortcuts"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4601,7 +4601,7 @@
       "type": "cites",
       "scope": "The finite cases motivate the separately registered conjecture but do not prove it.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks"
+        "https://kbr.dev/noemesis/#level-one-conservativity-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4626,7 +4626,7 @@
       "type": "applies",
       "scope": "Matched outside-flat classes explain why the candidate does not force the claimed bad path.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails"
+        "https://kbr.dev/noemesis/#occupant-counterexample-fails"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4651,7 +4651,7 @@
       "type": "depends_on",
       "scope": "The stated prefix-survivor variant uses the affine-rank probability of a fixed label set lying in Q.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#occupant-counterexample-fails"
+        "https://kbr.dev/noemesis/#occupant-counterexample-fails"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4676,7 +4676,7 @@
       "type": "cites",
       "scope": "The failed union-bound strategy concerns the recorded height obligation, not an independently required logarithmic-depth target.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-obligation-sharpened"
+        "https://kbr.dev/noemesis/#mixed-obligation-sharpened"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4701,7 +4701,7 @@
       "type": "cites",
       "scope": "The expectation comparison motivates the failed independence/conditioning shortcut; the deterministic information-loss statement does not use its proof.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#exposure-obstacle"
+        "https://kbr.dev/noemesis/#exposure-obstacle"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4726,7 +4726,7 @@
       "type": "depends_on",
       "scope": "The displayed exponential bound is derived from this unresolved structured probability estimate; no independent unconditional proof is supplied.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#many-out-rows-lemma"
+        "https://kbr.dev/noemesis/#many-out-rows-lemma"
       ],
       "review_status": "reviewed",
       "review": {
@@ -4751,7 +4751,7 @@
       "type": "applies",
       "scope": "The saved tests concern its decoder/richness component, not its unverified probability inputs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-compact-tool"
+        "https://kbr.dev/noemesis/#two-role-compact-tool"
       ],
       "review_status": "reviewed",
       "review": {

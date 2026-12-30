@@ -6,30 +6,30 @@
       "id": "obs:literal-window-structure",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#pair-space-encoding",
-        "https://kbr.is-a.dev/math-research/#window-structure"
+        "https://kbr.dev/noemesis/#pair-space-encoding",
+        "https://kbr.dev/noemesis/#window-structure"
       ],
       "note": "Inventory resolved: original window statement concerns slack-tree encodings moving arbitrary residual rows; later pair-space decoder moves compact residual rows only. Pigeon-only refutation corrects the row-only obligation; pair-space text is later repair scope, not a prerequisite of the original observation. No unresolved relationship ownership remains.",
       "next_action": null,
-      "source_fields_sha256": "dd02325650a7904aa044042ad2de9c10865ef9df1e6f10e9cafaed8933376cbf"
+      "source_fields_sha256": "21726b22af5b7dc35701d4afd775a636b00f619fb0769c54d1588cb559735335"
     },
     {
       "position": 736,
       "id": "obs:alive-pair-matching-obligation",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#alive-pair-graph"
+        "https://kbr.dev/noemesis/#alive-pair-graph"
       ],
       "note": "Matching/cover reduction is explicit, but its dense-class imported negative-association premise has a concrete scope counterexample requiring source audit. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "22766a9f7ba969d971e1c6193c8012a5391dd27a115037742926acc3491a08ac"
+      "source_fields_sha256": "50ae580f21b0b16fec4865a5a8b7fc73e1eab34294ab75915623c93fae64af2c"
     },
     {
       "position": 737,
       "id": "lem:dense-labels-satisfied",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "https://kbr.dev/noemesis/#dense-labels-satisfied"
       ],
       "note": "The source invokes negative association of arbitrary uniform-bijection indicator columns, which fails already for X11 and X22 of a 2x2 uniform permutation. This challenges the cited premise, not automatically the final quantitative lemma. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
@@ -40,8 +40,8 @@
       "id": "thm:unary-reader-hole-query-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-rows",
-        "https://kbr.is-a.dev/math-research/#unary-switching-theorem"
+        "https://kbr.dev/noemesis/#two-role-rows",
+        "https://kbr.dev/noemesis/#unary-switching-theorem"
       ],
       "note": "Proof explicitly combines dense satisfaction, sparse matching and flat-rank bounds, then a cover tree. Dense satisfaction source premise is unresolved; later light-first correction applies to the extra corollary only. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
@@ -52,10 +52,10 @@
       "id": "obs:window-height-budget",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#window-height-budget"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#window-height-budget"
       ],
       "note": "Inventory resolved: degree budget uses the compact weight ledger; original mixed compact/slack composition and blanket O(N) height are withdrawn by the composition-gap record. Later current-term theorem is a different conditional decoder statement on Phi0 with explicit p_R. These are correction/repair relations, not an unproved dependency hidden in the original observation.",
       "next_action": null,
@@ -66,47 +66,47 @@
       "id": "lem:alive-unmatched-comparison",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#alive-unmatched-comparison"
+        "https://kbr.dev/noemesis/#alive-unmatched-comparison"
       ],
       "note": "The proof explicitly invokes the same uniform-bijection negative-association inference in its large-mass bound; source applicability is disputed. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "f050858c2045d829705814599348f239bb233b2feab6d68593d9d2e4681d6f08"
+      "source_fields_sha256": "ad539dce04934e2a04d1bedaf9cd5310449e207e05499b2467826caaf99f95c7"
     },
     {
       "position": 746,
       "id": "cor:eligibility-expectation",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#eligibility-corollary"
+        "https://kbr.dev/noemesis/#eligibility-corollary"
       ],
       "note": "Expectation comparison uses the two preceding probability estimates and does not establish a high-probability correlated bound. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "e0bde46b8d2bae61684bbcb38714c20841f501a31a9415e407bd1314589a9d9c"
+      "source_fields_sha256": "45bd6eaedb522e318ef7fca10bcb899fbfb94dc43a151ddd21d40c2d9d2d25d7"
     },
     {
       "position": 747,
       "id": "thm:single-row-full-class-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#single-row-full-theorem",
-        "https://kbr.is-a.dev/math-research/#single-row-full-limits"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#single-row-full-theorem",
+        "https://kbr.dev/noemesis/#single-row-full-limits"
       ],
       "note": "Recorded proof uses negative association across distinct tail rows and a rank count; tree corrections are separate from the imported probability premise. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "6e2eb535b10e58698795712911a237077716989101c1a0f9fe573acd0226bdc3"
+      "source_fields_sha256": "f85c4fb56ce465e732bceeb15353a0cc2a345a517b8553954548b205acdf0ab0"
     },
     {
       "position": 748,
       "id": "thm:bounded-loading-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#bounded-loading-theorem"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#bounded-loading-theorem"
       ],
       "note": "Loading argument invokes row-event negative association; the corrected tree/rank scope does not resolve the imported probability hypothesis. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
@@ -117,7 +117,7 @@
       "id": "lem:out-loading-satisfaction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#out-loading-lemma"
+        "https://kbr.dev/noemesis/#out-loading-lemma"
       ],
       "note": "Product over row-specific satisfaction events is explicitly justified by negative association; its applicability needs the source audit. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
@@ -128,12 +128,12 @@
       "id": "thm:single-row-full-class-window",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-18-srf-review",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#srf-theorem",
-        "https://kbr.is-a.dev/math-research/#srf-scope"
+        "https://kbr.dev/noemesis/#entry-2026-09-18-srf-review",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#srf-theorem",
+        "https://kbr.dev/noemesis/#srf-scope"
       ],
       "note": "Full-class proof uses loading/negative-association exclusions; preserving corrected constants does not discharge this newly identified source concern. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
@@ -144,219 +144,219 @@
       "id": "lem:light-row-matching-satisfaction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matching-lemma"
+        "https://kbr.dev/noemesis/#matching-lemma"
       ],
       "note": "Matching satisfaction applies a product bound to events involving disjoint rows and columns; the blanket permutation-NA justification needs audit. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "881520cbadbf259f2a2a7b28cede769994c75087cf37a1effee876fe2bc16202"
+      "source_fields_sha256": "6e70ca316e5054f3a0f92e3a7003e9091547530741bf8b0c1f199ae179409809"
     },
     {
       "position": 756,
       "id": "thm:bipartite-full-column-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#bipartite-theorem",
-        "https://kbr.is-a.dev/math-research/#bipartite-scope"
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#bipartite-theorem",
+        "https://kbr.dev/noemesis/#bipartite-scope"
       ],
       "note": "Full-column proof uses matching satisfaction and other product bounds, plus corrected rank constants and tree rule. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "c2fd8c135c7688fc9c74978f486ce254f91ea2a3724c8ad3e3a7c120d1ff9821"
+      "source_fields_sha256": "62111a59d658d1c781f94936778e75e3133b27a4a6f5fe04fb9291ea967496b7"
     },
     {
       "position": 759,
       "id": "lem:two-tier-matching-satisfaction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-tier-lemma"
+        "https://kbr.dev/noemesis/#two-tier-lemma"
       ],
       "note": "Dense-class matching satisfaction invokes the same disputed permutation-product mechanism and requires a separate valid bound. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "7197a4632e55b620d5e30442759d9915d462531febfacfc5ca6e37326a562fbe"
+      "source_fields_sha256": "5e08d949a0e99c6667416922cbcf37c0a4212d711ead1b42f8db5339ad22c29e"
     },
     {
       "position": 760,
       "id": "thm:two-tier-column-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-        "https://kbr.is-a.dev/math-research/#two-tier-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#two-tier-theorem",
+        "https://kbr.dev/noemesis/#two-tier-scope"
       ],
       "note": "Two-tier proof combines sparse matching with dense satisfaction and corrected rank steps; probability premises remain to audit. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "ae2625db04150dc02dffef60086239649eebb2b654bcdc010777ff30381c327e"
+      "source_fields_sha256": "62f53258ed78071df3a6e751e54a13c7b73a80630ba5f517ad1af6ed20e23e9a"
     },
     {
       "position": 761,
       "id": "lem:activated-sparse-matching-tail",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#activated-union-lemma",
-        "https://kbr.is-a.dev/math-research/#activated-sparse-lemma"
+        "https://kbr.dev/noemesis/#activated-union-lemma",
+        "https://kbr.dev/noemesis/#activated-sparse-lemma"
       ],
       "note": "Product-measure comparison assumes negative association of distinct row events, unlike the later conditional uniform-subset proof. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "ce7035fde02577e08a7f4de1b22768e0da1498f7069f0ca1de46baa1728d252b"
+      "source_fields_sha256": "b4adc6ee5d5c624aed1cc8e687c2d57dbc68e01b1be2c683860501fab89fdadc"
     },
     {
       "position": 762,
       "id": "thm:activation-bounded-column-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#activation-bounded-theorem"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#activation-bounded-theorem"
       ],
       "note": "Activation-bounded extension explicitly composes the two-tier proof with the activated tail estimate; both relevant premise scopes must be audited. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "22644e185ba0feec86596e874c4cf0c16ba90da6482f12017cc1cfe35ee9153a"
+      "source_fields_sha256": "39629e3cc67c05760a7b09c585e09677053c789b967d0bc32c5bb3f777a9deb6"
     },
     {
       "position": 763,
       "id": "lem:two-stage-exposure-reduction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-stage-reduction"
+        "https://kbr.dev/noemesis/#two-stage-reduction"
       ],
       "note": "The two-stage weighted matching reduction explicitly multiplies row-specific events via negative association; exact conditional permutation scope is unresolved. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "2f2de5d8944a0b3751bcfbe82d03ac04ec464e85518e77117ca83a90a362ecfd"
+      "source_fields_sha256": "47b37be3cbd912f510731476e503a8d7a7dcd68c1596a986bee427c1d0287d24"
     },
     {
       "position": 766,
       "id": "thm:row-spread-column-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope"
       ],
       "note": "The many-label branch asserts NA and Chernoff for distinct-column occupant events; the source-scope concern applies directly. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "9ff7d84f8a5e83b6cb8f6983c0c8d9b7c28b38ca15cc7bd1743931f4e2243c35"
+      "source_fields_sha256": "f5c25c48915b7d742f8fc8c8e94b61510f1053937406848c47c521ed00002b50"
     },
     {
       "position": 767,
       "id": "thm:pattern-bounded-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#host-setting",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-scope"
+        "https://kbr.dev/noemesis/#multirow-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#host-setting",
+        "https://kbr.dev/noemesis/#pattern-bounded-scope"
       ],
       "note": "Heavy-host and large-union steps multiply avoidance probabilities across columns; the subset sampling steps must be distinguished from that questionable inference. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "48bea7787d8372810a1e023300d0fe86663065bea6552ba6e8431b71c63befc4"
+      "source_fields_sha256": "12f31e817d6e28a01dc661627768d37f22dbd98f073a5202a0d186008fb7d319"
     },
     {
       "position": 769,
       "id": "thm:multirow-mass-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-host-setting",
-        "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#multirow-scope"
+        "https://kbr.dev/noemesis/#multirow-host-setting",
+        "https://kbr.dev/noemesis/#multirow-mass-theorem",
+        "https://kbr.dev/noemesis/#multirow-scope"
       ],
       "note": "H1/H4 use permutation-column avoidance and light-bijection satisfaction; H2 uses the separate valid uniform-subset matching count. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "4802b5a70969007f34249d6ce53af5bb204a658b8d9240a80cca205539cea7ca"
+      "source_fields_sha256": "8c7d0e7d51a9af4175c6964bbbeeb14e90334709189024db534aa0df3245b853"
     },
     {
       "position": 770,
       "id": "cor:multirow-size-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-size-corollary"
+        "https://kbr.dev/noemesis/#multirow-size-corollary"
       ],
       "note": "The size arithmetic is a direct consequence of the mass theorem; its required imported probability premises still need audit. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "33ba4bd9af539a7ec7ffe9b03df5d00797034892125e0fd2d0706b71d8f2cc42"
+      "source_fields_sha256": "d95537f57edf1ccb1c62c6b73040824292db8a6547b1d83d1b5b09128914fe0e"
     },
     {
       "position": 771,
       "id": "thm:few-light-rows-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#few-rows-setting",
-        "https://kbr.is-a.dev/math-research/#few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#few-rows-scope"
+        "https://kbr.dev/noemesis/#few-rows-setting",
+        "https://kbr.dev/noemesis/#few-rows-theorem",
+        "https://kbr.dev/noemesis/#few-rows-scope"
       ],
       "note": "K1 explicitly uses NA of decreasing distinct-column occupant events; K2 is a separate rank/matching count. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "547f5051720547ba1aec02bb96a862213f4d0838a0d25162aa5bd7d9cd37c77d"
+      "source_fields_sha256": "fc6f56784ddf9e65a7d7878f6c4b2f2f74b2e6800f4a228c6c38ed4993642856"
     },
     {
       "position": 772,
       "id": "thm:crowded-rows-exposed-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-setting",
-        "https://kbr.is-a.dev/math-research/#crowded-theorem",
-        "https://kbr.is-a.dev/math-research/#crowded-scope"
+        "https://kbr.dev/noemesis/#crowded-setting",
+        "https://kbr.dev/noemesis/#crowded-theorem",
+        "https://kbr.dev/noemesis/#crowded-scope"
       ],
       "note": "Exposed uniform-subset concentration is not itself challenged; inherited reduced-reader product steps still require the source audit. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "f55fdebfde99beb6d5e99314cdd3fb231fcf341a85f67dd5fecdf1d02e4b4f2f"
+      "source_fields_sha256": "74fbd45250d2946311a01f39e996c54b9b4aab0651b75bbd5786f720a61792d1"
     },
     {
       "position": 773,
       "id": "cor:crowded-size-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-size-corollary"
+        "https://kbr.dev/noemesis/#crowded-size-corollary"
       ],
       "note": "Size consequence inherits the combined theorem; no independent probability argument repairs its questioned premises. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "25adde6ba121b9cb8089e42594ff913bf35d114bed2cb7bc8ed26da44f72d297"
+      "source_fields_sha256": "53c100186fd1e39296a289e84baa705cd7fbb96c6e736b69f34ee0cd47354468"
     },
     {
       "position": 774,
       "id": "lem:complete-term-rule",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#complete-term-rule"
+        "https://kbr.dev/noemesis/#complete-term-rule"
       ],
       "note": "Local tree-order/matching facts are self-contained, while transfer clauses inherit the exact probability proofs of the named theorems. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "0d6ff9c7df22e9a3ccc91516aec5df9f885916f902c92eb8b7c8521cb7291b4b"
+      "source_fields_sha256": "81e7a5f369d1f844ed0020220efc3f7f0ab2a9605063a563c033d6a07e120812"
     },
     {
       "position": 776,
       "id": "thm:two-role-few-rows-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#complete-term-scope"
+        "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
+        "https://kbr.dev/noemesis/#complete-term-scope"
       ],
       "note": "Exposure transfer and decoder preserve their explicit hypotheses; the inherited few-row probability argument needs the source audit. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "94e9abf073f2a938eaafd48ce739c39e02004a5e54a660627d85de4655320ecb"
+      "source_fields_sha256": "b418a88eb7fb140754c8f3fc60c957eaef685cf4c6cf82369cc8acf17e74d55b"
     },
     {
       "position": 777,
       "id": "thm:two-role-exposed-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-setting",
-        "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
-        "https://kbr.is-a.dev/math-research/#two-role-many-scope"
+        "https://kbr.dev/noemesis/#two-role-many-setting",
+        "https://kbr.dev/noemesis/#two-role-many-theorem",
+        "https://kbr.dev/noemesis/#two-role-many-scope"
       ],
       "note": "Reduced-reader product steps inherit the same permutation-event issue in H1/H4; decoder structure is separate. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "15250e593ae0263125ca848dc46e4316a87e10e8ed62a73762ea93d5e08ae76c"
+      "source_fields_sha256": "69fa90a7ca220f892a8fd9f234736a3bfc22b68a773ee7a2e3314c40916c55c9"
     },
     {
       "position": 778,
       "id": "cor:two-role-size-switching",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-corollary"
+        "https://kbr.dev/noemesis/#two-role-many-corollary"
       ],
       "note": "Two size consequences use different source arguments, retained separately; the inherited probability scope remains pending. Relationship inventory now resolved: the disputed permutation-event inference or precise inherited proof step is explicitly recorded. The independent audit and dated coordinator record identify the false premise; no missing dependency ownership remains. This marks provenance completeness only, not proof validity or repair, and changes no mathematical status.",
       "next_action": null,
-      "source_fields_sha256": "f783c2cb313d38d9e71c9771fc16218ca2d93edff75618d3ef451ac9bcd8be90"
+      "source_fields_sha256": "ab5fd4abf320e092287dafed0a4007072b34b994d3addba3ad7e9333f6101829"
     }
   ],
   "relationships": [],

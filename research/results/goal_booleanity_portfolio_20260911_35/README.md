@@ -3,7 +3,7 @@
 Research entry completed 12 September 2026. The timing session
 `goal_booleanity_portfolio_20260911_35` began on 11 September and spans midnight.
 The full statements and proofs are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-goal-booleanity-portfolio).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-goal-booleanity-portfolio).
 
 ## Proof scope
 

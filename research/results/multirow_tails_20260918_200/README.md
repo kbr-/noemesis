@@ -1,6 +1,6 @@
 # Multi-row tails: round-trip checks of the both-endpoints decoder
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-multirow-tails) records the
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-multirow-tails) records the
 results. Exact enumeration of the slack family (10080 restrictions per run); no rule or encoding changed.
 
 - `roundtrip_both_3rows.jsonl`: two records of `research/tools/check_mixed_term_encoding.py --L 3 --L2 1

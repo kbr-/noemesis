@@ -1,7 +1,7 @@
 # Failed balanced and parallel replay attempt
 
 The full argument is in the notebook entry
-[Balanced proof replay](https://kbr-.github.io/math-research/#entry-2026-09-12-proof-dependent-batching-attempt).
+[Balanced proof replay](https://kbr-.github.io/noemesis/#entry-2026-09-12-proof-dependent-batching-attempt).
 The task targeted the open source-family elimination bridge and stopped at the
 exact missing inference. No new general elimination theorem was obtained.
 

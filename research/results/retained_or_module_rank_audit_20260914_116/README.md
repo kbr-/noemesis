@@ -1,6 +1,6 @@
 # Complete retained OR witness audit
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-retained-or-witness-rank)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-retained-or-witness-rank)
 contains the full source construction, scalar restriction, degree ledger,
 actual child normalization, and scope of the matrix-width obstruction.
 This cycle is an analytic composition, with no new numerical experiment.

@@ -1,7 +1,7 @@
 # Unit and annihilator interfaces for local OR values
 
 The complete theorem and proof are in the
-[12 September notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-virtual-or-interfaces).
+[12 September notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-virtual-or-interfaces).
 An interface supplies proofs of every input times its value, and a conditional
 proof of one minus that value after adjoining its zero input assumptions.
 For literally concatenated child tuples, the three interfaces yield c-ab through

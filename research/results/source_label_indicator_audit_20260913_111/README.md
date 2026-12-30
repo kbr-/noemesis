@@ -1,7 +1,7 @@
 # Retained label-parent source audit
 
 Full statements, certificates, and limitations are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-source-label-indicator-audit).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-source-label-indicator-audit).
 This is an algebraic source audit, with no new numerical experiment.
 
 The audit applies the earlier truth-table characterization to the actual

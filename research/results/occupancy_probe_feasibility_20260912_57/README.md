@@ -1,6 +1,6 @@
 # Occupancy probes: exact low-degree feasibility
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-occupancy-probe-feasibility)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-occupancy-probe-feasibility)
 contains the full proof. For n>=3, add sigma_j=0 for columns 1 through n-1
 to the weak PHP base, leaving column zero unprobed. The augmented system has
 PC refutation degree two over every prime field. Its NS degree is two when

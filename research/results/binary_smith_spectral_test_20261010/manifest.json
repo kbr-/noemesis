@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_smith_spectral_test_20261010/claim-spec.json",
-      "bytes": 2619,
-      "sha256": "fd51262db5235a78e6b96749c190243bd5aba64b50adecb2960593c9c1e70c1a"
+      "bytes": 2609,
+      "sha256": "9ce7a85ff5a6a6c13d205e299f12e1431b4156a28d0bca0a67cf288237d5097b"
     },
     {
       "path": "research/results/binary_smith_spectral_test_20261010/entry.html",

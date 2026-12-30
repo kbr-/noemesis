@@ -23,13 +23,13 @@
     },
     {
       "path": "research/results/parallel_index_dependency_merge/manifest-final.json",
-      "bytes": 26779,
-      "sha256": "46a8ff351d7f362c7c319ac0963673962ee39a451bf61c01ed96510f564ded32"
+      "bytes": 26759,
+      "sha256": "06100d3555bf93467da2fc48b37f4165f3d947732c8249ae0e1bf6c3a0de1a27"
     },
     {
       "path": "research/results/parallel_index_source_adjudication/proposals.json",
-      "bytes": 224332,
-      "sha256": "da96411e9a303333b77dd6f1c257da269f468cc8422944316993438581bf8add"
+      "bytes": 221872,
+      "sha256": "ba0bef826c2b15ea519d89eff20b8be26dc0f3c1f288f1192a280d5b06dcf340"
     },
     {
       "path": "tools/claim-dependencies.py",

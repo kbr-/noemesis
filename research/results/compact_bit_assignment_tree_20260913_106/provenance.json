@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/compact_bit_assignment_tree_20260913_106/README.md",
-      "bytes": 4602,
-      "sha256": "af2966546ce33d920743f443e6e3440c67778657ba816c5a163abd6d3ac59d28"
+      "bytes": 4592,
+      "sha256": "c14ff68dc2cd5d36fa0a6f5520ae0aecd8950f5ce7fe0dbb33de4c96ec864e89"
     },
     {
       "path": "research/results/compact_bit_assignment_tree_20260913_106/pruned-bit-trees.jsonl",

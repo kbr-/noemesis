@@ -1,6 +1,6 @@
 # Column-dependent partition freezing
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-column-dependent-freezing)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-column-dependent-freezing)
 contains the general permutation map, exact fixed-layout compatibility test,
 package elimination proof, and discrete-common-refinement construction.
 

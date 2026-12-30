@@ -1,6 +1,6 @@
 # A compact finite-field generator for the covariance attack
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-succinct-covariance-obstruction)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-succinct-covariance-obstruction)
 contains the complete generator, bias proof, circuit construction, error
 accounting, and comparison with the actual source budget.
 

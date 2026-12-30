@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_binomial_parent_20261009/claim-spec.json",
-      "bytes": 4356,
-      "sha256": "575a897b0e92d209720c82a651a33598b5bcac4e3e4c66daf01058e2728f15e1"
+      "bytes": 4346,
+      "sha256": "bc53e455b405f3217f93d35e7470d705ceca2ec08ad63b081fae255f4991c66b"
     },
     {
       "path": "research/results/binary_binomial_parent_20261009/cut-code.html",
@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/binary_binomial_parent_20261009/entry.html",
-      "bytes": 12713,
-      "sha256": "912a9a703d87f6e2f39673bf27e9711ac5fcdc17a1a408775ed2912137f4308a"
+      "bytes": 12708,
+      "sha256": "c7418b42b7d2120e57548a7787e5c349bb96c76d992e3c0487f14bc8702f2ad9"
     },
     {
       "path": "research/results/binary_binomial_parent_20261009/flat-occupancy.html",

@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "formalization/claims/FreshENSScalarCleanup.lean",
-      "bytes": 5539,
-      "sha256": "719ef2924c5fa3523658127e7b77db39ba12c990f616c672e3d2c022139e6982"
+      "bytes": 5529,
+      "sha256": "2d945163332f6e8d5f93d6c1784928557b727fe6d53160481ef17f6cd4420376"
     },
     {
       "path": "research/results/r07_scalar_20260915_04/lean-verification.txt",
-      "bytes": 4855,
-      "sha256": "af89df8e00561803389ce280cc297acfabd940166853b341e0c6df58966fb0c4"
+      "bytes": 4845,
+      "sha256": "6490b5a862ba8b20aa73544d320e7aa9066e92eeb7cc50f929e480fb9b5d11b3"
     },
     {
       "path": "research/results/r07_scalar_20260915_04/scope.md",

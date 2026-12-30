@@ -1,7 +1,7 @@
 # Affine column-state normalizers
 
 This checkpoint supplies exact evidence for the notebook entry
-[Remove arbitrary polynomial column tuples with affine state selectors](https://kbr-.github.io/math-research/#entry-2026-09-12-column-state-normalizers).
+[Remove arbitrary polynomial column tuples with affine state selectors](https://kbr-.github.io/noemesis/#entry-2026-09-12-column-state-normalizers).
 The universal proofs, degree budgets, and limitations are in that entry.
 
 ## Reproduce

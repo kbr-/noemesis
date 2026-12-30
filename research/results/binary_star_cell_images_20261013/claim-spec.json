@@ -1,5 +1,5 @@
 {
-  "source": {"record": "[Sparse mask survival](https://kbr.is-a.dev/math-research/#entry-2026-10-13-sparse-mask-survival)", "label": "Sparse mask survival", "targets": ["../notebook.html#entry-2026-10-13-sparse-mask-survival"]},
+  "source": {"record": "[Sparse mask survival](https://kbr.dev/noemesis/#entry-2026-10-13-sparse-mask-survival)", "label": "Sparse mask survival", "targets": ["../notebook.html#entry-2026-10-13-sparse-mask-survival"]},
   "date": "2026-10-13",
   "reviewer": "Codex and sole fresh-context GPT-6.1-Sol medium reviewer",
   "topics": ["pseudorandomness", "affine-linear-algebra", "method-obstructions"],

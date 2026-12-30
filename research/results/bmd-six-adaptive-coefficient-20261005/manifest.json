@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/bmd-six-adaptive-coefficient-20261005/claim-spec.json",
-      "bytes": 3528,
-      "sha256": "ee292d39fbed5c9f5ab7d3b181c673e9cbf6161862d3f7f870ccf3f6f15d90fe"
+      "bytes": 3508,
+      "sha256": "a232c72d60fa8601e1f31de0e7c1af856cfa11e6748492cce6d49d0603ff4e2b"
     },
     {
       "path": "research/results/bmd-six-adaptive-coefficient-20261005/splitting.txt",

@@ -1,6 +1,6 @@
 /-
 Claim: lem:matching-marginal-cycle
-Source: https://kbr.is-a.dev/math-research/#lean-matching-marginal-cycle
+Source: https://kbr.dev/noemesis/#lean-matching-marginal-cycle
 Scope: For s≥1, compatible lower matching moments form an augmented F₂ cycle in cell count s−1; checked chessboard homology supplies fillings when N≥2s−1, including s=1 and s=2.
 Declarations: MathResearch.PolynomialCalculus.momentLayer_supported MathResearch.PolynomialCalculus.rowBoundary_unused MathResearch.PolynomialCalculus.rowBoundary_occupied MathResearch.PolynomialCalculus.rowUnused_iff_not_mem_image MathResearch.PolynomialCalculus.unused_rows_card MathResearch.PolynomialCalculus.momentLayer_boundary_marginals MathResearch.PolynomialCalculus.matching_moment_cycle MathResearch.PolynomialCalculus.matching_moment_filling MathResearch.PolynomialCalculus.MatchingMarginals.mono
 -/

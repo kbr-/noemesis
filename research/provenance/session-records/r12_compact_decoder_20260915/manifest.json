@@ -47,21 +47,21 @@
   {
     "original_path": "logs/r12_compact_decoder_20260915-69d6f8f3ff.output.txt",
     "canonical_path": "results/r12_compact_decoder_20260915/lean-verification.txt",
-    "sha256": "3afd42ca4828eec6df7d57d75aa844810b8558247c40f9ccdcc5e676ffc24fe5"
+    "sha256": "a67d0ea7c5ed040e435a33c56c750ad430148685def55355b4a0ced38cbad228"
   },
   {
     "original_path": "logs/r12_compact_decoder_20260915-a2156f0582.output.txt",
     "canonical_path": "results/r12_compact_decoder_20260915/lean-verification-final.txt",
-    "sha256": "2b4c83c281886d6d8525a29dcb8a8b4b178e710e6bf5d3f7c1cc3da52f88c768"
+    "sha256": "68ede2e66150b3c8c31e830e5aae0ce7ad6794506555f0f2b4509d4493ce9c72"
   },
   {
     "original_path": "logs/r12_compact_decoder_20260915-56523bacfe.output.txt",
     "canonical_path": "results/r12_compact_decoder_20260915/lean-verification-passed.txt",
-    "sha256": "d095deed3c2ac6e2eff05c0c6bf77171210d8b53cd277683edd9c02118b371e2"
+    "sha256": "8cc8aee29779b0e3f88b953a781040da46e59c25995824422b097c4e1c7b172d"
   },
   {
     "original_path": "logs/r12_compact_decoder_20260915-7870afe450.output.txt",
     "canonical_path": "results/r12_compact_decoder_20260915/coordinate-verification.txt",
-    "sha256": "565ced55aabd13699c8e311c3c8f26fbb6ca90c3f5284d8fc93d86092277adb9"
+    "sha256": "d0f4ff12fc66123761f9b014287c48fad5d6a3edaa20b27b941756bd54f14333"
   }
 ]

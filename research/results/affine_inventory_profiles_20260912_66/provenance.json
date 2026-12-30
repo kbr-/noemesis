@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/affine_inventory_profiles_20260912_66/README.md",
-      "bytes": 3039,
-      "sha256": "07eb5053c1db9d59abebf2cae4c50852c8b45c52ca147597b3bb6e7482c03c76"
+      "bytes": 3019,
+      "sha256": "225931057382cdecb00f6f551f95fe81ca52a7c98e5f46545c876acb40f584b3"
     },
     {
       "path": "research/results/column_state_normalizers_20260912_46/checks-01.jsonl",

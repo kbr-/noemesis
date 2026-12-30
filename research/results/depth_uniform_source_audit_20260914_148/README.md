@@ -1,6 +1,6 @@
 # Depth-uniform source audit
 
-The [full notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-depth-uniform-source-audit)
+The [full notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-depth-uniform-source-audit)
 records the goal quantifiers, the complete binary source interface, a working
 extension of the adapted-basis profile construction to every selector rank,
 and the resulting degree-budget audit. It answers the user's question about

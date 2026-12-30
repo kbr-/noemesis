@@ -1,9 +1,9 @@
 {
   "source": {
-    "record": "[All-odd dimension-seven bulk normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-odd-bulk)",
+    "record": "[All-odd dimension-seven bulk normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-odd-bulk)",
     "label": "All-odd dimension-seven bulk normality",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-odd-bulk",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-all-odd-bulk",
       "tools/bmd_seven_septenary_smoothing_states_20261005.sing",
       "tools/bmd_seven_septenary_smoothing_scalar_control_20261005.gp",
       "results/bmd-septenary-smoothing-scalar-20261005/smoothing-states.txt",

@@ -151,7 +151,7 @@ CLAIM_RE = re.compile(r'\b(?:lem|thm|prop|cor|conj|check|ex|def|obs|local):[A-Za
 EVIDENCE_RE = re.compile(CLAIM_RE.pattern + r'|href="(?!https?:|mailto:)[^"]+"')
 HREF_RE = re.compile(r'href="([^"]+)"')
 # A file URL of this repository (build_pages.SOURCE_URL), the form notebooks link files in: its repository path.
-REPO_FILE_RE = re.compile(r'https://github\.com/kbr-/(?:noemesis|math-research)/(?:blob|tree)/[^/]+/([^#?]+)')
+REPO_FILE_RE = re.compile(r'https://github\.com/kbr-/noemesis/(?:blob|tree)/[^/]+/([^#?]+)')
 SECTION_RE = re.compile(r'<section id="lead-queue"([^>]*)>(.*?)</section>', re.S)
 def section_list(heading):
     # Keep the list body in group 1 for existing callers; either presentation is valid.

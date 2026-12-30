@@ -6,7 +6,7 @@
   "status_reviews": [
     {
       "id": "ex:triangular-witness-degree-growth",
-      "source_fields_sha256": "5e0c43cfc5d7063dd6c7001eec189880846700c770d29bde95ea0a1430c6d598",
+      "source_fields_sha256": "27fb6d1a96df113ef73161498dab6cc852732fdde0e34e7b73dec320b00abe0c",
       "current_mathematical_status": "finite_check",
       "proposed_mathematical_status": "finite_check",
       "state": "reviewed",
@@ -14,7 +14,7 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-syntax-clarification",
+          "target": "https://kbr.dev/noemesis/#ports-syntax-clarification",
           "sha256": "d102ff19824f18102937eee086f873e2e49f02a3718c688d3edc35320a63933b"
         }
       ],
@@ -22,7 +22,7 @@
     },
     {
       "id": "cor:negative-leaf-proper-pruning",
-      "source_fields_sha256": "25f82e7adcb9b0c5c506f5ba26cca83c626bd6cfaa3c700ca254ada845384b56",
+      "source_fields_sha256": "3f5de38dae2c0c23e9cf623b1113a28c1e5a1c96172ceb8e7b42b3facc94285f",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "working_proof",
       "state": "reviewed",
@@ -30,19 +30,19 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-flat-depth",
+          "target": "https://kbr.dev/noemesis/#levels-flat-depth",
           "sha256": "76c08ea15a1eaccb52874734871334546e74a0c239ae15a01f41227b601d4c87"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-leaf-pruning",
+          "target": "https://kbr.dev/noemesis/#levels-leaf-pruning",
           "sha256": "63fbb71246adf26ac656984d446c7e89d614cee5ff8eed2d7d2d9ef8dd628f03"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-positive-support",
+          "target": "https://kbr.dev/noemesis/#levels-positive-support",
           "sha256": "064c3b7f283cdcb44d8a06f48fb43a6902b2daba7159960d2275ff5015b5573d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-negative-support",
+          "target": "https://kbr.dev/noemesis/#levels-negative-support",
           "sha256": "62b21fb4b3c21ec545d005251abb3778631c2f487e9ddb132ff1e1d8dd33f496"
         }
       ],
@@ -50,7 +50,7 @@
     },
     {
       "id": "cor:all-axiom-boundary-proper-pruning",
-      "source_fields_sha256": "2d312065fa0fd9c44fb2e13fd9bacddfa7849b4261999b2169e6f93c43b60b31",
+      "source_fields_sha256": "49375d7376d605756102fb678c6d497e74264ffad612f861c6801327ace0c84c",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "working_proof",
       "state": "reviewed",
@@ -58,19 +58,19 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-flat-depth",
+          "target": "https://kbr.dev/noemesis/#levels-flat-depth",
           "sha256": "76c08ea15a1eaccb52874734871334546e74a0c239ae15a01f41227b601d4c87"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-leaf-pruning",
+          "target": "https://kbr.dev/noemesis/#levels-leaf-pruning",
           "sha256": "63fbb71246adf26ac656984d446c7e89d614cee5ff8eed2d7d2d9ef8dd628f03"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-positive-support",
+          "target": "https://kbr.dev/noemesis/#levels-positive-support",
           "sha256": "064c3b7f283cdcb44d8a06f48fb43a6902b2daba7159960d2275ff5015b5573d"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-negative-support",
+          "target": "https://kbr.dev/noemesis/#levels-negative-support",
           "sha256": "62b21fb4b3c21ec545d005251abb3778631c2f487e9ddb132ff1e1d8dd33f496"
         }
       ],
@@ -78,7 +78,7 @@
     },
     {
       "id": "ex:retained-interface-finite-preservation",
-      "source_fields_sha256": "702b925ac8ddaed86589d34b8b522f8ef669c2606c4100018a6b2eb9ec5e0419",
+      "source_fields_sha256": "11e2a958d183230d08ddbdca7a1817d5e8f5b9fb6cdf70d20cef923fd6bd18e5",
       "current_mathematical_status": "finite_check",
       "proposed_mathematical_status": "finite_check",
       "state": "reviewed",
@@ -86,19 +86,19 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#same-degree-interface-preservation-refuted",
+          "target": "https://kbr.dev/noemesis/#same-degree-interface-preservation-refuted",
           "sha256": "9f750b4801d9031b2bedda7a09935bafb8b1e6b499b482f3b80392508fa8fb78"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#fresh-block-conservativity-evidence",
-          "sha256": "6b88afdd01e0c40963a779ad582452df9b180bde8950ccbfc8f2d96a7aab80e9"
+          "target": "https://kbr.dev/noemesis/#fresh-block-conservativity-evidence",
+          "sha256": "7117bd7a70c44cd8eae8d5ed6d30789e2b46de07bd89da8fc94dedafa9dd5e05"
         }
       ],
       "scope": "Status review only; preserve original text, all other field values, and coordinator NA qualifications."
     },
     {
       "id": "obs:middle-rank-frontier",
-      "source_fields_sha256": "c8468b74a15f4e83918444a06b1591fc6e2293dc3298c445d39bad8e347cec06",
+      "source_fields_sha256": "88398165258fe5dfc70a870b0c776ed364cc3a68ea970b3b3732df268475d8de",
       "current_mathematical_status": "context",
       "proposed_mathematical_status": "context",
       "state": "reviewed",
@@ -106,11 +106,11 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#polylog-high-threshold",
+          "target": "https://kbr.dev/noemesis/#polylog-high-threshold",
           "sha256": "b59f1ecd027b46a4a4c275acce99b191a82c2f78ab2bd90484d3874de8c559e8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#narrow-term-frontier",
+          "target": "https://kbr.dev/noemesis/#narrow-term-frontier",
           "sha256": "3b2dc54e7d496d0b6b0776522209ce2926673a49fd7c5dc6db1b928e6553d606"
         }
       ],
@@ -118,7 +118,7 @@
     },
     {
       "id": "obs:literal-window-structure",
-      "source_fields_sha256": "dd02325650a7904aa044042ad2de9c10865ef9df1e6f10e9cafaed8933376cbf",
+      "source_fields_sha256": "21726b22af5b7dc35701d4afd775a636b00f619fb0769c54d1588cb559735335",
       "current_mathematical_status": "context",
       "proposed_mathematical_status": "context",
       "state": "reviewed",
@@ -126,11 +126,11 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#pigeon-only-random-flat-refutation",
+          "target": "https://kbr.dev/noemesis/#pigeon-only-random-flat-refutation",
           "sha256": "844458ffd5d503c6beeb02d26803ab6831c6840b619d3b2e897c5b91882440b7"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#pair-space-encoding",
+          "target": "https://kbr.dev/noemesis/#pair-space-encoding",
           "sha256": "1496e95978e33e6ed442b9f7d0dbbbb1166903e85c640387fd87602e7787901f"
         }
       ],
@@ -138,7 +138,7 @@
     },
     {
       "id": "lem:adaptive-heavy-query-rule",
-      "source_fields_sha256": "7eeceaed9b3fa4239a3334d09493a2c4f7cd04d5a3037e451f3bafb724399e10",
+      "source_fields_sha256": "3e04b9c3399f2a287bc80d87deba0ca11713e48a78e731003dfa73fc9e9119b0",
       "current_mathematical_status": "refutation",
       "proposed_mathematical_status": "refutation",
       "state": "reviewed",
@@ -146,23 +146,23 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
+          "target": "https://kbr.dev/noemesis/#adaptive-rule-gap",
           "sha256": "4c7a4c631c8a1c59e05e9b17f49088182ef40d4bc78c596f472f54e05a53d678"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#hole-only-tool",
-          "sha256": "7f36e5c76e668233e722c0af27a0cd0d0e6dd2dce1b8619416476719fa3c7f99"
+          "target": "https://kbr.dev/noemesis/#hole-only-tool",
+          "sha256": "0ab4bb72d3c77c656cc2609eb77a203df23f16b86ca69d1fdfc86a2821f908f3"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
+          "target": "https://kbr.dev/noemesis/#hole-only-sparse-failure",
           "sha256": "3019b641b8d9ab681c45e86519f7c0c2e5379434e6b9347ac94312281b9036ab"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#hole-only-rule",
+          "target": "https://kbr.dev/noemesis/#hole-only-rule",
           "sha256": "01af146c61b0da2efa33bb59287475fefdf35cbde5c90067716850fb16c756ef"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
+          "target": "https://kbr.dev/noemesis/#both-endpoints-rule",
           "sha256": "21e7d08a82096e05e4f2124e966cd689fe97da4abcb71c9825ec89f408f59570"
         }
       ],
@@ -178,11 +178,11 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#rank-step-correction",
+          "target": "https://kbr.dev/noemesis/#rank-step-correction",
           "sha256": "e03b7fbfc678c6cb4fbdd9b599c5e451adc5a62e538a6b968894b57ad330e557"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
+          "target": "https://kbr.dev/noemesis/#both-endpoints-rule",
           "sha256": "21e7d08a82096e05e4f2124e966cd689fe97da4abcb71c9825ec89f408f59570"
         }
       ],
@@ -198,19 +198,19 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-statement",
+          "target": "https://kbr.dev/noemesis/#composition-gap-statement",
           "sha256": "28dc4e9614b48607c069094fa612278b22076da80fdd3cde62ddf4cab58ee91a"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+          "target": "https://kbr.dev/noemesis/#composition-gap-status",
           "sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#composition-gap-routes",
+          "target": "https://kbr.dev/noemesis/#composition-gap-routes",
           "sha256": "d4dd43fc0abc88f6a14ca1937cb4d122d68110dc83f723eac35e8e988780d627"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         }
       ],
@@ -218,7 +218,7 @@
     },
     {
       "id": "thm:compact-pair-space-composition",
-      "source_fields_sha256": "744c4941c7e8d7c815a31b84d231b586a367dc861728ab48b8b6a8dd411fef0f",
+      "source_fields_sha256": "e0e2f88aa43e1b32d6933c708d498d0f62e8c1e8feefda84823903159bfa43dc",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "working_proof",
       "state": "reviewed",
@@ -226,19 +226,19 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-observation",
           "sha256": "ce51261a721c5374ba72c9c507dd8d87cb08bc3cd2c66e34f2add4ba429dcede"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-richness",
           "sha256": "7667ce282d5193b48f1cee6e8bc2b86b4c9737f60c5ba12c3f36d4182a51a680"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-remaining",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-remaining",
           "sha256": "8f7f848de4a14be9109c082be59683baa02a68f10c5b59006d5a4ace4c30ae6d"
         }
       ],
@@ -246,7 +246,7 @@
     },
     {
       "id": "thm:two-role-compact-composition",
-      "source_fields_sha256": "52e7634dafccca913af4e1f456f9a1db15247edc77200267955d6d9ab7a77385",
+      "source_fields_sha256": "503240e1cc455677fee8d1435d3bcd8433f3219c5f0dc1b3c39b6b3fcb2c0be1",
       "current_mathematical_status": "working_proof",
       "proposed_mathematical_status": "working_proof",
       "state": "reviewed",
@@ -254,19 +254,19 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-observation",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-observation",
           "sha256": "ce51261a721c5374ba72c9c507dd8d87cb08bc3cd2c66e34f2add4ba429dcede"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-richness",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-richness",
           "sha256": "7667ce282d5193b48f1cee6e8bc2b86b4c9737f60c5ba12c3f36d4182a51a680"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-theorem",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-theorem",
           "sha256": "0520b53cac679baaf5d482b86369c70c9dee406be81992deca33744a42f15755"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#current-term-rule-remaining",
+          "target": "https://kbr.dev/noemesis/#current-term-rule-remaining",
           "sha256": "8f7f848de4a14be9109c082be59683baa02a68f10c5b59006d5a4ace4c30ae6d"
         }
       ],
@@ -274,7 +274,7 @@
     },
     {
       "id": "thm:wide-move-composition",
-      "source_fields_sha256": "d5a26c0cab97894b82e2da4182a5834c78d2fbbcfce9864bd6121b980e3aa023",
+      "source_fields_sha256": "9f7cafdd1bb8411d465707d34a87136b150c87f747caf894a6168541d27e3a46",
       "current_mathematical_status": "conditional",
       "proposed_mathematical_status": "conditional",
       "state": "reviewed",
@@ -282,12 +282,12 @@
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
+          "target": "https://kbr.dev/noemesis/#wide-rounds-composition",
           "sha256": "af3280f1d761ec431db42f81faf9e6261ea7e9322824814e44b5d056f77a1244"
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-rounds-tool",
-          "sha256": "d748d89907df2a25280fdf0298f083767f7e083322845d056a1c46db3f9a79d7"
+          "target": "https://kbr.dev/noemesis/#wide-rounds-tool",
+          "sha256": "ad53616692636b2eb1171f9ded135bd2571698b32591f8254ac169ddbaa3b2bd"
         }
       ],
       "scope": "Status review only; preserve original text, all other field values, and coordinator NA qualifications."

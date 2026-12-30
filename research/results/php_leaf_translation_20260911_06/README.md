@@ -2,7 +2,7 @@
 
 11 September 2026. Timing session: `php_leaf_translation_20260911_06`.
 The full general proofs, assumptions, and remaining gap are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-ordinary-php-transfer).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-ordinary-php-transfer).
 
 ## Mathematical scope
 

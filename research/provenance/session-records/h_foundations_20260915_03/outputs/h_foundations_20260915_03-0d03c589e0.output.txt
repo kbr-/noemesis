@@ -10,47 +10,47 @@ Dependency: batteries 3b4ce082a2051785ac99f899a50c55d43b6d9c28
 Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Claim file: claims/AffineClauseCompression.lean
 Claim: lem:affine-clause-basis-compression
-Source: https://kbr.is-a.dev/math-research/#lean-affine-clause-basis-compression
+Source: https://kbr.dev/noemesis/#lean-affine-clause-basis-compression
 Scope: Every finite binary affine clause has a semantically equivalent subclause with at most dim(V)+1 literals; no satisfiability hypothesis is needed.
 Declarations: MathResearch.affine_clause_basis_compression MathResearch.affine_clause_registry_compression
 Claim file: claims/BinaryAffineZeroCover.lean
 Claim: lem:binary-affine-zero-cover
-Source: https://kbr.is-a.dev/math-research/#lean-binary-affine-zero-cover
+Source: https://kbr.dev/noemesis/#lean-binary-affine-zero-cover
 Scope: Separator already in the first clause for a nontrivial binary semantic cover; both restricted zero sets are exactly its 0 and 1 fibers, with witnesses for both values. No finite-dimensional hypothesis is needed.
 Declarations: MathResearch.binary_affine_zero_cover MathResearch.binary_affine_halves_translate
 Claim file: claims/BinarySemanticAffineCover.lean
 Claim: lem:binary-semantic-affine-cover
-Source: https://kbr.is-a.dev/math-research/#binary-semantic-affine-cover
+Source: https://kbr.dev/noemesis/#binary-semantic-affine-cover
 Scope: Binary semantic inference reduces to one weakening or two weakenings and one resolution; the basic derivation is sound and introduces at most two auxiliary clauses. Affine restriction preserves semantic inference. Compressed premises and conclusion each have at most dim(V)+1 literals. Separator, translation, and registry-description bounds are in dependency files. The concrete PC-degree simulation is not formalized here.
 Declarations: MathResearch.binary_semantic_affine_cover MathResearch.binary_semantic_three_steps MathResearch.parity_derivation_sound MathResearch.binary_auxiliary_count MathResearch.binary_semantic_restriction MathResearch.binary_semantic_compressed
 Claim file: claims/ModInterpolation.lean
 Claim: lem:mod-interpolation
-Source: https://kbr.is-a.dev/math-research/#mod-pruned-polynomial
+Source: https://kbr.dev/noemesis/#mod-pruned-polynomial
 Scope: Full interpolation identity, zero case p = 2, and joint total-degree bound p - 3 for p ≥ 3; generalized to every nontrivial commutative coefficient ring and every natural number p ≥ 3. Does not formalize the surrounding MOD axiom certificate or source substitution.
 Declarations: MathResearch.mod_interpolation MathResearch.mod_interpolation_two
 Claim file: claims/MpTelescoping.lean
 Claim: lem:mp-telescoping
-Source: https://kbr.is-a.dev/math-research/#mp-telescoping
+Source: https://kbr.dev/noemesis/#mp-telescoping
 Scope: Explicit telescoping identity and joint total-degree bounds for coefficients and companions, for finite indexed inputs over any commutative ring. Coefficients may be any polynomials of degree at most one. The source's exact companion-degree equality is replaced by the valid upper bound and refuted when δ is merely an upper bound.
 Declarations: MathResearch.mp_telescoping MathResearch.mp_coefficient_degree MathResearch.mp_companion_degree MathResearch.mp_companion_equality_counterexample
 Claim file: third-party-claims/AugmentedBoundarySquared.lean
 Claim: third-party:augmented-boundary-squared-zero
-Source: https://kbr.is-a.dev/math-research/#lean-augmented-boundary-squared-zero
+Source: https://kbr.dev/noemesis/#lean-augmented-boundary-squared-zero
 Scope: The ambient finite F₂ insertion boundary squares to zero; hence so does the supported graded differential, including edges to augmentation and the outgoing zero boundary.
 Declarations: MathResearch.ThirdParty.Augmented.boundary_boundary MathResearch.ThirdParty.Augmented.differential_squared
 Claim file: third-party-claims/AugmentedChainMaps.lean
 Claim: third-party:augmented-chain-naturality
-Source: https://kbr.is-a.dev/math-research/#lean-augmented-chain-naturality
+Source: https://kbr.dev/noemesis/#lean-augmented-chain-naturality
 Scope: Injective vertex relabeling and subcomplex inclusion commute with the finite augmented F₂ boundary; includes chessboard transpose and compatibility with the original incidence boundary.
 Declarations: MathResearch.ThirdParty.Augmented.boundary_extend MathResearch.ThirdParty.Augmented.boundary_push MathResearch.ThirdParty.Augmented.push_supported MathResearch.ThirdParty.Augmented.chainMap MathResearch.ThirdParty.Augmented.differential_chainMap MathResearch.ThirdParty.Augmented.inclusion MathResearch.ThirdParty.Augmented.differential_inclusion MathResearch.ThirdParty.Augmented.chessboard_boundary_coordinate MathResearch.ThirdParty.Augmented.chessboard_differential MathResearch.ThirdParty.Augmented.chessboard_boundary MathResearch.ThirdParty.Augmented.chessboard_cycle_iff MathResearch.ThirdParty.Augmented.push_apply_map MathResearch.ThirdParty.Augmented.push_injective MathResearch.ThirdParty.Augmented.push_equiv MathResearch.ThirdParty.Augmented.push_equiv_inverse MathResearch.ThirdParty.Augmented.transpose_faces MathResearch.ThirdParty.Augmented.transposeChain MathResearch.ThirdParty.Augmented.differential_transpose MathResearch.ThirdParty.Augmented.transposeChain_inverse
 Claim file: third-party-claims/AugmentedChains.lean
 Claim: third-party:finite-augmented-chain-api
-Source: https://kbr.is-a.dev/math-research/#lean-finite-augmented-chain-api
+Source: https://kbr.dev/noemesis/#lean-finite-augmented-chain-api
 Scope: Finite F₂ augmented chains on downward-closed face families, graded support, boundary linearity and augmentation, including the empty face.
 Declarations: MathResearch.ThirdParty.Augmented.boundary_add MathResearch.ThirdParty.Augmented.boundary_smul MathResearch.ThirdParty.Augmented.boundary_supported MathResearch.ThirdParty.Augmented.boundary_empty MathResearch.ThirdParty.Augmented.faceChainEquiv MathResearch.ThirdParty.Augmented.chessboardComplex MathResearch.ThirdParty.Augmented.chessboardChainEquiv MathResearch.ThirdParty.Augmented.differential
 Claim file: third-party-claims/ChessboardFilling.lean
 Claim: third-party:BLVZ-chessboard-filling
-Source: https://kbr.is-a.dev/math-research/#third-party-chessboard-filling-interface
+Source: https://kbr.dev/noemesis/#third-party-chessboard-filling-interface
 Scope: Exact finite F₂ reduced-cycle filling interface H for s≥2 and N≥2s-1. Statement only; no proof or axiom of H is introduced.
 Status: statement-only
 Declarations: MathResearch.ThirdParty.ChessboardFilling

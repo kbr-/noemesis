@@ -56,7 +56,7 @@ with tempfile.TemporaryDirectory(prefix='multiplicity-note-qa-') as tmp:
     (OUT/'extracted-text.txt').write_text(text)
     (OUT/'fonts.txt').write_text(fonts)
     urls = subprocess.check_output(['pdfinfo', '-url', str(pdf)], text=True)
-    for target in ('https://doi.org/10.1137/100783704', 'https://doi.org/10.1017/S0963548323000123', 'https://arxiv.org/abs/2101.11947v1', 'https://github.com/kbr-/math-research/blob/main/publications/binary-polynomial-multiplicity/DEVELOPMENT_HISTORY.md'):
+    for target in ('https://doi.org/10.1137/100783704', 'https://doi.org/10.1017/S0963548323000123', 'https://arxiv.org/abs/2101.11947v1', 'https://github.com/kbr-/noemesis/blob/main/publications/binary-polynomial-multiplicity/DEVELOPMENT_HISTORY.md'):
         assert target in urls, target
     (OUT/'pdf-links.txt').write_text(urls)
     (OUT/'pdfinfo.txt').write_text(subprocess.check_output(['pdfinfo',str(pdf)],text=True))

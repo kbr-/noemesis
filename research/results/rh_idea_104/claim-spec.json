@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Window power-sum count](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-window-power-sum-count)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-window-power-sum-count"],
+    "record": "[Window power-sum count](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-window-power-sum-count)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-window-power-sum-count"],
     "label": "In the model of prime sums at one height, under a hypothesis on far heights: a rightmost point cannot be hidden on a window of lengths by fewer than a logarithmic number of points, by Turan's second main theorem; and the Gram model's off-axis sum restated with that theorem"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

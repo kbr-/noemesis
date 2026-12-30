@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Moment extraction exponents](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-moment-extraction-exponents)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-moment-extraction-exponents"],
+    "record": "[Moment extraction exponents](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-moment-extraction-exponents)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-moment-extraction-exponents"],
     "label": "Recovering one sum from a family through a 2m-th moment"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

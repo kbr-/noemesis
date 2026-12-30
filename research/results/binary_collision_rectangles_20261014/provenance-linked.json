@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/binary_collision_rectangles_20261014/claim-refresh-check.json",
-      "bytes": 5105,
-      "sha256": "2d539d519fb3d16be8bbe8754a66777b69e0bcaf967a17e96ce88228e6a30bd7"
+      "bytes": 5100,
+      "sha256": "8e601b17cad1ed4ab2ca481eecb4885d6450bfdd3f2825271dfa430d54c3d443"
     },
     {
       "path": "research/results/binary_collision_rectangles_20261014/claim-refresh.json",
-      "bytes": 726,
-      "sha256": "5c31b61aa579fb587ce1d4e49e571dd2e328f556374b693d1ce3e204884b4555"
+      "bytes": 716,
+      "sha256": "63c41cdb51f9e03173e893d9fc28f3631db1bde3f6e50746957858cf2dd0a92a"
     },
     {
       "path": "research/results/binary_collision_rectangles_20261014/entry.html",

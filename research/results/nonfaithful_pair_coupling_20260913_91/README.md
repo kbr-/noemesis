@@ -1,6 +1,6 @@
 # A common column restriction for a mixed affine ENS family
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-common-star-affine-coverage)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-common-star-affine-coverage)
 contains the complete affine row-replacement proof, common-support
 restriction theorem, finite application, and remaining source gap.
 

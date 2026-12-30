@@ -1,6 +1,6 @@
 # Level-one base conservativity checks
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-level-one-conservativity-conjecture)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-level-one-conservativity-conjecture)
 lists the cases, the conjecture they support, and the dual reading of the coefficient criterion.
 
 `level-one-bases.jsonl` is the output of suite `cycle170-level-one` of

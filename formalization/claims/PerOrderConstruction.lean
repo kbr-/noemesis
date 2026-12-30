@@ -1,6 +1,6 @@
 /-
 Claim: thm:catalan-truncation-per-order-construction
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#catalan-truncation-per-order-construction
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#catalan-truncation-per-order-construction
 Scope: Over F_2 with a finite variable type σ and a chosen variable x₁ (so n = |σ| ≥ 1): for all k and
 ℓ < k, P = (x₁² + x₁)^ℓ · g_{k−ℓ} has Hasse multiplicity ≥ k at every nonzero point, origin order exactly
 ℓ, and total degree ≤ n + 2k − 2 − s₂(k − ℓ − 1). The degree-equality clause is not claimed.

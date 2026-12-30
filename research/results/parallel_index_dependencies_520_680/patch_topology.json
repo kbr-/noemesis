@@ -22,10 +22,10 @@
     {
       "id": "third-party:finite-augmented-chain-api",
       "position": 634,
-      "claim_sha256": "63012ef08ae8cc686405fdbb6e2a76a3e758d039cd3b4448a2353ea714d0ff87",
+      "claim_sha256": "940d5f15abb6e18be66a2b06166e590ddd9e5edc29b9bed0f964e50178878617",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-augmented-chain-api"
+        "https://kbr.dev/noemesis/#lean-finite-augmented-chain-api"
       ],
       "note": "Definitions, finite-sum linearity, support and extension-by-zero equivalence are proved directly. The original ChessboardChain proposition is an interface target, not assumed filling or a theorem prerequisite.",
       "next_action": null
@@ -33,10 +33,10 @@
     {
       "id": "third-party:augmented-boundary-squared-zero",
       "position": 635,
-      "claim_sha256": "dc7500c6a329ec26db289b431856e6434e63d10c429f6af44848b695e9460d5b",
+      "claim_sha256": "575ed1dc054dcd109a51e8599a8578ae7fb5d2e0e6607107b1aaaa7f7f93d345",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-augmented-boundary-squared-zero"
+        "https://kbr.dev/noemesis/#lean-augmented-boundary-squared-zero"
       ],
       "note": "Finite involution proof is explicit; no filling/homology theorem is imported as a premise.",
       "next_action": null
@@ -44,10 +44,10 @@
     {
       "id": "third-party:augmented-chain-naturality",
       "position": 636,
-      "claim_sha256": "a66bd92b83cd54fc367b28faade8d712529fe03380f58fcff08b114d90e305f0",
+      "claim_sha256": "8e4ff2a72b17f0b0e269aafee7d567d130eec93a9608d7fe56ab7c44bef473f0",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-augmented-chain-naturality"
+        "https://kbr.dev/noemesis/#lean-augmented-chain-naturality"
       ],
       "note": "Injection/preimage identities and boundary reindexing are proved directly. H02 is imported by the file but squared-zero is not a prerequisite of the stated naturality/bridge proof; no import-only dependency inferred.",
       "next_action": null
@@ -55,10 +55,10 @@
     {
       "id": "third-party:chessboard-parameter-arithmetic",
       "position": 637,
-      "claim_sha256": "46f0ac26cda69920d5cf017dc001fc03f617e0b299c9bdb96fda0d3644379cef",
+      "claim_sha256": "cee75070a5db8c175afbcac7820321b5e67503f6675c908d178d5ef10d54cbe4",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#chessboard-parameter-arithmetic"
+        "https://kbr.dev/noemesis/#chessboard-parameter-arithmetic"
       ],
       "note": "All min/floor and induction inequalities are proved explicitly from natural/integer arithmetic; only library omega is imported, not project homology claims.",
       "next_action": null
@@ -66,10 +66,10 @@
     {
       "id": "lem:augmented-cone-contraction",
       "position": 638,
-      "claim_sha256": "8faa13abc7c954b5195ce380c1134718f57ab7e1ce61479e3c2945ca8dfb8f4f",
+      "claim_sha256": "ff3dd8417c5bc668f5f22e6175483d2987f1d8cced320873f0db97be74b09957",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-augmented-cone-contraction"
+        "https://kbr.dev/noemesis/#lean-augmented-cone-contraction"
       ],
       "note": "The full contraction identity and support preservation are elementary direct proofs; no independent filling hypothesis is assumed.",
       "next_action": null
@@ -77,10 +77,10 @@
     {
       "id": "third-party:chessboard-star-cover",
       "position": 639,
-      "claim_sha256": "8f6ec8a0b9c9895ff2938788431e0a5096027188b0ce056ff19aeffd616dc9cf",
+      "claim_sha256": "3aaffe304557b9c9b2fe4140d26c91425de5021378f0e0f0bc37951baa72c1cb",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-cover"
       ],
       "note": "Star closure and coverage use direct row/column counting; H04 acyclicity and H05 nerve vanishing are explicitly separate later applications.",
       "next_action": null
@@ -88,10 +88,10 @@
     {
       "id": "def:finite-complex-cover",
       "position": 640,
-      "claim_sha256": "3de3eaf51bfac3dce39e94b2f3dce803f4df2f6a66359eadb5b81b3c630fc5f8",
+      "claim_sha256": "c1bd4354eccc5008de91f7ddfacbf13efc184cb70dfd9bf8563e55b9f84d6c91",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-cover"
       ],
       "note": "Only the generic definitions paragraph owns this claim. Shared star-cover proof and unused transitive chain-map imports are not prerequisites of the definitions.",
       "next_action": null
@@ -99,10 +99,10 @@
     {
       "id": "third-party:simplex-boundary-acyclicity",
       "position": 641,
-      "claim_sha256": "d406cc14bfa53614c48643d023924168695e2414dbdd0dc25847f5ec0c22fca9",
+      "claim_sha256": "2a8485b8f7c6839fa84e3d572ef4ec49e58c8e7e90e7ed6d1d6096dd00304c58",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-simplex-boundary-acyclicity"
+        "https://kbr.dev/noemesis/#lean-simplex-boundary-acyclicity"
       ],
       "note": "Top-degree exclusion and small boundary cases are proved with the strict support-size inequality.",
       "next_action": null
@@ -110,10 +110,10 @@
     {
       "id": "lem:finite-cover-double-complex",
       "position": 642,
-      "claim_sha256": "a288912b80b09c33416067ab6538f720dc4fdc0020ca72a7774606dae4462c9f",
+      "claim_sha256": "a30aadd756f886c18d8fac068cbfeaa790162cd4a635832306282b18cec85a01",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-cover-double-complex"
+        "https://kbr.dev/noemesis/#lean-finite-cover-double-complex"
       ],
       "note": "Commutation is a direct finite-sum interchange; support and nerve-edge qualifications are explicit. The shared source anchor does not make the chessboard star-cover theorem a dependency.",
       "next_action": null
@@ -121,10 +121,10 @@
     {
       "id": "third-party:chessboard-star-intersections",
       "position": 643,
-      "claim_sha256": "86f816b17ff2ee7ad1a430e06562d609f76ff46290e5da16a2b346ec9ecab350",
+      "claim_sha256": "dac03052464bbf19d4a026420d854a96bba2f7e160be88dff65b63006dea4399",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-chessboard-star-intersections"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-chessboard-star-intersections"
       ],
       "note": "Read the entire containing article to include the unanchored supporting proof; face exclusion is local and filling transport uses the extracted relabeling interface.",
       "next_action": null
@@ -132,10 +132,10 @@
     {
       "id": "lem:augmented-subcomplex-relabeling",
       "position": 644,
-      "claim_sha256": "667c5e050c73e86cf5fb05b092e178161c2a818b147dc471a3b0745120658e09",
+      "claim_sha256": "340cab6a7deff7936008ff3c54db600dc669d9ee31796cdefcec4db66961df33",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-chessboard-star-intersections"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-chessboard-star-intersections"
       ],
       "note": "The unanchored support-exhaustive relabeling subsection owns this general result. Its chessboard application does not make star intersections a prerequisite, avoiding a spurious cycle.",
       "next_action": null
@@ -143,10 +143,10 @@
     {
       "id": "third-party:chessboard-star-nerve",
       "position": 645,
-      "claim_sha256": "431134b83c672335da0a303aa700d32e3c97802b6923cca3a4689c6468cd89e7",
+      "claim_sha256": "f694e3f62ced609522070060d8f4e428f6c4d96b3644f62915a8bf5f8c03bf12",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-nerve"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-nerve"
       ],
       "note": "Proper-family vertex witnesses are explicit; the four recorded proof dependencies are used for full intersection, nerve range and star exactness.",
       "next_action": null
@@ -154,10 +154,10 @@
     {
       "id": "third-party:homological-cover-lemma",
       "position": 646,
-      "claim_sha256": "93c7cce2da26e78c1c4394e34b99526ee4f77ceb4536ce35bd47698465b70648",
+      "claim_sha256": "a3e7edd5ebf4d5086cfd1dd19f6be0de39ea8a5250078a0d98ac7f203a0a9c6f",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-homological-cover-lemma"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-homological-cover-lemma"
       ],
       "note": "Read the unanchored Complete alternative proof in the containing article. Nerve-edge and column fillings use the theorem hypotheses; finite chain induction is supplied locally, not a spectral-sequence import.",
       "next_action": null
@@ -165,10 +165,10 @@
     {
       "id": "third-party:chessboard-homological-bound",
       "position": 647,
-      "claim_sha256": "050c2ccebdff0e97dd97f16eae5d265ad076fb3981359a30970ea6af09e1269f",
+      "claim_sha256": "b1a151c5a2f9a984e60ced549a1f574fc0f39b058d8b2932ce929780ec10d286",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound"
+        "https://kbr.dev/noemesis/#lean-chessboard-homological-bound"
       ],
       "note": "Strong induction is explicit; the shared-anchor relabeling helper is encapsulated in star-intersection transport rather than asserted as a second independent source premise.",
       "next_action": null
@@ -176,10 +176,10 @@
     {
       "id": "third-party:BLVZ-chessboard-filling",
       "position": 559,
-      "claim_sha256": "95a5394ce3862750c5c25372ba0424af09e677262c3536580351bdc70249702c",
+      "claim_sha256": "d5f43caaf0ed5845ef3dae8bfa8decf997ac9db1249d2d7ce992b4bd6829af96",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-filling"
+        "https://kbr.dev/noemesis/#lean-chessboard-filling"
       ],
       "note": "The full original-interface proof is explicit and uses these three interfaces. BLVZ is theorem attribution; no assumed filling result or circular dependency on its own statement module.",
       "next_action": null
@@ -201,7 +201,7 @@
       "type": "depends_on",
       "scope": "Uses its ambient insertion boundary and supported chain interface.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-augmented-boundary-squared-zero"
+        "https://kbr.dev/noemesis/#lean-augmented-boundary-squared-zero"
       ],
       "review_status": "reviewed",
       "review": {
@@ -226,7 +226,7 @@
       "type": "depends_on",
       "scope": "Uses supported chain spaces and exact-face equivalence for naturality and incidence bridge.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-augmented-chain-naturality"
+        "https://kbr.dev/noemesis/#lean-augmented-chain-naturality"
       ],
       "review_status": "reviewed",
       "review": {
@@ -251,7 +251,7 @@
       "type": "depends_on",
       "scope": "Supplies insertion boundary, support and augmented endpoint conventions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-augmented-cone-contraction"
+        "https://kbr.dev/noemesis/#lean-augmented-cone-contraction"
       ],
       "review_status": "reviewed",
       "review": {
@@ -276,7 +276,7 @@
       "type": "depends_on",
       "scope": "Supplies the finite downward-closed complex and matching-face definitions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-cover"
       ],
       "review_status": "reviewed",
       "review": {
@@ -301,7 +301,7 @@
       "type": "depends_on",
       "scope": "Uses its augmented complex interface for intersections, covers and vertex-nonempty nerves.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-cover"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-cover"
       ],
       "review_status": "reviewed",
       "review": {
@@ -326,7 +326,7 @@
       "type": "depends_on",
       "scope": "Explicit cone filler in full simplex remains on boundary at k+1<b.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-simplex-boundary-acyclicity"
+        "https://kbr.dev/noemesis/#lean-simplex-boundary-acyclicity"
       ],
       "review_status": "reviewed",
       "review": {
@@ -351,7 +351,7 @@
       "type": "depends_on",
       "scope": "Uses intersection, cover and vertex-nonempty nerve support conventions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-cover-double-complex"
+        "https://kbr.dev/noemesis/#lean-finite-cover-double-complex"
       ],
       "review_status": "reviewed",
       "review": {
@@ -376,7 +376,7 @@
       "type": "depends_on",
       "scope": "Supplies square-zero of each insertion boundary.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-cover-double-complex"
+        "https://kbr.dev/noemesis/#lean-finite-cover-double-complex"
       ],
       "review_status": "reviewed",
       "review": {
@@ -401,7 +401,7 @@
       "type": "depends_on",
       "scope": "Supplies positive-vertex-degree horizontal fillers by coning the index coefficients.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-finite-cover-double-complex"
+        "https://kbr.dev/noemesis/#lean-finite-cover-double-complex"
       ],
       "review_status": "reviewed",
       "review": {
@@ -426,7 +426,7 @@
       "type": "depends_on",
       "scope": "Reuses closed-star matching-extension characterization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-chessboard-star-intersections"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-chessboard-star-intersections"
       ],
       "review_status": "reviewed",
       "review": {
@@ -451,7 +451,7 @@
       "type": "depends_on",
       "scope": "Transports the exact complement-face correspondence to chain equivalences and actual fillings.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-chessboard-star-intersections"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-chessboard-star-intersections"
       ],
       "review_status": "reviewed",
       "review": {
@@ -476,7 +476,7 @@
       "type": "depends_on",
       "scope": "Uses H03 push-boundary compatibility and injectivity for inverse chain maps and filling transport.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-chessboard-star-intersections"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-chessboard-star-intersections"
       ],
       "review_status": "reviewed",
       "review": {
@@ -501,7 +501,7 @@
       "type": "depends_on",
       "scope": "Identifies full intersection as empty-face-only and characterizes the nerve.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-nerve"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-nerve"
       ],
       "review_status": "reviewed",
       "review": {
@@ -526,7 +526,7 @@
       "type": "depends_on",
       "scope": "Supplies the exactness range after literal nerve equality.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-nerve"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-nerve"
       ],
       "review_status": "reviewed",
       "review": {
@@ -551,7 +551,7 @@
       "type": "depends_on",
       "scope": "Supplies star insertion closure.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-nerve"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-nerve"
       ],
       "review_status": "reviewed",
       "review": {
@@ -576,7 +576,7 @@
       "type": "depends_on",
       "scope": "Turns star closure into all-degree star exactness.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-star-nerve"
+        "https://kbr.dev/noemesis/#lean-chessboard-star-nerve"
       ],
       "review_status": "reviewed",
       "review": {
@@ -601,7 +601,7 @@
       "type": "depends_on",
       "scope": "Supplies double coefficient support, commuting square-zero boundaries and positive-degree horizontal exactness.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-homological-cover-lemma"
+        "https://kbr.dev/noemesis/#entry-2026-09-15-lean-homological-cover-lemma"
       ],
       "review_status": "reviewed",
       "review": {
@@ -626,7 +626,7 @@
       "type": "depends_on",
       "scope": "Fills the augmentation base case at a chosen vertex.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound"
+        "https://kbr.dev/noemesis/#lean-chessboard-homological-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -651,7 +651,7 @@
       "type": "depends_on",
       "scope": "Transposes boards by inverse boundary-compatible chain maps.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound"
+        "https://kbr.dev/noemesis/#lean-chessboard-homological-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -676,7 +676,7 @@
       "type": "depends_on",
       "scope": "Supplies first-row star subcomplex coverage.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound"
+        "https://kbr.dev/noemesis/#lean-chessboard-homological-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -701,7 +701,7 @@
       "type": "depends_on",
       "scope": "Supplies nerve exactness and single-star exactness.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound"
+        "https://kbr.dev/noemesis/#lean-chessboard-homological-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -726,7 +726,7 @@
       "type": "depends_on",
       "scope": "Combines nerve and intersection exactness.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound"
+        "https://kbr.dev/noemesis/#lean-chessboard-homological-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -751,7 +751,7 @@
       "type": "depends_on",
       "scope": "Supplies actual filling transport to smaller rectangular boards.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound"
+        "https://kbr.dev/noemesis/#lean-chessboard-homological-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -776,7 +776,7 @@
       "type": "depends_on",
       "scope": "Supplies exact intersection degree and induction-decrease inequalities.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-homological-bound"
+        "https://kbr.dev/noemesis/#lean-chessboard-homological-bound"
       ],
       "review_status": "reviewed",
       "review": {
@@ -801,7 +801,7 @@
       "type": "depends_on",
       "scope": "Identifies nu(s,N)=s in the stable range.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-filling"
+        "https://kbr.dev/noemesis/#lean-chessboard-filling"
       ],
       "review_status": "reviewed",
       "review": {
@@ -826,7 +826,7 @@
       "type": "depends_on",
       "scope": "Transports original incidence cycles/fillings through exact-face chain equivalences.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-filling"
+        "https://kbr.dev/noemesis/#lean-chessboard-filling"
       ],
       "review_status": "reviewed",
       "review": {
@@ -851,7 +851,7 @@
       "type": "depends_on",
       "scope": "Supplies supported filler at the required cell count.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#lean-chessboard-filling"
+        "https://kbr.dev/noemesis/#lean-chessboard-filling"
       ],
       "review_status": "reviewed",
       "review": {

@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/binary_source_review_20261009/blind-brief.md",
-      "bytes": 5916,
-      "sha256": "df4c726e2d924c94b561a33638977898c82390693026fc939ef3d48fbb15baad"
+      "bytes": 5866,
+      "sha256": "a253bc642b42a3072fa57b51c74174ca26de9f369c78aa04f8479897480ddf65"
     },
     {
       "path": "research/results/binary_source_review_20261009/claim-check-refresh.json",
@@ -23,28 +23,28 @@
     },
     {
       "path": "research/results/binary_source_review_20261009/claim-refresh-spec.json",
-      "bytes": 2811,
-      "sha256": "75257d7acb12825209c4a91a2c6bc622a02a3a399b3bbc65972af977b55a89be"
+      "bytes": 2801,
+      "sha256": "62c77d0cdf4cf0f32bc4c9f311558ac2739b28f8fcb11aee76e86f801b602726"
     },
     {
       "path": "research/results/binary_source_review_20261009/claim-request-final.json",
-      "bytes": 12188,
-      "sha256": "136b94361fa621b210d80d794a9adc18cd172a10af9ac02785cc887a7fa5a5f6"
+      "bytes": 12088,
+      "sha256": "0854771b2186e2487f48d05ffb5ba1f33816c6a959377e16b2fa03b77bc15ed2"
     },
     {
       "path": "research/results/binary_source_review_20261009/claim-request-refresh.json",
-      "bytes": 7119,
-      "sha256": "f819a2b8c8ab90c1e6d68b691373c92edb4fba1008c4a1d2898f81e4fc12fb80"
+      "bytes": 7099,
+      "sha256": "64056ad4395b0fc4a8246382cdf7549f759efd38505710c343444ec588cceec1"
     },
     {
       "path": "research/results/binary_source_review_20261009/claim-request.json",
-      "bytes": 12101,
-      "sha256": "ca242dc31d04b2f47b84fc5965ffd631731c59c2fe63d881af9323bd883b3130"
+      "bytes": 12001,
+      "sha256": "c3e8bdc81508af2ed5ba9cdf16f2390acc50cd521a3a60fbc474e02e064b7a3b"
     },
     {
       "path": "research/results/binary_source_review_20261009/claim-spec.json",
-      "bytes": 3105,
-      "sha256": "e65ac13c3c5507f03eb40dfeeac1bdab5d4043eb044a03ea1e4666e90889ba3a"
+      "bytes": 3095,
+      "sha256": "1d28515ba700ce2c25d183042394315a5fa13a38603d7b5ad5dabd325c294a1f"
     },
     {
       "path": "research/results/binary_source_review_20261009/entry.html",
@@ -59,7 +59,7 @@
     {
       "path": "research/results/binary_source_review_20261009/provenance-precheck.json",
       "bytes": 1653,
-      "sha256": "52e0e09fb1aef506318f59110914a48cc77ba5f3f2119ef7994601ffdb4736f2"
+      "sha256": "b50f89839bc461aa683785a3672a1227381e4c8d1c4b4d5a2aa9612d19c3665b"
     },
     {
       "path": "research/results/binary_source_review_20261009/sources.md",

@@ -11,7 +11,7 @@
         "id": "lem:native-functional-growth",
         "summary": "Over F_2 on the cube (J the degree-D' part of the Boolean ideal), for a family of linear forms g_1..g_s with approximator P=prod_{k<=t}(1+q_k), q_k in their span, errors P g_i, U=V_K and slack L with t+1+K+L<=D': if g_1 is outside the span of the q_k, the stacked rank is at least N_{n-t-1}(K) (restriction to the affine subspace q_k=0, g_1=1), and every m old functionals whose rectangle forms of slack L detect the stacked kernel satisfy m >= N_{n-t-1}(K)/(s N_n(L)), growing like n^(K-L); since detection at slack L implies it at larger slack, the bound is read at the largest admissible L, for d=1 at Pang's degree L_max=max(t+1,w-1), and bites exactly when K>L_max.",
         "assessment": "Working proof: the sole fresh-context medium reviewer passed the proof with corrections, generalized it to t factors, fixed its reading at the largest admissible slack, and checked the rewrite in a follow-up (review record in research/results/common_multiplier_native_growth_20261016).",
-        "record": "[Native functional growth](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-16-native-growth)",
+        "record": "[Native functional growth](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-16-native-growth)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -83,7 +83,7 @@
         "id": "lem:native-detection-count",
         "summary": "Over a field, for a degree-D pseudoideal J_D, W=V_D/J_D, errors E_1..E_S' of degree <=e, U<=V_K, slack L with e+K+L<=D, and the stacked map T:U->W^S' of rank r: m old functionals (vanishing on J_D) in rectangle forms u->(mu_j(E_i u v))_{i,j,v in V_L} detect ker T only if r<=m dim Z_L, Z_L the span of the E_i v modulo J_{e+L} (so r<=m S' dim V_L, or m S' N_n(L) with Boolean axioms). Over every finite field, if m c>=r, c the least dimension of span{y_i} over nonzero y in the image, some m old functionals (the first with mu_1(1)=1 when 1 is not in J_D) detect ker T at every admissible L. For S'=1, c=1. On prop:repair-cost-controls' instance at q=0 (F_2, n=3, D=4, L=0) the least m is 3 while c=1. For Pang's errors (e=Delta+d), the simulation cost K+max(2Delta+2d,Delta+w)<=D at the same D gives L>=Delta+d, so thm:common-moment-radical's reserve holds when (p-1)K<=Delta+d.",
         "assessment": "Working proof passed by the sole fresh-context medium reviewer with a follow-up (review record in research/results/common_multiplier_native_detection_20261016); (d) is stated at Pang's full degree after the first pass, and the instance m=3 is the reviewer's, checked.",
-        "record": "[Native detection count](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-16-native-detection)",
+        "record": "[Native detection count](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-16-native-detection)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -155,7 +155,7 @@
         "id": "thm:common-moment-radical",
         "summary": "For prime p, proper F_p degree-D pseudoideal J containing old Boolean or F_p domain consequences, fixed w of degree<=b, U<=V_K and errors E_i of degree<=e, b+e+pK<=D gives a normalized old annihilator mu and scalar combination E=sum a_i E_i over any finite extension of size>2r+1 such that the symmetric p-linear form mu(w E u_1...u_p) has radical exactly ker(u->([wE_i u])_i), whose rank is r. A finite fixed family shares one mu over size>1+2 sum r_a. The form factors through the forbidden weight kernel and detects useful multipliers; finite specialization preserves flattening rank, not generic diagonal anisotropy. At p2 this is a bilinear form at b+e+2K, not the prior adjoint construction or a new rank deficit.",
         "assessment": "Working weighted-error extension of the recorded Frobenius moment mechanism, passed by the sole fresh-context medium reviewer, with generic p-power independence and finite-minor specialization. All maps fixed before choosing the common functional; no independent selection bound or matched Braun/Pang ledger.",
-        "record": "[Common moment radical](https://kbr.is-a.dev/math-research/branches/common-multiplier/#entry-2026-10-15-common-moment-radical)",
+        "record": "[Common moment radical](https://kbr.dev/noemesis/branches/common-multiplier/#entry-2026-10-15-common-moment-radical)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

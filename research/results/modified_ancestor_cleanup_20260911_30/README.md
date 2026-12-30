@@ -2,7 +2,7 @@
 
 Research cycle `modified_ancestor_cleanup_20260911_30`, 11 September 2026.
 The full local corollary, proof, and limitations are in the
-[notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-modified-ancestor-cleanup).
+[notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-modified-ancestor-cleanup).
 This is a goal-relative application of the existing constant replay principle,
 not a new global source simulation or a PHP refutation.
 

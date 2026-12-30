@@ -11,7 +11,7 @@ Dependency: Cli ab3a82db9fea14cf0fd7f5a2de650f4b534640af
 Scope: claims.PerOrderLegendre
 Claim file: claims/PerOrderLegendre.lean
 Claim: lem:per-order-all-dimension-minimum (the Legendre form and part (i))
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-all-dimension-minimum
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-all-dimension-minimum
 Scope: For m = q 2^n + r with 0 ≤ r < 2^n: Σ_{j<n} ⌊m/2^j⌋ + 2q + s₂(r) = 2m (the Legendre form of Φ),
 hence part (i): for ℓ < k with k − ℓ − 1 < 2^n, Φ(n,k,ℓ) = n + 2k − 2 − s₂(k − ℓ − 1). Also, for n ≥ 1
 and r < 2^n, the decomposition of m into exactly 2q + s₂(r) powers of two, each at most 2^(n−1), used by

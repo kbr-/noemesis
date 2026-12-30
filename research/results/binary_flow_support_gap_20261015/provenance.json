@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_flow_support_gap_20261015/claim-spec.json",
-      "bytes": 5030,
-      "sha256": "271b2dbe293826870c8063d3a914a94348e440fa2d93a972446363dc047fd9d5"
+      "bytes": 5020,
+      "sha256": "eadff798f078b593dd03faa122a356865de7308d2641f54a02a77c675bf349ac"
     },
     {
       "path": "research/results/binary_flow_support_gap_20261015/entry.html",

@@ -1,6 +1,6 @@
 /-
 Claim: lem:binary-digit-sum-identities
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#binary-digit-sum-identities
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#binary-digit-sum-identities
 Scope: For the binary digit sum s₂ (MathResearch.TruncatedProduct.s2, the sum of Nat.digits 2):
 (1) s₂(q·2^n + r) = s₂(q) + s₂(r) for r < 2^n; (2) 2^(s₂ r) ≤ r + 1, hence s₂(r) ≤ ⌊log₂(r+1)⌋;
 (3) s₂(r) ≥ 1 for r ≥ 1; (4) s₂(x) = 1 iff x is a power of two; (5) s₂(n+1) + v₂(n+1) = s₂(n) + 1,

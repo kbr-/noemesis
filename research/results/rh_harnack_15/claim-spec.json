@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Strip positivity obstruction](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"],
+    "record": "[Strip positivity obstruction](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-strip-positivity-obstruction"],
     "label": "Harnack's inequality in the strip as a limit of positivity certificates"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

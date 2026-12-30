@@ -1,6 +1,6 @@
 # Finite Boolean covers and source-scope screening
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-15-finite-Boolean-cover-barrier)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-15-finite-Boolean-cover-barrier)
 contains the full cover obstruction and certificate-combination proof.
 
 ## Mathematical scope

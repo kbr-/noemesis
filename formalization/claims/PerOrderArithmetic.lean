@@ -1,6 +1,6 @@
 /-
 Claim: lem:per-order-value-arithmetic
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#per-order-value-arithmetic
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#per-order-value-arithmetic
 Scope: Consequences of the per-order value Φ(n,k,ℓ) = n + 2ℓ + Σ_{j<n} ⌊(k−ℓ−1)/2^j⌋ (ℓ < k) used in the
 preprint's remarks: (1) Φ + 2q + s₂(r) = n + 2(k−1) for k − ℓ − 1 = q2^n + r, 0 ≤ r < 2^n;
 (2) Φ + s₂(k−ℓ−1) < n + 2(k−1) when k − ℓ − 1 ≥ 2^n, and the construction y₁^ℓ F^(2q) g_(r+1) has degree

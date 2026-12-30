@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Squared-sum column factorization](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-squared-sum-column-factorization)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-squared-sum-column-factorization"],
+    "record": "[Squared-sum column factorization](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-squared-sum-column-factorization)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-squared-sum-column-factorization"],
     "label": "Column sums of a squared sum factor through column sums at an enlarged auxiliary index"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

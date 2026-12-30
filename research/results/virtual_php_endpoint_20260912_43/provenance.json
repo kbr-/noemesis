@@ -8,18 +8,18 @@
     },
     {
       "path": "research/results/virtual_axiom_boundaries_20260912_42/README.md",
-      "bytes": 3474,
-      "sha256": "ceddbb4d5170bec4cda24c242b7032f7df40720971a6c04e817e7d19a426e9c0"
+      "bytes": 3469,
+      "sha256": "42ccd59bfc0205299fa2f69e3b1951450c56fd1fe773e79e02332a30fa35236e"
     },
     {
       "path": "research/results/virtual_php_endpoint_20260912_43/README.md",
-      "bytes": 3718,
-      "sha256": "43b84f5ad68a7bcd96cab9653d77684050922ad7e9e3a828e3030455073adb21"
+      "bytes": 3713,
+      "sha256": "9f05d775f8ba55b39bd7a99b892629a662a4eec91c039a55aedf4be605bf3381"
     },
     {
       "path": "research/results/virtual_strict_support_20260912_41/README.md",
-      "bytes": 3731,
-      "sha256": "b7f1be7f0f24b654ef345d440ae4a1f56ecbd822f5072e638c25b8d16c861e51"
+      "bytes": 3726,
+      "sha256": "735e2f72f555555f6d24d5ac30efb7f45a5d178773094393fb8faeaec8186841"
     },
     {
       "path": "research/tools/pc_boundary.hpp",

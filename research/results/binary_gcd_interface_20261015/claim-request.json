@@ -11,7 +11,7 @@
         "id": "lem:coefficient-fed-division",
         "summary": "Fix a binary monic d(z) of degree b>=0 and nu>=b. Given a shared binary division-free unbounded-fanin circuit, gate/wire size S and depth delta, for the COMPLETE coefficient list a0(y),...,a_nu(y) of g=sum a_i z^i, with d|g in F2[y,z], h=g/d has circuit size O(S+(nu+1)^2), depth<=delta+3. Put u=nu-b,d*=t^b d(1/t), and let c_l be the t^l coefficient of 1/d* for l<=u, fixed binary constants; h_j=sum_(l<=u-j)c_l a_(b+j+l), reconstruct h=sum h_j z^j using ordinary power wires. Nonzero g has actual joint degree deg h=deg g-b. Fixed nonuniform divisor and degree parameters, not variable inputs. No coefficient access from an implicit g circuit, PC-degree transfer, proof-image inclusion, binary general quotient algorithm or Frege advance is supplied.",
         "assessment": "Sole medium reviewer passed reversal indices, padding, fixed constants, shared size, depth including delta0, joint degree, nonvacuity/degeneracies and native symbolic controls. Same reviewer reread source-scope, zero-case and disposition corrections and approved the narrow audit completion. Classical fixed-monic division; no coefficient availability from the actual dividend, new factor theorem, binary extractor or goal advance. No independent novelty claimed.",
-        "record": "[Coefficient-fed division](https://kbr.is-a.dev/math-research/#entry-2026-10-15-gcd-interface-test)",
+        "record": "[Coefficient-fed division](https://kbr.dev/noemesis/#entry-2026-10-15-gcd-interface-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "lem:reciprocal-probe-dividend",
         "summary": "For a size-S>=1 depth-d>=0 division-free unbounded-fanin arithmetic circuit H(x,Z) over F2 counting gates and wires, fix Z_b and B=x_1^2+x_1. Some syntactic denominator weight 0<=k<=(S+1)^d admits a binary division-free circuit for g=B^k H(x,e_b/B) of size O((S+2)^(d+2)) and depth<=2d+4. Gate weights use maximum at sums and sum at products, with sum inputs scaled by nonnegative powers of B. If F generates the unit ideal and includes B, and H has common polynomial value h on every formal Hilbert-like coefficient certificate, the rational-pivot identity gives g=B^k h regardless of placeholder degree. This is a dividend construction only; no binary bounded-depth circuit for the quotient h is obtained.",
         "assessment": "Working elementary denominator bookkeeping extending the dividend stage of the recorded bounded-coset probe composition. Syntactic weight and wire cost are explicit, including cancellation and empty gates. No literature novelty or goal progress claimed. Exact growing-multiplicity division over F2 remains open; the read finite-field factor theorem returns a power over an algebraic closure and is not imported as a binary quotient result.",
-        "record": "[Reciprocal probe dividend](https://kbr.is-a.dev/math-research/#entry-2026-10-13-growing-probe-dividend)",
+        "record": "[Reciprocal probe dividend](https://kbr.dev/noemesis/#entry-2026-10-13-growing-probe-dividend)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,7 +159,7 @@
         "id": "cor:binary-component-depth-gap",
         "summary": "There is no generic polynomial-size fixed-depth operation extracting arbitrary homogeneous components from all polynomial-size fixed-depth binary arithmetic circuits of polynomial degree. Already G_n=product(1+x_i), q=2^a, n=2q-1 has degree-q component e_q evaluating to majority, since binomial(w,q) mod2 is the a-th bit of w. Such an operation would contradict Smolensky's majority lower bound for AC0[2]. Binary constants and unbounded-fanin gates with wire size are essential.",
         "assessment": "Working attributed elementary consequence of the published majority lower bound, medium reviewed. Does not rule out special component extraction with additional hypotheses or large-field interpolation.",
-        "record": "[Canonical projection test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-canonical-projection-test)",
+        "record": "[Canonical projection test](https://kbr.dev/noemesis/#entry-2026-10-11-canonical-projection-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

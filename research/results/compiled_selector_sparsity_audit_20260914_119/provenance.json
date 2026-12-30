@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/compiled_selector_sparsity_audit_20260914_119/README.md",
-      "bytes": 1190,
-      "sha256": "baa8511e6ee65f7dafb9a42a8b35bfa561364c988a304b07ee123769ea588969"
+      "bytes": 1180,
+      "sha256": "82c5b86cd6e87be7a38050eaa62a93515df4e16d3a64a1969b729e9176e59207"
     },
     {
       "path": "research/results/compiled_selector_sparsity_audit_20260914_119/source-audit.json",
@@ -19,7 +19,7 @@
     {
       "path": "research/results/costed_virtual_or_folding_20260914_117/provenance.json",
       "bytes": 866,
-      "sha256": "c0130b0cd4bcbd05692025f127e643347cf0c984615e67de66aca43da9e830c3"
+      "sha256": "48e1705520f6d16d3b4dddc40fe3f7d127168bc63b43f9ba5c0748739a6be3b9"
     }
   ],
   "session": "compiled_selector_sparsity_audit_20260914_119"

@@ -1,7 +1,7 @@
 # Full simultaneous-predicate image at old degree two
 
 This evidence accompanies the notebook's
-[coded-trade theorem and simultaneous lift](https://kbr.is-a.dev/math-research/#entry-2026-09-20-coded-trade-spanning).
+[coded-trade theorem and simultaneous lift](https://kbr.dev/noemesis/#entry-2026-09-20-coded-trade-spanning).
 It checks the whole compatible target space on one bounded board, rather than
 only verifying targets constructed from a known higher lift.
 

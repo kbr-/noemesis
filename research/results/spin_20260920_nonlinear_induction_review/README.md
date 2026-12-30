@@ -1,6 +1,6 @@
 # Low-cubic-rank source endpoint
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-20-low-cubic-rank-source)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-20-low-cubic-rank-source)
 generalizes the existing finite-partition coefficient map to polynomial branch
 inputs, keeping every companion and coefficient field equation at a proved
 multiple of its original degree. Applying an imported Haramaty–Shpilka

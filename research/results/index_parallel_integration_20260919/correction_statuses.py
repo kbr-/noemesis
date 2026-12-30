@@ -7,7 +7,7 @@ from claim_registry import load,write_json,validate,REGISTRY
 from claim_reviews import make_review,Evidence,claim_digest
 data=load();claims={c['id']:c for c in data['claims']};ev=Evidence()
 rev=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-URL='https://kbr.is-a.dev/math-research/#';newscope=URL+'permutation-audit-correction-impact';changed=[]
+URL='https://kbr.dev/noemesis/#';newscope=URL+'permutation-audit-correction-impact';changed=[]
 for folder in ('parallel_index_correction_endpoints','parallel_correction_scope_review'):
  filename='status-review-proposals.json' if folder.endswith('endpoints') else 'status-proposals.json'
  patch=json.loads((ROOT/'research/results'/folder/filename).read_text())

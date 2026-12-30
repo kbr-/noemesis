@@ -1,6 +1,6 @@
 # Accuracy-one affine exclusion and shared-bit source transfer
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-unit-accuracy-shared-bit-source)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-unit-accuracy-shared-bit-source)
 contains the complete working argument. For each fixed prime, one affine ENS
 level excludes polylog-degree PC refutations at accuracy one, including
 quasipolynomial inventory. A complete dense two-level family whose bottom

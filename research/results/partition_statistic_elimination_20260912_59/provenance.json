@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/partition_statistic_elimination_20260912_59/README.md",
-      "bytes": 2331,
-      "sha256": "faa81ada71e6fdb008fa8f9857480f0b879a5c6decf3415ff50edb70dc79f1d6"
+      "bytes": 2311,
+      "sha256": "5c7c664f8de3414a5726a8b5ca415d5834889db210a68d53c14e41c77d7c1956"
     },
     {
       "path": "research/tools/check_column_statistic_freezing.cpp",

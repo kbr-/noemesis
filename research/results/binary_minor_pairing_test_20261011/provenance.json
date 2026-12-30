@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/binary_minor_pairing_test_20261011/draft.html",
-      "bytes": 13860,
-      "sha256": "7f8efeebcc07a7a359533f62b9732d9a85e36c9ee8980181c653488fbbcf4043"
+      "bytes": 13850,
+      "sha256": "fcc09fb68b061775a13048dfd18f25be84a0e6a2208ab837c3582e8fc8bac622"
     },
     {
       "path": "research/results/binary_minor_pairing_test_20261011/matching-dependency.html",
-      "bytes": 17092,
-      "sha256": "5866bed1c95dbd82f7f1790ced0ce4c2b7cf37a6bb4fa469eca9d65084534841"
+      "bytes": 17087,
+      "sha256": "4db9872621471acad32d76946d30eedde4c5ef6523bbbe66af880558692564f3"
     },
     {
       "path": "research/results/binary_minor_pairing_test_20261011/path-dependency.html",

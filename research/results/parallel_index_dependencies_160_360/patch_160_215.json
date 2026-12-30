@@ -10,626 +10,626 @@
       "id": "lem:unit-annihilator-copy",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-copy-local"
+        "https://kbr.dev/noemesis/#virtual-copy-local"
       ],
       "note": "The local two-weighted-replay argument is explicit. The linked OR result supplies interface terminology rather than the copy identity as a prerequisite.",
       "next_action": null,
-      "source_fields_sha256": "5a500f6b2e1967d7deb97fbc7bcdd2ef2a0d397b1096ead674a2015d73be96d4"
+      "source_fields_sha256": "0ce0023e6e209325d9dcb4f8c4a4b561d8231d159bd4cc4f25eaf740ccec01c1"
     },
     {
       "position": 161,
       "id": "thm:uniform-interface-copy",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-copy-structural"
+        "https://kbr.dev/noemesis/#virtual-copy-structural"
       ],
       "note": "Local COPY is the nontrivial induction step; MOD power difference and atom/negation cases are proved here. Earlier weighted COPY is comparison only.",
       "next_action": null,
-      "source_fields_sha256": "e689c2408189b84b5fdce2b81e1938bf0b72b30de1b6b922a2e3366045f65e6e"
+      "source_fields_sha256": "e0f3c5c1d447116118ee4ba34d8e9bb577bd7979973b59ab065a435dec06ee88"
     },
     {
       "position": 162,
       "id": "ex:virtual-copy-final-line-reuse",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-copy-reuse-example",
-        "https://kbr.is-a.dev/math-research/#virtual-copy-checks"
+        "https://kbr.dev/noemesis/#virtual-copy-reuse-example",
+        "https://kbr.dev/noemesis/#virtual-copy-checks"
       ],
       "note": "Concrete seven-node pebbling derivation and weighted polynomial identity are supplied; checked output is evidence, not another theorem dependency.",
       "next_action": null,
-      "source_fields_sha256": "c94e548ae710267d6717012bb92ecd85ed5626e244e033a6f12475a4d789e70e"
+      "source_fields_sha256": "02fa564c7988c351239306b7566d6ff36e6a05b6a682aaae1948d25dec1a3c3c"
     },
     {
       "position": 163,
       "id": "lem:interface-PC-Booleanity",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-Booleanity"
+        "https://kbr.dev/noemesis/#virtual-frame-Booleanity"
       ],
       "note": "Weighted unit replay proves OR Booleanity directly; atom, negation and MOD domain identities are supplied. COPY link is comparison.",
       "next_action": null,
-      "source_fields_sha256": "73b6f7ee1fe5c24ac474a2b0d933f6f3c27768d95064c9bac509db17cb456605"
+      "source_fields_sha256": "e919fd2a6c33e146bca50422aa89583ca24a05a93dbffa8526355e1881f7702e"
     },
     {
       "position": 164,
       "id": "lem:separate-interface-gate-budgets",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-gates"
+        "https://kbr.dev/noemesis/#virtual-frame-gates"
       ],
       "note": "Reads the earlier three-term OR construction with refined accounting, explicitly including Booleanity of singleton children.",
       "next_action": null,
-      "source_fields_sha256": "fcb45dc31d5169f08a74f0bd0897556b98bf1f730a1f7ac01f7beee5ee0a5a93"
+      "source_fields_sha256": "5dc19fef4ef5a85f30acdeefda6206e51543967d915f69d9543fb41b082a5ccb"
     },
     {
       "position": 165,
       "id": "thm:conditional-Boolean-frame-compiler",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-compiler"
+        "https://kbr.dev/noemesis/#virtual-frame-compiler"
       ],
       "note": "Finite-frame multilinear reduction is proved locally; actual-value proof uses gate, copy and Booleanity interfaces separately.",
       "next_action": null,
-      "source_fields_sha256": "f6f5ee7db92f8525d743601ed908616a839d54c3298e99b0e2a3b4522fe6fc9f"
+      "source_fields_sha256": "8510e48d62120fd74188031932951f9310a21d75bea7063e46e9b3612cecd659"
     },
     {
       "position": 166,
       "id": "cor:interface-MP-common-ceiling",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+        "https://kbr.dev/noemesis/#virtual-frame-MP"
       ],
       "note": "Single MP identity and degree bound are explicit; frame compiler is relevant to the subsequent full-proof consequence, not required for this MP step.",
       "next_action": null,
-      "source_fields_sha256": "9829c527f75cfd0f9b64dd4d64580c764f92a8b29787cb0bd4220247615ae7f1"
+      "source_fields_sha256": "ac774a5070d088478a80db789aec73aaee795af92cc8bf6e0ea3138c392b99bb"
     },
     {
       "position": 167,
       "id": "lem:virtual-MOD-scalar-relation",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-alignment",
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-interpolation"
+        "https://kbr.dev/noemesis/#virtual-MOD-alignment",
+        "https://kbr.dev/noemesis/#virtual-MOD-interpolation"
       ],
       "note": "The shared interpolation link does not import accuracy-two pruning or block deletion. Actual-value alignment uses current COPY; scalar interpolation proof is included.",
       "next_action": null,
-      "source_fields_sha256": "22e7b05c93c7e8aee0b5f034b0f49ffae32349b951d664b9843a16ee55a30ae4"
+      "source_fields_sha256": "7ab41d3d2bc0e02f370d78db32c6d3a61b7dc30346573ea6ae6d0ef4d1d26508"
     },
     {
       "position": 168,
       "id": "thm:conditional-MOD-recursion-compiler",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-value"
+        "https://kbr.dev/noemesis/#virtual-MOD-value"
       ],
       "note": "Owning section has shared anchor with aggregate compiler; this claim covers MOD recursion value proof and empty cases only.",
       "next_action": null,
-      "source_fields_sha256": "bd81a0dd96092d9e2fe6e2199ba389a6267e080b40d53f3ba46461d41863218c"
+      "source_fields_sha256": "69c470e5368243b01af7f1260d02cbeef08a722bf226b55b9969f36e1abc1295"
     },
     {
       "position": 169,
       "id": "cor:recorded-schema-value-compiler",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-value",
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-controls"
+        "https://kbr.dev/noemesis/#virtual-MOD-value",
+        "https://kbr.dev/noemesis/#virtual-MOD-controls"
       ],
       "note": "Aggregate presentation compiler combines the three stated ingredients in one retained system. Shared MOD anchor does not make the aggregate a prerequisite of its component.",
       "next_action": null,
-      "source_fields_sha256": "88008799f51da3b9ba7744a226fcb3e340a1a1cfabc7e7ad9ca11205f30db4ef"
+      "source_fields_sha256": "c26545606c081d9ab3c30425fee03300d105e88542ceef41dd3655d7be8282c1"
     },
     {
       "position": 170,
       "id": "thm:level-confined-strict-PC-leaves",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-level-interface",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-leaf-theorem",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-positive",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-negative"
+        "https://kbr.dev/noemesis/#virtual-strict-level-interface",
+        "https://kbr.dev/noemesis/#virtual-strict-leaf-theorem",
+        "https://kbr.dev/noemesis/#virtual-strict-positive",
+        "https://kbr.dev/noemesis/#virtual-strict-negative"
       ],
       "note": "Full positive and negative proof subsections inspected, including implicit intra-entry dependencies beyond linked theorem statement.",
       "next_action": null,
-      "source_fields_sha256": "5c51214c0fec2212b929056dc95fde81163a57428949d946ef02d0c17e4f15d7"
+      "source_fields_sha256": "839abdf80ab56305921c67f5becc156e119147f1a48d221ed8c8ea9286b1d8eb"
     },
     {
       "position": 171,
       "id": "ex:pure-disjunct-virtual-interface",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-application"
+        "https://kbr.dev/noemesis/#virtual-strict-application"
       ],
       "note": "The example explicitly reuses A unit witness and ignores C root; no claim that arbitrary same-level peers disappear.",
       "next_action": null,
-      "source_fields_sha256": "6cbc2ff37779e1cc0eed7e8e1366ea4b949e71cf1c0a3a2860343c7a1c017e18"
+      "source_fields_sha256": "c2b99f5cf5c27db21d3d1a47f32c1ee3e55af5bd723257dcae3768bd08ce9a57"
     },
     {
       "position": 172,
       "id": "obs:fresh-root-same-level-peers",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-peer-control"
+        "https://kbr.dev/noemesis/#virtual-strict-peer-control"
       ],
       "note": "Fresh-root coefficient specialization is argued locally; peer deletion fails by the recorded original PHP threshold. Polynomial-size family case is not asserted.",
       "next_action": null,
-      "source_fields_sha256": "e75626e3b69a652fd7f5965c0bac50c68f685640be54cb7c546a75198b483782"
+      "source_fields_sha256": "ea41bc5c5d7a3882943d595458f4452516fcd709a4863c9d5412401ac518845f"
     },
     {
       "position": 173,
       "id": "thm:level-ordered-virtual-axiom-boundaries",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-selection",
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-level-construction"
+        "https://kbr.dev/noemesis/#virtual-axiom-selection",
+        "https://kbr.dev/noemesis/#virtual-axiom-level-construction"
       ],
       "note": "Level induction and consistency of choices proved in place; only recognized source axiom boundaries qualify.",
       "next_action": null,
-      "source_fields_sha256": "2fefb2eb957e93df408194f010d7101ccff9e88993fdd0df5759d382c9b1f246"
+      "source_fields_sha256": "86a370f4306c44b3a08003921f4c361768e9dac4ec9ae2632078b2fbc7378c19"
     },
     {
       "position": 174,
       "id": "cor:virtual-boundary-witness-recurrence",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-witness-recurrence"
+        "https://kbr.dev/noemesis/#virtual-axiom-witness-recurrence"
       ],
       "note": "Shared section sharp-Booleanity paragraph belongs to separate corollary and is not a prerequisite of witness recurrence.",
       "next_action": null,
-      "source_fields_sha256": "1bbfb6a1414c9207e88725122ae413c8c465ec96215fcbf8d7461162233a1bb4"
+      "source_fields_sha256": "8c4a2baef0dd8860ef29c6c44848509055f0a498ecc76dcec578b0fb50ed68e5"
     },
     {
       "position": 175,
       "id": "cor:virtual-constant-sharp-Booleanity",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-witness-recurrence"
+        "https://kbr.dev/noemesis/#virtual-axiom-witness-recurrence"
       ],
       "note": "Sharp Booleanity paragraph owns this claim; recorded-schema compiler in preceding shared paragraph is not required for this separate Booleanity induction.",
       "next_action": null,
-      "source_fields_sha256": "669f872a1ec6f457a27b1b40ca8ca862ab22b6fec2b5a8703ef295f0bf89186a"
+      "source_fields_sha256": "02ab10ec1a30b662a280ce3db48b003537baf54a996052669cf8efce94ec69d0"
     },
     {
       "position": 176,
       "id": "thm:virtual-source-PHP-endpoint",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-protection",
-        "https://kbr.is-a.dev/math-research/#virtual-php-affine-map",
-        "https://kbr.is-a.dev/math-research/#virtual-php-transfer"
+        "https://kbr.dev/noemesis/#virtual-php-protection",
+        "https://kbr.dev/noemesis/#virtual-php-affine-map",
+        "https://kbr.dev/noemesis/#virtual-php-transfer"
       ],
       "note": "Full affine map and surviving dependency accounting are explicit; source family remains proof dependent and augmented-system degree is not an ordinary PHP lower bound.",
       "next_action": null,
-      "source_fields_sha256": "90fd629be78362963ed88dd7d8de0f168649c457c5d43110b1937ab6a3f1026f"
+      "source_fields_sha256": "2f8a403f4b286c7b6199d1bd89bbbad233d0f7c60674394bad66f4329d0b7800"
     },
     {
       "position": 177,
       "id": "cor:virtual-PHP-residual-normal-form",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-normal-form"
+        "https://kbr.dev/noemesis/#virtual-php-normal-form"
       ],
       "note": "Prerequisites reconstructed for actual current inputs before applying same-degree normal form.",
       "next_action": null,
-      "source_fields_sha256": "a78a00a8dad4530f8afc79bb2424cfa1773b6c7676199652a76522fd03119d26"
+      "source_fields_sha256": "bd6b0a561a441a0c2d807d21f31ee801bd414716c46ef2d19a18e67fab2e9812"
     },
     {
       "position": 178,
       "id": "obs:source-degree-level-tradeoff",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-ledger"
+        "https://kbr.dev/noemesis/#virtual-php-ledger"
       ],
       "note": "Comparison ledger is not another compilation theorem. Earlier signed family is explicitly different; its exact aggregate owner should be resolved before declaring full inventory.",
       "next_action": "Comparison ledger is not another compilation theorem. Earlier signed family is explicitly different; its exact aggregate owner should be resolved before declaring full inventory.",
-      "source_fields_sha256": "80f800d4c7f56f8441309c32d17f0d6cd77cc71fd1ba8beccba7ffca233f9ba5"
+      "source_fields_sha256": "5e607820da418d739f20e9de1d379db3d96c7c2d02e6bd4004e4217c479f138c"
     },
     {
       "position": 179,
       "id": "cor:affine-basis-row-count",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-row-count",
-        "https://kbr.is-a.dev/math-research/#affine-basis-image-ledger"
+        "https://kbr.dev/noemesis/#affine-basis-row-count",
+        "https://kbr.dev/noemesis/#affine-basis-image-ledger"
       ],
       "note": "Closed-form bin count, companion and field-image identities are explicit; prior affine-bin extension is referenced without a unique index label. Resolve that historical refinement owner before full inventory.",
       "next_action": "Closed-form bin count, companion and field-image identities are explicit; prior affine-bin extension is referenced without a unique index label. Resolve that historical refinement owner before full inventory.",
-      "source_fields_sha256": "20de9cd6cf9ed5d9391d6f41f0eec0d44f9c7ac111f2665e419803b678eae17a"
+      "source_fields_sha256": "d633caf8f093babdb185aeebcaab88c436c621a767d7418c5729a063d7e5cce7"
     },
     {
       "position": 180,
       "id": "cor:merge-first-affine-normal-form",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-merge-first"
+        "https://kbr.dev/noemesis/#affine-basis-merge-first"
       ],
       "note": "Merge-first argument combines exact basis quotient with bin criterion; arbitrary families still need current Booleanity witnesses.",
       "next_action": null,
-      "source_fields_sha256": "eebc70c2cd3ef762ea210b2056ef105e37d751666f85b8db82578e29dd7773fe"
+      "source_fields_sha256": "9136aa8ea812b674402984b453f35d2baa24818cfc43111a77692e0c5b1a9279"
     },
     {
       "position": 181,
       "id": "obs:affine-normalizer-Boolean-degree",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-degree-controls"
+        "https://kbr.dev/noemesis/#affine-basis-degree-controls"
       ],
       "note": "Boolean-cube degree obstruction and non-Boolean assignment are proved directly. The stated necessity is restricted to free-domain examples.",
       "next_action": null,
-      "source_fields_sha256": "fc36e7c7985e4a0841f442b9f860b718cba68eb3b175709908bca86e81d327ad"
+      "source_fields_sha256": "0ceb5bd39c75322ade729ed9e7160d0a445ac866a078054187f200c4e39aa618"
     },
     {
       "position": 182,
       "id": "ex:mixed-affine-bin-certificates",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-checks"
+        "https://kbr.dev/noemesis/#affine-basis-checks"
       ],
       "note": "Finite-check record is evidence for named constructions rather than an additional universal theorem.",
       "next_action": null,
-      "source_fields_sha256": "5f4c0f5fe28613872c8f8ad146a3a287793093c46f2d7ae5afc1da394a0421ac"
+      "source_fields_sha256": "9806669d40634de18ea6ae2a832e49407e17f78bc009b2d72905b981685ebe1d"
     },
     {
       "position": 183,
       "id": "thm:global-PHP-row-projection",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-projection-map",
-        "https://kbr.is-a.dev/math-research/#row-projection-transfer"
+        "https://kbr.dev/noemesis/#row-projection-map",
+        "https://kbr.dev/noemesis/#row-projection-transfer"
       ],
       "note": "Affine row substitution, kernel certificate, base-image identities and full degree-preserving replay are proved in the source. No separate indexed theorem is invoked for this elementary affine replay.",
       "next_action": null,
-      "source_fields_sha256": "ab971fbb6a49f7f1c3f4c6f0fe67b3f4417d73df4f719fc2411e3d4ef7b66967"
+      "source_fields_sha256": "e4fe47439b4a03fa91ce12cf48a13d047bb38656230f1b8c06f607ab22da0ea8"
     },
     {
       "position": 184,
       "id": "lem:pivot-invariant-row-normal-form",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-projection-pivots"
+        "https://kbr.dev/noemesis/#row-projection-pivots"
       ],
       "note": "Compositions become inverse coordinate changes; rank and degree conclusions then follow by explicit linear algebra. Prior spread-space mention is a comparison, not a proof ingredient.",
       "next_action": null,
-      "source_fields_sha256": "4d006eb6a4efd9ac2b1aad6187cbbfcaeb57eb92c0240aff7f3110b2ab9789b8"
+      "source_fields_sha256": "7ed7fc8cd73a8d1863ae0ed95469ccbd530fa001c5e51cc6b4b055e83dc750e2"
     },
     {
       "position": 185,
       "id": "prop:balanced-pivot-collision-sparsity",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-projection-sparsity"
+        "https://kbr.dev/noemesis/#row-projection-sparsity"
       ],
       "note": "Expanded monomial counts and convex balancing argument are explicit; optimization applies only to this generator expansion cost.",
       "next_action": null,
-      "source_fields_sha256": "51d07130278666fefa340701946182b229515e5680b98d06747b2dc8d595f19f"
+      "source_fields_sha256": "51560a6aaa98d98233e19131cd7789808ba64ab05e7d7d20ffab661df0501abe"
     },
     {
       "position": 186,
       "id": "ex:row-projection-activity-gap",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-projection-activity",
-        "https://kbr.is-a.dev/math-research/#row-projection-checks"
+        "https://kbr.dev/noemesis/#row-projection-activity",
+        "https://kbr.dev/noemesis/#row-projection-checks"
       ],
       "note": "Five-degree upper certificate and four-degree satisfying assignment are supplied; this is not a full-PHP refutation-degree separation.",
       "next_action": null,
-      "source_fields_sha256": "4081112999847e0f4e802fd653c5a0fdd52b3c43fb90264d8016048831830049"
+      "source_fields_sha256": "699c2c7939e5d5e2793e9d69ba1121b689dda6fd46d721a4601be19bbf38c83e"
     },
     {
       "position": 187,
       "id": "thm:affine-column-state-normalizer",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-reduction",
-        "https://kbr.is-a.dev/math-research/#column-state-normalizer"
+        "https://kbr.dev/noemesis/#column-state-reduction",
+        "https://kbr.dev/noemesis/#column-state-normalizer"
       ],
       "note": "Column ideal reduction, state interpolation, companion and field images and affine proof replay are established directly in this two-part source; no cross-claim proof prerequisite identified.",
       "next_action": null,
-      "source_fields_sha256": "abfeff078260be8e3fe874b3ef59c49c292a4a8566de2316c5bd65fd72d61233"
+      "source_fields_sha256": "8f99818167bead1670bfc80904c5922e4b188c7122728a2672c822a88a342ecd"
     },
     {
       "position": 188,
       "id": "cor:column-subset-and-group-normalization",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-groups"
+        "https://kbr.dev/noemesis/#column-state-groups"
       ],
       "note": "The source derives group products and arbitrary additional input handling from the single-column construction; old extra-input mechanism is extension context.",
       "next_action": null,
-      "source_fields_sha256": "9f3a17a362ea4323e572c34780f3c5c427a986855805ff38cecb9232be850894"
+      "source_fields_sha256": "a74d2f700b30076c85075f807557e6aa4277531aa8fbb0be53e76e9ba1ed0602"
     },
     {
       "position": 189,
       "id": "lem:column-normalizers-in-row-coordinates",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-row-coordinates"
+        "https://kbr.dev/noemesis/#column-state-row-coordinates"
       ],
       "note": "Explicit affine section proves column embedding preserves degree; composing the recorded certificates preserves old budgets.",
       "next_action": null,
-      "source_fields_sha256": "0ac0d2e8e7a52b446cd13bce80064f97f62545bd342808cfa8f95121f3360771"
+      "source_fields_sha256": "754903e19eccdfd6cb8980c778112ac493e024b4b63a81d30307bcc4e36c12da"
     },
     {
       "position": 190,
       "id": "ex:column-state-certificates",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-checks"
+        "https://kbr.dev/noemesis/#column-state-checks"
       ],
       "note": "Recorded finite checks exercise constructions; no fresh numerical run or universal theorem inferred.",
       "next_action": null,
-      "source_fields_sha256": "fced66ceecfaf301b8f054f18fb6191472d5869f9dee5239e4c3089b189aa376"
+      "source_fields_sha256": "3c4ce143f07223f043a9bdb00b1c43922d805943297e5839a6bb1521c3b0e2aa"
     },
     {
       "position": 191,
       "id": "lem:uniform-degree-two-affine-rigidity",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-rigidity"
+        "https://kbr.dev/noemesis/#affine-Booleanity-rigidity"
       ],
       "note": "Freely prescribed first moments and bipartite spanning-tree completion directly prove affine rigidity and PC closure, including free variables. Earlier finite checks are comparison only.",
       "next_action": null,
-      "source_fields_sha256": "3fde017928a2a913aee7009003de82b4d5f7c7776a2dc02d813f5fdc3afda70d"
+      "source_fields_sha256": "ecd4cb25457c4bae8306851fcb709ee58a7dd9340532799ad81c519cbeeceee0"
     },
     {
       "position": 192,
       "id": "thm:odd-affine-Booleanity-classification",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-classification",
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-extension-scope"
+        "https://kbr.dev/noemesis/#affine-Booleanity-classification",
+        "https://kbr.dev/noemesis/#affine-Booleanity-extension-scope"
       ],
       "note": "Rectangle necessity and explicit Booleanity sufficiency are proved here; free-coefficient exclusion requires inactive original extension degrees.",
       "next_action": null,
-      "source_fields_sha256": "681f0440b9faf5250c5d035fe4eff856970eaa24169d4b19621e8dc09de58fc2"
+      "source_fields_sha256": "c03229ed93f570289299781ffdb30cd1bf15fdaa0268dec12ba53e11c3518fb4"
     },
     {
       "position": 193,
       "id": "cor:binary-full-affine-span-packing",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-binary-packing"
+        "https://kbr.dev/noemesis/#affine-Booleanity-binary-packing"
       ],
       "note": "Binary domain Booleanity of every polynomial is proved locally, independent of odd-field classification.",
       "next_action": null,
-      "source_fields_sha256": "d6fa0a9c5bf729854552a2bf85c2c5835be1ef165ff1d0b73e7ca4aa9097a0c9"
+      "source_fields_sha256": "40ec9d23a921b54a4e29bbc9e5b7f230462f1d4168a03b4b859a57ab424ab96f"
     },
     {
       "position": 194,
       "id": "ex:affine-Booleanity-exhaustive-slices",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-checks"
+        "https://kbr.dev/noemesis/#affine-Booleanity-checks"
       ],
       "note": "Exhaustive only on specified one/two-row slices; no board-wide exhaustive claim or fresh computation.",
       "next_action": null,
-      "source_fields_sha256": "24b19cc382d7e2930999fe14536e0dfc00586160c35ddc55adbc8fc0a1658eb5"
+      "source_fields_sha256": "79d7bc359f8978403484eee7df1e299ec4fcb8e5ab7cc58a20a58cdc9fc1ab9d"
     },
     {
       "position": 195,
       "id": "thm:stable-ideal-ENS-input-replacement",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-stable-ideal",
-        "https://kbr.is-a.dev/math-research/#input-reduction-transfer"
+        "https://kbr.dev/noemesis/#input-reduction-stable-ideal",
+        "https://kbr.dev/noemesis/#input-reduction-transfer"
       ],
       "note": "Stable monomial reductions, telescoping old-companion replacement and proof replay are established directly. Row equations explicitly excluded from degree-complete stable ideal.",
       "next_action": null,
-      "source_fields_sha256": "dbca606f65f977f3462a0b034f342f45bab06c73f784898b5b963587cae290ee"
+      "source_fields_sha256": "026d520d7af121c6d02a40d887ccc3261f2ebc8be7f444f6606d7a2c0aad9ddd"
     },
     {
       "position": 196,
       "id": "cor:binary-reduced-input-Booleanity",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-binary"
+        "https://kbr.dev/noemesis/#input-reduction-binary"
       ],
       "note": "The sharp Booleanity claim uses actual earlier variable domains; odd-field warning is separate.",
       "next_action": null,
-      "source_fields_sha256": "a939b336181af6822e9cf34743add16e2a12e87fada183665333fe90f6e954dc"
+      "source_fields_sha256": "0b5832494e7de8228f4f7bfa9388146dd7d0a9f15655c282ddcf579c234fa0d8"
     },
     {
       "position": 197,
       "id": "thm:reduced-product-Booleanity-PC-NS-gap",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-Booleanity-gap"
+        "https://kbr.dev/noemesis/#input-reduction-Booleanity-gap"
       ],
       "note": "Exact upper identities, NS specialization/field-reduction lower bound and PC activity countermodel are all proved locally. No full-PHP conclusion here.",
       "next_action": null,
-      "source_fields_sha256": "a12baa8598f7936d437d6ef9f307cc7edbcded1be39c47b9842955d394ecbe9d"
+      "source_fields_sha256": "deaf079ca0bee45a564a213d47954a88103f75b629e54177c518765e5ce90135"
     },
     {
       "position": 198,
       "id": "ex:input-replacement-certificates",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-checks"
+        "https://kbr.dev/noemesis/#input-reduction-checks"
       ],
       "note": "All checks concern consistent local systems; finite evidence does not replace generic family theorem.",
       "next_action": null,
-      "source_fields_sha256": "29f1730bc312e13b4685192b081958d314b8d6a650601159e5c74c612710e769"
+      "source_fields_sha256": "ec656b47817ef9a4a4eda1bab4065e3a1f0f2b3092a3403a9b9239be4a86f0c3"
     },
     {
       "position": 199,
       "id": "thm:PHP-reduced-product-Booleanity-gap",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-theorem",
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-design",
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-PC"
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-theorem",
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-design",
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-PC"
       ],
       "note": "Lower proof additionally needs audited residual PHP PC lower bound and historical Lemma 1.2 (duality); exact historical endpoint records still need integration before complete inventory.",
       "next_action": "Lower proof additionally needs audited residual PHP PC lower bound and historical Lemma 1.2 (duality); exact historical endpoint records still need integration before complete inventory.",
-      "source_fields_sha256": "8e63cd7247b28d9faf7b1fd406699e7320c2a83b113a92fc598e8954c4f1ea9f"
+      "source_fields_sha256": "ffd592f2aad44488b1611807bdb542515d1e4fd7eee176dadba1b1a2850d3596"
     },
     {
       "position": 200,
       "id": "cor:PHP-logarithmic-accuracy-Booleanity-gap",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-examples"
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-examples"
       ],
       "note": "Parameter arithmetic is explicit; binary case is excluded for the stated reasons.",
       "next_action": null,
-      "source_fields_sha256": "a82c3e58125d101c0c933cd60b7d0cea0eb6d373e369af63a0693e71bdb89d4c"
+      "source_fields_sha256": "9d13736db447ca60c2952fd3da9587f9ad8beb7d7e1383614ce2574453a718bf"
     },
     {
       "position": 201,
       "id": "lem:nonsharp-Boolean-packing-ledgers",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-setup",
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-NS-ledger"
+        "https://kbr.dev/noemesis/#nonsharp-packing-setup",
+        "https://kbr.dev/noemesis/#nonsharp-packing-NS-ledger"
       ],
       "note": "Companion identity and distinct NS cofactor/PC final-line ledgers are proved explicitly; Booleanity remains a supplied premise.",
       "next_action": null,
-      "source_fields_sha256": "7e772b659d117c792517b8216a960f509a6a9098f6ed0ebe2fd0dc765fbc277a"
+      "source_fields_sha256": "6f390c2961ed6f837e6ac0d2e553f3376d02108df9e0375870ba88769b5598e3"
     },
     {
       "position": 202,
       "id": "lem:Boolean-product-surplus-order",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-product-Booleanity"
+        "https://kbr.dev/noemesis/#nonsharp-packing-product-Booleanity"
       ],
       "note": "Product telescoping and adjacent-exchange proof are self-contained; minimizes this ledger only, not all certificates.",
       "next_action": null,
-      "source_fields_sha256": "61c2ac51039e37c45a4793567a3b32acfec7878c0ab592f971660a68cc6b0b45"
+      "source_fields_sha256": "141248eec2c110a0aaa1644f05e7b7db0b0ee96f7476babb33492ace83f1b68d"
     },
     {
       "position": 203,
       "id": "thm:uniform-PC-Booleanity-normal-form",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-uniform-PC"
+        "https://kbr.dev/noemesis/#nonsharp-packing-uniform-PC"
       ],
       "note": "Source follows actual lower-level substitutions and preserves PC witness ceiling, not NS sharpness.",
       "next_action": null,
-      "source_fields_sha256": "4c96cf195c607f094f727497a2dcebcbe23389158f727de811598dea0a077506"
+      "source_fields_sha256": "42b04d098b34f56077102b942edcf03f74c404e3c701fa87f6492822908b65a6"
     },
     {
       "position": 204,
       "id": "cor:reduced-PC-source-endpoint",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-source-endpoint"
+        "https://kbr.dev/noemesis/#nonsharp-packing-source-endpoint"
       ],
       "note": "Application retains augmented-system degree and polynomial family count; surviving wide-family obligation remains open.",
       "next_action": null,
-      "source_fields_sha256": "974788bd9b4c13a74e9f05fbcb68111bbd2a87cee6f4c7a4b577c27c689f7a13"
+      "source_fields_sha256": "3eb5ef6c1e08c19608f30ee117a6b2d74d5e548f67e723e0c27c396e082c968f"
     },
     {
       "position": 205,
       "id": "ex:nonsharp-upper-block-budget",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-single-input"
+        "https://kbr.dev/noemesis/#nonsharp-packing-single-input"
       ],
       "note": "Upper-block thresholds and equal-accuracy slack follow by explicit original-degree budget arithmetic; no general normalizer optimum is claimed.",
       "next_action": null,
-      "source_fields_sha256": "7d55356773e88e1e2391d3facccaa119cca59317b2193a85afb8f8e161c98587"
+      "source_fields_sha256": "99c828723e4ce5ce65f0ba4af748439f4f300a5b4044062c2a4ed781e77e8f51"
     },
     {
       "position": 206,
       "id": "cor:uniform-PC-ideal-cover-ledger",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#uniform-PC-ideal-cover"
+        "https://kbr.dev/noemesis/#uniform-PC-ideal-cover"
       ],
       "note": "Current polynomial decomposition bounds remain premises; a proof ceiling alone is not a supplied ideal cover.",
       "next_action": null,
-      "source_fields_sha256": "f6ee022cd207a44e8eb28d1309d9bd4aa57fe3d752c593bec62a0849009856ee"
+      "source_fields_sha256": "c4c213f7e387f9b4f2221f4bdaee48a296e5f56cbd613d83d5b08e08ca5edbdb"
     },
     {
       "position": 207,
       "id": "thm:stable-ideal-normalizer-test",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-normalizer"
+        "https://kbr.dev/noemesis/#stable-ideal-normalizer"
       ],
       "note": "Zero companion remainders yield original-degree certificates and force zero-selector; PHP row equations and ENS companions are excluded from the tested ideal.",
       "next_action": null,
-      "source_fields_sha256": "2170295d54aee29dcc4c40e54a946b9f37a49d2d364ad2acdee6b2f492a17992"
+      "source_fields_sha256": "4f7fdea97ceaa7dccd14fb0734952672fb324eb26e3804d415e5c160d43a41f8"
     },
     {
       "position": 208,
       "id": "lem:stable-ideal-affine-feasibility",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-affine-system"
+        "https://kbr.dev/noemesis/#stable-ideal-affine-system"
       ],
       "note": "Shared matrix and tuple-of-functionals separation are explicit; infeasibility is only for one affine row over this ideal.",
       "next_action": null,
-      "source_fields_sha256": "37b65fb29f15ad29a57be6c2c583f5fa02b7d5903177f0fe45f1d41ef722e917"
+      "source_fields_sha256": "bec6a58e89292bde177b54a1092a7a6a836118064732a3f4e3bed020933c131f"
     },
     {
       "position": 209,
       "id": "ex:noncommon-factor-domain-cover",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-high-rank-cover"
+        "https://kbr.dev/noemesis/#stable-ideal-high-rank-cover"
       ],
       "note": "Rank, gcd, lack of affine directions and certificates are supplied directly; no claim that arbitrary source proofs contain this tuple.",
       "next_action": null,
-      "source_fields_sha256": "1dbca8b74cf8bf57b0eb1484d6dd90c0c3912e839c31abc736ecebedd574d6c7"
+      "source_fields_sha256": "af9e1dd3242bdbbca1c7b2a9837c654c5e9fd17b0b7cdd36431711bb22458267"
     },
     {
       "position": 210,
       "id": "obs:row-difference-stable-factor-count",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-row-difference-control",
-        "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier"
+        "https://kbr.dev/noemesis/#stable-ideal-row-difference-control",
+        "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier"
       ],
       "note": "Source record spans original lower-bound control plus later frontier. Later frontier is supporting refinement, not a prerequisite of earlier inequality.",
       "next_action": null,
-      "source_fields_sha256": "617dbb618193a93ac0f1288894f7209d783e0597d283e13324786952f31ef38c"
+      "source_fields_sha256": "564c265463d9658b7d8dd69154c9ee797f31e1d392012c505cd4bb352e2cf1c6"
     },
     {
       "position": 211,
       "id": "ex:stable-ideal-normalizer-certificates",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-normalizer-checks"
+        "https://kbr.dev/noemesis/#stable-ideal-normalizer-checks"
       ],
       "note": "Finite output preserves matrices, primal/dual witnesses and proper-ideal versus added-row scopes.",
       "next_action": null,
-      "source_fields_sha256": "f7cfba37df59396075bb44711b1212aa5c7274de13d8d93a39fd58db1d8b8b33"
+      "source_fields_sha256": "b60b039d7495e8b1662048dc2e063d950ce96104b8e8d52f9a11be6fb8943eea"
     },
     {
       "position": 212,
       "id": "thm:ternary-triple-affine-normalizer",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ternary-triple-map",
-        "https://kbr.is-a.dev/math-research/#ternary-triple-degree-certificates"
+        "https://kbr.dev/noemesis/#ternary-triple-map",
+        "https://kbr.dev/noemesis/#ternary-triple-degree-certificates"
       ],
       "note": "Integer coefficient map and exact symbolic companion/field/Booleanity witnesses establish validity in every characteristic; odd characteristic needed only for optimality.",
       "next_action": null,
-      "source_fields_sha256": "66936913422aae4640f9e3e5a72fc9507018f45f721fa766aa8be6394a1c38ab"
+      "source_fields_sha256": "08a21ed94f10b4030878fe5c06b03285bd93749be9a7433b320a07892a19373b"
     },
     {
       "position": 213,
       "id": "thm:ternary-coefficient-degree-frontier",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier",
-        "https://kbr.is-a.dev/math-research/#ternary-frontier-proof-transfer"
+        "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier",
+        "https://kbr.dev/noemesis/#ternary-frontier-proof-transfer"
       ],
       "note": "Frontier construction and integer capacities proved locally; full-PHP row-equation escape remains outside this proper-ideal optimum.",
       "next_action": null,
-      "source_fields_sha256": "03b076c69b00da14c27b8b79857651e57543494d34c5e68b405c79a36a73d2ff"
+      "source_fields_sha256": "d8c0f8f0e5bec1bc5f40bb98768cde0d83d753b705b5aeeaf90f4d87cf31a5b5"
     },
     {
       "position": 214,
       "id": "ex:ternary-triple-rational-cover",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ternary-triple-search-evidence"
+        "https://kbr.dev/noemesis/#ternary-triple-search-evidence"
       ],
       "note": "General T frontier is symbolic, not numerically searched; finite checks cover three odd primes and all 27 rational states.",
       "next_action": null,
-      "source_fields_sha256": "2dbf3c5fd9bd7d88543de8c23091dc4d5437153f58a1336217e26c5955d59b04"
+      "source_fields_sha256": "04ffe79a2b8ba291e771322c2ea9f320a42b0487d41f21c07717ed218eef7e99"
     }
   ],
   "relationships": [
@@ -647,7 +647,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-copy-local"
+        "https://kbr.dev/noemesis/#virtual-copy-local"
       ],
       "review_status": "reviewed",
       "scope": "Uses the common unit/annihilator interface definition; local copy proof itself explicitly replays weighted unit derivations.",
@@ -672,7 +672,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-copy-structural"
+        "https://kbr.dev/noemesis/#virtual-copy-structural"
       ],
       "review_status": "reviewed",
       "scope": "OR induction invokes the preceding local copy theorem at the common ceiling.",
@@ -697,7 +697,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-copy-structural"
+        "https://kbr.dev/noemesis/#virtual-copy-structural"
       ],
       "review_status": "reviewed",
       "scope": "Comparison with stronger weighted-prefix hypotheses only; not used to prove this PC-interface induction.",
@@ -722,8 +722,8 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-copy-reuse-example",
-        "https://kbr.is-a.dev/math-research/#virtual-copy-checks"
+        "https://kbr.dev/noemesis/#virtual-copy-reuse-example",
+        "https://kbr.dev/noemesis/#virtual-copy-checks"
       ],
       "review_status": "reviewed",
       "scope": "Concrete quadratic-value/linear-equality example realizes final-line reuse in the local copy construction.",
@@ -748,7 +748,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-Booleanity"
+        "https://kbr.dev/noemesis/#virtual-frame-Booleanity"
       ],
       "review_status": "reviewed",
       "scope": "Only compares the resulting degree ceiling with structural COPY; does not use copy equality to prove Booleanity.",
@@ -773,7 +773,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-gates"
+        "https://kbr.dev/noemesis/#virtual-frame-gates"
       ],
       "review_status": "reviewed",
       "scope": "Sharpens its three-term argument by keeping annihilator and unit ceilings separate.",
@@ -798,7 +798,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-gates"
+        "https://kbr.dev/noemesis/#virtual-frame-gates"
       ],
       "review_status": "reviewed",
       "scope": "Supplies singleton non-OR child annihilator proofs through B.",
@@ -823,7 +823,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-compiler"
+        "https://kbr.dev/noemesis/#virtual-frame-compiler"
       ],
       "review_status": "reviewed",
       "scope": "Supplies actual OR gate relations through R.",
@@ -848,7 +848,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-compiler"
+        "https://kbr.dev/noemesis/#virtual-frame-compiler"
       ],
       "review_status": "reviewed",
       "scope": "Aligns repeated placeholder occurrences with chosen representatives.",
@@ -873,7 +873,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-compiler"
+        "https://kbr.dev/noemesis/#virtual-frame-compiler"
       ],
       "review_status": "reviewed",
       "scope": "Supplies representative Booleanity proofs for the substituted finite-frame identity.",
@@ -898,7 +898,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+        "https://kbr.dev/noemesis/#virtual-frame-MP"
       ],
       "review_status": "reviewed",
       "scope": "Aligns antecedent and consequent copies.",
@@ -923,7 +923,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+        "https://kbr.dev/noemesis/#virtual-frame-MP"
       ],
       "review_status": "reviewed",
       "scope": "Supplies implication OR relation.",
@@ -948,7 +948,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-frame-MP"
+        "https://kbr.dev/noemesis/#virtual-frame-MP"
       ],
       "review_status": "reviewed",
       "scope": "Comparison with prior augmented-PC reuse; current proof supplies its own identity.",
@@ -973,8 +973,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-alignment",
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-interpolation"
+        "https://kbr.dev/noemesis/#virtual-MOD-alignment",
+        "https://kbr.dev/noemesis/#virtual-MOD-interpolation"
       ],
       "review_status": "reviewed",
       "scope": "Aligns actual MOD arguments and supplies scalar differences.",
@@ -999,8 +999,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-alignment",
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-interpolation"
+        "https://kbr.dev/noemesis/#virtual-MOD-alignment",
+        "https://kbr.dev/noemesis/#virtual-MOD-interpolation"
       ],
       "review_status": "reviewed",
       "scope": "Booleanity of the last argument supplies the interpolation error witness.",
@@ -1025,8 +1025,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-alignment",
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-interpolation"
+        "https://kbr.dev/noemesis/#virtual-MOD-alignment",
+        "https://kbr.dev/noemesis/#virtual-MOD-interpolation"
       ],
       "review_status": "reviewed",
       "scope": "Records prescribed recursion expansion and interpolation; current interpolation divisibility argument is repeated locally.",
@@ -1051,7 +1051,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-value"
+        "https://kbr.dev/noemesis/#virtual-MOD-value"
       ],
       "review_status": "reviewed",
       "scope": "Supplies J=m-ab-(1-a)c through E.",
@@ -1076,7 +1076,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-value"
+        "https://kbr.dev/noemesis/#virtual-MOD-value"
       ],
       "review_status": "reviewed",
       "scope": "Uses only frame-comparison subargument, which does not require tautology of the abstract four-value frame.",
@@ -1101,7 +1101,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-value"
+        "https://kbr.dev/noemesis/#virtual-MOD-value"
       ],
       "review_status": "reviewed",
       "scope": "Supplies H_a and H_m in the explicit value identities.",
@@ -1126,8 +1126,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-value",
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-controls"
+        "https://kbr.dev/noemesis/#virtual-MOD-value",
+        "https://kbr.dev/noemesis/#virtual-MOD-controls"
       ],
       "review_status": "reviewed",
       "scope": "Supplies recorded MOD recursion and literal empty-case value proofs.",
@@ -1152,8 +1152,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-value",
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-controls"
+        "https://kbr.dev/noemesis/#virtual-MOD-value",
+        "https://kbr.dev/noemesis/#virtual-MOD-controls"
       ],
       "review_status": "reviewed",
       "scope": "Supplies fixed Boolean axiom-frame values.",
@@ -1178,8 +1178,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-value",
-        "https://kbr.is-a.dev/math-research/#virtual-MOD-controls"
+        "https://kbr.dev/noemesis/#virtual-MOD-value",
+        "https://kbr.dev/noemesis/#virtual-MOD-controls"
       ],
       "review_status": "reviewed",
       "scope": "Composes source MP steps without adding height cost.",
@@ -1204,10 +1204,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-level-interface",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-leaf-theorem",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-positive",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-negative"
+        "https://kbr.dev/noemesis/#virtual-strict-level-interface",
+        "https://kbr.dev/noemesis/#virtual-strict-leaf-theorem",
+        "https://kbr.dev/noemesis/#virtual-strict-positive",
+        "https://kbr.dev/noemesis/#virtual-strict-negative"
       ],
       "review_status": "reviewed",
       "scope": "Uses finite Boolean-domain certificate and frame-comparison subproof below the boundary level.",
@@ -1232,10 +1232,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-level-interface",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-leaf-theorem",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-positive",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-negative"
+        "https://kbr.dev/noemesis/#virtual-strict-level-interface",
+        "https://kbr.dev/noemesis/#virtual-strict-leaf-theorem",
+        "https://kbr.dev/noemesis/#virtual-strict-positive",
+        "https://kbr.dev/noemesis/#virtual-strict-negative"
       ],
       "review_status": "reviewed",
       "scope": "Uses direction proofs for the prescribed MOD recursion under strict lower-level support.",
@@ -1260,10 +1260,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-level-interface",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-leaf-theorem",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-positive",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-negative"
+        "https://kbr.dev/noemesis/#virtual-strict-level-interface",
+        "https://kbr.dev/noemesis/#virtual-strict-leaf-theorem",
+        "https://kbr.dev/noemesis/#virtual-strict-positive",
+        "https://kbr.dev/noemesis/#virtual-strict-negative"
       ],
       "review_status": "reviewed",
       "scope": "Aligns eligible earlier placeholder occurrences.",
@@ -1288,10 +1288,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-level-interface",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-leaf-theorem",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-positive",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-negative"
+        "https://kbr.dev/noemesis/#virtual-strict-level-interface",
+        "https://kbr.dev/noemesis/#virtual-strict-leaf-theorem",
+        "https://kbr.dev/noemesis/#virtual-strict-positive",
+        "https://kbr.dev/noemesis/#virtual-strict-negative"
       ],
       "review_status": "reviewed",
       "scope": "Supplies lower-level substituted Boolean-domain proofs.",
@@ -1316,10 +1316,10 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-level-interface",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-leaf-theorem",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-positive",
-        "https://kbr.is-a.dev/math-research/#virtual-strict-negative"
+        "https://kbr.dev/noemesis/#virtual-strict-level-interface",
+        "https://kbr.dev/noemesis/#virtual-strict-leaf-theorem",
+        "https://kbr.dev/noemesis/#virtual-strict-positive",
+        "https://kbr.dev/noemesis/#virtual-strict-negative"
       ],
       "review_status": "reviewed",
       "scope": "Earlier NS/prefix repair is comparison; the new proof replaces that interface with PC witnesses.",
@@ -1344,7 +1344,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-application"
+        "https://kbr.dev/noemesis/#virtual-strict-application"
       ],
       "review_status": "reviewed",
       "scope": "Pure same-level disjunct example realizes the positive strict-leaf mechanism.",
@@ -1369,7 +1369,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-application"
+        "https://kbr.dev/noemesis/#virtual-strict-application"
       ],
       "review_status": "reviewed",
       "scope": "Aligns A copies if they differ.",
@@ -1394,7 +1394,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-peer-control"
+        "https://kbr.dev/noemesis/#virtual-strict-peer-control"
       ],
       "review_status": "reviewed",
       "scope": "Supplies degree-five one-level input refutation, then weighted by a fresh root.",
@@ -1419,7 +1419,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-strict-peer-control"
+        "https://kbr.dev/noemesis/#virtual-strict-peer-control"
       ],
       "review_status": "reviewed",
       "scope": "Supplies PHP specialization and lower-bound contradiction for the exponential peer family.",
@@ -1444,8 +1444,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-selection",
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-level-construction"
+        "https://kbr.dev/noemesis/#virtual-axiom-selection",
+        "https://kbr.dev/noemesis/#virtual-axiom-level-construction"
       ],
       "review_status": "reviewed",
       "scope": "Provides positive unit/refutation and negative individual-input witnesses at each selected boundary.",
@@ -1470,7 +1470,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-witness-recurrence"
+        "https://kbr.dev/noemesis/#virtual-axiom-witness-recurrence"
       ],
       "review_status": "reviewed",
       "scope": "Supplies level-ordered interfaces and their strict support.",
@@ -1495,7 +1495,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-witness-recurrence"
+        "https://kbr.dev/noemesis/#virtual-axiom-witness-recurrence"
       ],
       "review_status": "reviewed",
       "scope": "Supplies the recurrence step for selected witnesses.",
@@ -1520,7 +1520,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-witness-recurrence"
+        "https://kbr.dev/noemesis/#virtual-axiom-witness-recurrence"
       ],
       "review_status": "reviewed",
       "scope": "Converts final interface ceiling into source line value proofs.",
@@ -1545,7 +1545,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-witness-recurrence"
+        "https://kbr.dev/noemesis/#virtual-axiom-witness-recurrence"
       ],
       "review_status": "reviewed",
       "scope": "Restricts current value modes to constants, genuine products, literal negation and MOD.",
@@ -1570,7 +1570,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-axiom-witness-recurrence"
+        "https://kbr.dev/noemesis/#virtual-axiom-witness-recurrence"
       ],
       "review_status": "reviewed",
       "scope": "Applies existing sharp Booleanity induction to these current modes, separately from PC boundary witnesses.",
@@ -1595,9 +1595,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-protection",
-        "https://kbr.is-a.dev/math-research/#virtual-php-affine-map",
-        "https://kbr.is-a.dev/math-research/#virtual-php-transfer"
+        "https://kbr.dev/noemesis/#virtual-php-protection",
+        "https://kbr.dev/noemesis/#virtual-php-affine-map",
+        "https://kbr.dev/noemesis/#virtual-php-transfer"
       ],
       "review_status": "reviewed",
       "scope": "Supplies completed source value proof with new degree ceiling.",
@@ -1622,9 +1622,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-protection",
-        "https://kbr.is-a.dev/math-research/#virtual-php-affine-map",
-        "https://kbr.is-a.dev/math-research/#virtual-php-transfer"
+        "https://kbr.dev/noemesis/#virtual-php-protection",
+        "https://kbr.dev/noemesis/#virtual-php-affine-map",
+        "https://kbr.dev/noemesis/#virtual-php-transfer"
       ],
       "review_status": "reviewed",
       "scope": "Allows protected final subtree and consistent rebuilding.",
@@ -1649,9 +1649,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-protection",
-        "https://kbr.is-a.dev/math-research/#virtual-php-affine-map",
-        "https://kbr.is-a.dev/math-research/#virtual-php-transfer"
+        "https://kbr.dev/noemesis/#virtual-php-protection",
+        "https://kbr.dev/noemesis/#virtual-php-affine-map",
+        "https://kbr.dev/noemesis/#virtual-php-transfer"
       ],
       "review_status": "reviewed",
       "scope": "Provides final-root affine specialization.",
@@ -1676,9 +1676,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-protection",
-        "https://kbr.is-a.dev/math-research/#virtual-php-affine-map",
-        "https://kbr.is-a.dev/math-research/#virtual-php-transfer"
+        "https://kbr.dev/noemesis/#virtual-php-protection",
+        "https://kbr.dev/noemesis/#virtual-php-affine-map",
+        "https://kbr.dev/noemesis/#virtual-php-transfer"
       ],
       "review_status": "reviewed",
       "scope": "Provides row/collision affine image certificates.",
@@ -1703,7 +1703,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-normal-form"
+        "https://kbr.dev/noemesis/#virtual-php-normal-form"
       ],
       "review_status": "reviewed",
       "scope": "Provides post-map family and refutation.",
@@ -1728,7 +1728,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-normal-form"
+        "https://kbr.dev/noemesis/#virtual-php-normal-form"
       ],
       "review_status": "reviewed",
       "scope": "Rebuilds current sharp input Booleanity, not blindly specialized old-degree bounds.",
@@ -1753,7 +1753,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-normal-form"
+        "https://kbr.dev/noemesis/#virtual-php-normal-form"
       ],
       "review_status": "reviewed",
       "scope": "Applies existing rank/quotient pass to the current sharp-Booleanity portfolio.",
@@ -1778,7 +1778,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#virtual-php-ledger"
+        "https://kbr.dev/noemesis/#virtual-php-ledger"
       ],
       "review_status": "reviewed",
       "scope": "Compares new degree/level guarantee with earlier signed construction; does not transfer old highest-layer omission.",
@@ -1803,7 +1803,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-merge-first"
+        "https://kbr.dev/noemesis/#affine-basis-merge-first"
       ],
       "review_status": "reviewed",
       "scope": "Supplies new mixed affine/nonaffine sufficient packing criterion.",
@@ -1828,7 +1828,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-merge-first"
+        "https://kbr.dev/noemesis/#affine-basis-merge-first"
       ],
       "review_status": "reviewed",
       "scope": "Selects degree-ordered basis from union of equal-span lists.",
@@ -1853,7 +1853,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-merge-first"
+        "https://kbr.dev/noemesis/#affine-basis-merge-first"
       ],
       "review_status": "reviewed",
       "scope": "Supplies current source portfolio with rebuildable sharp earlier Booleanity.",
@@ -1878,7 +1878,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-degree-controls"
+        "https://kbr.dev/noemesis/#affine-basis-degree-controls"
       ],
       "review_status": "reviewed",
       "scope": "Paired construction attains the free affine-input lower bound; mixed-input and non-Boolean examples delimit hypotheses.",
@@ -1903,7 +1903,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-checks"
+        "https://kbr.dev/noemesis/#affine-basis-checks"
       ],
       "review_status": "reviewed",
       "scope": "Finite certificate replay tests mixed-degree bin construction.",
@@ -1928,7 +1928,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-basis-checks"
+        "https://kbr.dev/noemesis/#affine-basis-checks"
       ],
       "review_status": "reviewed",
       "scope": "Finite equal-span maps test merge-first construction.",
@@ -1953,7 +1953,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-projection-pivots"
+        "https://kbr.dev/noemesis/#row-projection-pivots"
       ],
       "review_status": "reviewed",
       "scope": "Uses common row-ideal kernel and affine maps for two pivot systems.",
@@ -1978,7 +1978,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-projection-sparsity"
+        "https://kbr.dev/noemesis/#row-projection-sparsity"
       ],
       "review_status": "reviewed",
       "scope": "Defines the projected collision generators counted here.",
@@ -2003,8 +2003,8 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-projection-activity",
-        "https://kbr.is-a.dev/math-research/#row-projection-checks"
+        "https://kbr.dev/noemesis/#row-projection-activity",
+        "https://kbr.dev/noemesis/#row-projection-checks"
       ],
       "review_status": "reviewed",
       "scope": "Constructs the projected row-subsystem example showing changed active companion degrees.",
@@ -2029,7 +2029,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-groups"
+        "https://kbr.dev/noemesis/#column-state-groups"
       ],
       "review_status": "reviewed",
       "scope": "Supplies each group selector and companion/field certificates.",
@@ -2054,7 +2054,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-groups"
+        "https://kbr.dev/noemesis/#column-state-groups"
       ],
       "review_status": "reviewed",
       "scope": "Extends extra-input mechanism to inconsistent column subsets, with explicit H zero certificate.",
@@ -2079,7 +2079,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-row-coordinates"
+        "https://kbr.dev/noemesis/#column-state-row-coordinates"
       ],
       "review_status": "reviewed",
       "scope": "Supplies original column certificates and selectors.",
@@ -2104,7 +2104,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-row-coordinates"
+        "https://kbr.dev/noemesis/#column-state-row-coordinates"
       ],
       "review_status": "reviewed",
       "scope": "Supplies degree-two projected Boolean/collision generator certificates.",
@@ -2129,7 +2129,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-checks"
+        "https://kbr.dev/noemesis/#column-state-checks"
       ],
       "review_status": "reviewed",
       "scope": "Exact finite interpolation checks its local normalizer construction.",
@@ -2154,7 +2154,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#column-state-checks"
+        "https://kbr.dev/noemesis/#column-state-checks"
       ],
       "review_status": "reviewed",
       "scope": "Checks inconsistent-subset certificate cases; the source explicitly does not numerically test universal grouping or row-coordinate proofs.",
@@ -2179,8 +2179,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-classification",
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-extension-scope"
+        "https://kbr.dev/noemesis/#affine-Booleanity-classification",
+        "https://kbr.dev/noemesis/#affine-Booleanity-extension-scope"
       ],
       "review_status": "reviewed",
       "scope": "Identifies affine remainder and equates degree-two NS and PC spaces.",
@@ -2205,8 +2205,8 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-classification",
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-extension-scope"
+        "https://kbr.dev/noemesis/#affine-Booleanity-classification",
+        "https://kbr.dev/noemesis/#affine-Booleanity-extension-scope"
       ],
       "review_status": "reviewed",
       "scope": "Transports the classification to reduced row coordinates in the extension-scope consequence.",
@@ -2231,7 +2231,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-binary-packing"
+        "https://kbr.dev/noemesis/#affine-Booleanity-binary-packing"
       ],
       "review_status": "reviewed",
       "scope": "Applies affine-bin proof with intrinsic affine-intersection dimension.",
@@ -2256,7 +2256,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-binary-packing"
+        "https://kbr.dev/noemesis/#affine-Booleanity-binary-packing"
       ],
       "review_status": "reviewed",
       "scope": "Uses degree-adapted greedy basis extension.",
@@ -2281,7 +2281,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-binary-packing"
+        "https://kbr.dev/noemesis/#affine-Booleanity-binary-packing"
       ],
       "review_status": "reviewed",
       "scope": "Establishes odd-characteristic contrast in the strict-improvement example only.",
@@ -2306,7 +2306,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-checks"
+        "https://kbr.dev/noemesis/#affine-Booleanity-checks"
       ],
       "review_status": "reviewed",
       "scope": "Finite degree-two spaces verify affine part and closure in six cases.",
@@ -2331,7 +2331,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-Booleanity-checks"
+        "https://kbr.dev/noemesis/#affine-Booleanity-checks"
       ],
       "review_status": "reviewed",
       "scope": "Exhaustive specified slices and duals test the claimed classification scope.",
@@ -2356,8 +2356,8 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-stable-ideal",
-        "https://kbr.is-a.dev/math-research/#input-reduction-transfer"
+        "https://kbr.dev/noemesis/#input-reduction-stable-ideal",
+        "https://kbr.dev/noemesis/#input-reduction-transfer"
       ],
       "review_status": "reviewed",
       "scope": "Optional reduced-base variant uses degree-preserving return to original base; core replacement proof needs only the specified stable ideal.",
@@ -2382,7 +2382,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-binary"
+        "https://kbr.dev/noemesis/#input-reduction-binary"
       ],
       "review_status": "reviewed",
       "scope": "Uses the preceding general binary polynomial domain-Booleanity argument.",
@@ -2407,7 +2407,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-binary"
+        "https://kbr.dev/noemesis/#input-reduction-binary"
       ],
       "review_status": "reviewed",
       "scope": "Applies binary Booleanity to actual reduced input polynomials after stable replacement.",
@@ -2432,7 +2432,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-Booleanity-gap"
+        "https://kbr.dev/noemesis/#input-reduction-Booleanity-gap"
       ],
       "review_status": "reviewed",
       "scope": "Produces a normal-form-specific exact PC/NS gap beyond the earlier distinction.",
@@ -2457,7 +2457,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-checks"
+        "https://kbr.dev/noemesis/#input-reduction-checks"
       ],
       "review_status": "reviewed",
       "scope": "Six local replacement cases preserve nonzero targets and companion proofs.",
@@ -2482,7 +2482,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#input-reduction-checks"
+        "https://kbr.dev/noemesis/#input-reduction-checks"
       ],
       "review_status": "reviewed",
       "scope": "Twelve local gap cases preserve NS identities, PC traces and separating controls.",
@@ -2507,9 +2507,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-theorem",
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-design",
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-PC"
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-theorem",
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-design",
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-PC"
       ],
       "review_status": "reviewed",
       "scope": "Reuses its upper certificates over the matching cells and distinguished companion.",
@@ -2534,7 +2534,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-examples"
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-examples"
       ],
       "review_status": "reviewed",
       "scope": "Substitutes t=2 and h>=2 into exact bounds and board condition.",
@@ -2559,7 +2559,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#PHP-reduced-Booleanity-examples"
+        "https://kbr.dev/noemesis/#PHP-reduced-Booleanity-examples"
       ],
       "review_status": "reviewed",
       "scope": "Interprets higher-input reduction as preserving proofs while invalidating a sharp Booleanity annotation.",
@@ -2584,8 +2584,8 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-setup",
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-NS-ledger"
+        "https://kbr.dev/noemesis/#nonsharp-packing-setup",
+        "https://kbr.dev/noemesis/#nonsharp-packing-NS-ledger"
       ],
       "review_status": "reviewed",
       "scope": "Uses same affine-bin map but retains supplied possibly nonsharp NS/PC witness costs.",
@@ -2610,7 +2610,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-product-Booleanity"
+        "https://kbr.dev/noemesis/#nonsharp-packing-product-Booleanity"
       ],
       "review_status": "reviewed",
       "scope": "Degree-four NS-ten example illustrates absorption of witness surplus; not needed for the general exchange argument.",
@@ -2635,7 +2635,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-uniform-PC"
+        "https://kbr.dev/noemesis/#nonsharp-packing-uniform-PC"
       ],
       "review_status": "reviewed",
       "scope": "Preserves proofs and old witness ceilings under input replacement.",
@@ -2660,7 +2660,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-uniform-PC"
+        "https://kbr.dev/noemesis/#nonsharp-packing-uniform-PC"
       ],
       "review_status": "reviewed",
       "scope": "Supplies PC removed-companion image ceiling.",
@@ -2685,7 +2685,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-uniform-PC"
+        "https://kbr.dev/noemesis/#nonsharp-packing-uniform-PC"
       ],
       "review_status": "reviewed",
       "scope": "Supplies degree-adapted equal-span companion maps.",
@@ -2710,7 +2710,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-uniform-PC"
+        "https://kbr.dev/noemesis/#nonsharp-packing-uniform-PC"
       ],
       "review_status": "reviewed",
       "scope": "Permits binary intrinsic affine intersection as optional basis choice.",
@@ -2735,7 +2735,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-source-endpoint"
+        "https://kbr.dev/noemesis/#nonsharp-packing-source-endpoint"
       ],
       "review_status": "reviewed",
       "scope": "Supplies initial input-degree and sharp earlier Booleanity portfolio.",
@@ -2760,7 +2760,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-source-endpoint"
+        "https://kbr.dev/noemesis/#nonsharp-packing-source-endpoint"
       ],
       "review_status": "reviewed",
       "scope": "Performs stable reduction and packing/sharing at common ceiling.",
@@ -2785,7 +2785,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-source-endpoint"
+        "https://kbr.dev/noemesis/#nonsharp-packing-source-endpoint"
       ],
       "review_status": "reviewed",
       "scope": "Optional row projection before the normal-form pass.",
@@ -2810,7 +2810,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#nonsharp-packing-single-input"
+        "https://kbr.dev/noemesis/#nonsharp-packing-single-input"
       ],
       "review_status": "reviewed",
       "scope": "Supplies exact lower-system Booleanity costs under its board-size hypothesis.",
@@ -2835,7 +2835,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#uniform-PC-ideal-cover"
+        "https://kbr.dev/noemesis/#uniform-PC-ideal-cover"
       ],
       "review_status": "reviewed",
       "scope": "Refines earlier ideal-cover certificate by final-line PC reuse.",
@@ -2860,7 +2860,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#uniform-PC-ideal-cover"
+        "https://kbr.dev/noemesis/#uniform-PC-ideal-cover"
       ],
       "review_status": "reviewed",
       "scope": "Supplies generator-term companion identities and common PC witness ceiling.",
@@ -2885,7 +2885,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-normalizer"
+        "https://kbr.dev/noemesis/#stable-ideal-normalizer"
       ],
       "review_status": "reviewed",
       "scope": "Uses its proper stable ideal and degree-complete normal-form division.",
@@ -2910,7 +2910,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-affine-system"
+        "https://kbr.dev/noemesis/#stable-ideal-affine-system"
       ],
       "review_status": "reviewed",
       "scope": "Converts successful one-row normal-form solutions into degree-complete image certificates.",
@@ -2935,7 +2935,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-affine-system"
+        "https://kbr.dev/noemesis/#stable-ideal-affine-system"
       ],
       "review_status": "reviewed",
       "scope": "Specializes shared companion feasibility to proper stable ideal, arbitrary input degree and every prime.",
@@ -2960,7 +2960,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-high-rank-cover"
+        "https://kbr.dev/noemesis/#stable-ideal-high-rank-cover"
       ],
       "review_status": "reviewed",
       "scope": "Concrete high-rank tuple has direct domain companion identities.",
@@ -2985,7 +2985,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-high-rank-cover"
+        "https://kbr.dev/noemesis/#stable-ideal-high-rank-cover"
       ],
       "review_status": "reviewed",
       "scope": "Comparison shows coarse supplied-generator degree ledger can miss the direct degree-four certificate.",
@@ -3010,8 +3010,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-row-difference-control",
-        "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier"
+        "https://kbr.dev/noemesis/#stable-ideal-row-difference-control",
+        "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier"
       ],
       "review_status": "reviewed",
       "scope": "Forced selector and nonincreasing normal form give necessary degree inequalities.",
@@ -3036,8 +3036,8 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-row-difference-control",
-        "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier"
+        "https://kbr.dev/noemesis/#stable-ideal-row-difference-control",
+        "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier"
       ],
       "review_status": "reviewed",
       "scope": "Full PHP row-equation normalizer supplies accuracy-one escape.",
@@ -3062,8 +3062,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-row-difference-control",
-        "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier"
+        "https://kbr.dev/noemesis/#stable-ideal-row-difference-control",
+        "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier"
       ],
       "review_status": "reviewed",
       "scope": "Later matching construction resolves the earlier remaining proper-ideal factor-count interval.",
@@ -3088,7 +3088,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-normalizer-checks"
+        "https://kbr.dev/noemesis/#stable-ideal-normalizer-checks"
       ],
       "review_status": "reviewed",
       "scope": "Exact systems and duals test one-row feasibility.",
@@ -3113,7 +3113,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-normalizer-checks"
+        "https://kbr.dev/noemesis/#stable-ideal-normalizer-checks"
       ],
       "review_status": "reviewed",
       "scope": "Six cases verify high-rank family.",
@@ -3138,7 +3138,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#stable-ideal-normalizer-checks"
+        "https://kbr.dev/noemesis/#stable-ideal-normalizer-checks"
       ],
       "review_status": "reviewed",
       "scope": "Controls distinguish multiple-row and row-equation escape.",
@@ -3163,8 +3163,8 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ternary-triple-map",
-        "https://kbr.is-a.dev/math-research/#ternary-triple-degree-certificates"
+        "https://kbr.dev/noemesis/#ternary-triple-map",
+        "https://kbr.dev/noemesis/#ternary-triple-degree-certificates"
       ],
       "review_status": "reviewed",
       "scope": "Provides an alternative normal-form certificate route; explicit degree-five identities also proved locally.",
@@ -3189,8 +3189,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier",
-        "https://kbr.is-a.dev/math-research/#ternary-frontier-proof-transfer"
+        "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier",
+        "https://kbr.dev/noemesis/#ternary-frontier-proof-transfer"
       ],
       "review_status": "reviewed",
       "scope": "Forced selector and degree-complete division supply lower-bound/transfer framework.",
@@ -3215,8 +3215,8 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier",
-        "https://kbr.is-a.dev/math-research/#ternary-frontier-proof-transfer"
+        "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier",
+        "https://kbr.dev/noemesis/#ternary-frontier-proof-transfer"
       ],
       "review_status": "reviewed",
       "scope": "Matches earlier proper-ideal degree lower bounds with explicit general T construction.",
@@ -3241,8 +3241,8 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ternary-degree-accuracy-frontier",
-        "https://kbr.is-a.dev/math-research/#ternary-frontier-proof-transfer"
+        "https://kbr.dev/noemesis/#ternary-degree-accuracy-frontier",
+        "https://kbr.dev/noemesis/#ternary-frontier-proof-transfer"
       ],
       "review_status": "reviewed",
       "scope": "Generalizes central-column two-row construction beyond T=1 triple.",
@@ -3267,7 +3267,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#ternary-triple-search-evidence"
+        "https://kbr.dev/noemesis/#ternary-triple-search-evidence"
       ],
       "review_status": "reviewed",
       "scope": "Rational search and modular certificate checks yield and test the integer triple map.",

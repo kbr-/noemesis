@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/binary_after_symmetry_review_20261008/claim-spec.json",
-      "bytes": 5515,
-      "sha256": "82e67f22ebbf0c2d666363afd0f9d2d03765051e5b25d7f1b404c094d723339d"
+      "bytes": 5505,
+      "sha256": "b9dbc4fff3d6fefa4f0dc60dc8f3104e9e6590ee315573cd16d52ff221c036cd"
     },
     {
       "path": "research/results/binary_after_symmetry_review_20261008/control-output.txt",

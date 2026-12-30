@@ -1,6 +1,6 @@
 /-
 Claim: thm:generic-CNF-affine-DAG-subspace-criterion
-Source: https://kbr.is-a.dev/math-research/#lean-generic-CNF-affine-DAG-subspace-criterion
+Source: https://kbr.dev/noemesis/#lean-generic-CNF-affine-DAG-subspace-criterion
 Scope: Also covers lem:generic-CNF-initial-value-bridge. Binary field, arbitrary finite variable type. The ordinary clause polynomial and its evaluation characterization; derivability through 2h+w of the registry value of any slot holding a clause of width at most w whose clause polynomial is an old axiom; the composed transfer of a finite affine refutation DAG (semantic weakening, complementary resolution, binary semantic rules) whose initial clauses are semantically covered by |J| such clauses, giving exactly 3S+|J| registry slots and an ordinary PC refutation through max(2h+w,4h+1); and the proof-size criterion dim U ≤ (3S+|J|)·C(v-(h(k+1)+1)+k,k) for a degree-k subspace U with no nonzero member derivable from the old base through k(max(2h+w,4h+1)+1). A sufficient condition only: no formula other than bit PHP is shown to admit such a subspace, and the short-proof control remark of the source entry is not covered.
 Declarations: MathResearch.PolynomialCalculus.clauseFalsityPolynomial MathResearch.PolynomialCalculus.clauseFalsityPolynomial_eval_eq_zero_iff MathResearch.PolynomialCalculus.registry_generic_initial MathResearch.PolynomialCalculus.generic_CNF_PC_transfer MathResearch.PolynomialCalculus.generic_CNF_subspace_criterion
 -/

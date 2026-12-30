@@ -1,6 +1,6 @@
 # Filtering chosen classes into a majority profile
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-filtered-profile-elimination)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-filtered-profile-elimination)
 contains the exact criterion, full matching and copy ledger, uniform-density
 corollary, and a chosen-class family with empty intersection. This cycle is
 analytic; no new numerical run was performed.
@@ -29,7 +29,7 @@ Its intersection is empty, u=n-2, v=n-1, d=n-1, and the filtering margin is
 ## Reused evidence
 
 - The genuine matching restriction preserves the weak PHP base at original degree.
-- The [majority theorem](https://kbr-.github.io/math-research/#majority-profile-elimination)
+- The [majority theorem](https://kbr-.github.io/noemesis/#majority-profile-elimination)
   supplies the remaining random-grouping, local-matching, and copy-map proof.
 - The complete source layout evidence remains in
   `../majority_profile_layouts_20260912_62/checks-01.jsonl`; it was not rerun.

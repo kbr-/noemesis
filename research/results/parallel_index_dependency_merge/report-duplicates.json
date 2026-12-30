@@ -1,23 +1,23 @@
 {
   "locator_normalizations": [
     {
-      "original": "https://kbr.is-a.dev/math-research/#copy-shared-proper",
-      "normalized": "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination",
+      "original": "https://kbr.dev/noemesis/#copy-shared-proper",
+      "normalized": "https://kbr.dev/noemesis/#copy-signed-boundary-elimination",
       "reason": "Explicit manifest alias or existing nonheading source widened to its exact containing section."
     },
     {
-      "original": "https://kbr.is-a.dev/math-research/#copy-design-control",
-      "normalized": "https://kbr.is-a.dev/math-research/#copy-ns-pc-separation",
+      "original": "https://kbr.dev/noemesis/#copy-design-control",
+      "normalized": "https://kbr.dev/noemesis/#copy-ns-pc-separation",
       "reason": "Explicit manifest alias or existing nonheading source widened to its exact containing section."
     },
     {
-      "original": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-homological-cover-lemma",
-      "normalized": "https://kbr.is-a.dev/math-research/#entry-2026-09-15-lean-homological-cover",
+      "original": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-homological-cover-lemma",
+      "normalized": "https://kbr.dev/noemesis/#entry-2026-09-15-lean-homological-cover",
       "reason": "Explicit manifest alias or existing nonheading source widened to its exact containing section."
     },
     {
-      "original": "https://kbr.is-a.dev/math-research/#fresh-block-gain-criterion",
-      "normalized": "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound",
+      "original": "https://kbr.dev/noemesis/#fresh-block-gain-criterion",
+      "normalized": "https://kbr.dev/noemesis/#fresh-block-specialization-bound",
       "reason": "Explicit manifest alias or existing nonheading source widened to its exact containing section."
     }
   ],
@@ -42,7 +42,7 @@
         "type": "refines",
         "scope": "Extends the quadratic rigidity range to all degrees below ell.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#transported-bit-low-degree-rigidity"
+          "https://kbr.dev/noemesis/#transported-bit-low-degree-rigidity"
         ],
         "review_status": "reviewed",
         "review": {
@@ -67,7 +67,7 @@
         "type": "refines",
         "scope": "Extends J2 Boolean rigidity at ell>=3 to every d<ell; original quadratic proof remains its historical record.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#transported-bit-low-degree-rigidity"
+          "https://kbr-.github.io/noemesis/#transported-bit-low-degree-rigidity"
         ],
         "review_status": "reviewed",
         "review": {
@@ -97,9 +97,9 @@
         },
         "type": "refines",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#rank-step-correction",
-          "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-          "https://kbr.is-a.dev/math-research/#two-tier-scope"
+          "https://kbr.dev/noemesis/#rank-step-correction",
+          "https://kbr.dev/noemesis/#two-tier-theorem",
+          "https://kbr.dev/noemesis/#two-tier-scope"
         ],
         "review_status": "reviewed",
         "scope": "Contains the bipartite full-column theorem with the explicitly corrected thresholds.",
@@ -125,9 +125,9 @@
         "type": "refines",
         "scope": "Heavy-round class coverage extends the all-dense bipartite case to dense-plus-sparse classes, with changed tree/constants and later rank-step correction. Original switching conclusion remains conditional.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#rank-step-correction",
-          "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-          "https://kbr.is-a.dev/math-research/#two-tier-scope"
+          "https://kbr.dev/noemesis/#rank-step-correction",
+          "https://kbr.dev/noemesis/#two-tier-theorem",
+          "https://kbr.dev/noemesis/#two-tier-scope"
         ],
         "review_status": "reviewed",
         "review": {
@@ -158,8 +158,8 @@
         "type": "supersedes",
         "scope": "Replaces wide-move hypothesis with wide graph matching bound.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-          "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+          "https://kbr.dev/noemesis/#wide-rounds-composition",
+          "https://kbr.dev/noemesis/#wide-rounds-tool"
         ],
         "review_status": "reviewed",
         "review": {
@@ -184,8 +184,8 @@
         "type": "supersedes",
         "scope": "Replaces the unavailable wide-move bound by wide-round-tree matching-number control. New composition retains its own explicit probability hypotheses.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#wide-rounds-composition",
-          "https://kbr.is-a.dev/math-research/#wide-rounds-tool"
+          "https://kbr.dev/noemesis/#wide-rounds-composition",
+          "https://kbr.dev/noemesis/#wide-rounds-tool"
         ],
         "review_status": "reviewed",
         "review": {
@@ -216,7 +216,7 @@
         "type": "refines",
         "scope": "Uses integer-rank full stacks instead of dyadic pair tests to force complete joint independence modulo rows.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#joint-residual-affine-family"
+          "https://kbr-.github.io/noemesis/#joint-residual-affine-family"
         ],
         "review_status": "reviewed",
         "review": {
@@ -241,7 +241,7 @@
         "type": "refines",
         "scope": "Strengthens pairwise residual independence to full-stack joint independence; does not assert essential proof occurrence.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#joint-residual-affine-family"
+          "https://kbr-.github.io/noemesis/#joint-residual-affine-family"
         ],
         "review_status": "reviewed",
         "review": {
@@ -272,7 +272,7 @@
         "type": "refines",
         "scope": "Supplies the missing accuracy-one complete map with affine bottom coefficients.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer"
+          "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer"
         ],
         "review_status": "reviewed",
         "review": {
@@ -297,7 +297,7 @@
         "type": "refines",
         "scope": "Fills the missing accuracy-one case with a distinct complete affine bottom map; earlier h>=2 scalar-map theorem is retained.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer"
+          "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer"
         ],
         "review_status": "reviewed",
         "review": {
@@ -328,7 +328,7 @@
         "type": "refines",
         "scope": "Within the stated portfolio, rebuilds the sharp certificate using the actual current ENS-level support.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#goal-portfolio-support"
+          "https://kbr.dev/noemesis/#goal-portfolio-support"
         ],
         "review_status": "reviewed",
         "review": {
@@ -353,7 +353,7 @@
         "type": "refines",
         "scope": "Adds support-locality within the recorded portfolio; does not cover arbitrary earlier-zero witnesses.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#goal-portfolio-support"
+          "https://kbr-.github.io/noemesis/#goal-portfolio-support"
         ],
         "review_status": "reviewed",
         "review": {
@@ -383,7 +383,7 @@
         },
         "type": "refines",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#virtual-frame-gates"
+          "https://kbr.dev/noemesis/#virtual-frame-gates"
         ],
         "review_status": "reviewed",
         "scope": "Sharpens its three-term argument by keeping annihilator and unit ceilings separate.",
@@ -409,7 +409,7 @@
         "type": "refines",
         "scope": "Separates the unit and annihilator ceilings in the three-term OR proof.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#virtual-frame-gates"
+          "https://kbr-.github.io/noemesis/#virtual-frame-gates"
         ],
         "review_status": "reviewed",
         "review": {
@@ -439,8 +439,8 @@
         },
         "type": "refines",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#nonsharp-packing-setup",
-          "https://kbr.is-a.dev/math-research/#nonsharp-packing-NS-ledger"
+          "https://kbr.dev/noemesis/#nonsharp-packing-setup",
+          "https://kbr.dev/noemesis/#nonsharp-packing-NS-ledger"
         ],
         "review_status": "reviewed",
         "scope": "Uses same affine-bin map but retains supplied possibly nonsharp NS/PC witness costs.",
@@ -466,8 +466,8 @@
         "type": "refines",
         "scope": "Retains nonsharp supplied Booleanity costs; NS and PC transfer conditions differ.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#nonsharp-packing-setup",
-          "https://kbr-.github.io/math-research/#nonsharp-packing-NS-ledger"
+          "https://kbr-.github.io/noemesis/#nonsharp-packing-setup",
+          "https://kbr-.github.io/noemesis/#nonsharp-packing-NS-ledger"
         ],
         "review_status": "reviewed",
         "review": {
@@ -497,7 +497,7 @@
         },
         "type": "refines",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#uniform-PC-ideal-cover"
+          "https://kbr.dev/noemesis/#uniform-PC-ideal-cover"
         ],
         "review_status": "reviewed",
         "scope": "Refines earlier ideal-cover certificate by final-line PC reuse.",
@@ -523,7 +523,7 @@
         "type": "refines",
         "scope": "Keeps uniform PC Booleanity ceiling in the earlier ideal-cover certificate; decompositions still required.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#uniform-PC-ideal-cover"
+          "https://kbr-.github.io/noemesis/#uniform-PC-ideal-cover"
         ],
         "review_status": "reviewed",
         "review": {
@@ -553,7 +553,7 @@
         },
         "type": "refines",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#stable-ideal-affine-system"
+          "https://kbr.dev/noemesis/#stable-ideal-affine-system"
         ],
         "review_status": "reviewed",
         "scope": "Specializes shared companion feasibility to proper stable ideal, arbitrary input degree and every prime.",
@@ -579,7 +579,7 @@
         "type": "refines",
         "scope": "Tests companion images relative to the stable old ideal rather than only zero images.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#stable-ideal-affine-system"
+          "https://kbr-.github.io/noemesis/#stable-ideal-affine-system"
         ],
         "review_status": "reviewed",
         "review": {
@@ -609,8 +609,8 @@
         },
         "type": "refines",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#dense-column-witness-setup",
-          "https://kbr.is-a.dev/math-research/#dense-column-occupied"
+          "https://kbr.dev/noemesis/#dense-column-witness-setup",
+          "https://kbr.dev/noemesis/#dense-column-occupied"
         ],
         "review_status": "reviewed",
         "scope": "Adds quantitative simultaneous occupied-state coverage to literal-unit matching specialization only.",
@@ -636,8 +636,8 @@
         "type": "refines",
         "scope": "Quantifies matching restrictions that normalize designated column-local input packages.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#dense-column-witness-setup",
-          "https://kbr-.github.io/math-research/#dense-column-occupied"
+          "https://kbr-.github.io/noemesis/#dense-column-witness-setup",
+          "https://kbr-.github.io/noemesis/#dense-column-occupied"
         ],
         "review_status": "reviewed",
         "review": {
@@ -668,8 +668,8 @@
         "type": "refines",
         "scope": "Refines the earlier resistance template to a union bound over residual vertex sets, covering all matching-induced constant shifts.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#affine-residual-robust-family",
-          "https://kbr-.github.io/math-research/#affine-residual-finite-witness"
+          "https://kbr-.github.io/noemesis/#affine-residual-robust-family",
+          "https://kbr-.github.io/noemesis/#affine-residual-finite-witness"
         ],
         "review_status": "reviewed",
         "review": {
@@ -694,8 +694,8 @@
         "type": "refines",
         "scope": "Refines resistant-family construction in the stated previously uncovered residual-rank regime.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#affine-residual-robust-family",
-          "https://kbr-.github.io/math-research/#affine-residual-finite-witness"
+          "https://kbr-.github.io/noemesis/#affine-residual-robust-family",
+          "https://kbr-.github.io/noemesis/#affine-residual-finite-witness"
         ],
         "review_status": "reviewed",
         "review": {
@@ -726,7 +726,7 @@
         "type": "refines",
         "scope": "Dyadic ranks and a uniform residual-size union bound extend the earlier fixed-residual construction.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#multiscale-affine-rank-family"
+          "https://kbr-.github.io/noemesis/#multiscale-affine-rank-family"
         ],
         "review_status": "reviewed",
         "review": {
@@ -751,7 +751,7 @@
         "type": "refines",
         "scope": "Makes the resistance inventory uniform across dyadic residual scales.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#multiscale-affine-rank-family"
+          "https://kbr-.github.io/noemesis/#multiscale-affine-rank-family"
         ],
         "review_status": "reviewed",
         "review": {
@@ -782,7 +782,7 @@
         "type": "refines",
         "scope": "Restricts separation to complete-diagonal cofactor support edges of a supplied certificate, rather than all pairs.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#source-cofactor-pair-graph"
+          "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph"
         ],
         "review_status": "reviewed",
         "review": {
@@ -807,7 +807,7 @@
         "type": "refines",
         "scope": "Requires separation only on pairs present in the given source certificate, retaining actual cofactor costs.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#source-cofactor-pair-graph"
+          "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph"
         ],
         "review_status": "reviewed",
         "review": {
@@ -838,7 +838,7 @@
         "type": "refines",
         "scope": "Specializes the earlier structural argument to the direct binary NS constructor before optional packing.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#binary-affine-selector-source-stage"
+          "https://kbr.dev/noemesis/#binary-affine-selector-source-stage"
         ],
         "review_status": "reviewed",
         "review": {
@@ -863,7 +863,7 @@
         "type": "refines",
         "scope": "Specializes the actual binary source grammar to old-affine plus earlier-selector inputs before optional packing.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#binary-affine-selector-source-stage"
+          "https://kbr-.github.io/noemesis/#binary-affine-selector-source-stage"
         ],
         "review_status": "reviewed",
         "review": {
@@ -894,7 +894,7 @@
         "type": "refines",
         "scope": "Branches by pigeon-hole assignments and uses current module witnesses; the new 4h+2 ceiling is not an improvement over 4h+1.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#matching-tree-module-source-family"
+          "https://kbr.dev/noemesis/#matching-tree-module-source-family"
         ],
         "review_status": "reviewed",
         "review": {
@@ -919,9 +919,9 @@
         "type": "refines",
         "scope": "Branches on one hole per pigeon and expresses the exhaustive control using current weighted modules; still nonpolynomial inventory.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#matching-tree-module-source-family",
-          "https://kbr-.github.io/math-research/#matching-tree-local-module-witnesses",
-          "https://kbr-.github.io/math-research/#matching-tree-weighted-old-refutation"
+          "https://kbr-.github.io/noemesis/#matching-tree-module-source-family",
+          "https://kbr-.github.io/noemesis/#matching-tree-local-module-witnesses",
+          "https://kbr-.github.io/noemesis/#matching-tree-weighted-old-refutation"
         ],
         "review_status": "reviewed",
         "review": {
@@ -952,7 +952,7 @@
         "type": "refines",
         "scope": "Gives explicit label telescoping at degree ell, refining the earlier row-state interpolation use.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#label-decoder-interpolation-certificate"
+          "https://kbr.dev/noemesis/#label-decoder-interpolation-certificate"
         ],
         "review_status": "reviewed",
         "review": {
@@ -977,7 +977,7 @@
         "type": "refines",
         "scope": "Explicit telescoping gives the decoder image certificate in the functional-row setting, excluding weak rows.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#label-decoder-interpolation-certificate"
+          "https://kbr-.github.io/noemesis/#label-decoder-interpolation-certificate"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1008,7 +1008,7 @@
         "type": "refines",
         "scope": "Strengthens old-degree-at-most-ell to affine bits plus compact equality terms for the chosen source.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#compact-source-affine-old-part"
+          "https://kbr.dev/noemesis/#compact-source-affine-old-part"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1033,7 +1033,7 @@
         "type": "refines",
         "scope": "Identifies old-affine forms after the chosen source/boundary construction, not arbitrary degree-ell old polynomials.",
         "evidence": [
-          "https://kbr-.github.io/math-research/#compact-source-affine-old-part"
+          "https://kbr-.github.io/noemesis/#compact-source-affine-old-part"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1064,7 +1064,7 @@
         "type": "refines",
         "scope": "Replaces the earlier dependent-position bound by actual rank while reusing its cost induction.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#dependent-rank-source-collapse"
+          "https://kbr.dev/noemesis/#dependent-rank-source-collapse"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1089,7 +1089,7 @@
         "type": "refines",
         "scope": "Replaces number of dependent positions by independent selector rank using adapted basis and original cost profiles.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#dependent-rank-source-collapse"
+          "https://kbr.dev/noemesis/#dependent-rank-source-collapse"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1120,7 +1120,7 @@
         "type": "refines",
         "scope": "Changes the finite kernel-dimension parameter as accuracy grows; packed maps and weighted replay are unchanged.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#accuracy-dependent-affine-exclusion"
+          "https://kbr.dev/noemesis/#accuracy-dependent-affine-exclusion"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1145,7 +1145,7 @@
         "type": "refines",
         "scope": "Makes accuracy/rank tradeoff explicit in the ordinary restriction argument.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#accuracy-dependent-affine-exclusion"
+          "https://kbr.dev/noemesis/#accuracy-dependent-affine-exclusion"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1176,7 +1176,7 @@
         "type": "refines",
         "scope": "Lowers accuracy to one and permits quasipolynomial inventory for refutation exclusion only.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+          "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1201,7 +1201,7 @@
         "type": "refines",
         "scope": "Lowers accuracy to one with separate coefficient/weight degrees; only refutation exclusion is asserted.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+          "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1232,7 +1232,7 @@
         "type": "refines",
         "scope": "Strengthens the disjoint-sum span obstruction to full Boolean ideal consequences of degree two.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal"
+          "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1257,7 +1257,7 @@
         "type": "refines",
         "scope": "Upgrades the same disjoint-sum obstruction from constant span to degree-two consequences of the full Boolean ideal.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal"
+          "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1287,7 +1287,7 @@
         },
         "type": "refines",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing"
+          "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing"
         ],
         "review_status": "reviewed",
         "scope": "Adds prescribed row masses and finitely many nonsingular predicate-ideal restrictions.",
@@ -1313,7 +1313,7 @@
         "type": "refines",
         "scope": "Adds prescribed first moments under finite extension while retaining the determinant nondegeneracy mechanism.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing"
+          "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1343,7 +1343,7 @@
         },
         "type": "refines",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound"
+          "https://kbr.dev/noemesis/#fresh-block-specialization-bound"
         ],
         "review_status": "reviewed",
         "scope": "The squaring bound has the learning-ledger shape but is rank-independent for one fresh block and permits inputs at any level.",
@@ -1369,8 +1369,8 @@
         "type": "refines",
         "scope": "Refines weighted-specialization learning loss for a fresh block; does not supply affordable arbitrary composition.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound",
-          "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound"
+          "https://kbr.dev/noemesis/#fresh-block-specialization-bound",
+          "https://kbr.dev/noemesis/#fresh-block-specialization-bound"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1400,8 +1400,8 @@
         },
         "type": "rediscovers",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-          "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+          "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+          "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
         ],
         "review_status": "reviewed",
         "scope": "The same-degree affine rank-two statement is its top-level special case.",
@@ -1427,8 +1427,8 @@
         "type": "rediscovers",
         "scope": "Top-level accuracy-one affine rank-two conservativity is the earlier complete normalization special case; a second proof is recorded, not a new mathematical result.",
         "evidence": [
-          "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-          "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+          "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+          "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
         ],
         "review_status": "reviewed",
         "review": {
@@ -1444,177 +1444,177 @@
   "patches": [
     {
       "path": "research/results/parallel_index_dependencies_48_160/patch.json",
-      "sha256": "4eb12cc55c3a5da995a0f9eb650d60e927c5cb5218e229c1c2f3b526f0ffeee6",
+      "sha256": "4d485d1c8b933c317496cae2d65313f654ab733e74cc1380db3f558c04b4a283",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_48_160/patch_continued.json",
-      "sha256": "1109618d8e73721f39821f14021d2fffacb86da0459dd3095c214b7ba32d1be0",
+      "sha256": "5dfb055fe28aa54de57ba6705b2a30b5abc2fe6257d05cb45cecfacafe2a52a5",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_48_160/patch_review_amendment.json",
-      "sha256": "0265f25443720132fdac5e86c2749d73d58f6433e25e7bc7b0ddbe096cb48d2a",
+      "sha256": "33f93af1400ffc3a64c5f79331877c71475ea50930954d7d519bc5d28ff6f650",
       "revision": null
     },
     {
       "path": "research/results/parallel_index_dependencies_160_360/patch_160_260.json",
-      "sha256": "027504546267b711e5a95427a3efbc10e5c63eb60231e52036a0222cb70b8db2",
+      "sha256": "8e70374707efa9a1572325a0249b6330fda39cdd57a106c88d35a6340e6e6cd6",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-260-270.json",
-      "sha256": "c92c1ba5f57180ba13cc2e925baef5233ebfb33b7fb5a3ccb693ff6fdb53fd0f",
+      "sha256": "24e2a98fe7871bc1dd973b3c68c59120ab5f791ab4f2a8ff9ceb013a7e125f4d",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-270-280.json",
-      "sha256": "b19df8d4337fe45018117a7caf72154fd82451298220fe100da7af29b302a790",
+      "sha256": "b453a7397e4fd418bf119445604c24c9290ae258904c69f5a47ba0faa488b7fd",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-280-290.json",
-      "sha256": "5ad0fb4f231765818a45e67873609d267cfed3b405710e8873687b2ad8dde5bb",
+      "sha256": "68dfeef2cf1cc0a561fa6787d762cf97de066613a8db5db7c28ee0085dd78b4f",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-290-300.json",
-      "sha256": "56fa9d961bfa6437a566083cd5606766529ae1a1c444524224ed71ada77a8299",
+      "sha256": "780a33f352871a4b60526a4124adb9db70056354363f3210d081e4571adb1a89",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-300-310.json",
-      "sha256": "98495d7a0831917284497cd01a48ae4a731bf6e78ddd7d0b89b66707147fc0b6",
+      "sha256": "b9d9dc7e49be4978df33d2b672f69ba8ce58874cf7c67b6226c11d330acb8c21",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-310-320.json",
-      "sha256": "6c1fc247454586407225365acf6e3dbd55fb08e647b83af259306a34bedc0b2d",
+      "sha256": "e3277b318447a9756298e57c7fadf63e18e992e07838588bbfd90846d78d2aba",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-320-330.json",
-      "sha256": "44bd0f3119c79418e46feee9cf0a14d3cdc0e9674e503feb22b8323b592be42b",
+      "sha256": "5f857a01977e21843bbd6d2bb063cad6ee3063824bfb5a169c115ea435a26f85",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-330-340.json",
-      "sha256": "bae373de153c628c04a12531f60e024ffb52491d5ab237603346f797c21fa578",
+      "sha256": "a72fb3ae9616112d48b5d4f02e197217acdd739654dbff9443686add18cc5515",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-340-350.json",
-      "sha256": "46c79e0bf784e615e5c81ee48441f9c297c425d02192364c3ce18c52894149f9",
+      "sha256": "0686d2d7b953db0dcf7dce2fb5b68e63b42c451de0a4472fade56eb42c18d5ba",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_260_360/patch-350-360.json",
-      "sha256": "e041ddf0f793ca39a0ad9ce6ce8e66abe980f599b3fba18113ce196cb76340fd",
+      "sha256": "a1b0a19d5baa66015720cfb6967ecbdc31346d07da925a350d3eaf7030e733a4",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_360_520/batch1.json",
-      "sha256": "eb5a7006abfaf712c8ecb10c19dfe123c2a611804de922be9267ae2503a00374",
+      "sha256": "a02ca6938ce69da79f9cf73f0342e9e7eaf23d893336b365e759e33e546bd51d",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_360_520/batch2.json",
-      "sha256": "ded45f110840697d329c797f484fa8df0173c6afd83685b3a33125f1f0c94db9",
+      "sha256": "4bb0fcae4a103edfda25e6f716e4350cc39dd979e95e5095fb343b6a29d25b5b",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_360_520/batch3.json",
-      "sha256": "93e773f77310f6e6afa28bddf9296a8d12aa579582265bf8193c416ef43dd5ab",
+      "sha256": "dcef61d67b82228dd2e7b60afd9bd393d4d6c1fcb0ec02afdbbbb4b0047c8621",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_360_520/batch4.json",
-      "sha256": "40aacf9115f0d359558ebf0de9782505e1930e96763af8e54cf4a3f01a2cb9d2",
+      "sha256": "5fa40f6cbf73b3c1b353f812bcf4490d5c2e8b766444e8eb3be3ab30415f5161",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_360_520/provenance-resolution.json",
-      "sha256": "60d3abff763ae5fe3590543cd8b46d28650b7e7b1b4281ab96be09dfffaad662",
+      "sha256": "462fdb336469c86ea02591d6ab69ab4219e4e131a66fc3c78ad771f706d974e5",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_520_531.json",
-      "sha256": "8651e8a046e0a38f2a704a4d9561d2c65938f638d3e5a592f2522a14adfd496f",
+      "sha256": "883f931df3c3c172d298e94795f3dd4ebdd778c12117aa20ee1431ef0a25c032",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_531_551.json",
-      "sha256": "67facce3f5cde96886854201c64096f1c77d6520c330d259c19c14a66ba900a1",
+      "sha256": "fb73b2087159119f9ed7511425e3b18920d27bed355bb2a7f6844f5cf265a5a7",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_final.json",
-      "sha256": "72cd910e36e6a57ecfd1ea37fa49f524a82c3fa17503b02998c5aee47d13672b",
+      "sha256": "1698e27f4e66613f544c35a604e58b38cc74ffcae52ad1a215a68821e2dc22c8",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_foundations.json",
-      "sha256": "6f76491dafadb48e2ed92ac4ee76e3870b1d9a310ab9029ab96f59f437a8990d",
+      "sha256": "4f305a17111563a302b666370f0cc5fa4518b5441985100568f3529413ee6daa",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_kernels_581_615.json",
-      "sha256": "8ad38fa88ff287099555970744dfe7311408ea237c6d279f932bd6904d023419",
+      "sha256": "f2779ffab55a6cecc538dd67995b36eefd8af1a0930c5904bdd95e4f0b50ec48",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_obstructions_615_634.json",
-      "sha256": "1ede6bc65c72dc5147b1ceab52324a901d15ef51e9f732ead0439ac6fcff6688",
+      "sha256": "9bd5ec158aa043aad4c65fa1b7fa56e9fbfbc81108402002be6db1cef5696542",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_sources_555_581.json",
-      "sha256": "c19e1ea77dc599ad1c9c9c33091e4821d2efaba01bdcb6d011d85bcdfa4c1a4a",
+      "sha256": "adea693ad592a510792a3141c4db2bca6028e0727913cb36fbdbf84158fee123",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_topology.json",
-      "sha256": "656357e9c547576c04e31ddaccc3acf16ca95c595d3cbeae7e489d7e76047f01",
+      "sha256": "f862170f49e6fc22fe2845e4a7543d85a96880802753bfa642edb2ca22554dfe",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_520_680/patch_resolutions.json",
-      "sha256": "16b3f7706f2bd5105d04c8f6d35b8ac4496f22f0b0054b3e0254511bda034d78",
+      "sha256": "d0e9fb954f24281c6b7b9ba44f9e3a9f33a6632e226dbded01456ed6dd674941",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_dependencies_680_end/patch_680_698.json",
-      "sha256": "3fc552380d8d5c83d1fe58e54d494784cda7989774054bb8b16ef2477491c374",
+      "sha256": "c409bf58fc595146b857bbc43ef93a72a86549d45044dfbcb65edcaf283a478a",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_680_end/patch_698_710.json",
-      "sha256": "3eef722725445c7ec1c1433098b57ef68f0093d3838baf0ec3a1e84b1d84815b",
+      "sha256": "ee0a32e18b84524767b075cb0703533798984adf6fa98d944fcc42ba83754a9e",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_680_end/patch_710_721.json",
-      "sha256": "557c385e0826b35d8e69d72bc265ddd8bd225822ee4f78509bd7b9ebd8582f93",
+      "sha256": "d188fe92d6cba2cc8656ca78d54fd9b0542ce7794bfb8388fda82d6cf4e1d001",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_680_end/patch_721_741.json",
-      "sha256": "4f4fa317dd81532bb5e1c2d8f45070601f4631682e29ce5ffafbcad3479ccbd9",
+      "sha256": "b67c0278783ffc456a4c61b427df253e3df22091c67c420e3501ffabf9a705a3",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_680_end/patch_741_780.json",
-      "sha256": "0bf4064b1b81f3f516246f9c559c4e1a672fd656d696bbf5b8ac1485c30afdc6",
+      "sha256": "6c214befa90ddac7db52a7432862fd90b939f01d850541804a3e68a67ef511e6",
       "revision": "dc1d95b4cb6a463436256b830afd69029c1dc3ed"
     },
     {
       "path": "research/results/parallel_index_dependencies_780_end/patch.json",
-      "sha256": "45ea3f5fd17f0db0f7fd6d3418bd52e80833393487e3946e5644650dd985ccde",
+      "sha256": "65f1f6c43862f3a115188e2595d3f745ba5e5f04f3399b016fbe97727a5b2a02",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     },
     {
       "path": "research/results/parallel_index_duplicate_review/relationship-proposals.json",
-      "sha256": "a263d6fd8bec12afbc9777dc84bd192556be1881bad25437dc669f388bf16074",
+      "sha256": "8c9f5a9497e6bdafe3941871b157526226a7c340c565fc74596d1ea838669588",
       "revision": "4747534a8c0b68d3eeb7d4e8f199c9d355febd1f"
     }
   ],

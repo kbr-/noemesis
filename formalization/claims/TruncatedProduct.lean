@@ -1,6 +1,6 @@
 /-
 Claim: lem:catalan-truncation-vanishing
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#catalan-truncation-vanishing
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#catalan-truncation-vanishing
 Scope: Over F_2 = ZMod 2 with a finite variable type σ, for every s: the truncated product
 g_s = Σ_c ∏_i f_i(c_i), over maps c : σ → Option (Fin s) of cost Σ_{c_i = some j} 2^j ≤ s - 1, where
 f_i(none) = 1 + x_i and f_i(some j) = (x_i^2 + x_i)^(2^j), has Hasse multiplicity ≥ s at every nonzero

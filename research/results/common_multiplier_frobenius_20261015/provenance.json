@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/common_multiplier_frobenius_20261015/claim-spec.json",
-      "bytes": 5420,
-      "sha256": "060b0c44403b56e4c866ca73f0e9a60198d03ed61cff640a0f686c16162159e1"
+      "bytes": 5410,
+      "sha256": "b8d4e5fc195183c9b2077e2924532e34b84b387bb41406c7eb77d734d952368e"
     },
     {
       "path": "research/results/common_multiplier_frobenius_20261015/entry.html",
-      "bytes": 20128,
-      "sha256": "53aee45d9051710892903aa76d3c68bc3e9f67f6369c7b2323d760f3022afa28"
+      "bytes": 20118,
+      "sha256": "72c9a0f92e520b69b359d5c84f54d3b56b782bfa7c2d5ac0af82ac46ea4e31b4"
     },
     {
       "path": "research/results/common_multiplier_frobenius_20261015/review.txt",

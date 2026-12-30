@@ -27,11 +27,11 @@
   {
     "original_path": "logs/lean_generic_subspace_20260917-bd082a3b00.output.txt",
     "archived_path": "outputs/lean_generic_subspace_20260917-bd082a3b00.output.txt",
-    "sha256": "4dd38d30e986a66b35150903f03b67a2c0661d3f0dfa13e909831b402975effc"
+    "sha256": "3783047536f71ba4e01b88ba2e5ae50bca6d923dcad47ee7971a50ab18470349"
   },
   {
     "original_path": "logs/lean_generic_subspace_20260917-4109d11514.output.txt",
     "canonical_path": "results/lean_generic_subspace_20260917/lean-verification.txt",
-    "sha256": "ad5850b0960dfb5e3386d06d840c3188ecca34427d576ace4064f38ee9c516b1"
+    "sha256": "0856cd43b0462521a1960c7aea1fe47ceb1bd728be116e231c5d43b941fc0334"
   }
 ]

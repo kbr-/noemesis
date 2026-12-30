@@ -1,6 +1,6 @@
 # MOD frontier degree and original support
 
-11 September 2026. The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-mod-frontier)
+11 September 2026. The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-mod-frontier)
 proves domain-only MOD Booleanity after polynomial substitution, the common
 PC copy ceiling, and a lower bound on the original block support of an unchanged
 comparison. The support examples are cheaply normalizable; they do not give an

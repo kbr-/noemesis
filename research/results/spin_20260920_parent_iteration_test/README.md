@@ -1,6 +1,6 @@
 # Whole-value failure of the cheap-input invariant
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-20-whole-value-input-window-failure)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-20-whole-value-input-window-failure)
 contains the complete binary source construction, a weighted confinement
 certificate, the residual-board lower bound on its zero-witness degree, and a
 positive control eliminating a singleton child without any degree loss.

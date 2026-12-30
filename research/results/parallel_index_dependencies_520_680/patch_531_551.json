@@ -9,10 +9,10 @@
     {
       "id": "cor:affine-level-full-old-moment-extension",
       "position": 531,
-      "claim_sha256": "1865f7865d32f869d599c5c1a898c39d9a34d442d1c105b6b59236fb85ec5680",
+      "claim_sha256": "4e5eff953848966bc25197362e196ffcb102dcb8259f100ce24c90cf911aa0b7",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-old-moment-extension"
+        "https://kbr.dev/noemesis/#affine-level-full-old-moment-extension"
       ],
       "note": "Linear extension is constructed directly from the previous intersection theorem. Complete-system transfers concern the final source-class applications only.",
       "next_action": null
@@ -20,10 +20,10 @@
     {
       "id": "ex:higher-cube-complete-moment-checks",
       "position": 532,
-      "claim_sha256": "7d2a3afb8e7153114e70e9397306df8dc197096d8870000ca8f69985175c8f1b",
+      "claim_sha256": "41dce6949410e0076542903fd6a89df2c3e56e61e9b2679c90d6d2a02e9a6045",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks"
+        "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks"
       ],
       "note": "The two complete finite witnesses and negative controls are explicit. The source names an earlier degree-two residual design without identifying its exact indexed owner; resolve that provenance before closing this inventory.",
       "next_action": "Resolve the exact earlier degree-two residual design used by check_cube_dual_design.cpp and add its source dependency; the detector application is already reviewed."
@@ -31,10 +31,10 @@
     {
       "id": "thm:joint-high-selector-zero-preservation",
       "position": 533,
-      "claim_sha256": "5a5030d1bafc91ed0ecbbb26c4dccb7af563d0b59b6ffe75194489be27ad7e10",
+      "claim_sha256": "18eea02862a627509ce485f1c2e471193a70a91fc95bb1d015c62894126ec7a3",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-high-selector-zero-preservation"
+        "https://kbr.dev/noemesis/#joint-high-selector-zero-preservation"
       ],
       "note": "The sole extra weighted axiom image f-f^p and original degree 2h charge are supplied explicitly; arbitrary low-rank zero assignments are not asserted.",
       "next_action": null
@@ -42,10 +42,10 @@
     {
       "id": "cor:joint-zero-old-moment-extension",
       "position": 534,
-      "claim_sha256": "adb472a0d3535488db9a6d91b484c557030fb1baa0bcc08a5f4c6906e45fa18b",
+      "claim_sha256": "bd893fe95aa9f638bf2d24d78b1f26366a01dd673004ab4b5487d6b307e08e5e",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-zero-old-moment-extension"
+        "https://kbr.dev/noemesis/#joint-zero-old-moment-extension"
       ],
       "note": "The linear extension argument and all legal multiples of added zero equations are direct. The low-rank control is part of the indexed scope and reuses the earlier literal relation.",
       "next_action": null
@@ -53,10 +53,10 @@
     {
       "id": "lem:clamped-bottom-zero-source-profile",
       "position": 535,
-      "claim_sha256": "563701f097d755e832a34e04f51d729a514e4b9cf1faf784b74db72b33135e92",
+      "claim_sha256": "06e9c2f68e513eb0c16cb71d3180f5c65202aa8f54b8d76dc87901f3d23a4136",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#clamped-bottom-zero-source-profile"
+        "https://kbr.dev/noemesis/#clamped-bottom-zero-source-profile"
       ],
       "note": "With P=0 actually adjoined, its own retained prefix gives the residual P; companion and Booleanity witnesses are zero. No high-rank existence theorem is required to construct this conditional profile.",
       "next_action": null
@@ -64,10 +64,10 @@
     {
       "id": "thm:surviving-selector-rank-source-exclusion",
       "position": 536,
-      "claim_sha256": "d0b82b7f3485dc4cd813d9df6194d7eadeea3891f2324d5157007a6e8fcc0f54",
+      "claim_sha256": "5f538277662743cd236b483926a8665c53e6477f185d66d510b02b75b6dbdea6",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#surviving-selector-rank-source-exclusion"
+        "https://kbr.dev/noemesis/#surviving-selector-rank-source-exclusion"
       ],
       "note": "The projection/rank inventory and original-degree ledger are explicit; two compiler alternatives are recorded with their distinct roles.",
       "next_action": null
@@ -75,10 +75,10 @@
     {
       "id": "ex:joint-selector-zero-exact-controls",
       "position": 537,
-      "claim_sha256": "b031a7f08514d81462837129e4f0bdf1b5f72a3da42731ce063ffd43475672c1",
+      "claim_sha256": "5a627eb6f84d72d11124c924d1432280c578467d933be6d90adc368982072156",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-selector-zero-exact-controls"
+        "https://kbr.dev/noemesis/#joint-selector-zero-exact-controls"
       ],
       "note": "The finite source and all NS certificates are direct evidence. Small rank-two fixtures do not instantiate the asymptotic high-rank exclusion theorem.",
       "next_action": null
@@ -86,10 +86,10 @@
     {
       "id": "def:dense-shared-bit-source-setup",
       "position": 538,
-      "claim_sha256": "7238ae3ba855c967252749fa557022280d0ccfa2935c5f2c1b9423772532b3f4",
+      "claim_sha256": "9491a372c944ff256f624e09c093bd50d70e1a7f9890fe922d47466b3365b642",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-source-setup"
+        "https://kbr.dev/noemesis/#dense-shared-bit-source-setup"
       ],
       "note": "The actual source grammar, identity selector matrix and original degree formulas are elementary setup; comparisons do not establish hardness.",
       "next_action": null
@@ -97,10 +97,10 @@
     {
       "id": "lem:shared-bit-bottom-complete-specialization",
       "position": 539,
-      "claim_sha256": "bbc757815a7b39a2eabdfff5099de7b8fa3470036c9787e09c1bfe999d37e6b2",
+      "claim_sha256": "e620524311a157b027547cb8f4233404aee0e233299b1527e3c876bbfe61494b",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-bit-bottom-complete-specialization"
+        "https://kbr.dev/noemesis/#shared-bit-bottom-complete-specialization"
       ],
       "note": "All coefficients are assigned explicit zero/one constants; product, companion and field images are written out. No nontrivial prior indexed theorem is required for the local scalar identity.",
       "next_action": null
@@ -108,10 +108,10 @@
     {
       "id": "lem:shared-bit-parent-original-degree-map",
       "position": 540,
-      "claim_sha256": "b93a1bcda878b3d4b7b48b4245d9a663a3ecb208e28536180227d8be625f4f75",
+      "claim_sha256": "cb720d0f319f42cbaea2b81c441cf3329377d0ddf59166caa97c7b1f31395625",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-bit-parent-original-degree-map"
+        "https://kbr.dev/noemesis/#shared-bit-parent-original-degree-map"
       ],
       "note": "The affine coefficient renaming, Boolean division in the single old bit, exact companion identity and field-domain images are given locally. The division is elementary monic division, not an invocation of a later binary-only formalization.",
       "next_action": null
@@ -119,10 +119,10 @@
     {
       "id": "thm:dense-shared-bit-complete-transfer",
       "position": 541,
-      "claim_sha256": "14b8c8945d7f0897a8e1e11cd2bd88db5fd5787ab18d5bae1b77224a82a9e583",
+      "claim_sha256": "2e29a1c32a9b289766bf70de6475f80fc73d9caf4f91b88f9680d6dfe2f8a4c2",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer"
       ],
       "note": "Ordinary NS cofactor substitution and primitive PC replay are proved explicitly; the three endpoint statements are applications, not prerequisites of the complete transfer itself.",
       "next_action": null
@@ -130,10 +130,10 @@
     {
       "id": "ex:shared-bit-complete-source-checks",
       "position": 542,
-      "claim_sha256": "0b36a7ad19f4482b1dc4ee8cc9730bdebf95e3fe008adf1e856935df549d4ad3",
+      "claim_sha256": "311108280bd5ca866dbfb444f4c714e3c5e384463a7bc5a0ec55f86d77b378ec",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-bit-complete-source-checks"
+        "https://kbr.dev/noemesis/#shared-bit-complete-source-checks"
       ],
       "note": "Complete finite NS identities and models are direct evidence, independent of any claimed asymptotic PHP refutation exclusion.",
       "next_action": null
@@ -141,10 +141,10 @@
     {
       "id": "lem:canonical-pair-bottom-source-profiles",
       "position": 543,
-      "claim_sha256": "87039934fc06fe1cc5e259517ca715409fb0a79cfe5affbd94dd398820ea55d2",
+      "claim_sha256": "d2e4b2ff2bf7eb7b102aa23eb926953e8e90c15dd7ed4db2fe6bb8e243221777",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#canonical-pair-bottom-source-profiles"
+        "https://kbr.dev/noemesis/#canonical-pair-bottom-source-profiles"
       ],
       "note": "The profile identity and its quadratic-versus-affine mixed-difference control are explicit; no rank-exclusion theorem is required.",
       "next_action": null
@@ -152,10 +152,10 @@
     {
       "id": "lem:shared-core-clamped-old-bit-profile",
       "position": 544,
-      "claim_sha256": "7fd470d250725cc3cb8a2202645f1e254182933793c87552cf2b01a1d01beca9",
+      "claim_sha256": "5504b47669c3a39d46bd7a6938a7f2456840753223cc2df9174aa5e68730c3c7",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-clamped-old-bit-profile"
+        "https://kbr.dev/noemesis/#shared-core-clamped-old-bit-profile"
       ],
       "note": "The zero core equation is an explicit premise; prefix, companion and Booleanity certificates are supplied. High-rank eligibility is needed only when applying this conditional profile later.",
       "next_action": null
@@ -163,10 +163,10 @@
     {
       "id": "thm:shared-core-projected-source-criterion",
       "position": 545,
-      "claim_sha256": "af9f5511728f57f2f0caa3066909a3cbbbd1976ae31278914d945ece9d37f11b",
+      "claim_sha256": "9f6ed4223ba022f6f2710db707cce48047e427b3ea72f96a20473be9135afee2",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-projected-source-criterion"
+        "https://kbr.dev/noemesis/#shared-core-projected-source-criterion"
       ],
       "note": "Old-affine offsets, surviving quadratic names, strict source order and final inventory are accounted explicitly. The adapted-rank compiler encapsulates its existing reconstruction dependencies.",
       "next_action": null
@@ -174,10 +174,10 @@
     {
       "id": "ex:shared-core-third-level-exact-checks",
       "position": 546,
-      "claim_sha256": "aee5ae21cbcadbe7bce9b6c5d17aa4ef28d7b50675d8ca18f2e64fcaaec61551",
+      "claim_sha256": "ade04daccc7ade6410e871af81ef7fbb10e53a761ef2dd20727fed86ad6fe004",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-third-level-exact-checks"
+        "https://kbr.dev/noemesis/#shared-core-third-level-exact-checks"
       ],
       "note": "Finite satisfiable local models and exact witnesses test the conditional interfaces, not the high-rank threshold or PHP exclusion conclusion.",
       "next_action": null
@@ -185,10 +185,10 @@
     {
       "id": "def:mixed-star-union-original-setup",
       "position": 547,
-      "claim_sha256": "4df3e71ebb2b9cc8f9dc57a4df8f2e20260d91c99076262c4174d85ae4f275ab",
+      "claim_sha256": "3dafea883bce2b437a1c5cbf2ebff0e5a409f04f150badba9059c29f3f2c7f17",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-star-union-original-setup"
+        "https://kbr.dev/noemesis/#mixed-star-union-original-setup"
       ],
       "note": "This source setup assumes consistent overlapping inputs and the core equations; it does not manufacture an extra ENS level or assert every tuple has the cover.",
       "next_action": null
@@ -196,10 +196,10 @@
     {
       "id": "thm:mixed-star-union-affine-core-profile",
       "position": 548,
-      "claim_sha256": "28b6ddd039b4b4431d350381363cdbef561371db21c91c5033a7a21afe6ec655",
+      "claim_sha256": "ff63e8efea758881d7703d8b95580b45d9eeccd54ac82cee89f1f978b33b9158",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-star-union-affine-core-profile"
+        "https://kbr.dev/noemesis/#mixed-star-union-affine-core-profile"
       ],
       "note": "Every union prefix, residual, companion, Booleanity identity and cost inequality is written out from the stated setup. No group-count degree loss or source exclusion follows automatically.",
       "next_action": null
@@ -207,10 +207,10 @@
     {
       "id": "cor:mixed-union-source-compiler-application",
       "position": 549,
-      "claim_sha256": "9d65703ba5c64e9c3980db7ad52b143d38d3578ddf2d2bf0e3b36a254e4edc48",
+      "claim_sha256": "f64ff4c58e59fe0c0b2e45eb4030eebf3f18c4f92b39fcad48ad91ff7987eecc",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-union-source-compiler-application"
+        "https://kbr.dev/noemesis/#mixed-union-source-compiler-application"
       ],
       "note": "This is a source-criterion extension, with explicit overlap assignment in the negative OR terms. No PC-to-NS conversion or coverage of uncovered groups is used.",
       "next_action": null
@@ -218,10 +218,10 @@
     {
       "id": "ex:mixed-star-union-exact-checks",
       "position": 550,
-      "claim_sha256": "40be803da329ed7dcfaa580ced1889d0889418ef08ebb085c9c811bf4432f986",
+      "claim_sha256": "f3e95ef5e6c95fea1ce3f9370ed007599bbf2ed848d38bae12467bdd455f6f25",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-star-union-exact-checks"
+        "https://kbr.dev/noemesis/#mixed-star-union-exact-checks"
       ],
       "note": "Finite complete polynomials, NS witnesses and canonical/missing-hypothesis models are direct evidence. They do not instantiate high-rank asymptotic PHP exclusion.",
       "next_action": null
@@ -243,7 +243,7 @@
       "type": "depends_on",
       "scope": "Exact intersection equality makes the prescribed full-old functional well-defined.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-old-moment-extension"
+        "https://kbr.dev/noemesis/#affine-level-full-old-moment-extension"
       ],
       "review_status": "reviewed",
       "review": {
@@ -268,7 +268,7 @@
       "type": "cites",
       "scope": "Scope warning on independent selector moments, not a premise of the linear extension.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-old-moment-extension"
+        "https://kbr.dev/noemesis/#affine-level-full-old-moment-extension"
       ],
       "review_status": "reviewed",
       "review": {
@@ -293,7 +293,7 @@
       "type": "applies",
       "scope": "Final application transfers the old moment window because old variables are fixed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-old-moment-extension"
+        "https://kbr.dev/noemesis/#affine-level-full-old-moment-extension"
       ],
       "review_status": "reviewed",
       "review": {
@@ -318,7 +318,7 @@
       "type": "applies",
       "scope": "Final application transfers the window at a fixed-prime degree factor.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#affine-level-full-old-moment-extension"
+        "https://kbr.dev/noemesis/#affine-level-full-old-moment-extension"
       ],
       "review_status": "reviewed",
       "review": {
@@ -343,7 +343,7 @@
       "type": "applies",
       "scope": "New complete moment fixtures test multi-axis detection and marginal constraints.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks"
+        "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -368,7 +368,7 @@
       "type": "applies",
       "scope": "Chosen target and multiplier rows instantiate their separate cube/edge accounting.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#higher-cube-complete-moment-checks"
+        "https://kbr.dev/noemesis/#higher-cube-complete-moment-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -393,7 +393,7 @@
       "type": "depends_on",
       "scope": "Reuses row-excluded multiplier and detector argument for the row-linear conclusion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-high-selector-zero-preservation"
+        "https://kbr.dev/noemesis/#joint-high-selector-zero-preservation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -418,7 +418,7 @@
       "type": "depends_on",
       "scope": "Reuses full-old target multiplier and cube detector argument.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-high-selector-zero-preservation"
+        "https://kbr.dev/noemesis/#joint-high-selector-zero-preservation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -443,7 +443,7 @@
       "type": "depends_on",
       "scope": "Uses its high-block image 1-f^(p-1) and existing Frobenius/Boolean image certificate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-high-selector-zero-preservation"
+        "https://kbr.dev/noemesis/#joint-high-selector-zero-preservation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -468,7 +468,7 @@
       "type": "refines",
       "scope": "Allows eligible zero-selector axioms while retaining the same old-target bounds.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-high-selector-zero-preservation"
+        "https://kbr.dev/noemesis/#joint-high-selector-zero-preservation"
       ],
       "review_status": "reviewed",
       "review": {
@@ -493,7 +493,7 @@
       "type": "depends_on",
       "scope": "Supplies the old-target intersection conclusions for the clamped consequence space.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-zero-old-moment-extension"
+        "https://kbr.dev/noemesis/#joint-zero-old-moment-extension"
       ],
       "review_status": "reviewed",
       "review": {
@@ -518,7 +518,7 @@
       "type": "depends_on",
       "scope": "Its literal-selector identity gives the explicit low-rank zero-assignment countercontrol.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-zero-old-moment-extension"
+        "https://kbr.dev/noemesis/#joint-zero-old-moment-extension"
       ],
       "review_status": "reviewed",
       "review": {
@@ -543,7 +543,7 @@
       "type": "cites",
       "scope": "Fixes the source grammar, stage and original weights; does not prove this elementary zero-profile identity.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#clamped-bottom-zero-source-profile"
+        "https://kbr.dev/noemesis/#clamped-bottom-zero-source-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -568,7 +568,7 @@
       "type": "cites",
       "scope": "Defines the profile obligations verified explicitly here.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#clamped-bottom-zero-source-profile"
+        "https://kbr.dev/noemesis/#clamped-bottom-zero-source-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -593,7 +593,7 @@
       "type": "depends_on",
       "scope": "Supplies the selected zero-bottom source profiles.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#surviving-selector-rank-source-exclusion"
+        "https://kbr.dev/noemesis/#surviving-selector-rank-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -618,7 +618,7 @@
       "type": "depends_on",
       "scope": "Builds profiles from the projected selector tuple while retaining every original input cost.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#surviving-selector-rank-source-exclusion"
+        "https://kbr.dev/noemesis/#surviving-selector-rank-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -643,7 +643,7 @@
       "type": "depends_on",
       "scope": "Supplies the fixed-depth no-height-loss PC ceiling.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#surviving-selector-rank-source-exclusion"
+        "https://kbr.dev/noemesis/#surviving-selector-rank-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -668,7 +668,7 @@
       "type": "depends_on",
       "scope": "Alternative modular NS reconstruction preserves supplied source degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#surviving-selector-rank-source-exclusion"
+        "https://kbr.dev/noemesis/#surviving-selector-rank-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -693,7 +693,7 @@
       "type": "depends_on",
       "scope": "Excludes the resulting affine family with selected zero equations.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#surviving-selector-rank-source-exclusion"
+        "https://kbr.dev/noemesis/#surviving-selector-rank-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -718,7 +718,7 @@
       "type": "applies",
       "scope": "Checks new weighted zero-axiom images, not asymptotic high-rank existence.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-selector-zero-exact-controls"
+        "https://kbr.dev/noemesis/#joint-selector-zero-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -743,7 +743,7 @@
       "type": "applies",
       "scope": "Conditional source model tests retain zero profiles and actual prefix residuals.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-selector-zero-exact-controls"
+        "https://kbr.dev/noemesis/#joint-selector-zero-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -768,7 +768,7 @@
       "type": "applies",
       "scope": "Low-rank literal controls verify necessity of scope restrictions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#joint-selector-zero-exact-controls"
+        "https://kbr.dev/noemesis/#joint-selector-zero-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -793,7 +793,7 @@
       "type": "cites",
       "scope": "Compares rank-two bottoms with its high-rank zero threshold.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-source-setup"
+        "https://kbr.dev/noemesis/#dense-shared-bit-source-setup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -818,7 +818,7 @@
       "type": "cites",
       "scope": "Shows the displayed parent can fail its selector-rank premise.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-source-setup"
+        "https://kbr.dev/noemesis/#dense-shared-bit-source-setup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -843,7 +843,7 @@
       "type": "depends_on",
       "scope": "Supplies the actual consistent bottom map giving inputs (1-x)(1-y_i).",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-bit-parent-original-degree-map"
+        "https://kbr.dev/noemesis/#shared-bit-parent-original-degree-map"
       ],
       "review_status": "reviewed",
       "review": {
@@ -868,7 +868,7 @@
       "type": "depends_on",
       "scope": "All bottom original-degree axiom images are certified.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -893,7 +893,7 @@
       "type": "depends_on",
       "scope": "All parent original-degree axiom images and coefficient domains are certified.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -918,7 +918,7 @@
       "type": "applies",
       "scope": "Final exclusion over compact PHP applies the affine endpoint theorem.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -943,7 +943,7 @@
       "type": "applies",
       "scope": "Old-target consequence application transfers because old bits are fixed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -968,7 +968,7 @@
       "type": "applies",
       "scope": "Full-old consequence application transfers because old bits are fixed.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#dense-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#dense-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -993,7 +993,7 @@
       "type": "applies",
       "scope": "Checks one bottom map reused by overlapping parents.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-bit-complete-source-checks"
+        "https://kbr.dev/noemesis/#shared-bit-complete-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1018,7 +1018,7 @@
       "type": "applies",
       "scope": "Verifies all original parent axiom images, product comparisons and domain controls.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-bit-complete-source-checks"
+        "https://kbr.dev/noemesis/#shared-bit-complete-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1043,7 +1043,7 @@
       "type": "depends_on",
       "scope": "Supplies the complete consistent scalar map; prefix and Booleanity identities are displayed here.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#canonical-pair-bottom-source-profiles"
+        "https://kbr.dev/noemesis/#canonical-pair-bottom-source-profiles"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1068,7 +1068,7 @@
       "type": "depends_on",
       "scope": "Uses its affine core and actual parent-product difference for the parent-to-bit certificate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-clamped-old-bit-profile"
+        "https://kbr.dev/noemesis/#shared-core-clamped-old-bit-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1093,7 +1093,7 @@
       "type": "cites",
       "scope": "Defines the original-cost obligations checked explicitly.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-clamped-old-bit-profile"
+        "https://kbr.dev/noemesis/#shared-core-clamped-old-bit-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1118,7 +1118,7 @@
       "type": "depends_on",
       "scope": "Canonicalizes every reused selected pair bottom consistently.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-projected-source-criterion"
+        "https://kbr.dev/noemesis/#shared-core-projected-source-criterion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1143,7 +1143,7 @@
       "type": "depends_on",
       "scope": "Interprets selected parent values as old bits with original costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-projected-source-criterion"
+        "https://kbr.dev/noemesis/#shared-core-projected-source-criterion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1168,7 +1168,7 @@
       "type": "depends_on",
       "scope": "Optional original high-bottom values are replaced by zero profiles.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-projected-source-criterion"
+        "https://kbr.dev/noemesis/#shared-core-projected-source-criterion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1193,7 +1193,7 @@
       "type": "depends_on",
       "scope": "Uses adapted-rank source induction and common-system compiler for the other blocks.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-projected-source-criterion"
+        "https://kbr.dev/noemesis/#shared-core-projected-source-criterion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1218,7 +1218,7 @@
       "type": "depends_on",
       "scope": "Excludes the common retained affine endpoint with its eligible core clamps.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-projected-source-criterion"
+        "https://kbr.dev/noemesis/#shared-core-projected-source-criterion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1243,7 +1243,7 @@
       "type": "applies",
       "scope": "Tests actual parent-to-bit comparisons and omitted-clamp controls.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-third-level-exact-checks"
+        "https://kbr.dev/noemesis/#shared-core-third-level-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1268,7 +1268,7 @@
       "type": "applies",
       "scope": "Tests projected third-level profiles while retaining original degree-ten input costs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#shared-core-third-level-exact-checks"
+        "https://kbr.dev/noemesis/#shared-core-third-level-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1293,7 +1293,7 @@
       "type": "depends_on",
       "scope": "Supplies the exact subgroup prefix relation with retained core residual.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-star-union-original-setup"
+        "https://kbr.dev/noemesis/#mixed-star-union-original-setup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1318,7 +1318,7 @@
       "type": "cites",
       "scope": "Fixes actual flattened-OR syntax and original same-level weights.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-star-union-original-setup"
+        "https://kbr.dev/noemesis/#mixed-star-union-original-setup"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1343,7 +1343,7 @@
       "type": "depends_on",
       "scope": "Supplies original input weights, cover, consistent overlaps and subgroup prefix residuals.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-star-union-affine-core-profile"
+        "https://kbr.dev/noemesis/#mixed-star-union-affine-core-profile"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1368,7 +1368,7 @@
       "type": "depends_on",
       "scope": "Supplies complete profiles for covered dense auxiliary unions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-union-source-compiler-application"
+        "https://kbr.dev/noemesis/#mixed-union-source-compiler-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1393,7 +1393,7 @@
       "type": "depends_on",
       "scope": "Provides the other profiles and common-system compiler.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-union-source-compiler-application"
+        "https://kbr.dev/noemesis/#mixed-union-source-compiler-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1418,7 +1418,7 @@
       "type": "depends_on",
       "scope": "Supplies the clamped affine endpoint exclusion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-union-source-compiler-application"
+        "https://kbr.dev/noemesis/#mixed-union-source-compiler-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1443,7 +1443,7 @@
       "type": "depends_on",
       "scope": "Supplies the actual OR sum-of-profile-costs ceiling, retaining residual corrections.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-union-source-compiler-application"
+        "https://kbr.dev/noemesis/#mixed-union-source-compiler-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1468,7 +1468,7 @@
       "type": "applies",
       "scope": "Checks overlapping union profiles at their original flattened input weights.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-star-union-exact-checks"
+        "https://kbr.dev/noemesis/#mixed-star-union-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1493,7 +1493,7 @@
       "type": "applies",
       "scope": "Checks actual OR witness including all prefix-residual contributions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#mixed-star-union-exact-checks"
+        "https://kbr.dev/noemesis/#mixed-star-union-exact-checks"
       ],
       "review_status": "reviewed",
       "review": {

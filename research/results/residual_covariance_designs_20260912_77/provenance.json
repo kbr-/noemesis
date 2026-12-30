@@ -4,12 +4,12 @@
     {
       "path": "research/results/modular_restriction_source_audit_20260912_76/provenance.json",
       "bytes": 1077,
-      "sha256": "ce62239202ef266a2aecfd01f657bf0529af1bd95b63bae9c47ea2176b8810aa"
+      "sha256": "62e830582d4a230188e9ac30a811e793fa4bd185886e2bab2b6a1cc2b66c5d72"
     },
     {
       "path": "research/results/residual_covariance_designs_20260912_77/README.md",
-      "bytes": 4294,
-      "sha256": "db3c860a4856153e69e9cf0d38a682a5303343e11a337d9e1b1e8341cfbadcb0"
+      "bytes": 4289,
+      "sha256": "8ed0e34c02ee4ef7dd8edf000247b65bfde5205b23e43a02d20ec68613ac71a6"
     },
     {
       "path": "research/results/residual_covariance_designs_20260912_77/moment-spaces.jsonl",

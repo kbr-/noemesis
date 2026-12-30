@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/bipartite_switching_20260918_176/README.md",
-      "bytes": 1155,
-      "sha256": "8cc0be682611a232fe1ce31078134672febeae055c3f1c01e91bc051de257eb8"
+      "bytes": 1145,
+      "sha256": "ef7f94c24559b945544bb3b2f94ead2dc9302a29b9d243ef53cf7fb6d21379d6"
     },
     {
       "path": "research/results/bipartite_switching_20260918_176/encoding-roundtrip.jsonl",

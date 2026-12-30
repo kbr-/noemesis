@@ -25,9 +25,8 @@ def render(root=ROOT, notebook_name="main", site_url=PUBLIC):
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         route = urlsplit(self.path).path
-        for prefix in ('/noemesis/','/math-research/'):
-            if route.startswith(prefix):
-                route=route[len(prefix)-1:];break
+        if route.startswith('/noemesis/'):
+            route=route[len('/noemesis'):]
         try:
             items=catalogue(ROOT)
             name=None;leaf=None

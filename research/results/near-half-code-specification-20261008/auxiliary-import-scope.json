@@ -1,6 +1,6 @@
 {
   "status": "Scoped imports for later use and current architecture comparison; neither open goal discharged",
-  "source_repository": "https://github.com/kbr-/math-research",
+  "source_repository": "https://github.com/kbr-/noemesis",
   "source_commit": "20c6252b5",
   "coordination_comparison_commit": "7658a1360",
   "attribution": "Math auxiliary session; import explicitly requested by the user",

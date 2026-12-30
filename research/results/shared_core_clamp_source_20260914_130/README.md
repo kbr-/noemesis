@@ -1,6 +1,6 @@
 # Old-bit source profiles after affine-core constraints
 
-The [notebook proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-shared-core-old-bit-profiles)
+The [notebook proof](https://kbr.dev/noemesis/#entry-2026-09-14-shared-core-old-bit-profiles)
 uses eligible affine-core zero equations to interpret each selected shared-bit
 parent by its old probe bit. Later source inputs must absorb that bit into their
 old-affine part. Canonical quadratic pair-bottom values remain selector columns

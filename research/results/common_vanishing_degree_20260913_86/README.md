@@ -1,6 +1,6 @@
 # Exact common vanishing degree for jointly independent affine groups
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-common-vanishing-degree)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-common-vanishing-degree)
 contains the full coordinate proof, uniform residual construction, degree
 obstruction, and remaining quadratic-PHP interface.
 

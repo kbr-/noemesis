@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/common_multiplier_curve_recovery_20261016/claim-spec.json",
-      "bytes": 4509,
-      "sha256": "9c90ccf2017ae31a9894a1fd09ddac16bc1dcf162c31f25cd66e05a94c45d70f"
+      "bytes": 4499,
+      "sha256": "a3c1bfa37e021b19b3aead59440d6c25f05b39dada4bacaed7f0843975e4c0dd"
     },
     {
       "path": "research/results/common_multiplier_curve_recovery_20261016/entry.html",

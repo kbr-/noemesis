@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Extreme eigenvalue detection](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-extreme-eigenvalue-detection)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-extreme-eigenvalue-detection"],
+    "record": "[Extreme eigenvalue detection](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-extreme-eigenvalue-detection)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-extreme-eigenvalue-detection"],
     "label": "Extreme eigenvalues of the complete-grid Gram form with one off-line pair"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

@@ -11,7 +11,7 @@
         "id": "thm:noncommutative-tseitin-formulas",
         "summary": "For each fixed maximum degree Delta, every n-vertex m-edge simple oriented graph with nonzero total ternary charge has a noncommutative IPS formula over F2 of size O_Delta((n+m+1)^4) and binary-fan-in depth O_Delta(log(n+m+2)) for the original one-hot Tseitin CNF plus all Boolean and variable-commutator generators. The formula is placeholder-linear and satisfies both identities in the free algebra. Local Boolean interpolation, paid adjacent swaps, vertex telescoping and balanced F4 coordinate descent supply the full tree cost. No fixed-depth Frege refutation or lower bound follows.",
         "assessment": "Working formula-cost refinement of the recorded vertex-product upper proof, passed by the sole fresh GPT-6.1-Sol medium reviewer. Original clause and commutator certificates retained; no novelty claim or constant-depth conclusion.",
-        "record": "[Noncommutative Tseitin test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-noncommutative-tseitin-test)",
+        "record": "[Noncommutative Tseitin test](https://kbr.dev/noemesis/#entry-2026-10-11-noncommutative-tseitin-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -84,7 +84,7 @@
         "id": "lem:binary-product-coordinate-formulas",
         "summary": "For L ordered factors a_i+omega b_i in the central noncommutative extension F4<X>, omega^2=omega+1, with supplied binary-coordinate formulas of size<=B and depth<=e, both coordinates of the product have noncommutative F2 formulas of size O((B+1)L^2) and depth<=e+2ceil(log2 L)+1. Use the regular 2-by-2 matrix representation and balanced ordered products. Empty product handled separately. No free extraction from arbitrary F4 circuits or constant-depth descent claimed.",
         "assessment": "Working explicit regular-representation and four-branch balanced formula recurrence, verified by the author and passed by the same reviewer's follow-up. Only supplied factor coordinates are used; no global certificate or fixed-depth descent is proved.",
-        "record": "[Collective goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-collective-goal-review)",
+        "record": "[Collective goal review](https://kbr.dev/noemesis/#entry-2026-10-11-collective-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -157,13 +157,13 @@
         "id": "lem:ternary-fourier-transfer",
         "summary": "For every simple graph of maximum degree Delta>=1, the ternary one-hot Tseitin polynomial encoding and its two-coordinate-per-edge Fourier encoding over F4 transfer PC refutations in both directions through max(D,2Delta,2), via affine substitutions. Quadratic versus cubic local domains cost max(D,4); using exactly-one CNF clauses costs max(D,3).",
         "assessment": "Working explicit degree audit of the familiar Fourier encoding, passed the sole medium reviewer. General polynomial certificates plus a fixed exact Singular star control: 648 eigenidentities, 432 nonzero forbidden eigenvalues.",
-        "record": "[Ternary character quotient](https://kbr.is-a.dev/math-research/#entry-2026-10-07-ternary-character-quotient)",
+        "record": "[Ternary character quotient](https://kbr.dev/noemesis/#entry-2026-10-07-ternary-character-quotient)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-ternary-character-quotient"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-ternary-character-quotient"
           ],
           "artifacts": []
         },
@@ -178,7 +178,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-ternary-character-quotient"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-ternary-character-quotient"
           ],
           "next_action": "Test relative stacked error ranks in the explicit character quotient, with admissible surviving weights and a complete degree budget."
         }
@@ -188,7 +188,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-ternary-character-quotient"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-ternary-character-quotient"
           ],
           "next_action": null
         },
@@ -196,7 +196,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-ternary-character-quotient"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-ternary-character-quotient"
           ],
           "next_action": null
         },
@@ -204,7 +204,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-ternary-character-quotient"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-ternary-character-quotient"
           ],
           "next_action": null
         },
@@ -212,7 +212,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-ternary-character-quotient"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-ternary-character-quotient"
           ],
           "next_action": null
         },
@@ -220,7 +220,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. The completed encoding-audit sub-item is marked Closed using the queue follow-up vocabulary; mathematical statements and reviewed proofs are unchanged. Localized Tseitin transfer: new relationship with thm:localized-tseitin-source-transfer. Representation goal review: new relationship with prop:tseitin-degree-ceiling. Balanced modular cuts: new relationship with cor:balanced-ternary-degree-ceiling. Compact colouring ceiling: new relationship with lem:compact-colouring-transfer. Finite precision replay: new relationship with cor:charged-precision-space. Flow packet representation: new relationship with cor:buffered-character-completeness. Integration review after the rebase onto the auxiliary branch: the two branches had each added relationships to this claim. The passages in the source entries of cor:charged-precision-space, cor:buffered-character-completeness and lem:compact-colouring-transfer were read against this claim; each supports its recorded type and scope, and the combined set has no repeated or reversed pair. Noncommutative Tseitin test: new relationship with thm:noncommutative-tseitin-formulas.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-ternary-character-quotient"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-ternary-character-quotient"
           ],
           "next_action": null
         }
@@ -231,13 +231,13 @@
         "id": "prop:tseitin-degree-ceiling",
         "summary": "For an n-vertex m-edge simple graph of maximum degree Delta>=1 and nonzero total ternary charge, PC degree is at most max(2Delta,ceil(mn/(2(n-1))+Delta sqrt(2n log(2n)))+Delta) in the recorded encodings.",
         "assessment": "Working independent-key ordering proof and explicit vertex-product PC construction, with Fourier-to-one-hot certificate audit. On bounded-degree m=Theta(n) families it is m/2+O_Delta(sqrt(n log n)); no small Boolean proof-size bound is claimed.",
-        "record": "[Representation goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-07-representation-goal-review)",
+        "record": "[Representation goal review](https://kbr.dev/noemesis/#entry-2026-10-07-representation-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-representation-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-representation-goal-review"
           ],
           "artifacts": []
         },
@@ -253,7 +253,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-representation-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-representation-goal-review"
           ],
           "next_action": "Use the ceiling to avoid a false near-midpoint premise; test actual nonlinear error images instead."
         }
@@ -263,7 +263,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-representation-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-representation-goal-review"
           ],
           "next_action": null
         },
@@ -271,7 +271,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-representation-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-representation-goal-review"
           ],
           "next_action": null
         },
@@ -279,7 +279,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-representation-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-representation-goal-review"
           ],
           "next_action": null
         },
@@ -287,7 +287,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-representation-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-representation-goal-review"
           ],
           "next_action": null
         },
@@ -295,7 +295,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Balanced modular cuts: new relationship with cor:balanced-ternary-degree-ceiling, prop:balanced-modular-degree-ceiling. Matched frontier ceiling: new relationship with thm:matched-frontier-degree-ceiling. Noncommutative Tseitin test: new relationship with thm:noncommutative-tseitin-formulas.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-representation-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-representation-goal-review"
           ],
           "next_action": null
         }
@@ -306,13 +306,13 @@
         "id": "cor:balanced-ternary-degree-ceiling",
         "summary": "The recorded full ternary Fourier and one-hot systems of nonzero total charge have ordinary PC refutation degree <=max(2Delta,ceil(C_star/2)+Delta+1), where C_star=ceil(mn/(2(n-1))+Delta sqrt(2n log(2n))). This is m/4+O_Delta(sqrt(n log n)) for fixed-degree m=Theta(n) families, refining the earlier m/2 ceiling.",
         "assessment": "Working instantiation of the balanced unit-character proof using U²=V,V²=U,UV=1, then the recorded Fourier-to-one-hot transfer and binary coefficient descent. The older bound remains true but is weaker. The proof does not alter the charged pseudoideal lower-window construction or its actual error-rank questions.",
-        "record": "[Balanced modular cuts](https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts)",
+        "record": "[Balanced modular cuts](https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "artifacts": []
         },
@@ -327,7 +327,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         }
@@ -337,7 +337,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         },
@@ -345,7 +345,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         },
@@ -353,7 +353,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         },
@@ -361,7 +361,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         },
@@ -369,7 +369,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Balanced moment rigidity: new relationship with cor:balanced-moment-rigidity. Noncommutative Tseitin test: new relationship with thm:noncommutative-tseitin-formulas.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         }
@@ -380,7 +380,7 @@
         "id": "imp:noncommutative-IPS-Frege-simulation",
         "summary": "Li-Tzameret-Wang Theorem1.4: noncommutative IPS formulas over Q or a prime field polynomially simulate ordinary Frege with the source's tautology translation. Boolean and commutator axioms are retained. No fixed-depth guarantee or newly audited modular-presentation transfer is asserted.",
         "assessment": "Published source statement; exact definition, theorem and Section3.1 simulation proof including commutator certificates read. Import scope passed by the sole staged medium reviewer; no formula lower bound or new modular-presentation transfer supplied.",
-        "record": "[Collective goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-11-collective-goal-review)",
+        "record": "[Collective goal review](https://kbr.dev/noemesis/#entry-2026-10-11-collective-goal-review)",
         "mathematical_status": "established",
         "formalization": {
           "status": "not_started",

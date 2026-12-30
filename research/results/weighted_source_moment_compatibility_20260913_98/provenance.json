@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/weighted_source_moment_compatibility_20260913_98/README.md",
-      "bytes": 6351,
-      "sha256": "daca824986d2cbe4f671c1193501822fc2c78508ff6d1b19260a846683fede9d"
+      "bytes": 6346,
+      "sha256": "fe448aac5185f401b3008233f5e83262a59d8e476852c5e9559a913ee5adfd76"
     },
     {
       "path": "research/results/weighted_source_moment_compatibility_20260913_98/flat-module-moments.jsonl",

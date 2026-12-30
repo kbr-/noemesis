@@ -1,6 +1,6 @@
 # Stable-ideal normalizers and coverage controls
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-stable-ideal-normalizers)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-stable-ideal-normalizers)
 contains the general PC ideal-cover ledger, stable-ideal NS test, exact affine
 feasibility criterion, high-rank example, and row-difference factor bounds.
 

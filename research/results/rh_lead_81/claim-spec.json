@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Cut-grid tail fraction](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-cut-grid-tail-fraction)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-cut-grid-tail-fraction"],
+    "record": "[Cut-grid tail fraction](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-cut-grid-tail-fraction)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-cut-grid-tail-fraction"],
     "label": "The tail of an off-line point's vector outside the grid's interval, and the size of the archimedean and polar parts of the form"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

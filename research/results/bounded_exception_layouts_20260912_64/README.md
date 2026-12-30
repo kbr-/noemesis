@@ -1,6 +1,6 @@
 # Deterministic layouts from bounded profile exceptions
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-bounded-exception-layouts)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-bounded-exception-layouts)
 contains the full deterministic construction and original-degree NS/PC ledger.
 If at most a chosen classes omit any pigeon and at most b pigeons are excluded
 in any column, K>=a+b copies suffice after filtering the columns missing a

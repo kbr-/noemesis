@@ -1,6 +1,6 @@
 # Collision-pruned compact bit assignment trees
 
-The [full notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-compact-bit-assignment-tree)
+The [full notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-compact-bit-assignment-tree)
 applies the existing assignment-tree theorem to compact bit PHP and prunes
 each branch at its first completed label collision.
 The new leaf certificate costs 2h+ell, and the existing split costs 4h+1.
@@ -42,7 +42,7 @@ these identities use disjoint bit positions, so no Boolean reduction hides
 an ordinary-degree cost. Accuracy h=1 or h=2 gives leaf costs 4 or 6.
 
 Every internal node uses the existing general
-[TREE-split witness](https://kbr-.github.io/math-research/#assignment-tree-split).
+[TREE-split witness](https://kbr-.github.io/noemesis/#assignment-tree-split).
 The full formal sum is collected with integer signs, giving one minus
 the open-frontier sum. The generic witness was not re-expanded or rerun;
 its full formula and prior exact checks are already in the notebook.

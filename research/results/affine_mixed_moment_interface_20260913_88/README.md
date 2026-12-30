@@ -1,6 +1,6 @@
 # Pair compatibility at the first affine ENS interaction band
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-first-mixed-band)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-first-mixed-band)
 contains the exact component equations, necessary-and-sufficient pair
 duality condition, conditional transfer, source-cofactor relation, and
 finite applications.

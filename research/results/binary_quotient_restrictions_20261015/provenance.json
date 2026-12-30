@@ -3,23 +3,23 @@
   "files": [
     {
       "path": "research/results/binary_quotient_restrictions_20261015/claim-report.json",
-      "bytes": 6535,
-      "sha256": "718b6d1c3f6f5d79181f23510bc8c60307bc48111b946d076510232fd3821b3c"
+      "bytes": 6530,
+      "sha256": "9a7c999c62697b9058422f0e25a746a1152391cf1732d97c18411ab77fbe3828"
     },
     {
       "path": "research/results/binary_quotient_restrictions_20261015/claim-request.json",
-      "bytes": 25288,
-      "sha256": "57c1e222284674ff67d77bbdcd28aa34fa5d332b0b2325120cc6cfaa277ac96c"
+      "bytes": 25238,
+      "sha256": "8404d3890fd5b20f0a79fab671af29419340ec5fb8160ab9765dcdd13aa03ada"
     },
     {
       "path": "research/results/binary_quotient_restrictions_20261015/claim-spec.json",
-      "bytes": 5672,
-      "sha256": "6f16903ee66c506e8a32974e13fdc67b1fd28a9859f0d637e9933d0118e3106a"
+      "bytes": 5662,
+      "sha256": "c647fbc1bec4159c82c3d37b50470b1e51d3bfaddcc5164313013bd3f8d7dcb4"
     },
     {
       "path": "research/results/binary_quotient_restrictions_20261015/dependency-statements.html",
-      "bytes": 3933,
-      "sha256": "8ef60452318f7037a4f14f8b32cab514ddfc33bc83012dd73ecfbbe4337dfc4b"
+      "bytes": 3903,
+      "sha256": "608476d96b55f4665844d0e47290fc952e4b59a9d4c598f7a7369cae37246b41"
     },
     {
       "path": "research/results/binary_quotient_restrictions_20261015/entry.html",

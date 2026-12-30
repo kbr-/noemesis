@@ -34,13 +34,12 @@ class NotebooksTest(unittest.TestCase):
     def test_main_compatibility(self):
         self.assertEqual(catalogue(self.root)['main']['source'],'notebook.html')
         self.assertEqual(local_target('https://kbr.dev/noemesis/#shared',self.root),(self.root/'notebook.html','shared'))
-    def test_earlier_public_addresses_resolve_like_the_current_one(self):
+    def test_public_addresses_resolve_and_others_do_not(self):
         p=self.side()
-        for base in ('https://kbr.is-a.dev/math-research/','https://kbr-.github.io/math-research/'):
+        for base in ('https://kbr.dev/noemesis/','https://kbr-.github.io/noemesis/'):
             self.assertEqual(local_target(base+'#shared',self.root),(self.root/'notebook.html','shared'))
             self.assertEqual(local_target(base+'branches/side/#side-only',self.root),(p/'notebook.html','side-only'))
-        for repository in ('noemesis','math-research'):
-            self.assertEqual(local_target(f'https://github.com/kbr-/{repository}/blob/main/a.html#x',self.root),(self.root/'a.html','x'))
+        self.assertEqual(local_target('https://github.com/kbr-/noemesis/blob/main/a.html#x',self.root),(self.root/'a.html','x'))
         for other in ('https://kbr.dev/','https://kbr.dev/sigma/','https://kbr.dev/noemesis-other/'):
             self.assertIsNone(local_target(other,self.root))
     def test_qualified_and_ambiguous(self):

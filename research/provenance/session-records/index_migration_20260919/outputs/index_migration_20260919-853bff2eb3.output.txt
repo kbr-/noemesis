@@ -5,7 +5,7 @@
       "id": "lem:mp-telescoping",
       "summary": "Explicit telescoping coefficients for an ENS product",
       "assessment": "Lean-verified identity and joint coefficient-degree bound; companion upper bound verified, exact companion equality refuted for a loose input-degree bound",
-      "record": "[Original statement](https://kbr.is-a.dev/math-research/#mp-telescoping), [Lean source](../formalization/claims/MpTelescoping.lean), [formalization and correction](https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping), [bounded downstream audit](https://kbr.is-a.dev/math-research/#entry-2026-09-14-bounded-companion-degree-audit)",
+      "record": "[Original statement](https://kbr.dev/noemesis/#mp-telescoping), [Lean source](../formalization/claims/MpTelescoping.lean), [formalization and correction](https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping), [bounded downstream audit](https://kbr.dev/noemesis/#entry-2026-09-14-bounded-companion-degree-audit)",
       "mathematical_status": null,
       "formalization": {
         "status": null,
@@ -17,7 +17,7 @@
       "references": [
         {
           "label": "Original statement",
-          "target": "https://kbr.is-a.dev/math-research/#mp-telescoping",
+          "target": "https://kbr.dev/noemesis/#mp-telescoping",
           "field": "record"
         },
         {
@@ -27,12 +27,12 @@
         },
         {
           "label": "formalization and correction",
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping",
           "field": "record"
         },
         {
           "label": "bounded downstream audit",
-          "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-bounded-companion-degree-audit",
+          "target": "https://kbr.dev/noemesis/#entry-2026-09-14-bounded-companion-degree-audit",
           "field": "record"
         }
       ]

@@ -11,7 +11,7 @@
         "id": "thm:partial-graph-source-exclusion",
         "summary": "In the binary local-graph source setting, expose indicator-plus-core-offset inputs on only t_a edges outside s_a core edges, leaving r_a=m-s_a-t_a unconstrained local pairs. Replace the image bound by 3^s_a times the cumulative coefficients of (1+2z)^r_a(1+z)^t_a. If its sum is below dim[wU] and b+k+(k+max s_a)B<=D, core-cell interpolation supplies coherent maps of degree k+max s_a and a common surviving weight, excluding degree-B PC/NS refutations with all original companions and fields. The zero-exposure case defeats this sufficient graph target, not all removal.",
         "assessment": "Working exact mixed local count and complete-map refinement passed by the sole medium reviewer. The omitted-pair native checker completed 464 checks with three negative controls and zero failures. Not a generic affine-exposure or compiler theorem.",
-        "record": "[Partial graph test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-partial-graph-test)",
+        "record": "[Partial graph test](https://kbr.dev/noemesis/#entry-2026-10-11-partial-graph-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "cor:sublinear-exposure-source-exclusion",
         "summary": "On the fixed binary charged graph family of expansion epsilon>2 and proper D=Theta(m), let 0<c0<1, 0<beta<=1, 0<=alpha<beta-2/epsilon, M<=m^A, core sizes<=m^alpha, exposed sets>=c0*m^beta, and original B<=log^c m. Then the complete terminal sources of the partial-graph theorem have no degree-B PC/NS refutation for all large m. k=ceil((2m/q)ln(8M3^s)), q=min exposure, T=k+s makes eta=o(1), k+TB=o(m), and normalized graph-image sum<=1/2. At beta=1 it includes the preceding small-core class; no Frege lower bound or unrestricted affine mixing is asserted.",
         "assessment": "Working same-quotient asymptotic composition passed by the sole medium reviewer, including a nonempty fixed-degree expansion-eight witness. The old affine-collision limitation separately rules out this count/denominator certificate below the m^(2/epsilon) exposure scale; actual ranks may be smaller.",
-        "record": "[Partial graph test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-partial-graph-test)",
+        "record": "[Partial graph test](https://kbr.dev/noemesis/#entry-2026-10-11-partial-graph-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,7 +161,7 @@
         "id": "thm:local-graph-source-exclusion",
         "summary": "Over F2 on m Boolean-exclusive pairs, a proper degree-D old PC space and surviving weight w of degree b admit simultaneous complete terminal ENS removal when each tuple contains a chosen indicator plus an arbitrary polynomial on s_a core edges for every outside edge, sum_a 3^s_a N_(m-s_a)(k)<dim[wU], and b+k+(k+max s_a)B<=D. A common degree-k target is chosen by graph restriction rank; local core-cell interpolation gives old maps of degree <=k+max s_a. All original companions, extra inputs, coefficient fields and proof degrees remain charged. No polynomial map-size or arbitrary source-coverage assertion.",
         "assessment": "Working common-target construction and degree-complete interpolation proof passed by the sole medium reviewer. Exact native local checks completed 1331 checks with zero failures and two negative controls. Reuses existing domain and interpolation tools; no compiler coverage or map-size bound.",
-        "record": "[Local graph image test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-graph-image-test)",
+        "record": "[Local graph image test](https://kbr.dev/noemesis/#entry-2026-10-11-graph-image-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -236,7 +236,7 @@
         "id": "lem:cut-collision-bound",
         "summary": "In the charged ternary quotient window, for 1<=K<=D, beta=2sqrt(K/m)<1 and eta=(1+2beta^epsilon)^n-1, the actual quotient rank h(K) is at least B_m(K)/(1+2eta), B_m(K)=sum_{j<=K}2^j binomial(m,j). Count ordered same-coset pairs in a nonincreasing-support orientation, then use Cauchy-Schwarz. The earlier no-collision lower bound remains and may be better for small eta.",
         "assessment": "Elementary second-moment extension of the existing small-cut occupancy argument. Orientation is essential; ball membership alone does not force half-boundary overlap at a smaller shell. The estimate remains positive when the old union-bound lower bound is nonpositive. No weighted-rank lower bound is asserted without further data.",
-        "record": "[Three-state coded batches](https://kbr.is-a.dev/math-research/#entry-2026-10-09-three-state-coded-batches)",
+        "record": "[Three-state coded batches](https://kbr.dev/noemesis/#entry-2026-10-09-three-state-coded-batches)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -311,13 +311,13 @@
         "id": "lem:binary-charged-descent",
         "summary": "The one-hot pullback of the charged F4 pseudoideal descends to F2 at every degree cutoff, enabling binary rank-retaining multipliers with buffer b+3K and retained fraction one half.",
         "assessment": "Conjugation exchanges Fourier U and V and preserves charged phases. Applies to binary errors and descended subspaces, not arbitrary F4 kernels.",
-        "record": "[Actual-error goal review](https://kbr.is-a.dev/math-research/#entry-2026-10-08-actual-error-goal-review)",
+        "record": "[Actual-error goal review](https://kbr.dev/noemesis/#entry-2026-10-08-actual-error-goal-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-actual-error-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-actual-error-goal-review"
           ],
           "artifacts": []
         },
@@ -333,7 +333,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-actual-error-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-actual-error-goal-review"
           ],
           "next_action": "Use the binary degree buffer in a coherent actual-error test."
         }
@@ -343,7 +343,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-actual-error-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-actual-error-goal-review"
           ],
           "next_action": null
         },
@@ -351,7 +351,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-actual-error-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-actual-error-goal-review"
           ],
           "next_action": null
         },
@@ -359,7 +359,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-actual-error-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-actual-error-goal-review"
           ],
           "next_action": null
         },
@@ -367,7 +367,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-actual-error-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-actual-error-goal-review"
           ],
           "next_action": null
         },
@@ -375,7 +375,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Exclusive row capacity: new relationship with cor:weighted-exclusive-cover. Source coverage review: new relationship with prop:compressed-character-commutator. Weighted circulation test: new relationship with lem:invariant-input-removal, prop:orbit-kernel-saturation. After-symmetry architecture review: new relationship with prop:invariant-moment-conflict. Presentation-only source-name clarification; the reviewed mathematics and scopes are unchanged. Actual tuple budget gap: new relationship with prop:actual-tuple-budget-gap. Weighted map descent: new relationship with thm:weighted-map-binary-descent. Tuple magnification: new relationship with cor:tuple-budget-dichotomy. Defect slice lift: new relationship with cor:charged-slice-pairing. Deflated error transfer: new relationship with lem:deflated-error-transfer. Three-state coded batches: new relationship with cor:charged-block-exclusion. Punctured affine source: new relationship with thm:punctured-affine-source. Extraction goal review: new relationship with prop:charged-thin-tail-obstruction. Local graph image test: new relationship with cor:small-core-graph-exclusion. Partial graph test: new relationship with cor:sublinear-exposure-source-exclusion.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-actual-error-goal-review"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-actual-error-goal-review"
           ],
           "next_action": null
         }
@@ -386,7 +386,7 @@
         "id": "cor:small-core-graph-exclusion",
         "summary": "For a fixed bounded-degree charged graph family of expansion epsilon>2, proper D=Theta(m), 0<alpha<1-2/epsilon, M<=m^A terminal blocks in the local graph theorem with at most m^alpha core edges each and original source/proof ceiling B<=log^c m have no degree-B PC refutation for all large m. Taking k=ceil(log2(8M3^s)) and T=k+s makes the actual cut-coset denominator exceed the joint graph restriction ranks while k+TB=o(m). The same graph family is independent of A,c; no compiler coverage or Frege lower bound follows.",
         "assessment": "Working explicit asymptotic composition of local graph maps and the recorded charged collision bound, passed by the sole medium reviewer; not a new graph existence theorem or a Frege lower bound.",
-        "record": "[Local graph image test](https://kbr.is-a.dev/math-research/#entry-2026-10-11-graph-image-test)",
+        "record": "[Local graph image test](https://kbr.dev/noemesis/#entry-2026-10-11-graph-image-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -461,7 +461,7 @@
         "id": "prop:affine-collision-budget",
         "summary": "For the canonical charged graph window with fixed epsilon>2 and maximum degree Delta, let C(K) be the better of the no-collision and collision denominator majorants. For every local affine pivot pattern removing r<=m variables, the certified bound U=min(1,C(K) B_pattern(K)/B_m(K)) is at least exp(-C_epsilon,Delta*(r^(epsilon/2)/m)^(1/(epsilon/2-1))), uniformly in every allowed K and pivot pattern. Thus r=o(m^(2/epsilon)), including any fixed polylogarithmic r, prevents this certificate from yielding a fixed contraction or a two-image summed-rank deficit.",
         "assessment": "Working all-parameter numerical limitation using sequential pivot avoidance and continuous optimization. Uses exact local profiles and the stronger available denominator rather than the earlier factor-two relaxation. It is a lower bound on a certified UPPER estimate, not on actual affine-flat multiplication ranks; no counterexample to a stronger canonical relative theorem or Frege bound is asserted.",
-        "record": "[Affine collision budget](https://kbr.is-a.dev/math-research/#entry-2026-10-09-affine-collision-budget)",
+        "record": "[Affine collision budget](https://kbr.dev/noemesis/#entry-2026-10-09-affine-collision-budget)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

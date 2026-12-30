@@ -1,6 +1,6 @@
 # Bipartite matching switching lemma: encoding round-trip test
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-18-bipartite-switching-lemma)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-18-bipartite-switching-lemma)
 states and proves the lemma. `encoding-roundtrip.jsonl` records seven exact runs of
 `research/tools/check_bipartite_switching_encoding.py`: for a random r-disjunction on the
 (n+1) x n board (terms listed in the record, seed given), every partial matching of size n-l is

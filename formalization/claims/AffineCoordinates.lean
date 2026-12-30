@@ -1,6 +1,6 @@
 /-
 Claim: lem:affine-coordinate-completion
-Source: https://kbr.is-a.dev/math-research/#lean-affine-coordinate-completion
+Source: https://kbr.dev/noemesis/#lean-affine-coordinate-completion
 Scope: Complete finite independent proper affine families to affine coordinates, with exact designated coordinate values and free-coordinate parametrization.
 Declarations: MathResearch.affine_coordinate_completion MathResearch.affineFlatParam_injective MathResearch.affineFlatParam_range MathResearch.affineFreeIndex_card
 -/

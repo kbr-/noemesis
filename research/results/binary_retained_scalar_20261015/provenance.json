@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_retained_scalar_20261015/claim-spec.json",
-      "bytes": 3871,
-      "sha256": "a653aaa73b18321f4d179ff53aff4328a353f14f6a74ea419c01fa37a8b2d933"
+      "bytes": 3861,
+      "sha256": "f2bfc4062797b28510741fcafb2692cf433d6b8d6223c09e04747700c6c5489d"
     },
     {
       "path": "research/results/binary_retained_scalar_20261015/continuation-review.txt",

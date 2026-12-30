@@ -11,7 +11,7 @@
         "id": "lem:contraction-support-profile",
         "summary": "For nonzero W<=Fq^k tensor H with minimal outputH, m=dimW,N=dimH, contraction code C={M_lambda:W->Fq^k} has dimensionN. For output flagH_j, reversed code flagD_i={M_lambda:lambda(H_(N-i))=0} has fibre increments r_(N-i+1)=sigma(D_i)-sigma(D_(i-1)), where sigma is joint row-support dimension inW*, and sigma(C)=m. Trace dual is kerPsi, Psi(R)=sum R_ij(w_j)_i, dimensionkm-N. For actual tuple preimages this is the old polynomial-relation map, not automatically the coefficient-choice code from the opposite tensor contraction.",
         "assessment": "Working elementary orientation-correct application of duality and support ranks, medium reviewed. GAP verifies162 flag/support and162 trace-dual identities on54 minimal-output tensor spaces.",
-        "record": "[Contraction code profile](https://kbr.is-a.dev/math-research/#entry-2026-10-10-contraction-code-profile)",
+        "record": "[Contraction code profile](https://kbr.dev/noemesis/#entry-2026-10-10-contraction-code-profile)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "prop:optimal-code-fibers",
         "summary": "For every prime powerq,d>=2,ell>=1, the E=F_(q^d) dot-product tensor gives V dimensiond, H andW dimensiond ell, and contraction code dimensiond ell with every nonzero matrix rankd, attaining Singleton. Every complete output flag has exactlyell nonzero fibres eachdimensiond. For every coefficient matrixB of rank1<=h<d, actual W intersect(kerB tensorH)=0, while its flag upper sum equalsell(d-h)>0. Hence minimum rank and even MRD optimality do not ensure small wide-fibre mass. No hard-PC multiplication realization is asserted.",
         "assessment": "Working classical field-code construction used as an all-flag calibration, medium reviewed. Binary d2,ell1 check verifies all three nonzero matrices and all nine flag/nonzero-row comparisons. Not a new MRD construction or a source hardness theorem.",
-        "record": "[Contraction code profile](https://kbr.is-a.dev/math-research/#entry-2026-10-10-contraction-code-profile)",
+        "record": "[Contraction code profile](https://kbr.dev/noemesis/#entry-2026-10-10-contraction-code-profile)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -161,13 +161,13 @@
         "id": "lem:filtered-tensor-design",
         "summary": "For finite-dimensional V,Q over any field, a complete flag of Q, and W in V tensor Q with induced fibers W_j, dim(W intersection (H tensor Q)) <= sum_j dim(W_j intersection H). A family bounding summed intersections by A dim Z for all dim Z<=s therefore bounds its tensor intersections with W by A dim W when all fibers have dimension<=s.",
         "assessment": "Working elementary filtered-vector-space proof passed the sole medium reviewer; no arbitrary linear-map realization by polynomial multiplication is asserted.",
-        "record": "[Filtered prefix design](https://kbr.is-a.dev/math-research/#entry-2026-10-07-filtered-prefix-design)",
+        "record": "[Filtered prefix design](https://kbr.dev/noemesis/#entry-2026-10-07-filtered-prefix-design)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-filtered-prefix-design"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-filtered-prefix-design"
           ],
           "artifacts": []
         },
@@ -182,7 +182,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-filtered-prefix-design"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-filtered-prefix-design"
           ],
           "next_action": "Bound the induced fibers for source-relevant error spaces at their enlarged degree cutoff."
         }
@@ -192,7 +192,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-filtered-prefix-design"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-filtered-prefix-design"
           ],
           "next_action": null
         },
@@ -200,7 +200,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-filtered-prefix-design"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-filtered-prefix-design"
           ],
           "next_action": null
         },
@@ -208,7 +208,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-filtered-prefix-design"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-filtered-prefix-design"
           ],
           "next_action": null
         },
@@ -216,7 +216,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-filtered-prefix-design"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-filtered-prefix-design"
           ],
           "next_action": null
         },
@@ -224,7 +224,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Profile architecture review: new relationship with prop:uniform-profile-gap. Chosen prefix intersections: new relationship with lem:factored-prefix-image. Block weights and prefix directions: new relationship with lem:rank-moment-floor, prop:block-prefix-gap. Independent design rate: new relationship with prop:uniform-design-rate-floor. Rectangular profile rank: new relationship with cor:wide-terminal-fiber. Contraction code profile: new relationship with lem:contraction-support-profile.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-filtered-prefix-design"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-filtered-prefix-design"
           ],
           "next_action": null
         }
@@ -235,7 +235,7 @@
         "id": "lem:coefficient-kernel-counts",
         "summary": "For finite-field W<=Fq^k tensor Q, m=dimW, input support R(Z) of Z<=W and r(Z)=dimR(Z), the number N_j(h) of h-row matrices whose tensor kernel meets W in dimension j equals sum_(Z<=W,dimZ=d>=j) Gaussian(d,j,q)*(-1)^(d-j)*q^binom(d-j,2)*q^(h(k-r(Z))). For full-row-rank choices replace the final power by product_(i<h)(q^(k-r(Z))-q^i). The coefficient-pencil matrix code has rank function r(Z), and N_0(h)=q^(h(k-r(W)))*chi_W(q^h). Includes zero-space/zero-row boundaries by direct inversion proof.",
         "assessment": "Working application of established subspace-lattice Mobius/critical-polynomial counting, passed by a medium reviewer and checked exhaustively on all67 binary2x2 tensor subspaces and two direction controls. Retains subspace input directions; signed integer counts do not give a general efficient source bound or authorize extension-field source coefficients.",
-        "record": "[Legal coefficient kernel counts](https://kbr.is-a.dev/math-research/#entry-2026-10-09-coefficient-kernel-counts)",
+        "record": "[Legal coefficient kernel counts](https://kbr.dev/noemesis/#entry-2026-10-09-coefficient-kernel-counts)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -310,7 +310,7 @@
         "id": "lem:rectangular-annihilator-rank",
         "summary": "Over any field, an unsatisfiable Boolean polynomial system containing all Boolean axioms with original generator degrees <=d>=2, and a nonzero linear functional on V_L (L>=d) annihilating all ordinary legal generator multiples, has variable-versus-V_(L-1) moment rank >=L-d+1. No normalization is assumed. Bound is sharp for unnormalized ordinary annihilators, not a PC-hardness claim.",
         "assessment": "Working Gaussian row-kernel elimination to r original Boolean coordinates, followed by degree-r point indicators and original generator degree d. Complete symbolic sharpness family and controls passed medium review.",
-        "record": "[Rectangular profile rank](https://kbr.is-a.dev/math-research/#entry-2026-10-08-rectangular-profile-rank)",
+        "record": "[Rectangular profile rank](https://kbr.dev/noemesis/#entry-2026-10-08-rectangular-profile-rank)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -384,7 +384,7 @@
         "id": "cor:clause-critical-positivity",
         "summary": "Over any finite field, if a degree-D pseudoideal contains G=product_(i in S)(1-x_i), t=|S|>=1, degA<=a, and a+L+t<=D, then the raw-variable image W={([A x_i f])_i:degf<=L} has N_0(h)>0 for h>=t: select S and zero-pad. For a proper unsatisfiable binary CNF kernel of width d, surviving A and L=K+h,K>=d-1, the existing every-flag scalar bound remains at least K+2-d>0 despite that zero intersection.",
         "assessment": "Working telescoping kernel recovery with full original degree charge, passed by the sole medium reviewer. Strengthens the recorded positive-clause control from actual-prefix zero to injectivity of the selected contraction on the stated enlarged image. Raw-variable blocks were already easily removable; no arbitrary nonlinear source coverage or full-rank padding claim.",
-        "record": "[Legal coefficient kernel counts](https://kbr.is-a.dev/math-research/#entry-2026-10-09-coefficient-kernel-counts)",
+        "record": "[Legal coefficient kernel counts](https://kbr.dev/noemesis/#entry-2026-10-09-coefficient-kernel-counts)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -459,7 +459,7 @@
         "id": "lem:full-rank-moment",
         "summary": "For W <= Fq^k tensor Q and a uniform full-row-rank t by k matrix C, 1<=t<k, E q^dim(W intersection kerC tensor Q)=sum_z pi_rank(z), where pi_r=product_{j<r}(q^(k-t)-q^j)/(q^k-q^j) for r<=k-t and zero otherwise. A pure-direction m-space gives logarithmic floor >=m+log_q pi_1>m-t-1. Independent binary quadratic multiplication inputs give an actual-error floor despite a full-rank choice with zero errors.",
         "assessment": "Working elementary full-rank variant of the recorded rank-moment identity; no independent novelty claim. Binary specialization g=(x,xy1,...,xy_(k-1)), s spectators, K=k+s, D>=K+3t+4 has a pure-direction fiber of dimension 2^s and min actual error rank zero. Original product charge 3t and companion charge 3t+2 retained. Full Boolean cutoff, not a proper hard quotient; this refutes a sampling repair for the cardinality-moment certificate, not direct expected-dimension shortening or optimized prefixes.",
-        "record": "[Full-rank sampling and the cardinality moment](https://kbr.is-a.dev/math-research/#entry-2026-10-08-full-rank-moment)",
+        "record": "[Full-rank sampling and the cardinality moment](https://kbr.dev/noemesis/#entry-2026-10-08-full-rank-moment)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_signed_restriction_test_20261008/claim-spec.json",
-      "bytes": 3001,
-      "sha256": "7ff811ed24791712a2db75c05ebdea1083b2e665bd16812f41c076e97d634237"
+      "bytes": 2991,
+      "sha256": "2451984cd726830faf30cf943ca3e9da8092eea9feff3dc03964916aa9c7e46d"
     },
     {
       "path": "research/results/binary_signed_restriction_test_20261008/entry.html",

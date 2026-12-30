@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "research/results/binary_block_affine_20261015/claim-report.json",
-      "bytes": 7806,
-      "sha256": "e910773960931eabad69e5b97e81c2afac55ec2d085e91d5efab2b0678028dd3"
+      "bytes": 7801,
+      "sha256": "95f4fc1d2c4bd70800bda61dd9fcec31c47e526966c09105bfe9571b574f8f24"
     },
     {
       "path": "research/results/binary_block_affine_20261015/claim-request.json",
-      "bytes": 43786,
-      "sha256": "2ed614fd828e32f0cec51f33a7cb0c1b5e7604bd8f89f0051302feab0029e72f"
+      "bytes": 43646,
+      "sha256": "065f775c09bb6764efe03009318e60f35db31f2e5031a3b6d297a17f4f7e7951"
     },
     {
       "path": "research/results/binary_block_affine_20261015/claim-spec.json",
-      "bytes": 5634,
-      "sha256": "ff0a68106063821a005453c595649e5fd35b037ea52a957d35926be2e19f0aeb"
+      "bytes": 5624,
+      "sha256": "e760f12ff32b6861e8ea0afae59fab98339090444569d6160ff514ccc4b550d0"
     },
     {
       "path": "research/results/binary_block_affine_20261015/dependency-cut.html",
@@ -28,8 +28,8 @@
     },
     {
       "path": "research/results/binary_block_affine_20261015/dependency-mixed.html",
-      "bytes": 29456,
-      "sha256": "60f20d7ccf3bc9063548f14113c32de34f28efb0dd8c0bc4883eb210197e7a57"
+      "bytes": 29446,
+      "sha256": "8e3531b23fe13498a22fcae3746652240c2349bee185df18ecb4551972e9bc23"
     },
     {
       "path": "research/results/binary_block_affine_20261015/entry.html",

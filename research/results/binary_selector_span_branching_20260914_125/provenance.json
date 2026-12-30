@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/binary_selector_span_branching_20260914_125/README.md",
-      "bytes": 3020,
-      "sha256": "5999bcdab384014b6c88a45418c6187e99d69411c5fb0d60664f6019e1ee432d"
+      "bytes": 3010,
+      "sha256": "8c72ee7848e843360cb63defab72a0a3bb34b29a02c2f502d3d2ed3a569a0b2d"
     },
     {
       "path": "research/tools/check_selector_span_profiles.cpp",

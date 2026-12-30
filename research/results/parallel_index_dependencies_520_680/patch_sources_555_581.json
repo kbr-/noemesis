@@ -32,10 +32,10 @@
     {
       "id": "lem:two-bit-row-restriction-dimension",
       "position": 555,
-      "claim_sha256": "f22d5dc02b4f81ac634ee50bb0a4546c4c49a1c3a78255b39eddad0b0dcfa8d7",
+      "claim_sha256": "755c350df9f45099935e9df6872262c1f12c899c80b8fd7026516bd1f37c60b1",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-bit-row-restriction-dimension"
+        "https://kbr.dev/noemesis/#two-bit-row-restriction-dimension"
       ],
       "note": "Union-bound dimension estimate and ordinary-flat image binomial bound are proved directly. Literal ideal representations use the established affine-coordinate argument; this source does not identify its exact indexed owner, so that ingredient needs attribution resolution.",
       "next_action": "Resolve the existing affine-coordinate literal ideal-representation argument to its historical/current label; the explicit counting proof is reviewed."
@@ -43,11 +43,11 @@
     {
       "id": "lem:two-bit-row-residual-board-separation",
       "position": 556,
-      "claim_sha256": "573961e313c5246a4261dcca14971764fa9ce494222af4fb4e1edecdf19682e4",
+      "claim_sha256": "2e99da868f36ee83ecfd7f2433c0c9c37e0b06bc6c7a4d7abeb8ed1f87574041",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-bit-row-residual-board-separation",
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-assembly-pending"
+        "https://kbr.dev/noemesis/#two-bit-row-residual-board-separation",
+        "https://kbr.dev/noemesis/#constant-accuracy-assembly-pending"
       ],
       "note": "The detector supplies residual separation; preceding constant-accuracy assembly is explicitly deferred and is not part of this lemma proof.",
       "next_action": null
@@ -55,10 +55,10 @@
     {
       "id": "draft:bit-PHP-Res-parity-whitepaper",
       "position": 557,
-      "claim_sha256": "1a1b3f8780456b9827dfbd4db7f19678fc7a83a1c985d5b661d18254998af8e9",
+      "claim_sha256": "f9f141f58d238f8dac176a276e5ee32be8ca16a76b6c521d95a09ce8da75cfc1",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#expanded-Res-parity-whitepaper-draft"
+        "https://kbr.dev/noemesis/#expanded-Res-parity-whitepaper-draft"
       ],
       "note": "Manuscript production record with exact scope, author credit and complete source/PDF links. Current theorem status lives in its own record.",
       "next_action": null
@@ -66,10 +66,10 @@
     {
       "id": "proof:chessboard-homology-expansion",
       "position": 558,
-      "claim_sha256": "69b88c14b9c83e5f3bd303343c571427b77dda8c5f6ea48b64bc2853bcabe90f",
+      "claim_sha256": "75d6f59b7cbad9b825fc09ffca8eb1bddfacc3e756445daf8cfdbdfab490e67d",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#whitepaper-chessboard-homology-expansion"
+        "https://kbr.dev/noemesis/#whitepaper-chessboard-homology-expansion"
       ],
       "note": "Owning passage proves cover lemma and standard star induction; classical BLVZ attribution retained. The cover argument uses finite double-complex spectral-sequence facts not separately indexed at this date; later Lean chain-chase proof is alternative, not an original dependency.",
       "next_action": null
@@ -77,10 +77,10 @@
     {
       "id": "thm:constant-accuracy-affine-family-exclusion",
       "position": 560,
-      "claim_sha256": "787a021995c2adcb52de96016317f6868c0585cc0735d59791b9b446498a3622",
+      "claim_sha256": "ce75df049d4b072e2fa5e1be139cac861b431e53eba70bcfad4f2cbb19de8fb7",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion"
       ],
       "note": "Complete image ledger and weighted primitive replay are checked in the passage; detector dependency is encapsulated by the board lemma.",
       "next_action": null
@@ -88,10 +88,10 @@
     {
       "id": "ex:constant-accuracy-complete-image-checks",
       "position": 561,
-      "claim_sha256": "6add84581d842e21046cf8435e4ea1d14a507f0bfd916d25d0353977ecc9440f",
+      "claim_sha256": "ed378df8b98dd49e4a1be16728f401262be6466ece3f35b49b321a58ddd91b5e",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-complete-image-checks"
+        "https://kbr.dev/noemesis/#constant-accuracy-complete-image-checks"
       ],
       "note": "Finite certificates/models/counts are direct evidence; prior complete matching suites are reused conceptually, not regenerated outputs.",
       "next_action": null
@@ -99,10 +99,10 @@
     {
       "id": "thm:unit-accuracy-affine-family-exclusion",
       "position": 562,
-      "claim_sha256": "4095619cd0720292a65eb1455dcbb692707b8007dc4bb7ff4bdc26bba38fe3fa",
+      "claim_sha256": "0b8fe13e4abbdec862b0fba941506413445ef80401228e56f5371fa199d2ef02",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ],
       "note": "Separate coefficient degree and weight degree, full field equations, Booleanization and residual cube cost are explicit; no target/clamp improvement follows.",
       "next_action": null
@@ -110,10 +110,10 @@
     {
       "id": "thm:unit-accuracy-shared-bit-complete-transfer",
       "position": 563,
-      "claim_sha256": "0a46be62b7d30770170d7560b033d5f21b4921c6eb86838303df44ef12df62b6",
+      "claim_sha256": "492ba272642f311331ed99900f5dd92d5ecd7dbb5702e271e7db11af1c841bb1",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer"
       ],
       "note": "Bottom/parent and every field image are explicitly certified within original degrees; transfer proof is local ordinary replay.",
       "next_action": null
@@ -121,10 +121,10 @@
     {
       "id": "ex:unit-accuracy-complete-image-checks",
       "position": 564,
-      "claim_sha256": "e003fc03197a722bcee6c2ab0dcb5aa56ab283e6646288c96a30009f297b721f",
+      "claim_sha256": "33eb5414a2363a3eeed6f6be23c49e5652560d38cd0b8d3c8c768647dad821a8",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-complete-image-checks"
+        "https://kbr.dev/noemesis/#unit-accuracy-complete-image-checks"
       ],
       "note": "Exact new certificates and model controls are direct evidence, with prior default outputs unchanged rather than newly claimed results.",
       "next_action": null
@@ -132,10 +132,10 @@
     {
       "id": "lem:rank-two-bottom-quadratic-transfer",
       "position": 565,
-      "claim_sha256": "2716cc8a9c8f5b008f6ca4df77eb4fa34b2b15c42b6f7aed667dcf01851ba6fa",
+      "claim_sha256": "84adb77048d5a7e870ce8bf01a005d986fcbec649b2199a0a8271af68cf902c1",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-bottom-quadratic-transfer"
+        "https://kbr.dev/noemesis/#rank-two-bottom-quadratic-transfer"
       ],
       "note": "Explicit binary affine Booleanity and original-degree images prove transfer; the older pair construction is generalized, not assumed to cover affine forms already.",
       "next_action": null
@@ -143,10 +143,10 @@
     {
       "id": "lem:independent-pair-affine-branches",
       "position": 566,
-      "claim_sha256": "8c43631b958d5d0bb4c87c1486a1f4369f72d193f165bdcd1848e09936cc5a9a",
+      "claim_sha256": "957372bd7cc64a4a95904237117af939308dbb9e6acedcff7a4625f9948f07bd",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-pair-affine-branches"
+        "https://kbr.dev/noemesis/#independent-pair-affine-branches"
       ],
       "note": "Greedy independent-pair selection, quotient rank and binary affine reduction are proved directly. Standard coordinate basis completion is elementary; no bound on arbitrary tuple rank is imported.",
       "next_action": null
@@ -154,10 +154,10 @@
     {
       "id": "thm:quadratic-branch-complete-transfer",
       "position": 567,
-      "claim_sha256": "6b1a7346bdc0a946f86a2a42003cd2f0fe8e94b1f1d2738340b21f4191977993",
+      "claim_sha256": "636ef1e2be7cfff19cd210cb80a983668770943dcea5946beb04e5749b02e827",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-transfer"
+        "https://kbr.dev/noemesis/#quadratic-branch-complete-transfer"
       ],
       "note": "All selector comparisons, companion/domain images and degree-T replay are explicit, conditional on supplied affine-on-branch coordinates. The independent-pair criterion is a supplier, not required for this general transfer.",
       "next_action": null
@@ -165,10 +165,10 @@
     {
       "id": "cor:bounded-independent-pair-source-exclusion",
       "position": 568,
-      "claim_sha256": "aa6764483bbb0e1fd2c0312ddb63a50462b005016253401ad175f8cb992faaf4",
+      "claim_sha256": "aeb39d4f4039106543030b8fb206a9301ff8400e2e6a4b65ac2d235dcb9a8420",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-independent-pair-source-exclusion"
+        "https://kbr.dev/noemesis/#bounded-independent-pair-source-exclusion"
       ],
       "note": "Inventory logarithm and replay degree are accounted before applying the affine endpoint. No unproved arbitrary-pair bound is used.",
       "next_action": null
@@ -176,10 +176,10 @@
     {
       "id": "ex:quadratic-branch-complete-checks",
       "position": 569,
-      "claim_sha256": "161c89bb6ead59159375f2085fa3889febc5317433a6c069564cbd4b51e5e864",
+      "claim_sha256": "59edb10b5d59a34bf9056ca49d68d8f5fed9990a6f2a37d9ee51cb2d8db4df4d",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-checks"
+        "https://kbr.dev/noemesis/#quadratic-branch-complete-checks"
       ],
       "note": "Finite NS/model evidence directly tests all mapped axioms; no asymptotic exclusion inferred from those fixtures.",
       "next_action": null
@@ -187,10 +187,10 @@
     {
       "id": "lem:cube-volume-multiplier-space",
       "position": 570,
-      "claim_sha256": "4614c9c224f11a1434569bee5c1f4a0238014567890a33fd49b6321a95f59609",
+      "claim_sha256": "c81d3ea14be0f4c280375d544449a71b056d20b073d828c8f440cb4448ad98c5",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cube-volume-multiplier-space"
+        "https://kbr.dev/noemesis/#cube-volume-multiplier-space"
       ],
       "note": "Counting uses an explicit falling-factorial expectation and Markov bound; greedy packing and deletion costs are supplied locally.",
       "next_action": null
@@ -198,10 +198,10 @@
     {
       "id": "lem:independent-quadratic-filtered-quotient",
       "position": 571,
-      "claim_sha256": "1bbe3a88c7a65f9d84fbc0f77025cf3a67f70ad553543666b052c6d1d6ed264a",
+      "claim_sha256": "1dfee4f993f756a6da727e1af44c9d4e3e0059a8d0021d690f8debf477b55eaa",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-quadratic-filtered-quotient"
+        "https://kbr.dev/noemesis/#independent-quadratic-filtered-quotient"
       ],
       "note": "Affine-coordinate Boolean monomial reduction, product-domain independence and generating-function/binomial-mode estimate are explicit. No false affine-flat dimension formula or pointwise ordinary-ideal inference is used.",
       "next_action": null
@@ -209,10 +209,10 @@
     {
       "id": "lem:combined-quadratic-affine-kernel",
       "position": 572,
-      "claim_sha256": "11b88558fd8c78254cb6e8106c4c8645e218f1ab6ed2f72e2ae908ea7d65dfc5",
+      "claim_sha256": "81b6d9fac122c86bad822441c83cab2585bb45419648a6cf051d9c4504b9534a",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-affine-kernel"
+        "https://kbr.dev/noemesis/#combined-quadratic-affine-kernel"
       ],
       "note": "Image-sum intersection argument is explicit; nonlinear Boolean kernel and literal affine kernel remain different hypotheses.",
       "next_action": null
@@ -220,10 +220,10 @@
     {
       "id": "thm:combined-rank-two-source-exclusion",
       "position": 573,
-      "claim_sha256": "f2f296ac70dc1b319af674ebac16c9da49c6812420b5eadf0911e68e811db2fb",
+      "claim_sha256": "195f694624e7e4e1f3b8963e09eb1c3f785354b6ba6733e510a634a1b2afd202",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-rank-two-source-exclusion"
+        "https://kbr.dev/noemesis/#combined-rank-two-source-exclusion"
       ],
       "note": "Full simultaneous weighted map and degree ledger are proved in place; one-bin affine telescoping is explicitly constructed rather than an extra black-box low-rank theorem.",
       "next_action": null
@@ -231,10 +231,10 @@
     {
       "id": "ex:combined-quadratic-source-checks",
       "position": 574,
-      "claim_sha256": "b92b50e6e2870e9ca34412ee75b5a7502fe73cc5b890847b7d0f0390f194a3cc",
+      "claim_sha256": "889f80380b8439eedd22038f53825e6dd8178df49f452591348e51f991dfd6e0",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-source-checks"
+        "https://kbr.dev/noemesis/#combined-quadratic-source-checks"
       ],
       "note": "Finite complete matrices, ordinary certificates, conditional models and integer controls are preserved; enormous branch inventory remains symbolic.",
       "next_action": null
@@ -242,10 +242,10 @@
     {
       "id": "lem:rank-three-bottom-normalization",
       "position": 575,
-      "claim_sha256": "61e255bf4ece6924ce17b70e2c179b3ac7a3a391ec1e05d604d7a74963a654b3",
+      "claim_sha256": "553ed71ed69c291b7f29d63c69dc2bd8b3a93a596f456a5a4649196415778182",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-bottom-normalization"
+        "https://kbr.dev/noemesis/#rank-three-bottom-normalization"
       ],
       "note": "Basis/bin telescoping, Boolean companion certificates and full original-degree replay are supplied explicitly. No arbitrary-sum branch closure is inferred.",
       "next_action": null
@@ -253,10 +253,10 @@
     {
       "id": "lem:flat-indicator-branch-closure",
       "position": 576,
-      "claim_sha256": "d91076f34825413a0aa5471b770790b65fddd009d4b397a2da06cd816cf01049",
+      "claim_sha256": "15cbfc97b72d193dea7abb5f028e0522a0139b56891ca14a1989bb44e30748eb",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#flat-indicator-branch-closure"
+        "https://kbr.dev/noemesis/#flat-indicator-branch-closure"
       ],
       "note": "Gaussian elimination gives the conditional indicator equivalence and Boolean certificate directly. Pair-stage application is separate from the elementary closure lemma itself.",
       "next_action": null
@@ -264,10 +264,10 @@
     {
       "id": "lem:independent-triple-filtered-quotient",
       "position": 577,
-      "claim_sha256": "f19680e6e9791efd4dda93898a9cc2954406c33a4e9692e350cbc1f8f6122430",
+      "claim_sha256": "bf9adbc66bdf146e1c7da0bdc4c461abe980375fab337614527bc9445a8861c6",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-triple-filtered-quotient"
+        "https://kbr.dev/noemesis/#independent-triple-filtered-quotient"
       ],
       "note": "The stated scope also includes joint triple/pair/affine image-sum count; those are included rather than reviewing only the first quotient formula.",
       "next_action": null
@@ -275,10 +275,10 @@
     {
       "id": "thm:rank-three-complete-source-exclusion",
       "position": 578,
-      "claim_sha256": "e36c27c2f3dc0538a13d9c31dd8660e2fa677685284b0f6460d4f6b71f20a6f3",
+      "claim_sha256": "8b9e6bf03c8e183925ecae708da021e064a37d0bfc8f410b9468c75afd4e3fc5",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#rank-three-complete-source-exclusion"
       ],
       "note": "Nested coefficient interpolation and mixed original-degree budget are explicit; the general bounded-rank or arbitrary-sum cases are not assumed.",
       "next_action": null
@@ -286,10 +286,10 @@
     {
       "id": "ex:rank-three-source-exact-controls",
       "position": 579,
-      "claim_sha256": "edca2dede7fa4818b3cc722e621022a677e9aee63070d16dd13e66dbc52b918d",
+      "claim_sha256": "547cde7266e927c57b4aeac91ac99b7314253fd0abdd92c1f4e37503151ed858",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-source-exact-controls"
+        "https://kbr.dev/noemesis/#rank-three-source-exact-controls"
       ],
       "note": "Explicit finite output keeps reused kernel data distinct from newly verified triple/source controls.",
       "next_action": null
@@ -297,10 +297,10 @@
     {
       "id": "obs:quadratic-sum-flat-span-obstruction",
       "position": 580,
-      "claim_sha256": "162a608942ff2f65d0a9684713da2935669e5ed9484cacd3176daa8993118ec7",
+      "claim_sha256": "a97e1a2f9412739af9206403720ce8fba461c1965e5d30661d801b7d1a0cfff6",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-sum-flat-span-obstruction"
+        "https://kbr.dev/noemesis/#quadratic-sum-flat-span-obstruction"
       ],
       "note": "Support count and polar-rank argument are explicit. The single-input positive control and ideal-versus-span distinction prevent a false hardness conclusion.",
       "next_action": null
@@ -322,8 +322,8 @@
       "type": "depends_on",
       "scope": "Uses signed multi-axis detector after explicit greedy cube placement.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-bit-row-residual-board-separation",
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-assembly-pending"
+        "https://kbr.dev/noemesis/#two-bit-row-residual-board-separation",
+        "https://kbr.dev/noemesis/#constant-accuracy-assembly-pending"
       ],
       "review_status": "reviewed",
       "review": {
@@ -348,7 +348,7 @@
       "type": "cites",
       "scope": "Expands the publication candidate with all arguments inline; this historical draft record is not another theorem.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#expanded-Res-parity-whitepaper-draft"
+        "https://kbr.dev/noemesis/#expanded-Res-parity-whitepaper-draft"
       ],
       "review_status": "reviewed",
       "review": {
@@ -373,7 +373,7 @@
       "type": "depends_on",
       "scope": "Supplies row-cap-two common kernel dimension.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -398,7 +398,7 @@
       "type": "depends_on",
       "scope": "Supplies complete low-rank telescoping/high-rank weighted map, adapted with the displayed original-degree ledger.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -423,7 +423,7 @@
       "type": "depends_on",
       "scope": "Supplies final two-bit-row residual separation.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -448,7 +448,7 @@
       "type": "depends_on",
       "scope": "Transfers the derived old compact consequence to functional PHP.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -473,7 +473,7 @@
       "type": "depends_on",
       "scope": "Supplies old PC stability used in final exclusion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#constant-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -498,7 +498,7 @@
       "type": "applies",
       "scope": "Finite original-axiom image controls test the constant-accuracy map.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-complete-image-checks"
+        "https://kbr.dev/noemesis/#constant-accuracy-complete-image-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -523,7 +523,7 @@
       "type": "applies",
       "scope": "Exact counts test row-cap-two dimension estimate; not a large PHP instance.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#constant-accuracy-complete-image-checks"
+        "https://kbr.dev/noemesis/#constant-accuracy-complete-image-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -548,7 +548,7 @@
       "type": "depends_on",
       "scope": "Supplies nonzero row-cap-two common kernel.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -573,7 +573,7 @@
       "type": "depends_on",
       "scope": "Reuses one-bin affine telescoping and scalar cleanup.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -598,7 +598,7 @@
       "type": "depends_on",
       "scope": "Separates the nonzero Booleanized power with enlarged row cap.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -623,7 +623,7 @@
       "type": "depends_on",
       "scope": "Supplies old-base decoder.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -648,7 +648,7 @@
       "type": "depends_on",
       "scope": "Supplies old PC stability.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -673,7 +673,7 @@
       "type": "refines",
       "scope": "Lowers accuracy to one and permits quasipolynomial inventory for refutation exclusion only.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -698,7 +698,7 @@
       "type": "refines",
       "scope": "Supplies the missing accuracy-one complete map with affine bottom coefficients.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -723,7 +723,7 @@
       "type": "cites",
       "scope": "Identifies actual unflattened source syntax.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -748,7 +748,7 @@
       "type": "applies",
       "scope": "Final source exclusion composes the transfer with the accuracy-one affine endpoint.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-shared-bit-complete-transfer"
+        "https://kbr.dev/noemesis/#unit-accuracy-shared-bit-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -773,7 +773,7 @@
       "type": "applies",
       "scope": "Checks weighted unit-accuracy affine images and power row-cap control.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-complete-image-checks"
+        "https://kbr.dev/noemesis/#unit-accuracy-complete-image-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -798,7 +798,7 @@
       "type": "applies",
       "scope": "Checks overlapping complete shared-bit source maps.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-complete-image-checks"
+        "https://kbr.dev/noemesis/#unit-accuracy-complete-image-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -823,7 +823,7 @@
       "type": "refines",
       "scope": "Extends canonical pair map from bits to binary affine forms at every accuracy.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-bottom-quadratic-transfer"
+        "https://kbr.dev/noemesis/#rank-two-bottom-quadratic-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -848,7 +848,7 @@
       "type": "cites",
       "scope": "Explains why shared-bit identity does not cover arbitrary pairs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-bottom-quadratic-transfer"
+        "https://kbr.dev/noemesis/#rank-two-bottom-quadratic-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -873,7 +873,7 @@
       "type": "refines",
       "scope": "Generalizes residue-selector interpolation to multiple binary conditioning coordinates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-transfer"
+        "https://kbr.dev/noemesis/#quadratic-branch-complete-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -898,7 +898,7 @@
       "type": "depends_on",
       "scope": "Normalizes actual bottom products to quadratic inputs.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-independent-pair-source-exclusion"
+        "https://kbr.dev/noemesis/#bounded-independent-pair-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -923,7 +923,7 @@
       "type": "depends_on",
       "scope": "Supplies at most 2R conditioning coordinates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-independent-pair-source-exclusion"
+        "https://kbr.dev/noemesis/#bounded-independent-pair-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -948,7 +948,7 @@
       "type": "depends_on",
       "scope": "Transfers to the full 2^t affine branch inventory.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-independent-pair-source-exclusion"
+        "https://kbr.dev/noemesis/#bounded-independent-pair-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -973,7 +973,7 @@
       "type": "depends_on",
       "scope": "Excludes the resulting quasipolynomial affine inventory at polylog degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#bounded-independent-pair-source-exclusion"
+        "https://kbr.dev/noemesis/#bounded-independent-pair-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -998,7 +998,7 @@
       "type": "applies",
       "scope": "Finite h=1 source verifies bottom normalization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-checks"
+        "https://kbr.dev/noemesis/#quadratic-branch-complete-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1023,7 +1023,7 @@
       "type": "applies",
       "scope": "Checks selected maximal pair coordinates on overlapping parents.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-checks"
+        "https://kbr.dev/noemesis/#quadratic-branch-complete-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1048,7 +1048,7 @@
       "type": "applies",
       "scope": "Complete finite branch image certificates test the transfer and omission controls.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-branch-complete-checks"
+        "https://kbr.dev/noemesis/#quadratic-branch-complete-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1073,7 +1073,7 @@
       "type": "depends_on",
       "scope": "Applies residual cube detector after descending-axis placement.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cube-volume-multiplier-space"
+        "https://kbr.dev/noemesis/#cube-volume-multiplier-space"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1098,7 +1098,7 @@
       "type": "depends_on",
       "scope": "Uses compact decoder in old consequence exclusion.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cube-volume-multiplier-space"
+        "https://kbr.dev/noemesis/#cube-volume-multiplier-space"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1123,7 +1123,7 @@
       "type": "depends_on",
       "scope": "Uses old PC stability.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cube-volume-multiplier-space"
+        "https://kbr.dev/noemesis/#cube-volume-multiplier-space"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1148,7 +1148,7 @@
       "type": "refines",
       "scope": "Replaces fixed row cap by selected-cube volume cost in the multiplier space.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#cube-volume-multiplier-space"
+        "https://kbr.dev/noemesis/#cube-volume-multiplier-space"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1173,7 +1173,7 @@
       "type": "depends_on",
       "scope": "Low-pair tuples become affine on at most 2(R-1) coordinates.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-affine-kernel"
+        "https://kbr.dev/noemesis/#combined-quadratic-affine-kernel"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1198,7 +1198,7 @@
       "type": "depends_on",
       "scope": "Bounds high-pair quotient image dimensions.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-affine-kernel"
+        "https://kbr.dev/noemesis/#combined-quadratic-affine-kernel"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1223,7 +1223,7 @@
       "type": "depends_on",
       "scope": "Bounds high-affine ordinary restriction images.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-affine-kernel"
+        "https://kbr.dev/noemesis/#combined-quadratic-affine-kernel"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1248,7 +1248,7 @@
       "type": "depends_on",
       "scope": "Supplies the cube-volume domain dimension.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-affine-kernel"
+        "https://kbr.dev/noemesis/#combined-quadratic-affine-kernel"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1273,7 +1273,7 @@
       "type": "depends_on",
       "scope": "Supplies one kernel for all high-pair and high-affine constraints.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-rank-two-source-exclusion"
+        "https://kbr.dev/noemesis/#combined-rank-two-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1298,7 +1298,7 @@
       "type": "depends_on",
       "scope": "Reuses branch interpolation formula with old-only coefficient images, not assumed branch axioms.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-rank-two-source-exclusion"
+        "https://kbr.dev/noemesis/#combined-rank-two-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1323,7 +1323,7 @@
       "type": "depends_on",
       "scope": "Separates the final old kernel at the total replay degree.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-rank-two-source-exclusion"
+        "https://kbr.dev/noemesis/#combined-rank-two-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1348,7 +1348,7 @@
       "type": "depends_on",
       "scope": "Actual-source corollary first normalizes rank-two bottoms.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-rank-two-source-exclusion"
+        "https://kbr.dev/noemesis/#combined-rank-two-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1373,7 +1373,7 @@
       "type": "applies",
       "scope": "Checks filtered quotient counts and Boolean-versus-ordinary kernel distinction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-source-checks"
+        "https://kbr.dev/noemesis/#combined-quadratic-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1398,7 +1398,7 @@
       "type": "applies",
       "scope": "Checks cube-volume counts and descending placements.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-source-checks"
+        "https://kbr.dev/noemesis/#combined-quadratic-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1423,7 +1423,7 @@
       "type": "applies",
       "scope": "Checks complete mixed high/low maps and integer asymptotic parameters.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#combined-quadratic-source-checks"
+        "https://kbr.dev/noemesis/#combined-quadratic-source-checks"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1448,7 +1448,7 @@
       "type": "refines",
       "scope": "Extends complete rank-two bottom normalization to rank at most three with factor two at h=1.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-bottom-normalization"
+        "https://kbr.dev/noemesis/#rank-three-bottom-normalization"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1473,7 +1473,7 @@
       "type": "applies",
       "scope": "After triple branching produces rank-at-most-two indicators, existing pair argument supplies affine leaves.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#flat-indicator-branch-closure"
+        "https://kbr.dev/noemesis/#flat-indicator-branch-closure"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1498,7 +1498,7 @@
       "type": "refines",
       "scope": "Extends explicit filtered monomial quotient and generating-function estimate from pairs to triples.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-triple-filtered-quotient"
+        "https://kbr.dev/noemesis/#independent-triple-filtered-quotient"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1523,7 +1523,7 @@
       "type": "depends_on",
       "scope": "Supplies common cube-volume multiplier-space dimension.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-triple-filtered-quotient"
+        "https://kbr.dev/noemesis/#independent-triple-filtered-quotient"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1548,7 +1548,7 @@
       "type": "depends_on",
       "scope": "Supplies lower-rank indicator branch hierarchy.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-triple-filtered-quotient"
+        "https://kbr.dev/noemesis/#independent-triple-filtered-quotient"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1573,7 +1573,7 @@
       "type": "depends_on",
       "scope": "Supplies high-affine leaf restriction image estimate.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#independent-triple-filtered-quotient"
+        "https://kbr.dev/noemesis/#independent-triple-filtered-quotient"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1598,7 +1598,7 @@
       "type": "depends_on",
       "scope": "Supplies simultaneous triple/pair/affine kernel and branch counts.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#rank-three-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1623,7 +1623,7 @@
       "type": "depends_on",
       "scope": "Supplies indicator closure at every branch.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#rank-three-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1648,7 +1648,7 @@
       "type": "depends_on",
       "scope": "Separates final old kernel through B.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#rank-three-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1673,7 +1673,7 @@
       "type": "depends_on",
       "scope": "Actual-source corollary uses complete rank-three normalization.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-complete-source-exclusion"
+        "https://kbr.dev/noemesis/#rank-three-complete-source-exclusion"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1698,7 +1698,7 @@
       "type": "applies",
       "scope": "Checks h=1/h=2 bottom images.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-source-exact-controls"
+        "https://kbr.dev/noemesis/#rank-three-source-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1723,7 +1723,7 @@
       "type": "applies",
       "scope": "Exhaustively checks affine triple closure in finite controls.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-source-exact-controls"
+        "https://kbr.dev/noemesis/#rank-three-source-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1748,7 +1748,7 @@
       "type": "applies",
       "scope": "Checks quotient tables and parameter thresholds.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-source-exact-controls"
+        "https://kbr.dev/noemesis/#rank-three-source-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1773,7 +1773,7 @@
       "type": "applies",
       "scope": "Tests nested complete coefficient maps.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-source-exact-controls"
+        "https://kbr.dev/noemesis/#rank-three-source-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1798,7 +1798,7 @@
       "type": "depends_on",
       "scope": "Reuses its specific cubic kernel fixture in the new nested construction.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-three-source-exact-controls"
+        "https://kbr.dev/noemesis/#rank-three-source-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -1823,7 +1823,7 @@
       "type": "obstructs",
       "scope": "Blocks extending its individual-flat-indicator method to arbitrary sums by the same factor/branch hypothesis; actual theorem stays valid.",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#quadratic-sum-flat-span-obstruction"
+        "https://kbr.dev/noemesis/#quadratic-sum-flat-span-obstruction"
       ],
       "review_status": "reviewed",
       "review": {

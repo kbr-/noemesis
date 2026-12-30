@@ -1,6 +1,6 @@
 /-
 Claim: lem:mp-telescoping
-Source: https://kbr.is-a.dev/math-research/#mp-telescoping
+Source: https://kbr.dev/noemesis/#mp-telescoping
 Scope: Explicit telescoping identity and joint total-degree bounds for coefficients and companions, for finite indexed inputs over any commutative ring. Coefficients may be any polynomials of degree at most one. The source's exact companion-degree equality is replaced by the valid upper bound and refuted when δ is merely an upper bound.
 Declarations: MathResearch.mp_telescoping MathResearch.mp_coefficient_degree MathResearch.mp_companion_degree MathResearch.mp_companion_equality_counterexample
 -/

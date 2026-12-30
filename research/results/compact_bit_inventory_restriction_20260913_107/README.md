@@ -1,6 +1,6 @@
 # Compact restriction: literal inventory and dense affine survival
 
-The [full notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-compact-bit-inventory-restriction)
+The [full notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-compact-bit-inventory-restriction)
 proves a degree-preserving restriction theorem for polynomially many
 one-level signed-bit ENS blocks. It retains N=Theta(sqrt(n)) holes in a
 coordinate label subcube, fixes all other pigeon labels bijectively outside

@@ -11,7 +11,7 @@
         "id": "prop:charge-annotation-barrier",
         "summary": "On an n>=4 graph of edge expansion epsilon>0 with nonzero total F3 charge, any refutation of vertex equations by scalar multiplication and binary linear combination has a line with vertex potential support in[n/3,2n/3) and at least epsilon*n/6 nonzero edge coefficients. The final potential is a nonzero constant; the first large support is the union of two smaller ones, and a nonzero level-set cut gives expansion. For fixed-degree constant-expansion families, exact fixed-depth AC0[2] circuits for all such line predicates on the whole valid one-hot cube must include a superpolynomial-size line, by fixing one active edge and reducing to MOD3 on Omega(n) bits. This is a restricted charge-derivation representation lower bound; extraction from arbitrary Frege is unproved.",
         "assessment": "Working all-parameter balanced-support proof and circuit restriction, medium reviewed. DAG reuse and cancellations are allowed. No claim that general Frege lines are charge equations, no new circuit lower bound, and no PC-degree conclusion. Compatible with the older balanced character-cut upper proof.",
-        "record": "[Charge annotation test](https://kbr.is-a.dev/math-research/#entry-2026-10-10-charge-annotation-test)",
+        "record": "[Charge annotation test](https://kbr.dev/noemesis/#entry-2026-10-10-charge-annotation-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "prop:ladder-interpolation-gap",
         "summary": "For every r>=2, ternary one-hot Tseitin on the 2r-vertex ladder with rails oriented forward, rungs left-to-right, charge1 only at last right vertex, has O(r)-line width<=15 resolution-with-weakening refutations, hence polynomial-size constant-depth Frege refutations in the unbounded-fan-in Boolean presentation. Splitting into left/right connected rails gives shared-rung projections sumx=0 and sumx=2 overF3. Any separator I=1 on the first and0 on the second yields Boolean MOD3-zero by I(u,0) AND NOT I(u,2), despite the unpromised third residue. Smolensky therefore forbids polynomial-size fixed-depth AC0[2] separators. Ladder expansion<=1/floor(r/2), so this refutes only an all-Tseitin extractor, not the candidate expander-specific one.",
         "assessment": "Working actual-graph refinement of the earlier running-counter control, medium reviewed after specifying the unbounded-fan-in discharge convention. Full local assignment-tree resolution proof and two-copy reduction supplied. GAP checks33792 fixed local Boolean assignments with expected premise/negative-control totals; this is not a graph-size extrapolation. Circuit lower bound is the established primary Smolensky Theorem2.",
-        "record": "[Tseitin interpolation test](https://kbr.is-a.dev/math-research/#entry-2026-10-10-tseitin-interpolation-test)",
+        "record": "[Tseitin interpolation test](https://kbr.dev/noemesis/#entry-2026-10-10-tseitin-interpolation-test)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -159,13 +159,13 @@
         "id": "prop:balanced-modular-degree-ceiling",
         "summary": "For a simple n-vertex graph with m Boolean edge variables, maximum degree Delta>=1, oriented modular equations over Z/q of nonzero total charge, and a field whose characteristic does not divide q, the canonical forbidden-tuple Boolean encoding has an ordinary PC refutation of degree <=max(2Delta,ceil(C/2)+Delta+1) for any vertex ordering of cutwidth C. Taking C=ceil(mn/(2(n-1))+Delta sqrt(2n log(2n))) gives m/4+O_Delta(sqrt(n log n)) on fixed-degree families with m=Theta(n).",
         "assessment": "Working complete ordinary-polynomial derivation. Affine character units in a finite root-of-unity extension have explicit Boolean product corrections; cut binomials are balanced using actual inverse-polynomial multiplication at one extra temporary degree. Coefficient-component descent returns the refutation to the original field without degree increase. No small expanded proof-size bound, positive-flow upper bound, or new lower bound is claimed.",
-        "record": "[Balanced modular cuts](https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts)",
+        "record": "[Balanced modular cuts](https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "artifacts": []
         },
@@ -180,7 +180,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         }
@@ -190,7 +190,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         },
@@ -198,7 +198,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         },
@@ -206,7 +206,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         },
@@ -214,7 +214,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         },
@@ -222,7 +222,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Matched frontier ceiling: new relationship with cor:flow-window-exclusion. Charge annotation test: new relationship with prop:charge-annotation-barrier.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-08-balanced-modular-cuts"
+            "https://kbr.dev/noemesis/#entry-2026-10-08-balanced-modular-cuts"
           ],
           "next_action": null
         }

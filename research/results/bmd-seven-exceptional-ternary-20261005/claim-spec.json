@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Exceptional ternary profiles](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-exceptional-ternary)",
+    "record": "[Exceptional ternary profiles](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-exceptional-ternary)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-exceptional-ternary",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-exceptional-ternary",
       "tools/bmd_seven_third_exceptional_states_20261005.sing",
       "tools/bmd_seven_third_exceptional_control_20261005.gp",
       "results/bmd-seven-exceptional-ternary-20261005/states.txt",

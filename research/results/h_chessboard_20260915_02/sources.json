@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "formalization/claims/AugmentedSubcomplexRelabeling.lean",
-      "bytes": 2793,
-      "sha256": "c94754063fc5b252592b87b785b3b177931f2706c11e4e061246392ed5266add"
+      "bytes": 2783,
+      "sha256": "f42a2ccfa6e98980d3760f9630e2843bad90206609f1ed9077d609a84d0716ee"
     },
     {
       "path": "formalization/third-party-claims/ChessboardStarCover.lean",
-      "bytes": 3731,
-      "sha256": "dc03f0f6a5c81d75262e0648eb299d17e062a0a16f39e9b361cc16fb9e7150a8"
+      "bytes": 3721,
+      "sha256": "940ede5a1f7836669f64ac4f0339165ef694a4db242095c40372b815d050932a"
     },
     {
       "path": "formalization/third-party-claims/ChessboardStarIntersections.lean",
-      "bytes": 5706,
-      "sha256": "18fc4b569509256343ffe89b4df800eb4d65b62288dcaed747deb2620ad97617"
+      "bytes": 5696,
+      "sha256": "def131114f4d7e64aa49e22710d521d6c11ee48dc57996b8b8ac865c12df835b"
     },
     {
       "path": "publications/drafts/bit-php-resolution-over-parities/sections/08-topology.tex",

@@ -1,6 +1,6 @@
 # Pure cyclic sums through binary field-product certificates
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-cyclic-sums-costed-pairs)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-cyclic-sums-costed-pairs)
 gives the working theorem, full degree ledger, and source application. It
 removes the private heads from the preceding cyclic-tail example, for
 lengths t=2^s-1. The argument uses binary coordinates throughout; extension

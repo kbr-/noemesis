@@ -11,7 +11,7 @@
         "id": "prop:inactive-feature-rank-loss",
         "summary": "In the binary local three-state algebra on m>=3 coordinates partitioned into q disjoint blocks of sizes r_i>=r>=1, with K integer, 1<=K<m/2 and rho=K/m, suppose degree-D pseudoideal J contains local equations, deg w<=b, deg g<=delta, wg in J, local g=G(z) in complete-assignment indicators, G(0)=1, and b+K+delta<=D. Then dim[wV_K] is at most B_m(K) minus the cumulative-through-K coefficient count of product_i((1+2v)^r_i-1-v^r_i), and at most (m+1)sum_i((1-rho)^r_i+(rho/2)^r_i) B_m(K). An unsatisfiable base wholly in one such feature algebra cannot retain a positive ambient fraction when this bound is smaller.",
         "assessment": "Working application of the recorded graded block decomposition, with explicit actual-degree local certificates and affine indicator relabeling. Properness and weight survival are unnecessary for the bound. Same-cutoff positive-density premise and paid margins are essential to its route application; no generic coded-method barrier or lower bound claimed.",
-        "record": "[Inactive feature loss](https://kbr.is-a.dev/math-research/#entry-2026-10-10-inactive-feature-loss)",
+        "record": "[Inactive feature loss](https://kbr.dev/noemesis/#entry-2026-10-10-inactive-feature-loss)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,7 +85,7 @@
         "id": "thm:three-state-coded-removal",
         "summary": "In the local three-state edge algebra, partition m edges into q disjoint label-conjunction blocks of sizes at least r. For any tuple of arbitrary functions of these binary block indicators, including nonzero constants, t=s ceil(log2(q+1))+1 legal binary input-combination rows make degree-K companion rank at most B_m(K)(m+1)Pr[Bin(q,alpha)>s], alpha=(1-K/m)^r+(K/(2m))^r, 1<=K<m/2. Weighted transfer to any containing Boolean pseudoideal uses b+K+(t+1)delta<=D and the stated true H_w denominator; no block projector descends through charged relations by assumption.",
         "assessment": "Full filtered local-basis and hashing proof extends the recorded Boolean disjoint-monomial mechanism to unequal three-state blocks and nonlinear feature functions. It controls the full actual tuple, not a point count or largest component. The code detects the zero feature pattern when its input value is nonzero. All original rows and fields retain their source interpretation.",
-        "record": "[Three-state coded batches](https://kbr.is-a.dev/math-research/#entry-2026-10-09-three-state-coded-batches)",
+        "record": "[Three-state coded batches](https://kbr.dev/noemesis/#entry-2026-10-09-three-state-coded-batches)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,7 +160,7 @@
         "id": "cor:charged-block-exclusion",
         "summary": "Fix kappa in (0,1), bounded-degree charged graphs of expansion epsilon>2/kappa and proper D=Theta(m). With K=floor(m^(1-kappa)), blocks of size between r and 2r for r=ceil(4m^kappa log m), polynomially many tuples of functions of those block indicators, and actual input degree delta=o(m/log²m), complete accuracy O(log²m) binary ENS sources have no PC refutation through D-K. Partitions can differ per tuple. Source axioms have original degree o(m); old-affine offsets, overlapping features and arbitrary compiler coverage are not included.",
         "assessment": "Valid combination of cut collision and three-state coding with its stated exact D-K endpoint. The later punctured-affine-source composition records that older puncturing already yields an alternative asymptotically linear bound D-C_A*K for the pure feature class, so broad existence of a linear endpoint is not independently new. The coded rank formula, precise weight budget and field/source scope remain valid; unrestricted Frege coverage is unproved.",
-        "record": "[Three-state coded batches](https://kbr.is-a.dev/math-research/#entry-2026-10-09-three-state-coded-batches)",
+        "record": "[Three-state coded batches](https://kbr.dev/noemesis/#entry-2026-10-09-three-state-coded-batches)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

@@ -11,7 +11,7 @@
         "id": "lem:common-moment-adjoint",
         "summary": "For proper binary Boolean degree-D pseudoideal J, nonzero binary S<=Q_s, actual fixed binary errors E_i of degree<=e>=1, L=s+e and 2L<=D, T:S->Q_L^r, f->([E_i f]), admits one normalized old annihilator mu over a finite extension, nonsingular on Q_L,S,kerT. The shared input/output moment pairing gives Tdagger y=Pi_S(sum E_i y_i), with Pi determined by mu(f Pi v)=mu(fv), all tested products through2L. Thus Tdagger returns degree<=s and rank(T Tdagger)=rankT. A field larger than1+dimQ_L+dimS+dimkerT suffices. For S=[wU], w degree b and U binary linear through k, reserve2(b+k+e)<=D recovers each nonzero adjoint output as wq, q in extended U of degree<=k. Spaces/map are fixed before mu; no contraction, inverse-source theorem, uniformity for mu-dependent maps, or legal coefficient-map claim.",
         "assessment": "Working explicit composition of the scalar finite-family pairing theorem with actual multiplier tuples and old-weight recovery. Reviewed after clarifying linear U and fixed-before-mu data. Native GAP verifies64 one-bit tuple maps,16 nonzero kernel restrictions, and opposite-Gram/singular-moment controls.",
-        "record": "[Common error adjoint](https://kbr.is-a.dev/math-research/#entry-2026-10-10-common-error-adjoint)",
+        "record": "[Common error adjoint](https://kbr.dev/noemesis/#entry-2026-10-10-common-error-adjoint)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -87,7 +87,7 @@
         "id": "lem:finite-family-moment-pairing",
         "summary": "For proper binary degree-D pseudoideal J containing Booleanity, T>=1,2T<=D,q>=1 and finite binary subspaces W_alpha of Q_T^q, annihilators mu_i over a finite extension can satisfy mu_1(1)=1 and make sum_i mu_i(f_i g_i) nonsingular on every W_alpha. Field size >1+sum dimW_alpha suffices. Including the object and every kernel of a fixed finite binary map family gives adjoints with rank AA*=rank A, over one common field. Hermitian versions follow over its quadratic extension.",
         "assessment": "Working tuple-subspace extension of the old squarefree determinant method, medium-reviewed. Independent diagonal forms, bounded absorption and homogeneous common normalization are explicit. Source domains stay binary. Does not preserve prescribed self-adjoint operator identities or bound adjoint polynomial degrees; not a source functional construction.",
-        "record": "[Backward rank interface](https://kbr.is-a.dev/math-research/#entry-2026-10-08-backward-rank-interface)",
+        "record": "[Backward rank interface](https://kbr.dev/noemesis/#entry-2026-10-08-backward-rank-interface)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -162,7 +162,7 @@
         "id": "lem:backward-rank-defect",
         "summary": "For nondegenerate symmetric/Hermitian forms, rank A=rank(AA*)+kappa(A), kappa=dim(im A* intersect ker A). For self-adjoint idempotents H,P,Q, A=HQP and complementary cutoffs E0,E1 commuting with Q-F, rank A<=rank(HFP)+rank((Q-F)E0)+rank(E1PQ)+kappa. Over F4 explicit unitary-conjugated projections give rank A=r but AA*=0 for every r>=1 by direct sums; fixed projection identities prevent repairing that defect by changing only the form.",
         "assessment": "Working exact rank decomposition and all-size algebraic control, medium-reviewed. Native GAP exhausts 256 small matrices and checks the explicit unitary. It is a finite-field rank-interface test, not a counterexample to the complex theorem or the actual PC source. Extra idempotence assumptions retained for projection scope are identified.",
-        "record": "[Backward rank interface](https://kbr.is-a.dev/math-research/#entry-2026-10-08-backward-rank-interface)",
+        "record": "[Backward rank interface](https://kbr.dev/noemesis/#entry-2026-10-08-backward-rank-interface)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -237,7 +237,7 @@
         "id": "prop:adjoint-degree-loss",
         "summary": "For every N>=1, full Boolean function algebra admits normalized nonzero F4 point weights, nonsingular moment pairing and nonsingular restriction to ker(S), where Sf=f(0)1. Rank SS*=rank S=1, yet S*1=m_0^-1 product_j(1-x_j) has exact multilinear degree N. A Hermitian version over F16 fixes the F4 weights.",
         "assessment": "Working explicit all-dimensional degree-loss control, medium-reviewed, applying the existing localization support-cost argument. The forward evaluation preserves degree and the rank repair succeeds; a cheap reverse map still does not follow. Satisfiable full-cube control, not a hard-family or universal-adjoint impossibility theorem.",
-        "record": "[Backward rank interface](https://kbr.is-a.dev/math-research/#entry-2026-10-08-backward-rank-interface)",
+        "record": "[Backward rank interface](https://kbr.dev/noemesis/#entry-2026-10-08-backward-rank-interface)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -312,7 +312,7 @@
         "id": "ex:orthogonal-density-mixed-port-failure",
         "summary": "Nonsingular orthogonal-unit projections violate a legal mixed OR constraint at t=D=5; a corrected density also cannot be multiplied as a Boolean value",
         "assessment": "Exact GF(4) control with six matrices and 72 complete source models; satisfiable Boolean source, not a PHP counterexample",
-        "record": "[Full counterexample](https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure), [density distinction](https://kbr.is-a.dev/math-research/#density-values-and-products-are-different), [evidence](https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap)",
+        "record": "[Full counterexample](https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure), [density distinction](https://kbr.dev/noemesis/#density-values-and-products-are-different), [evidence](https://kbr.dev/noemesis/#moment-density-evidence-and-gap)",
         "mathematical_status": "finite_check",
         "formalization": {
           "status": "no_record",
@@ -335,9 +335,9 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure",
-            "https://kbr.is-a.dev/math-research/#density-values-and-products-are-different",
-            "https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap"
+            "https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure",
+            "https://kbr.dev/noemesis/#density-values-and-products-are-different",
+            "https://kbr.dev/noemesis/#moment-density-evidence-and-gap"
           ],
           "next_action": null
         }
@@ -347,9 +347,9 @@
           "state": "reviewed",
           "note": "Recorded status and scope: Finite GF(4) example rules out the proposed projection recipe, not PHP hardness. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure",
-            "https://kbr.is-a.dev/math-research/#density-values-and-products-are-different",
-            "https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap"
+            "https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure",
+            "https://kbr.dev/noemesis/#density-values-and-products-are-different",
+            "https://kbr.dev/noemesis/#moment-density-evidence-and-gap"
           ],
           "next_action": null
         },
@@ -365,9 +365,9 @@
           "state": "reviewed",
           "note": "Topic classification follows the object and method: Finite GF(4) example rules out the proposed projection recipe, not PHP hardness. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure",
-            "https://kbr.is-a.dev/math-research/#density-values-and-products-are-different",
-            "https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap"
+            "https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure",
+            "https://kbr.dev/noemesis/#density-values-and-products-are-different",
+            "https://kbr.dev/noemesis/#moment-density-evidence-and-gap"
           ],
           "next_action": null
         },
@@ -375,9 +375,9 @@
           "state": "reviewed",
           "note": "Significance is methodological, not a fresh novelty audit: Finite GF(4) example rules out the proposed projection recipe, not PHP hardness. Integrated after source-digest/evidence validation; original text and other fields preserved.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure",
-            "https://kbr.is-a.dev/math-research/#density-values-and-products-are-different",
-            "https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap"
+            "https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure",
+            "https://kbr.dev/noemesis/#density-values-and-products-are-different",
+            "https://kbr.dev/noemesis/#moment-density-evidence-and-gap"
           ],
           "next_action": null
         },
@@ -385,11 +385,11 @@
           "state": "reviewed",
           "note": "Finite matrices/models and the actual mixed port provide the failure; the valid pairing lemma is context, not refuted. Recorded direct-claim relationships inventoried; no new proof or novelty audit. Integrated only after pinned core/source validation. The retained-PC density entry uses PC final-line multiplication for its quotient and keeps mixed components independent; nonsingularity is not asserted to prove source compatibility. Boolean branch extension: new relationship with lem:orthogonal-branch-extension. Common error adjoint: new relationship with lem:common-moment-adjoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#orthogonal-density-mixed-port-failure",
-            "https://kbr.is-a.dev/math-research/#density-values-and-products-are-different",
-            "https://kbr.is-a.dev/math-research/#moment-density-evidence-and-gap",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-positive-reader-density-system",
-            "https://kbr.is-a.dev/math-research/#entry-2026-09-21-frobenius-companions-and-field-domains"
+            "https://kbr.dev/noemesis/#orthogonal-density-mixed-port-failure",
+            "https://kbr.dev/noemesis/#density-values-and-products-are-different",
+            "https://kbr.dev/noemesis/#moment-density-evidence-and-gap",
+            "https://kbr.dev/noemesis/#entry-2026-09-21-positive-reader-density-system",
+            "https://kbr.dev/noemesis/#entry-2026-09-21-frobenius-companions-and-field-domains"
           ],
           "next_action": null
         }

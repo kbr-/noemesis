@@ -10,118 +10,118 @@
       "id": "ex:same-degree-interface-preservation-refuted",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#same-degree-interface-preservation-refuted",
-        "https://kbr.is-a.dev/math-research/#fresh-block-conservativity-evidence"
+        "https://kbr.dev/noemesis/#same-degree-interface-preservation-refuted",
+        "https://kbr.dev/noemesis/#fresh-block-conservativity-evidence"
       ],
       "note": "Finite elimination/model checks produce the counterexample; the prior positive example is a checked control and only its general extrapolation is corrected. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "2c833897b2287df4e4d9c32bf06087b6d4b817062126bdbe263c2f70bc7683fe"
+      "source_fields_sha256": "10ba5dd088d13a65f7e7f3606c3e0a331abae3502d611b86b3437334ef4f290b"
     },
     {
       "position": 711,
       "id": "ex:rank-dependent-fresh-block-loss",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-dependent-loss-data",
-        "https://kbr.is-a.dev/math-research/#degree-seven-witness-identity",
-        "https://kbr.is-a.dev/math-research/#rank-dependent-loss-evidence"
+        "https://kbr.dev/noemesis/#rank-dependent-loss-data",
+        "https://kbr.dev/noemesis/#degree-seven-witness-identity",
+        "https://kbr.dev/noemesis/#rank-dependent-loss-evidence"
       ],
       "note": "Exact archived cofactors and least-degree checks establish the finite examples; the sufficient gain criterion identifies their form, and PHP clamping is comparison. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "5288b03c2cc6aa2ec91ede5c77219f5fe629c1314b1e436399b2b233b3b3ed51"
+      "source_fields_sha256": "907bb5109c1847785336a9c3e6fb810b2ab450a676a3117a4a857618257c1ea9"
     },
     {
       "position": 712,
       "id": "lem:fresh-block-coefficient-criterion",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#fresh-block-coefficient-criterion"
+        "https://kbr.dev/noemesis/#fresh-block-coefficient-criterion"
       ],
       "note": "Direct expansion in multilinear fresh coefficients proves the equivalence locally; prior loss criteria are special cases rather than required lemmas. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "b6f92cc43616c7c6d78050f5e8e0f7425740e7dd336cae561b215040ddf35d3b"
+      "source_fields_sha256": "d04e6a949b286fa6f686beaf8c631840e61be65a6b02c47ce02a5568dc889deb"
     },
     {
       "position": 713,
       "id": "cor:affine-rank-two-same-degree-conservativity",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-        "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+        "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+        "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
       ],
       "note": "Both primary substitution proof and explicitly alternative coefficient proof are inventoried, without treating the alternatives as jointly necessary. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "197df582fe9f47de13b9f58a4d56f112951fad2e2a67d77a56afa7d11c74f97e"
+      "source_fields_sha256": "832b7fda20bd47a6d32a720ee507d0596f5f57ddaf408bc185040b13c8699ca5"
     },
     {
       "position": 714,
       "id": "conj:level-one-fresh-block-conservativity",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
-        "https://kbr.is-a.dev/math-research/#raw-coefficient-moment-dual"
+        "https://kbr.dev/noemesis/#level-one-conservativity-checks",
+        "https://kbr.dev/noemesis/#raw-coefficient-moment-dual"
       ],
       "note": "This is an unproved conjecture with finite evidence and a dual reformulation; cited evidence and interfaces are not asserted as proof dependencies. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "dad3bc1bf800121dc3faa4b3aa71e225728b0125f380c8e71f015dffc73e76c4"
+      "source_fields_sha256": "3474f98d55f1304bbdc8ec50e408aa5fc952be23527fc43deae0f1d09489baa4"
     },
     {
       "position": 715,
       "id": "audit:fresh-block-losses-placement",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#review-weighted-substitution-as-design",
-        "https://kbr.is-a.dev/math-research/#review-fresh-block-placement",
-        "https://kbr.is-a.dev/math-research/#review-selected-next-step"
+        "https://kbr.dev/noemesis/#review-weighted-substitution-as-design",
+        "https://kbr.dev/noemesis/#review-fresh-block-placement",
+        "https://kbr.dev/noemesis/#review-selected-next-step"
       ],
       "note": "Review applies known maps to locate the composition frontier; the proposed extra high-only level is not claimed proved. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "68e8401ee4e957f44d7c954fc121d10623540fa3ccf4b272815ab5c152e72f6c"
+      "source_fields_sha256": "a73acd3bb33c737f998f9db7ca5ee6d65cb0d9bb5cbaab75afe60ce6085512b4"
     },
     {
       "position": 716,
       "id": "obs:third-level-rank-two-map-obstruction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#third-level-map-at-the-weight",
-        "https://kbr.is-a.dev/math-research/#third-level-obstruction",
-        "https://kbr.is-a.dev/math-research/#third-level-restricted-ledger"
+        "https://kbr.dev/noemesis/#third-level-map-at-the-weight",
+        "https://kbr.dev/noemesis/#third-level-obstruction",
+        "https://kbr.dev/noemesis/#third-level-restricted-ledger"
       ],
       "note": "Targeted map review identifies the hypotheses that fail for low branch indicators and unrestricted bottom sums; the restricted extension stays a sketch. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "311a21a32258839d7ea64a0f0ad45e82884f5e05fc775d54e22b3462bbd469b6"
+      "source_fields_sha256": "39641dee4432fc0474f883d0696d7fe6a085baa35fb208dcf37cb6ca67a4bb0c"
     },
     {
       "position": 717,
       "id": "obs:middle-rank-frontier",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#low-block-restriction-obstruction",
-        "https://kbr.is-a.dev/math-research/#weight-degree-rebalancing-fails",
-        "https://kbr.is-a.dev/math-research/#middle-rank-frontier"
+        "https://kbr.dev/noemesis/#low-block-restriction-obstruction",
+        "https://kbr.dev/noemesis/#weight-degree-rebalancing-fails",
+        "https://kbr.dev/noemesis/#middle-rank-frontier"
       ],
       "note": "Frontier assessment inventories the named routes; its incoming cube-volume correction narrows the rebalancing assertion without retracting rank-below-accuracy induction. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "c8468b74a15f4e83918444a06b1591fc6e2293dc3298c445d39bad8e347cec06"
+      "source_fields_sha256": "88398165258fe5dfc70a870b0c776ed364cc3a68ea970b3b3732df268475d8de"
     },
     {
       "position": 718,
       "id": "lem:flat-restriction-dimension",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#flat-restriction-dimension"
+        "https://kbr.dev/noemesis/#flat-restriction-dimension"
       ],
       "note": "Read complete elementary affine-coordinate dimension proof and binomial ratio estimate; no direct indexed theorem is required. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "0b0c656d87c7a9ecbd34052ff4af9838c260533bb686574ff808fcbdb3b716ae"
+      "source_fields_sha256": "cac16a4be37990394368d8f481d8ff2e0bb048f823efaec4e4709847e4232b21"
     },
     {
       "position": 719,
       "id": "cor:polylog-high-threshold-cube-volume",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#polylog-high-threshold",
-        "https://kbr.is-a.dev/math-research/#narrow-term-frontier"
+        "https://kbr.dev/noemesis/#polylog-high-threshold",
+        "https://kbr.dev/noemesis/#narrow-term-frontier"
       ],
       "note": "Read complete parameter ledger and explicit correction. Exact flat dimension and the combined finite theorem are the proof inputs; literal switching is a later application proposal. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
@@ -132,11 +132,11 @@
       "id": "imp:beame-q-matching-switching-lemma",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#switching-lemma-imported-statement"
+        "https://kbr.dev/noemesis/#switching-lemma-imported-statement"
       ],
       "note": "Imported Beame q-matching lemma is the source statement itself, with its exact section/lemma and nonbipartite scope; unavailable bipartite papers are citations only. Recorded direct-claim relationships inventoried; no new proof or literature audit.",
       "next_action": null,
-      "source_fields_sha256": "1bac6e09206ac085dc21adff2fbb0a4ce2057821eb3c87f44f7f01286a20ca18"
+      "source_fields_sha256": "d9de458f4da5f303557faf5e713c767527acdd952ba849b5b2c2a245cbf8ed93"
     }
   ],
   "relationships": [
@@ -154,8 +154,8 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#same-degree-interface-preservation-refuted",
-        "https://kbr.is-a.dev/math-research/#fresh-block-conservativity-evidence"
+        "https://kbr.dev/noemesis/#same-degree-interface-preservation-refuted",
+        "https://kbr.dev/noemesis/#fresh-block-conservativity-evidence"
       ],
       "review_status": "reviewed",
       "scope": "Narrows any general extrapolation from the positive finite check; confirms its actual degree-five ranks and preserves that finite result.",
@@ -180,8 +180,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#same-degree-interface-preservation-refuted",
-        "https://kbr.is-a.dev/math-research/#fresh-block-conservativity-evidence"
+        "https://kbr.dev/noemesis/#same-degree-interface-preservation-refuted",
+        "https://kbr.dev/noemesis/#fresh-block-conservativity-evidence"
       ],
       "review_status": "reviewed",
       "scope": "Observed loss one is compatible with the larger proved ceiling; the finite witness is checked independently.",
@@ -206,9 +206,9 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-dependent-loss-data",
-        "https://kbr.is-a.dev/math-research/#degree-seven-witness-identity",
-        "https://kbr.is-a.dev/math-research/#rank-dependent-loss-evidence"
+        "https://kbr.dev/noemesis/#rank-dependent-loss-data",
+        "https://kbr.dev/noemesis/#degree-seven-witness-identity",
+        "https://kbr.dev/noemesis/#rank-dependent-loss-evidence"
       ],
       "review_status": "reviewed",
       "scope": "Extends the exact finite loss experiments across ranks two, three and four without asserting all-rank growth.",
@@ -233,9 +233,9 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-dependent-loss-data",
-        "https://kbr.is-a.dev/math-research/#degree-seven-witness-identity",
-        "https://kbr.is-a.dev/math-research/#rank-dependent-loss-evidence"
+        "https://kbr.dev/noemesis/#rank-dependent-loss-data",
+        "https://kbr.dev/noemesis/#degree-seven-witness-identity",
+        "https://kbr.dev/noemesis/#rank-dependent-loss-evidence"
       ],
       "review_status": "reviewed",
       "scope": "The archived rank-three witness realizes the recorded sufficient gain criterion with coefficient-free helper cofactors.",
@@ -260,9 +260,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-dependent-loss-data",
-        "https://kbr.is-a.dev/math-research/#degree-seven-witness-identity",
-        "https://kbr.is-a.dev/math-research/#rank-dependent-loss-evidence"
+        "https://kbr.dev/noemesis/#rank-dependent-loss-data",
+        "https://kbr.dev/noemesis/#degree-seven-witness-identity",
+        "https://kbr.dev/noemesis/#rank-dependent-loss-evidence"
       ],
       "review_status": "reviewed",
       "scope": "PHP-relative clamping is a separate possible escape from the satisfiable-base composition costs.",
@@ -287,7 +287,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#fresh-block-coefficient-criterion"
+        "https://kbr.dev/noemesis/#fresh-block-coefficient-criterion"
       ],
       "review_status": "reviewed",
       "scope": "Exact fresh-coefficient equations subsume its constant specialization and sufficient gain criterion; proof is direct coefficient comparison.",
@@ -312,8 +312,8 @@
       },
       "type": "rediscovers",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-        "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+        "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+        "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
       ],
       "review_status": "reviewed",
       "scope": "The same-degree affine rank-two statement is its top-level special case.",
@@ -338,8 +338,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-        "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+        "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+        "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
       ],
       "review_status": "reviewed",
       "scope": "Primary proof uses the already recorded affine coefficient substitution at unchanged degree.",
@@ -364,8 +364,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-        "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+        "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+        "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
       ],
       "review_status": "reviewed",
       "scope": "The separately labelled second proof derives the result from the coefficient equations.",
@@ -390,8 +390,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-        "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+        "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+        "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
       ],
       "review_status": "reviewed",
       "scope": "Rank-three failures and rank-two controls distinguish the exact scope; examples are not premises of the universal rank-two proof.",
@@ -416,8 +416,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
-        "https://kbr.is-a.dev/math-research/#raw-coefficient-moment-dual"
+        "https://kbr.dev/noemesis/#level-one-conservativity-checks",
+        "https://kbr.dev/noemesis/#raw-coefficient-moment-dual"
       ],
       "review_status": "reviewed",
       "scope": "Proposes the coefficient-moment dual as an approach; it does not prove conservativity over the specified level-one bases.",
@@ -442,8 +442,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
-        "https://kbr.is-a.dev/math-research/#raw-coefficient-moment-dual"
+        "https://kbr.dev/noemesis/#level-one-conservativity-checks",
+        "https://kbr.dev/noemesis/#raw-coefficient-moment-dual"
       ],
       "review_status": "reviewed",
       "scope": "Compares the raw-coefficient moments with the existing formal-selector marginal interface.",
@@ -468,8 +468,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#level-one-conservativity-checks",
-        "https://kbr.is-a.dev/math-research/#raw-coefficient-moment-dual"
+        "https://kbr.dev/noemesis/#level-one-conservativity-checks",
+        "https://kbr.dev/noemesis/#raw-coefficient-moment-dual"
       ],
       "review_status": "reviewed",
       "scope": "Later finite PHP-base control is supporting evidence only, not proof of the conjecture.",
@@ -494,9 +494,9 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#review-weighted-substitution-as-design",
-        "https://kbr.is-a.dev/math-research/#review-fresh-block-placement",
-        "https://kbr.is-a.dev/math-research/#review-selected-next-step"
+        "https://kbr.dev/noemesis/#review-weighted-substitution-as-design",
+        "https://kbr.dev/noemesis/#review-fresh-block-placement",
+        "https://kbr.dev/noemesis/#review-selected-next-step"
       ],
       "review_status": "reviewed",
       "scope": "Dualizes the actual weighted substitution into the described normalized one-level functional.",
@@ -521,9 +521,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#review-weighted-substitution-as-design",
-        "https://kbr.is-a.dev/math-research/#review-fresh-block-placement",
-        "https://kbr.is-a.dev/math-research/#review-selected-next-step"
+        "https://kbr.dev/noemesis/#review-weighted-substitution-as-design",
+        "https://kbr.dev/noemesis/#review-fresh-block-placement",
+        "https://kbr.dev/noemesis/#review-selected-next-step"
       ],
       "review_status": "reviewed",
       "scope": "Contrasts its free-moment question with the available multiplicative extension.",
@@ -548,9 +548,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#review-weighted-substitution-as-design",
-        "https://kbr.is-a.dev/math-research/#review-fresh-block-placement",
-        "https://kbr.is-a.dev/math-research/#review-selected-next-step"
+        "https://kbr.dev/noemesis/#review-weighted-substitution-as-design",
+        "https://kbr.dev/noemesis/#review-fresh-block-placement",
+        "https://kbr.dev/noemesis/#review-selected-next-step"
       ],
       "review_status": "reviewed",
       "scope": "Locates the surviving low products at the previously recorded flat-indicator frontier.",
@@ -575,9 +575,9 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#review-weighted-substitution-as-design",
-        "https://kbr.is-a.dev/math-research/#review-fresh-block-placement",
-        "https://kbr.is-a.dev/math-research/#review-selected-next-step"
+        "https://kbr.dev/noemesis/#review-weighted-substitution-as-design",
+        "https://kbr.dev/noemesis/#review-fresh-block-placement",
+        "https://kbr.dev/noemesis/#review-selected-next-step"
       ],
       "review_status": "reviewed",
       "scope": "Reinterprets a rank-two-bottom three-level source as quadratic-bottom two-level input.",
@@ -602,9 +602,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#review-weighted-substitution-as-design",
-        "https://kbr.is-a.dev/math-research/#review-fresh-block-placement",
-        "https://kbr.is-a.dev/math-research/#review-selected-next-step"
+        "https://kbr.dev/noemesis/#review-weighted-substitution-as-design",
+        "https://kbr.dev/noemesis/#review-fresh-block-placement",
+        "https://kbr.dev/noemesis/#review-selected-next-step"
       ],
       "review_status": "reviewed",
       "scope": "Selects its map for further scope review, not as a theorem already covering the proposed third level.",
@@ -629,9 +629,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#review-weighted-substitution-as-design",
-        "https://kbr.is-a.dev/math-research/#review-fresh-block-placement",
-        "https://kbr.is-a.dev/math-research/#review-selected-next-step"
+        "https://kbr.dev/noemesis/#review-weighted-substitution-as-design",
+        "https://kbr.dev/noemesis/#review-fresh-block-placement",
+        "https://kbr.dev/noemesis/#review-selected-next-step"
       ],
       "review_status": "reviewed",
       "scope": "Uses the recorded sparse input shape in the placement assessment.",
@@ -656,9 +656,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#third-level-map-at-the-weight",
-        "https://kbr.is-a.dev/math-research/#third-level-obstruction",
-        "https://kbr.is-a.dev/math-research/#third-level-restricted-ledger"
+        "https://kbr.dev/noemesis/#third-level-map-at-the-weight",
+        "https://kbr.dev/noemesis/#third-level-obstruction",
+        "https://kbr.dev/noemesis/#third-level-restricted-ledger"
       ],
       "review_status": "reviewed",
       "scope": "The obstruction inspects its actual old-only map, low-branch indicators and kernel hypothesis.",
@@ -683,9 +683,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#third-level-map-at-the-weight",
-        "https://kbr.is-a.dev/math-research/#third-level-obstruction",
-        "https://kbr.is-a.dev/math-research/#third-level-restricted-ledger"
+        "https://kbr.dev/noemesis/#third-level-map-at-the-weight",
+        "https://kbr.dev/noemesis/#third-level-obstruction",
+        "https://kbr.dev/noemesis/#third-level-restricted-ledger"
       ],
       "review_status": "reviewed",
       "scope": "Bounded sums remain covered; unrestricted sums fall outside that quotient lemma.",
@@ -710,9 +710,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#third-level-map-at-the-weight",
-        "https://kbr.is-a.dev/math-research/#third-level-obstruction",
-        "https://kbr.is-a.dev/math-research/#third-level-restricted-ledger"
+        "https://kbr.dev/noemesis/#third-level-map-at-the-weight",
+        "https://kbr.dev/noemesis/#third-level-obstruction",
+        "https://kbr.dev/noemesis/#third-level-restricted-ledger"
       ],
       "review_status": "reviewed",
       "scope": "The restricted high-only sketch invokes its dimension ledger but is explicitly not a completed extension theorem.",
@@ -737,9 +737,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#low-block-restriction-obstruction",
-        "https://kbr.is-a.dev/math-research/#weight-degree-rebalancing-fails",
-        "https://kbr.is-a.dev/math-research/#middle-rank-frontier"
+        "https://kbr.dev/noemesis/#low-block-restriction-obstruction",
+        "https://kbr.dev/noemesis/#weight-degree-rebalancing-fails",
+        "https://kbr.dev/noemesis/#middle-rank-frontier"
       ],
       "review_status": "reviewed",
       "scope": "A parked alternative, not a proved implication in the frontier assessment.",
@@ -764,9 +764,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#low-block-restriction-obstruction",
-        "https://kbr.is-a.dev/math-research/#weight-degree-rebalancing-fails",
-        "https://kbr.is-a.dev/math-research/#middle-rank-frontier"
+        "https://kbr.dev/noemesis/#low-block-restriction-obstruction",
+        "https://kbr.dev/noemesis/#weight-degree-rebalancing-fails",
+        "https://kbr.dev/noemesis/#middle-rank-frontier"
       ],
       "review_status": "reviewed",
       "scope": "Records the preceding third-level scope obstruction and restricted unproved proposal.",
@@ -791,9 +791,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#low-block-restriction-obstruction",
-        "https://kbr.is-a.dev/math-research/#weight-degree-rebalancing-fails",
-        "https://kbr.is-a.dev/math-research/#middle-rank-frontier"
+        "https://kbr.dev/noemesis/#low-block-restriction-obstruction",
+        "https://kbr.dev/noemesis/#weight-degree-rebalancing-fails",
+        "https://kbr.dev/noemesis/#middle-rank-frontier"
       ],
       "review_status": "reviewed",
       "scope": "Rank-below-accuracy induction motivates the failed rebalancing attempt; it is not refuted.",
@@ -818,8 +818,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#polylog-high-threshold",
-        "https://kbr.is-a.dev/math-research/#narrow-term-frontier"
+        "https://kbr.dev/noemesis/#polylog-high-threshold",
+        "https://kbr.dev/noemesis/#narrow-term-frontier"
       ],
       "review_status": "reviewed",
       "scope": "The exact multilinear flat-image count replaces the crude ordinary polynomial dimension bound.",
@@ -844,8 +844,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#polylog-high-threshold",
-        "https://kbr.is-a.dev/math-research/#narrow-term-frontier"
+        "https://kbr.dev/noemesis/#polylog-high-threshold",
+        "https://kbr.dev/noemesis/#narrow-term-frontier"
       ],
       "review_status": "reviewed",
       "scope": "Uses the affine specialization of the multiplier space, literal witnesses, low-rank map and unchanged degree ledger.",
@@ -870,8 +870,8 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#polylog-high-threshold",
-        "https://kbr.is-a.dev/math-research/#narrow-term-frontier"
+        "https://kbr.dev/noemesis/#polylog-high-threshold",
+        "https://kbr.dev/noemesis/#narrow-term-frontier"
       ],
       "review_status": "reviewed",
       "scope": "Withdraws only the claim that increasing weight degree cannot lower the high threshold in the cube-volume framework.",
@@ -896,8 +896,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#polylog-high-threshold",
-        "https://kbr.is-a.dev/math-research/#narrow-term-frontier"
+        "https://kbr.dev/noemesis/#polylog-high-threshold",
+        "https://kbr.dev/noemesis/#narrow-term-frontier"
       ],
       "review_status": "reviewed",
       "scope": "Literal switching is proposed as the next step for narrow literal terms; it is not used in the parameter corollary.",
@@ -918,11 +918,11 @@
       "target": {
         "namespace": "external",
         "id": "Beame-1994-Lemma-4",
-        "locator": "https://kbr.is-a.dev/math-research/#switching-lemma-imported-statement"
+        "locator": "https://kbr.dev/noemesis/#switching-lemma-imported-statement"
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#switching-lemma-imported-statement"
+        "https://kbr.dev/noemesis/#switching-lemma-imported-statement"
       ],
       "review_status": "reviewed",
       "scope": "Beame, A Switching Lemma Primer (1994), Section 5, Lemma 4, printed pages 13\u201317; imported nonbipartite q-matching statement and recorded source provenance.",

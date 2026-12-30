@@ -1,6 +1,6 @@
 # Shared survivors and private cuts
 
-11 September 2026. The [full notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-survivor-sharing)
+11 September 2026. The [full notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-survivor-sharing)
 proves the survivor quotient and the stronger hybrid simulation: identify only
 eventual survivors, keep every planned cut private, and obtain literal MP
 comparisons. Signed MOD multiplicities then cancel in coherent scalars. No

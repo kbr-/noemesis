@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/openai_math_rh_import_20261011/claim-checkpoint-check.json",
-      "bytes": 5970,
-      "sha256": "3cf088652cded04dec71b53d454f02b265a5e0f0e3af4e64ad03cfd565152970"
+      "bytes": 5965,
+      "sha256": "bd608e0fd39a539bff16f33407d1b895e625f450e22aa0bac775be2d5ddfff28"
     },
     {
       "path": "research/results/openai_math_rh_import_20261011/claim-spec.json",
-      "bytes": 8060,
-      "sha256": "47386f8472c3c08861a6fefc4793134c552a1f0c9e0bc5fc146c6ef214a740f5"
+      "bytes": 8040,
+      "sha256": "0c8b6443710186ff4b453c7a6b9dce6a3f05ffb12c4d80b0248fff9ab0650abc"
     },
     {
       "path": "research/results/openai_math_rh_import_20261011/import-manifest-final.json",

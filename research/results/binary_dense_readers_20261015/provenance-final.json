@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "research/results/binary_dense_readers_20261015/claim-spec.json",
-      "bytes": 4103,
-      "sha256": "4afcf14ab80e023b47d7288077d78e713b6a72971c2e0b9a02fff101560bccf4"
+      "bytes": 4093,
+      "sha256": "6b3d3dbbb2f4761ed25bcc0ceb7fc877159117d841bc3ca1e809834d2ebd2ab7"
     },
     {
       "path": "research/results/binary_dense_readers_20261015/entry.html",
-      "bytes": 22638,
-      "sha256": "4469d346d362d95ac92699d8ecd553347e2e88b00b4a15917c50d644cd5c45a7"
+      "bytes": 22628,
+      "sha256": "06cd6c8fa0122884569322531febbeda5756f8619b0c0d1a3c6a5a33d4a6a094"
     },
     {
       "path": "research/results/binary_dense_readers_20261015/next.html",
@@ -23,8 +23,8 @@
     },
     {
       "path": "research/results/binary_dense_readers_20261015/refresh-spec.json",
-      "bytes": 1788,
-      "sha256": "08d6cb75cdfb205a8857445428a33f604b436d69dfb4e1bef837d1a04f3dc215"
+      "bytes": 1778,
+      "sha256": "29de651773582d451dfd157c6e2c863a86848c5dc76b29bc33a06f99f94144fb"
     },
     {
       "path": "research/results/binary_dense_readers_20261015/review-brief.txt",

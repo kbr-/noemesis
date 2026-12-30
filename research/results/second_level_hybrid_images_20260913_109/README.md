@@ -1,6 +1,6 @@
 # Bottom-level removal over a conditioned compact base
 
-The [full notebook proof](https://kbr-.github.io/math-research/#entry-2026-09-13-second-level-hybrid-images)
+The [full notebook proof](https://kbr-.github.io/noemesis/#entry-2026-09-13-second-level-hybrid-images)
 tracks the actual multilevel binary source after the first hybrid step.
 High bottom products become 1-H_a, with f-H_a an old Boolean consequence;
 low products become exact affine-flat indicators. Factoring each formal

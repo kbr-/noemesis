@@ -1,6 +1,6 @@
 /-
 Claim: lem:coordinate-restriction-ideal
-Source: https://kbr.is-a.dev/math-research/#lean-coordinate-restriction-ideal
+Source: https://kbr.dev/noemesis/#lean-coordinate-restriction-ideal
 Scope: Zero ordinary coordinate restriction gives literal selected-variable coefficients with degree at most k-1, including k=0 and empty selected families.
 Declarations: MathResearch.coordinate_restriction_coefficients
 -/

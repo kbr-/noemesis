@@ -36,7 +36,7 @@
       }
     },
     "evidence": {
-      "target": "https://kbr.is-a.dev/math-research/#entry-fixture",
+      "target": "https://kbr.dev/noemesis/#entry-fixture",
       "sha256": "9b42ea6726c46d3e871facf7fa7341f73db903b3af8793b9104274954485c2c8"
     },
     "finalizer_stdout": "Preserved 1 completed sessions in research/provenance/session-records/.\nExit 0; log: research/logs/run_20260919T183727_53555fc2-8dd70d7b70.output.txt\nFinished fixture_turn: timing embedded and evidence archived; review and commit.\nStage with the entry: notebook.html research/results/fixture_turn/timing.html research/provenance/session-records/fixture_turn\n"
@@ -78,7 +78,7 @@
       }
     },
     "evidence": {
-      "target": "https://kbr.is-a.dev/math-research/#entry-fixture",
+      "target": "https://kbr.dev/noemesis/#entry-fixture",
       "sha256": "54e5e7dec6c7ae31054ffebf4acc288846d866d34f5f29e3745da0d8e1d25226",
       "normalization": "notebook-article-v1"
     },

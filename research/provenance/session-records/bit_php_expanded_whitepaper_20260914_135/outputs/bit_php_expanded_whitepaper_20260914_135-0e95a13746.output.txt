@@ -318,7 +318,7 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.100  \url{https://github.com/kbr-/math-research}
+l.100  \url{https://github.com/kbr-/noemesis}
                                                   ,
 ./sections/07-main-proof-framework.tex:100:  ==> Fatal error occurred, no outpu
 t PDF file produced!

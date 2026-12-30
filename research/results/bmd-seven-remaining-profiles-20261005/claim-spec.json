@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Dimension-seven septenary repair](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-septenary-repair)",
+    "record": "[Dimension-seven septenary repair](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-septenary-repair)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-septenary-repair",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-septenary-repair",
       "tools/bmd_seven_septenary_boundary_20261005.sing",
       "tools/bmd_seven_septenary_control_20261005.gp",
       "results/bmd-seven-remaining-profiles-20261005/symbolic-factors.txt",
@@ -68,12 +68,12 @@
         "novelty": "not_claimed",
         "publication_status": "not_applicable",
         "references": [
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-repair",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-ternary-repair",
           "tools/bmd_seven_alternative_merge_20261005.gp",
           "tools/bmd_seven_alternative_ternary_20261005.sing",
           "results/bmd-seven-elliptic-repair-20261005/alternative-control.txt",
           "results/bmd-seven-elliptic-repair-20261005/alternative-determinant.txt",
-          "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-septenary-repair",
+          "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-seven-septenary-repair",
           "results/bmd-seven-remaining-profiles-20261005/ternary-review.txt"
         ],
         "next_action": "Determine the remaining exceptional dimension-seven arithmetic classes, retaining the separate small-degree and pre-stable obligations."

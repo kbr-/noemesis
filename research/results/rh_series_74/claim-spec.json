@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Double-series product coefficient](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-cubic-double-series-coefficients)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-cubic-double-series-coefficients"],
+    "record": "[Double-series product coefficient](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-cubic-double-series-coefficients)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-cubic-double-series-coefficients"],
     "label": "On coprime squarefree pairs the type A2 double-series coefficient is the Gauss sum of the product, for cubic symbols"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

@@ -1,6 +1,6 @@
 # A residual-size-uniform obstruction to the recorded rank tests
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-multiscale-affine-rank)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-multiscale-affine-rank)
 contains the complete construction, probability bound, degree accounting,
 and method-specific conclusion.
 

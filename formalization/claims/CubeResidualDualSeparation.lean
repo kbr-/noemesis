@@ -1,6 +1,6 @@
 /-
 Claim: lem:cube-residual-dual-separation
-Source: https://kbr.is-a.dev/math-research/#lean-cube-residual-dual-separation
+Source: https://kbr.dev/noemesis/#lean-cube-residual-dual-separation
 Scope: Full binary row-linear cube/residual dual separation, generalized to arbitrary row count, including actual PC exclusion and constant/nonconstant normalization.
 Declarations: MathResearch.PolynomialCalculus.cube_residual_dual_separation
 -/

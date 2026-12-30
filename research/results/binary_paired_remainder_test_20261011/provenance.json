@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_paired_remainder_test_20261011/claim-spec.json",
-      "bytes": 2592,
-      "sha256": "83b2b34f9f68fd565740f483838a4e861de5ef3bd2b2eb5b3b8ddf2b72dab686"
+      "bytes": 2582,
+      "sha256": "f5ed19a238a5bf92fa6d02ad39b27a643cb27b6b7ac38f6e004d613f1c2f9dcc"
     },
     {
       "path": "research/results/binary_paired_remainder_test_20261011/entry.html",

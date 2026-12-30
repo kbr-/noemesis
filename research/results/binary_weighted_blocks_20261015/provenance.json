@@ -3,18 +3,18 @@
   "files": [
     {
       "path": "research/results/binary_weighted_blocks_20261015/claim-spec.json",
-      "bytes": 7424,
-      "sha256": "cc024178d0b9a536cf07a139a0efe394cd59612a8076854bf8457a59174bc4cb"
+      "bytes": 7414,
+      "sha256": "e3f41e63768877c7f8438f5f58b6b2c816ada7697d75a1963868f67de6ae74e5"
     },
     {
       "path": "research/results/binary_weighted_blocks_20261015/dependency-blocks.html",
-      "bytes": 25000,
-      "sha256": "db58c3586448cfe8980190cb016d2fba54c2f4549ee7ca179f23177fd6cab689"
+      "bytes": 24995,
+      "sha256": "5908cf52064a2718f703d790a6d41bba95339e701249f438f39814363f2d68ae"
     },
     {
       "path": "research/results/binary_weighted_blocks_20261015/dependency-compression-control.html",
-      "bytes": 17512,
-      "sha256": "25f4deaf52c842467a72ae2f121af77af79a48e7acccdf7c6666eab16e526b3f"
+      "bytes": 17507,
+      "sha256": "40de5663865f5aedc9378e9dbbade3efef3e22419a8fa18f0c06d37b12eeadc4"
     },
     {
       "path": "research/results/binary_weighted_blocks_20261015/dependency-hard-graph.html",
@@ -23,13 +23,13 @@
     },
     {
       "path": "research/results/binary_weighted_blocks_20261015/dependency-incidence.html",
-      "bytes": 34101,
-      "sha256": "c739aee458790e3b30ad17df9b9df0543e0991b5cf90c6202b72bde5238727cb"
+      "bytes": 34081,
+      "sha256": "3c65121010ba70cf25fcebd18fe72607fdc5bdda932516d2530b8d515d4bd139"
     },
     {
       "path": "research/results/binary_weighted_blocks_20261015/dependency-splicing.html",
-      "bytes": 17476,
-      "sha256": "b2510eec342da71c8b27519f93fa2900b757e06dca50c6070e62a1597e846d4f"
+      "bytes": 17471,
+      "sha256": "5cb10b21f798768ce04e3eeaef4025a79380ba926cfeabbb5fdd8448ecc2be85"
     },
     {
       "path": "research/results/binary_weighted_blocks_20261015/dependency-transport.html",

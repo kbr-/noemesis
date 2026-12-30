@@ -13,8 +13,8 @@
     },
     {
       "path": "research/results/partition_freezing_limits_20260912_60/README.md",
-      "bytes": 2576,
-      "sha256": "d689f58a2a681e09da7ec4b2f3270abffc8d3850f026f560fd044c166da8c7f7"
+      "bytes": 2571,
+      "sha256": "b9fe8026ee2defadd68f4cb1bc7b609c540c5a6138ca6d7a099f44f5a3e5c2d8"
     },
     {
       "path": "research/tools/check_occupancy_probe_feasibility.cpp",

@@ -1,6 +1,6 @@
 # Linked publication theorem for bit PHP in unrestricted Res(parity)
 
-The [theorem and end-to-end proof](https://kbr.is-a.dev/math-research/#entry-2026-09-14-linked-Res-parity-publication-theorem)
+The [theorem and end-to-end proof](https://kbr.dev/noemesis/#entry-2026-09-14-linked-Res-parity-publication-theorem)
 formulate the existing working superpolynomial line-count lower bound for the
 usual CNF bit pigeonhole principle. The proof uses notebook dependencies without
 repeating their statements or proofs. It includes both audited rule presentations,

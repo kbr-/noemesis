@@ -11,7 +11,7 @@
         "id": "prop:unit-flag-kernel-gap",
         "summary": "In a binary Boolean pseudoideal with weight degree<=b, H degree<=h, q degree<=delta, R>=max(1,h,delta), b+R+h+delta<=D and both wHq,wH(1-q) surviving, the two actual error kernels on [wB<=R] violate distributivity with the unit line: its intersection with their sum is the whole line, while its intersection with each is zero. No basis adapts to both kernels and the degree flag. If w(1-H) survives it is nevertheless a useful joint annihilator of degree<=h. The weighted cube realizes this with H=y,q=x and two complete affine accuracy-one blocks over a proper unsatisfiable-base quotient when D-b>=max(u,4).",
         "assessment": "Working paid application of the classical coordinate-lattice obstruction. Complete source specialization and original replay costs retained. Refutes a generic fixed-choice common filtered-basis requirement, not the weaker common-annihilator target or all permissible coefficient/weight choices.",
-        "record": "[Unit flag kernels](https://kbr.is-a.dev/math-research/#entry-2026-10-10-unit-flag-kernels)",
+        "record": "[Unit flag kernels](https://kbr.dev/noemesis/#entry-2026-10-10-unit-flag-kernels)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -85,13 +85,13 @@
         "id": "lem:adapted-basis-criterion",
         "summary": "Adapted-basis criterion: over S = k[x]/(x^n) (k a field), for a finite family Sigma of submodules of a finitely generated free S-module F, with C the colon modules (M : x^j), M in Sigma, 0 <= j <= n, and phi(A) = (A + xF)/xF, the following are equivalent: (a) Sigma has a common adapted basis (F = sum S e_i, each M = sum x^{a_i(M)} S e_i); (b) (i) phi preserves finite intersections of members of C and (ii) the phi(C) generate a distributive lattice of subspaces of F/xF; (c) C together with xF generates a distributive lattice of submodules. Graded version with homogeneous bases. Proof: classical adapted basis of F/xF for a distributive subspace family (proved in the entry), lifts into meets of colons by (i), graded pieces and colength; (a) => (c) since monomial modules form a product of chains. Only colons enter, not multiples; the two recorded counterexamples fail (i) and (ii) respectively; triple checks of generators do not decide (c).",
         "assessment": "Working proof after a fresh-context review.",
-        "record": "[Adapted-basis criterion entry](https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion)",
+        "record": "[Adapted-basis criterion entry](https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
           ],
           "artifacts": []
         },
@@ -105,7 +105,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
           ],
           "next_action": null
         }
@@ -115,7 +115,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
           ],
           "next_action": null
         },
@@ -123,7 +123,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
           ],
           "next_action": null
         },
@@ -131,7 +131,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
           ],
           "next_action": null
         },
@@ -139,7 +139,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
           ],
           "next_action": null
         },
@@ -147,7 +147,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Block adapted basis entry: new relationship with conj:block-adapted-basis. Companion model basis entry: new relationship with prop:companion-model-basis. Hub locality entry: new relationship with ex:hub-no-monomial-basis. One-shared-input locality entry: new relationship with thm:one-shared-input-locality. Atom filtration entry: new relationship with lem:atom-filtration. Batched splitting: new relationship with prop:batched-splitting. Unit flag kernels: new relationship with prop:unit-flag-kernel-gap.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
+            "https://kbr.dev/noemesis/branches/odd-prime-reslin-php/#entry-2026-09-24-adapted-basis-criterion"
           ],
           "next_action": null
         }
@@ -158,7 +158,7 @@
         "id": "cor:weighted-restriction-cube",
         "summary": "Over any field, for a degree-D Boolean pseudoideal containing an unsatisfiable multilinear old family Gamma, surviving degree-b weight w and R=D-b>=u=max(2,max degree Gamma), some R-1 old coordinates have all their monomials linearly independent after multiplication by w. Hence h_w(k)>=sum_{j<=k} binom(R-1,j) through k<=R-1. Every pin on t selected coordinates survives as w times its indicator; if t<=R-u, the restricted family has no ordinary PC refutation through R-t. Unreduced product ceilings and original width are paid.",
         "assessment": "Reviewed weighted application of the near-half source-owned truncated-kernel theorem at caf21f9d4, with full source excerpt preserved and ownership not duplicated. The selected coordinate set depends on w and J_D. All pins survive at the charged cutoff, but no random-coordinate distribution, source simplification or unrestricted full Boolean module is supplied. Ordinary NS exclusion follows by same-degree PC simulation.",
-        "record": "[Source-choice review and weighted restriction cube](https://kbr.is-a.dev/math-research/#entry-2026-10-09-source-choice-review)",
+        "record": "[Source-choice review and weighted restriction cube](https://kbr.dev/noemesis/#entry-2026-10-09-source-choice-review)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -239,7 +239,7 @@
         "id": "lem:relative-kernel-complex",
         "summary": "For Boolean degree-D pseudoideal J over any field, surviving degree-b weight, errors of degree<=e and 1<=R<=n with b+e+R<=D, the actual weight and error kernels through R give nested ordinary squarefree leading ideals and complexes Delta1 subset Delta0. Relative faces through k<=R count the useful annihilator quotient exactly. Every minimal relative face has size<=R and lifts to an actual surviving annihilator of that degree. Complement reverses it to a relative Alexander-dual face; its induced simplex/boundary pair has one augmented relative class in degree size-1.",
         "assessment": "Faithful relative standard-family representation, credited to the existing intrinsic-shadow kernel construction. Formal completion beyond R is not old pseudoideal multiplication. The lift is membership in J, not automatically ordinary NS cofactors. Global relative homology and linear resolution alone do not yield the missing relative generator degree.",
-        "record": "[Relative kernel complex](https://kbr.is-a.dev/math-research/#entry-2026-10-10-relative-kernel-complex)",
+        "record": "[Relative kernel complex](https://kbr.dev/noemesis/#entry-2026-10-10-relative-kernel-complex)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",

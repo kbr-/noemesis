@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/binary_joint_word_shortening_20261014/claim-spec.json",
-      "bytes": 9475,
-      "sha256": "c529e4391ec86a59c47722857619441cb701ee2e58171e98bc0cb4c90f8487be"
+      "bytes": 9465,
+      "sha256": "1a9c84121e91a622f090fe26c833d9e38df9f33ddf8ea559a7f4bbc1b07eff27"
     },
     {
       "path": "research/results/binary_joint_word_shortening_20261014/entry.html",
-      "bytes": 27847,
-      "sha256": "ce7707ddaa38c3de088e3f4f5fcfc8c01114db96e6247578f954edc9bb6910fe"
+      "bytes": 27827,
+      "sha256": "58d8db1451921141150f9f7774b450bd2b6e8f501ee61f6c90ad53b13635cac2"
     },
     {
       "path": "research/results/binary_joint_word_shortening_20261014/next.html",
@@ -23,8 +23,8 @@
     },
     {
       "path": "research/results/binary_joint_word_shortening_20261014/registry-report.json",
-      "bytes": 10123,
-      "sha256": "cb9f36ce44e17d8adafb9f385a68df83ff651e75472b8757051be36c3942353f"
+      "bytes": 10118,
+      "sha256": "c72b20e9586660cfe23a796568641badc585259455849217c5f0fa4307ffdf23"
     },
     {
       "path": "research/results/binary_joint_word_shortening_20261014/review.txt",

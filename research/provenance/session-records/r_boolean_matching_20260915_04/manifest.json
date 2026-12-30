@@ -97,21 +97,21 @@
   {
     "original_path": "logs/r_boolean_matching_20260915_04-2856f0f26d.output.txt",
     "canonical_path": "results/r_boolean_matching_20260915_04/filtration-verification.txt",
-    "sha256": "03d5b346a01ea71874c7e760aa81d7dff4602dd35d88a8da4de884034a65ddae"
+    "sha256": "061efba5bd75f22512cbdedd06ea31d2ceb3aa3a67466104cc1697f182516b06"
   },
   {
     "original_path": "logs/r_boolean_matching_20260915_04-0215c60fea.output.txt",
     "canonical_path": "results/r_boolean_matching_20260915_04/cycle-verification.txt",
-    "sha256": "b84634b6a6083ae06408dcbf15e571795b5e548dcf321a17020d3d701dbf7328"
+    "sha256": "9d9588c50679b4f8b1d6db8b6660718d3d99c2096442a09e3bca1f5a99e7e90a"
   },
   {
     "original_path": "logs/r_boolean_matching_20260915_04-e902772d15.output.txt",
     "canonical_path": "results/r_boolean_matching_20260915_04/relabeling-verification.txt",
-    "sha256": "b6bad9b201b155ce1ecef777777646e1ffaf2f011b68053b28ba41e61a242ea9"
+    "sha256": "60f41e940d154443103bd802fcbeeffc923157bb66709af9bd8f60aed4cefe76"
   },
   {
     "original_path": "logs/r_boolean_matching_20260915_04-49d468a408.output.txt",
     "canonical_path": "results/r_boolean_matching_20260915_04/extension-verification.txt",
-    "sha256": "e607a451adb202e6d51653a60df5d6fcb7ad0e8e7779a73358ef1465831134aa"
+    "sha256": "e6852b4a91129f0c85dcb0a460e5b2c1b6bd5aa693d78da8ee9b2ced73e75ec2"
   }
 ]

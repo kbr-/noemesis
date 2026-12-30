@@ -34,7 +34,7 @@
   "unresolved_pairs": 20,
   "evidence": {
     "thm:cube-eight-all-odd-normality": {
-      "record": "[Complete dimension-eight normality](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees)",
+      "record": "[Complete dimension-eight normality](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-06-cube-eight-all-degrees)",
       "summary_sha256": "931c247d69fa6fa5d236042f05131e248c380e7ec9bd8fb24eabdcd3c2234fd2",
       "mathematical_status": "working_proof"
     },

@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Gap-free power-sum bound](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-gap-free-power-sum-bound)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-gap-free-power-sum-bound"],
+    "record": "[Gap-free power-sum bound](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-gap-free-power-sum-bound)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-gap-free-power-sum-bound"],
     "label": "A lower bound for power sums of points of modulus at least one, without gaps"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

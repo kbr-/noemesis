@@ -1,6 +1,6 @@
 # Full-base relative learning and exact quadratic PHP kernels
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-quadratic-relative-kernel)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-quadratic-relative-kernel)
 contains the complete conditional transfer, its strict example, the exact
 shared-space target, the finite comparison, and the remaining source gap.
 

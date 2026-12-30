@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Dimension-six intrinsic matrix](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-intrinsic-matrix)",
+    "record": "[Dimension-six intrinsic matrix](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-intrinsic-matrix)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-intrinsic-matrix",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-six-intrinsic-matrix",
       "tools/bmd_six_theta_matrix_20261005.gp",
       "results/bmd-six-marked-matrix-20261005/matrix-controls.txt",
       "tools/bmd_six_intrinsic_audit_20261005.gp",

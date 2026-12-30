@@ -4,17 +4,17 @@
     {
       "path": "research/results/affine_MOD_restrictions_20260912_75/provenance.json",
       "bytes": 1288,
-      "sha256": "9024facf2fb4fb15d91568f02c118c40f236c526fc2bfd8d058b7fa674c2f8f3"
+      "sha256": "48a58efaf01d77a39225f32d4bbc01cc8bf6793900845bcf5201bc42ef068921"
     },
     {
       "path": "research/results/affine_NS_PC_bridge_20260913_84/provenance.json",
       "bytes": 1462,
-      "sha256": "fe4149d9b026d2970cf0e797808bfa3ba964fce5e6c3d1d993cee894c7b9b3a3"
+      "sha256": "d6d1495c14bf015f2a8f669337ba29ff87c873d2e40a362aececff2f8c5da05b"
     },
     {
       "path": "research/results/common_vanishing_degree_20260913_86/README.md",
-      "bytes": 5473,
-      "sha256": "fb80c1ff3c51fd2d1b69772ed1f8d9ab6abbd4668a4426e8e70a3b4d508b1d56"
+      "bytes": 5468,
+      "sha256": "88243b2d8aab4c4e325eafb065640d7ad04c0d64bd8f512bb0842cf9aab1265a"
     },
     {
       "path": "research/results/common_vanishing_degree_20260913_86/common-kernel-checks.jsonl",
@@ -24,7 +24,7 @@
     {
       "path": "research/results/intermediate_affine_rank_20260913_85/provenance.json",
       "bytes": 1091,
-      "sha256": "d04f1f44a0412b1dc8e0b9a597c3441a44dc6673c711afa9d76bb2444254e2ba"
+      "sha256": "1e4c868ccfa269695ec1b323175b17de8ab368105e10bf35c5f1e7819ad823f5"
     },
     {
       "path": "research/tools/check_common_vanishing_degree.cpp",

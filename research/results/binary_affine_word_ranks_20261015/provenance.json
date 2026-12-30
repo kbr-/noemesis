@@ -3,23 +3,23 @@
   "files": [
     {
       "path": "research/results/binary_affine_word_ranks_20261015/claim-refresh.json",
-      "bytes": 802,
-      "sha256": "f820d2533fc9f1c987418468f3acfffcac607c9cdaa65c408363f8c9792aa72d"
+      "bytes": 792,
+      "sha256": "a3f41401ca029f16cbac266f092d49504867ddc5ad3c3668998413836b44664f"
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/claim-report.json",
-      "bytes": 5074,
-      "sha256": "96646349032f898aaf4791bfe68c3525c6e41318d2e354af348eca5e2f1029d6"
+      "bytes": 5069,
+      "sha256": "06fe1bc3971967e3c53742b8e4990abb5de35c136e0a337aec10ed0f2e9c80ed"
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/claim-request.json",
-      "bytes": 10571,
-      "sha256": "c5cc2fd286e15451130d71531ea25c61434ad7ee56006e1b9bcbb4a1c95a5412"
+      "bytes": 10551,
+      "sha256": "24ad8b5850447a0c7bb2fd689e685cb7168b437af3050b67b93f0b43f1fafc7a"
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/claim-spec.json",
-      "bytes": 3678,
-      "sha256": "07a52e20d82b28f6d47ba2cb18d30191647814f9ccd9ebc0b1867170efac400f"
+      "bytes": 3668,
+      "sha256": "ed2b605e5a8f8e0338979e0d44ac16bc6ec168717ec31edc808f317c9f851c00"
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/dependency-tseitin.html",
@@ -53,23 +53,23 @@
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/refresh-report-heading.json",
-      "bytes": 4837,
-      "sha256": "fbd202cebf0a459d0a3ce1fc16d552c892280fd42b192b1150e65c4d63a3570b"
+      "bytes": 4832,
+      "sha256": "240132f116dcd7dcb18352c01cfd49f750c440d09c0b31a78441af7432673511"
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/refresh-report.json",
-      "bytes": 4837,
-      "sha256": "fbd202cebf0a459d0a3ce1fc16d552c892280fd42b192b1150e65c4d63a3570b"
+      "bytes": 4832,
+      "sha256": "240132f116dcd7dcb18352c01cfd49f750c440d09c0b31a78441af7432673511"
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/refresh-request-final.json",
-      "bytes": 9418,
-      "sha256": "3ea16755ca72ec4041e78162e1bf02c5191ddc312c9dfb5287810f9c75959e25"
+      "bytes": 9398,
+      "sha256": "40236403922bb34e6b9f75ce151fd033129af5c3d8e232b927b82a98b963094b"
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/refresh-request-heading.json",
-      "bytes": 9760,
-      "sha256": "2c77ea0719b35e381d7180893b2f4f3a0598fa2b257fd6bde9bcdb3aa704e288"
+      "bytes": 9740,
+      "sha256": "b4acd788f52fa2773923a71f35b8237468611ef3312dfd6ae6601a36583cdbe7"
     },
     {
       "path": "research/results/binary_affine_word_ranks_20261015/review-brief.txt",

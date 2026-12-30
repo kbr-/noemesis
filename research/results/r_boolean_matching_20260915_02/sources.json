@@ -3,13 +3,13 @@
   "files": [
     {
       "path": "formalization/claims/BooleanReduction.lean",
-      "bytes": 9382,
-      "sha256": "4e5d93eb2510b5ae15056910087019da701f0250b59ac78421094e7ec885438f"
+      "bytes": 9372,
+      "sha256": "ab4f5e72e4f59d1cdb1cf1e49b23ecc42af22a69f8bd6a9224b608277d36d936"
     },
     {
       "path": "formalization/claims/SquarefreePairDivisibility.lean",
-      "bytes": 1703,
-      "sha256": "2525648a3fb29a575c32eea4dd0fd0a27dad14c645c1094ccc7036265252c78c"
+      "bytes": 1693,
+      "sha256": "c4f149a9ce1fb54169b3e14bc0ccf6af411fb1d3b407bb20391dafa0d2b8cb5c"
     },
     {
       "path": "publications/drafts/bit-php-resolution-over-parities/sections/03-matching-moments.tex",

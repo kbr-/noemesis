@@ -7,130 +7,130 @@
   "reviews": [
     {
       "id": "thm:pair-separated-NS-PC-transfer",
-      "claim_sha256": "c326a156968367021e393581e027f27b203c83462ce403ab1ffe2e64e1ba2c79",
+      "claim_sha256": "35031a97a2a6b7c1391f25ffad59c7fde36c054400e2f038cbde32ea0303b4d1",
       "state": "reviewed",
       "note": "Read omitted supported singleton, square and assembly arguments; uses historical PC-supported construction plus first-band pair duality, with functional stability only for the PHP consequence.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#pair-separated-NS-PC-transfer",
-          "sha256": "b3f1535484ab87053129e1bdefbff1328983cf7972b56a87a29464439bbb2546"
+          "target": "https://kbr-.github.io/noemesis/#pair-separated-NS-PC-transfer",
+          "sha256": "c95d3da226a06642ee5f39926a616d9939c5229b3f8d9e1e3d5245652cb73b3b"
         }
       ]
     },
     {
       "id": "cor:source-cofactor-pair-support",
-      "claim_sha256": "96bd0900d4709286dec5612f964b05681bb6eb2bf776e65084d188e8f002640e",
+      "claim_sha256": "bceb4d41921604aa90f7705b370a1b82a961b65989effa3c7308f95da90d2309",
       "state": "reviewed",
       "note": "Certificate coefficient extraction yields actual kernel relations and supports edge-specific separation; original NS cofactor budgets are essential.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#source-cofactor-pair-graph",
+          "target": "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph",
           "sha256": "0f63282711a088995c092d941851f09ed27f08f5b4978804d824f13682d7346e"
         }
       ]
     },
     {
       "id": "ex:pair-separated-ENS-applications",
-      "claim_sha256": "e2dd8453ee7c014daceb75f6fb43250cf2ecec969edbbad32bcbf3048ecf1b8b",
+      "claim_sha256": "28b0bd8cd48488c7433ff3319f788aa68a6a3fe54fce23d62b9b089d642ab026",
       "state": "reviewed",
       "note": "Finite evidence reuses exact old fixture and applies separation theorem; nested MP and u>=2 overlaps are scope controls, not augmented PC counterexamples.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#pair-separated-finite-applications",
-          "sha256": "e25cfc7f48041a2a60ec61ce8ac1b2517b739c6736616cab7afa4daea6907a6b"
+          "target": "https://kbr-.github.io/noemesis/#pair-separated-finite-applications",
+          "sha256": "3f42010e809276d1b74d83bd34619f25b367fd002bfb0db016bba7ace409604c"
         }
       ]
     },
     {
       "id": "lem:faithful-affine-pair-kernel",
-      "claim_sha256": "8e03cb8472c4612d11683c25e7c235ae7f320d2884e074139298ea7409f3c797",
+      "claim_sha256": "af1f128237e4a891996cbe648c952739e3aa34d90b8d0f14e0ae7b13f336a281",
       "state": "reviewed",
       "note": "Direct affine hyperplane argument classifies the already-defined pair kernel under injectivity; redundant generator coefficient directions are not polynomial-array directions.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#faithful-affine-pair-kernel",
+          "target": "https://kbr-.github.io/noemesis/#faithful-affine-pair-kernel",
           "sha256": "9c0e2fec23198f3751e564d572ad1299248319f903ca24550038009c8bb87868"
         }
       ]
     },
     {
       "id": "lem:equal-span-singleton-coordinate",
-      "claim_sha256": "c559617ce530e92f7d1c6455c321cb2f97c4b27df1db450fe0ab7f456678c83d",
+      "claim_sha256": "2f6bf3db4d912d5e6c7eab88412920191936aebabb016a2d6b7169c4f91d2ffc",
       "state": "reviewed",
       "note": "Read enlarged root-coupling map: tuple-independent feasibility gives one scalar per equal span, using original supported construction and finite separation.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#equal-span-singleton-coordinate",
+          "target": "https://kbr-.github.io/noemesis/#equal-span-singleton-coordinate",
           "sha256": "2e0cbdf63c4c3d423a27daabcadf01d566967248b227c34d081cc71041624eb8"
         }
       ]
     },
     {
       "id": "thm:faithful-pair-NS-PC-transfer",
-      "claim_sha256": "f3c2053f51b258f1653507bdd0bfd41ef28360cc153903a4e6ac9cf3e60efe30",
+      "claim_sha256": "7605447f9f39c1ce8a0e21fcd46fbe03187a9b8450997198a777d4e29c9b7e28",
       "state": "reviewed",
       "note": "Combines kernel classification, scalar coordination and mixed assembly; optional separated edges/certificate-specific support and functional-PHP application retain their scopes.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#faithful-pair-NS-PC-transfer",
+          "target": "https://kbr-.github.io/noemesis/#faithful-pair-NS-PC-transfer",
           "sha256": "6975078b0c8a7816700e6d410b70a29c37562d52c3e12df0ad32ff007c2b6989"
         }
       ]
     },
     {
       "id": "cor:affine-source-cofactor-transfer",
-      "claim_sha256": "f6efc0ee0a18bc464f1901fda0087f25a100615788fb8878b9abf906c31a572b",
+      "claim_sha256": "019b6ae50cc59416cf8afc845b5876e11bf2f91a8aed2c08ffc83eb4369ec30b",
       "state": "reviewed",
       "note": "Read full array-reduction cancellation: certificate-specific extension uses affine representatives, supported roots and coordinated scalars; actual affine-reduction source obligation remains explicit.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#affine-source-cofactor-transfer",
+          "target": "https://kbr-.github.io/noemesis/#affine-source-cofactor-transfer",
           "sha256": "9f0133881f42c6a5f7ce13f6be05905f5f4665a98297301560597add97ce61a9"
         }
       ]
     },
     {
       "id": "ex:translated-affine-ENS-family",
-      "claim_sha256": "01f9d59910ae63146c21f523fa36cbb688ca9b6257ba88aa38df3db65537f21a",
+      "claim_sha256": "7038bb4504738673151333e765f5b26425742d951f3811e647e3e78b355d8be3",
       "state": "reviewed",
       "note": "Inherited ambient certificates plus faithful-pair theorem give finite NS exclusion; failure of shared-class premises is computed separately and aggregate-input necessary test is not claimed sufficient.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#translated-affine-family-application",
-          "sha256": "bfe2cb261a4ddb4c5fcedc862b6d7cb21ecbee158da748fcff7ede2f42111cb0"
+          "target": "https://kbr-.github.io/noemesis/#translated-affine-family-application",
+          "sha256": "22375194582124d7c706208867cca25b680b3ef5c46f4c40deb11fbfca98afcf"
         }
       ]
     },
     {
       "id": "ex:faithful-pair-coherence-controls",
-      "claim_sha256": "898918735dee1268465eefc6f5cf87334b2914bed89fdc937f1711ddda1d5600",
+      "claim_sha256": "dc8f460c22ecba90b1f198f2c66c4c5dc17fd55026f57001f84517095a95769d",
       "state": "reviewed",
       "note": "Exact pair-kernel/moment controls distinguish coefficient redundancy, harmful uncoordinated choices and harmless failed faithfulness; does not solve every large pair system independently.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#faithful-pair-exact-controls",
-          "sha256": "8d82ebaa874cc19e2ba42318fdae7938076a8d7c7831e1713355a3fca1e9e5c0"
+          "target": "https://kbr-.github.io/noemesis/#faithful-pair-exact-controls",
+          "sha256": "4116accdc245f0e045f00f4dad678811f7728c40b38ba399aa76adbb5b55de26"
         }
       ]
     },
     {
       "id": "prop:quadratic-input-rectangle-test",
-      "claim_sha256": "1f45981aec381ce944554733f9903bdeaf2a6c02eee64b27f943404bf3f15bdb",
+      "claim_sha256": "7e7481512bc4f2d6c841cb0237484d8006317f82a56695afa48047ea6d89ff39",
       "state": "reviewed",
       "note": "Direct matching-coefficient rectangle equations plus old affine stability give a sufficient injection test; nonzero Hessian kernels are not automatically old relations.",
       "next_action": null,
       "evidence": [
         {
-          "target": "https://kbr-.github.io/math-research/#quadratic-input-rectangle-constraints",
+          "target": "https://kbr-.github.io/noemesis/#quadratic-input-rectangle-constraints",
           "sha256": "f7e10334175d732e9dab9d15e6b9e16a8820050390746cecab87efbb73b45adf"
         }
       ]
@@ -152,7 +152,7 @@
       "type": "depends_on",
       "scope": "The first-band mixed equations and pair-duality kernel criterion assemble singleton/pair extensions.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#pair-separated-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#pair-separated-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -177,7 +177,7 @@
       "type": "applies",
       "scope": "Functional-PHP corollary uses stable filtration and normalized old designs; general transfer only assumes old PC-annihilating functionals.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#pair-separated-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#pair-separated-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -202,7 +202,7 @@
       "type": "refines",
       "scope": "Restricts separation to complete-diagonal cofactor support edges of a supplied certificate, rather than all pairs.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#source-cofactor-pair-graph"
+        "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph"
       ],
       "review_status": "reviewed",
       "review": {
@@ -227,7 +227,7 @@
       "type": "depends_on",
       "scope": "Extracted certificate identities have exactly the displayed pair-duality form and original band budgets.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#source-cofactor-pair-graph"
+        "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph"
       ],
       "review_status": "reviewed",
       "review": {
@@ -252,7 +252,7 @@
       "type": "applies",
       "scope": "Verified finite pair-space separation gives the stated NS exclusions, not augmented PC exclusions.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#pair-separated-finite-applications"
+        "https://kbr-.github.io/noemesis/#pair-separated-finite-applications"
       ],
       "review_status": "reviewed",
       "review": {
@@ -277,7 +277,7 @@
       "type": "depends_on",
       "scope": "Reuses the exact eleven-hole affine input fixture and quotient evidence.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#pair-separated-finite-applications"
+        "https://kbr-.github.io/noemesis/#pair-separated-finite-applications"
       ],
       "review_status": "reviewed",
       "review": {
@@ -302,7 +302,7 @@
       "type": "cites",
       "scope": "Actual MP-A source tuples are nested, explaining a limitation of full pair separation; not a premise for the finite exclusion.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#pair-separated-finite-applications"
+        "https://kbr-.github.io/noemesis/#pair-separated-finite-applications"
       ],
       "review_status": "reviewed",
       "review": {
@@ -327,7 +327,7 @@
       "type": "depends_on",
       "scope": "Classifies the specified polynomial-array kernel from pair duality under the faithful old-quotient hypothesis.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-affine-pair-kernel"
+        "https://kbr-.github.io/noemesis/#faithful-affine-pair-kernel"
       ],
       "review_status": "reviewed",
       "review": {
@@ -352,7 +352,7 @@
       "type": "depends_on",
       "scope": "The supported singleton/root construction supplies one feasible scalar prescription before equal-span coordination.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#equal-span-singleton-coordinate"
+        "https://kbr-.github.io/noemesis/#equal-span-singleton-coordinate"
       ],
       "review_status": "reviewed",
       "review": {
@@ -377,7 +377,7 @@
       "type": "depends_on",
       "scope": "Faithful-pair kernel classification reduces distinct spans to zero and equal spans to one scalar compatibility.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#faithful-pair-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -402,7 +402,7 @@
       "type": "depends_on",
       "scope": "Coordinated equal-span scalar choices cancel the only remaining pair-dual obstruction.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#faithful-pair-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -427,7 +427,7 @@
       "type": "depends_on",
       "scope": "Pair feasibility and the mixed-system equations yield the joint extension.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#faithful-pair-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -452,7 +452,7 @@
       "type": "depends_on",
       "scope": "Reuses supported roots and extension assembly; optional separated edges work for arbitrary singleton choices.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#faithful-pair-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -477,7 +477,7 @@
       "type": "applies",
       "scope": "Certificate-specific version needs only its actual complete-diagonal support edges.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#faithful-pair-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -502,7 +502,7 @@
       "type": "applies",
       "scope": "Functional-PHP exclusion and degree-two faithfulness test use the stable base filtration.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#faithful-pair-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -527,7 +527,7 @@
       "type": "depends_on",
       "scope": "Uses actual extracted cofactor arrays and support cancellation in the supplied NS certificate.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#affine-source-cofactor-transfer"
+        "https://kbr-.github.io/noemesis/#affine-source-cofactor-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -552,7 +552,7 @@
       "type": "depends_on",
       "scope": "Affine-reduced arrays satisfy the faithful pair kernel classification.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#affine-source-cofactor-transfer"
+        "https://kbr-.github.io/noemesis/#affine-source-cofactor-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -577,7 +577,7 @@
       "type": "depends_on",
       "scope": "Same-span coordination generalizes to the displayed larger singleton domains.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#affine-source-cofactor-transfer"
+        "https://kbr-.github.io/noemesis/#affine-source-cofactor-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -602,7 +602,7 @@
       "type": "depends_on",
       "scope": "Supported root construction and the alternative separated-pair square argument remain valid throughout the first band.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#affine-source-cofactor-transfer"
+        "https://kbr-.github.io/noemesis/#affine-source-cofactor-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -627,7 +627,7 @@
       "type": "refines",
       "scope": "Extends the faithful first-boundary transfer to specified certificates with affine-reduced arrays; no full-design extension for u>1 asserted.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#affine-source-cofactor-transfer"
+        "https://kbr-.github.io/noemesis/#affine-source-cofactor-transfer"
       ],
       "review_status": "reviewed",
       "review": {
@@ -652,7 +652,7 @@
       "type": "depends_on",
       "scope": "Reuses exact ambient rank certificates from the eleven-hole fixture.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#translated-affine-family-application"
+        "https://kbr-.github.io/noemesis/#translated-affine-family-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -677,7 +677,7 @@
       "type": "applies",
       "scope": "Faithful pair theorem supplies the degree-four NS exclusion despite every product pair overlapping.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#translated-affine-family-application"
+        "https://kbr-.github.io/noemesis/#translated-affine-family-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -702,7 +702,7 @@
       "type": "depends_on",
       "scope": "Stable quotient inclusion identifies lower-degree common relative classes and admissible old budget.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#translated-affine-family-application"
+        "https://kbr-.github.io/noemesis/#translated-affine-family-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -727,7 +727,7 @@
       "type": "obstructs",
       "scope": "All affordable common-relative-class premises fail for this finite translated family, while the pair-moment method succeeds.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#translated-affine-family-application"
+        "https://kbr-.github.io/noemesis/#translated-affine-family-application"
       ],
       "review_status": "reviewed",
       "review": {
@@ -752,7 +752,7 @@
       "type": "applies",
       "scope": "Exact pair kernels test distinct/equal spans, redundant representations and the failed-faithfulness control.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-exact-controls"
+        "https://kbr-.github.io/noemesis/#faithful-pair-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -777,7 +777,7 @@
       "type": "applies",
       "scope": "Matched/mismatched scalar controls test the need for equal-span singleton coordination.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-exact-controls"
+        "https://kbr-.github.io/noemesis/#faithful-pair-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -802,7 +802,7 @@
       "type": "applies",
       "scope": "Matched explicit joint moments test the supported mixed extension in finite Boolean controls.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#faithful-pair-exact-controls"
+        "https://kbr-.github.io/noemesis/#faithful-pair-exact-controls"
       ],
       "review_status": "reviewed",
       "review": {
@@ -827,7 +827,7 @@
       "type": "depends_on",
       "scope": "Stable degree-two affine consequences exclude residual affine relations once the rectangle kernel is zero.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#quadratic-input-rectangle-constraints"
+        "https://kbr-.github.io/noemesis/#quadratic-input-rectangle-constraints"
       ],
       "review_status": "reviewed",
       "review": {
@@ -847,12 +847,12 @@
       "target": {
         "namespace": "historical",
         "id": "lem:pcbased",
-        "locator": "https://github.com/kbr-/math-research/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-pcbased"
+        "locator": "https://github.com/kbr-/noemesis/blob/main/php_codex_handoff/manuscript/chapters/07_elimination.md#lem-pcbased"
       },
       "type": "depends_on",
       "scope": "Specializes the historical PC-based supported singleton construction with the exact L+1 and D domain ceilings.",
       "evidence": [
-        "https://kbr-.github.io/math-research/#pair-separated-NS-PC-transfer"
+        "https://kbr-.github.io/noemesis/#pair-separated-NS-PC-transfer"
       ],
       "review_status": "reviewed",
       "review": {

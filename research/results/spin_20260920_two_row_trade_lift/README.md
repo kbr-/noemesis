@@ -1,6 +1,6 @@
 # Two-row matching lifts and coordinatewise product codes
 
-The notebook's [degree-one two-row criterion](https://kbr.is-a.dev/math-research/#two-row-product-code-lift)
+The notebook's [degree-one two-row criterion](https://kbr.dev/noemesis/#two-row-product-code-lift)
 characterizes the image by the diagonal quotient of two evaluation kernels.
 This checker tests that criterion, an explicit incompatible eight-label target,
 and complete coordinate-unit product witnesses on sixteen labels. It does not

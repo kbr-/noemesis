@@ -1,6 +1,6 @@
 /-
 Claim: lem:common-affine-restriction-kernel
-Source: https://kbr.is-a.dev/math-research/#lean-common-affine-restriction-kernel
+Source: https://kbr.dev/noemesis/#lean-common-affine-restriction-kernel
 Scope: Concrete bit-variable common ordinary kernel and literal degree-(k-1) witnesses at rank>3ell(k+1), with square-condition and original ceil-sqrt-log parameters; unit-span blocks handled separately.
 Declarations: MathResearch.common_affine_kernel_of_square MathResearch.common_affine_restriction_kernel MathResearch.common_affine_kernel_inventory MathResearch.proper_high_count_le_proper_count
 -/

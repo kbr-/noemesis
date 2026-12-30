@@ -1,6 +1,6 @@
 # Dense column-witness elimination
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-dense-column-requests)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-dense-column-requests)
 contains the occupied matching argument, empty-column freezing argument, combined
 residual-board bound, NS/PC degree ledger, and precise scope limitations.
 

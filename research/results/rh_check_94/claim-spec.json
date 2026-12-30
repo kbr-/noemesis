@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Riesz mean explicit formula](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-riesz-mean-explicit-formula)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-12-riesz-mean-explicit-formula"],
+    "record": "[Riesz mean explicit formula](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-riesz-mean-explicit-formula)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-12-riesz-mean-explicit-formula"],
     "label": "The explicit formula for the Riesz mean of Lambda(n) n^(-s) at one length, from Selberg's formula for two lengths, with its archimedean term"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

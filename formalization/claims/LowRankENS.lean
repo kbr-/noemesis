@@ -1,6 +1,6 @@
 /-
 Claim: lem:low-rank-ENS-specialization
-Source: https://kbr.is-a.dev/math-research/#lean-low-rank-ENS-specialization
+Source: https://kbr.dev/noemesis/#lean-low-rank-ENS-specialization
 Scope: No-retained-core packing of an affine input span into bounded bins, exact zero-indicator product, degree-bounded coefficients and ordinary Boolean NS companion certificates.
 Declarations: MathResearch.lowBinCoefficients_degree MathResearch.lowRankENS_specialization
 -/

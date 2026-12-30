@@ -20,8 +20,8 @@
         "thm:source-template-normalization::applies::external:BIKPRS-Lemma-6.10"
       ],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#axiom-global-source",
-        "https://kbr-.github.io/math-research/#dist-weighted-prefix"
+        "https://kbr-.github.io/noemesis/#axiom-global-source",
+        "https://kbr-.github.io/noemesis/#dist-weighted-prefix"
       ]
     },
     {
@@ -37,8 +37,8 @@
         "thm:mod-schema-accuracy-two::refines::prop:mod-schema-block-pruning"
       ],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#mod-schema-blocks",
-        "https://kbr-.github.io/math-research/#mod-two-six-gates"
+        "https://kbr-.github.io/noemesis/#mod-schema-blocks",
+        "https://kbr-.github.io/noemesis/#mod-two-six-gates"
       ]
     },
     {
@@ -51,7 +51,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#wide-ns-copy-refinement"
+        "https://kbr-.github.io/noemesis/#wide-ns-copy-refinement"
       ]
     },
     {
@@ -64,9 +64,9 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#axiom-distribution",
-        "https://kbr-.github.io/math-research/#wide-directional-unit",
-        "https://kbr-.github.io/math-research/#dist-refined-local"
+        "https://kbr-.github.io/noemesis/#axiom-distribution",
+        "https://kbr-.github.io/noemesis/#wide-directional-unit",
+        "https://kbr-.github.io/noemesis/#dist-refined-local"
       ]
     },
     {
@@ -79,7 +79,7 @@
         "lem:distribution-refined-degree::refines::lem:distribution-normalizer"
       ],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#dist-refined-local"
+        "https://kbr-.github.io/noemesis/#dist-refined-local"
       ]
     },
     {
@@ -90,7 +90,7 @@
       "proposed_edge_ids": [],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#source-highest-or-layer"
+        "https://kbr-.github.io/noemesis/#source-highest-or-layer"
       ]
     },
     {
@@ -103,7 +103,7 @@
         "lem:mod-two-axiom-certificate::refines::lem:pruned-mod-axiom-certificate"
       ],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#mod-two-axiom-certificate"
+        "https://kbr-.github.io/noemesis/#mod-two-axiom-certificate"
       ]
     },
     {
@@ -116,7 +116,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#goal-portfolio-support"
+        "https://kbr-.github.io/noemesis/#goal-portfolio-support"
       ]
     },
     {
@@ -129,8 +129,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#small-probe-extraction",
-        "https://kbr-.github.io/math-research/#small-probe-realization"
+        "https://kbr-.github.io/noemesis/#small-probe-extraction",
+        "https://kbr-.github.io/noemesis/#small-probe-realization"
       ]
     },
     {
@@ -143,7 +143,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#virtual-frame-gates"
+        "https://kbr-.github.io/noemesis/#virtual-frame-gates"
       ]
     },
     {
@@ -156,8 +156,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#virtual-strict-level-interface",
-        "https://kbr-.github.io/math-research/#virtual-strict-leaf-theorem"
+        "https://kbr-.github.io/noemesis/#virtual-strict-level-interface",
+        "https://kbr-.github.io/noemesis/#virtual-strict-leaf-theorem"
       ]
     },
     {
@@ -168,8 +168,8 @@
       "proposed_edge_ids": [],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#affine-basis-row-count",
-        "https://kbr-.github.io/math-research/#affine-basis-image-ledger"
+        "https://kbr-.github.io/noemesis/#affine-basis-row-count",
+        "https://kbr-.github.io/noemesis/#affine-basis-image-ledger"
       ]
     },
     {
@@ -180,7 +180,7 @@
       "proposed_edge_ids": [],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#affine-Booleanity-rigidity"
+        "https://kbr-.github.io/noemesis/#affine-Booleanity-rigidity"
       ]
     },
     {
@@ -193,7 +193,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#affine-Booleanity-binary-packing"
+        "https://kbr-.github.io/noemesis/#affine-Booleanity-binary-packing"
       ]
     },
     {
@@ -206,8 +206,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#nonsharp-packing-setup",
-        "https://kbr-.github.io/math-research/#nonsharp-packing-NS-ledger"
+        "https://kbr-.github.io/noemesis/#nonsharp-packing-setup",
+        "https://kbr-.github.io/noemesis/#nonsharp-packing-NS-ledger"
       ]
     },
     {
@@ -220,7 +220,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#uniform-PC-ideal-cover"
+        "https://kbr-.github.io/noemesis/#uniform-PC-ideal-cover"
       ]
     },
     {
@@ -233,7 +233,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#stable-ideal-affine-system"
+        "https://kbr-.github.io/noemesis/#stable-ideal-affine-system"
       ]
     },
     {
@@ -246,8 +246,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#dense-column-witness-setup",
-        "https://kbr-.github.io/math-research/#dense-column-occupied"
+        "https://kbr-.github.io/noemesis/#dense-column-witness-setup",
+        "https://kbr-.github.io/noemesis/#dense-column-occupied"
       ]
     },
     {
@@ -258,7 +258,7 @@
       "proposed_edge_ids": [],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#column-copy-checks"
+        "https://kbr-.github.io/noemesis/#column-copy-checks"
       ]
     },
     {
@@ -271,8 +271,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#affine-inventory-label-control",
-        "https://kbr-.github.io/math-research/#affine-inventory-normalizable-control"
+        "https://kbr-.github.io/noemesis/#affine-inventory-label-control",
+        "https://kbr-.github.io/noemesis/#affine-inventory-normalizable-control"
       ]
     },
     {
@@ -285,8 +285,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#affine-residual-robust-family",
-        "https://kbr-.github.io/math-research/#affine-residual-finite-witness"
+        "https://kbr-.github.io/noemesis/#affine-residual-robust-family",
+        "https://kbr-.github.io/noemesis/#affine-residual-finite-witness"
       ]
     },
     {
@@ -297,9 +297,9 @@
       "proposed_edge_ids": [],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#one-collision-linear-query-attack",
-        "https://kbr-.github.io/math-research/#low-covariance-prototype-verdict",
-        "https://kbr-.github.io/math-research/#pointwise-parity-attack-attribution"
+        "https://kbr-.github.io/noemesis/#one-collision-linear-query-attack",
+        "https://kbr-.github.io/noemesis/#low-covariance-prototype-verdict",
+        "https://kbr-.github.io/noemesis/#pointwise-parity-attack-attribution"
       ]
     },
     {
@@ -312,7 +312,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#compact-source-NS-circuits"
+        "https://kbr-.github.io/noemesis/#compact-source-NS-circuits"
       ]
     },
     {
@@ -325,8 +325,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#polynomial-accuracy-OR-comparison",
-        "https://kbr-.github.io/math-research/#shallow-source-cofactor-representation"
+        "https://kbr-.github.io/noemesis/#polynomial-accuracy-OR-comparison",
+        "https://kbr-.github.io/noemesis/#shallow-source-cofactor-representation"
       ]
     },
     {
@@ -339,7 +339,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#multiscale-affine-rank-family"
+        "https://kbr-.github.io/noemesis/#multiscale-affine-rank-family"
       ]
     },
     {
@@ -352,7 +352,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#joint-residual-affine-family"
+        "https://kbr-.github.io/noemesis/#joint-residual-affine-family"
       ]
     },
     {
@@ -365,7 +365,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#source-cofactor-pair-graph"
+        "https://kbr-.github.io/noemesis/#source-cofactor-pair-graph"
       ]
     },
     {
@@ -378,7 +378,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#proper-OR-union-complete-support"
+        "https://kbr-.github.io/noemesis/#proper-OR-union-complete-support"
       ]
     },
     {
@@ -391,7 +391,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#binary-affine-selector-source-stage"
+        "https://kbr-.github.io/noemesis/#binary-affine-selector-source-stage"
       ]
     },
     {
@@ -404,9 +404,9 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#matching-tree-module-source-family",
-        "https://kbr-.github.io/math-research/#matching-tree-local-module-witnesses",
-        "https://kbr-.github.io/math-research/#matching-tree-weighted-old-refutation"
+        "https://kbr-.github.io/noemesis/#matching-tree-module-source-family",
+        "https://kbr-.github.io/noemesis/#matching-tree-local-module-witnesses",
+        "https://kbr-.github.io/noemesis/#matching-tree-weighted-old-refutation"
       ]
     },
     {
@@ -417,7 +417,7 @@
       "proposed_edge_ids": [],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#flat-module-four-h-rank-corollary"
+        "https://kbr-.github.io/noemesis/#flat-module-four-h-rank-corollary"
       ]
     },
     {
@@ -430,8 +430,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#compact-bit-tree-leaf-certificate",
-        "https://kbr-.github.io/math-research/#compact-bit-pruned-assignment-tree"
+        "https://kbr-.github.io/noemesis/#compact-bit-tree-leaf-certificate",
+        "https://kbr-.github.io/noemesis/#compact-bit-pruned-assignment-tree"
       ]
     },
     {
@@ -444,7 +444,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#label-decoder-interpolation-certificate"
+        "https://kbr-.github.io/noemesis/#label-decoder-interpolation-certificate"
       ]
     },
     {
@@ -457,7 +457,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr-.github.io/math-research/#compact-source-affine-old-part"
+        "https://kbr-.github.io/noemesis/#compact-source-affine-old-part"
       ]
     },
     {
@@ -468,7 +468,7 @@
       "proposed_edge_ids": [],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#source-outer-linear-factor-normal-form"
+        "https://kbr.dev/noemesis/#source-outer-linear-factor-normal-form"
       ]
     },
     {
@@ -481,7 +481,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#label-substitution-selector-count-failure"
+        "https://kbr.dev/noemesis/#label-substitution-selector-count-failure"
       ]
     },
     {
@@ -494,7 +494,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#dependent-rank-source-collapse"
+        "https://kbr.dev/noemesis/#dependent-rank-source-collapse"
       ]
     },
     {
@@ -507,7 +507,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#accuracy-dependent-affine-exclusion"
+        "https://kbr.dev/noemesis/#accuracy-dependent-affine-exclusion"
       ]
     },
     {
@@ -520,7 +520,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#unit-accuracy-affine-family-exclusion"
+        "https://kbr.dev/noemesis/#unit-accuracy-affine-family-exclusion"
       ]
     },
     {
@@ -533,7 +533,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#disjoint-sums-quadratic-vanishing-ideal"
+        "https://kbr.dev/noemesis/#disjoint-sums-quadratic-vanishing-ideal"
       ]
     },
     {
@@ -546,7 +546,7 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#prescribed-row-nondegenerate-pairing"
+        "https://kbr.dev/noemesis/#prescribed-row-nondegenerate-pairing"
       ]
     },
     {
@@ -559,8 +559,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#fresh-block-specialization-bound",
-        "https://kbr.is-a.dev/math-research/#fresh-block-gain-criterion"
+        "https://kbr.dev/noemesis/#fresh-block-specialization-bound",
+        "https://kbr.dev/noemesis/#fresh-block-gain-criterion"
       ]
     },
     {
@@ -573,8 +573,8 @@
       ],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#rank-two-same-degree-conservativity",
-        "https://kbr.is-a.dev/math-research/#rank-two-conservativity-controls"
+        "https://kbr.dev/noemesis/#rank-two-same-degree-conservativity",
+        "https://kbr.dev/noemesis/#rank-two-conservativity-controls"
       ]
     },
     {
@@ -585,7 +585,7 @@
       "proposed_edge_ids": [],
       "existing_related_edges": [],
       "source_targets": [
-        "https://kbr.is-a.dev/math-research/#switched-parent-old-image"
+        "https://kbr.dev/noemesis/#switched-parent-old-image"
       ]
     }
   ],

@@ -217,42 +217,42 @@
   {
     "original_path": "logs/bmd-f1-per-order-lean-d0cbe96616.output.txt",
     "archived_path": "outputs/bmd-f1-per-order-lean-d0cbe96616.output.txt",
-    "sha256": "b03eaf6600245a751a8d3f337840f329a528c5184546e854e921eaf1052cc866"
+    "sha256": "98c024a27fc70a68f1ed630c520528ad416d5d1f07fb6123423ee747a377a28b"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-508df5bd3f.output.txt",
     "canonical_path": "results/bmd-f1-per-order-lean/lean-verification-expansion.txt",
-    "sha256": "3de46363044a4317baa7ac082c38d6689fcbea122bd6b7c9cf9461b3660d0242"
+    "sha256": "f819bbfc68148613bec400ac898f2f79dd90a874c6314b3a5c517b3f0e8f9676"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-e044e4452a.output.txt",
     "archived_path": "outputs/bmd-f1-per-order-lean-e044e4452a.output.txt",
-    "sha256": "1b2a7b924787943d2c76680fc912dd3cab8ba2c3dd0b1a55ae33f9df92f0c649"
+    "sha256": "a1216d4c6c3bb7c9e7c58ac42da2532457dd647a847c54d866ed8a46d5210ca7"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-7e8dfa8c43.output.txt",
     "archived_path": "outputs/bmd-f1-per-order-lean-7e8dfa8c43.output.txt",
-    "sha256": "6e4e56f0bc0481d1a9fc1edda5c4f309f4093ed9503ce65e1c6e5f2cf5b91f68"
+    "sha256": "4d3ebfec3e3d1e6ebda4253c9219842780f3726842a73286142148d20c803914"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-045cae1a15.output.txt",
     "archived_path": "outputs/bmd-f1-per-order-lean-045cae1a15.output.txt",
-    "sha256": "6581c8ca7a7cb7f2915639a7bc71d6bf6d6a57f7fbec7d6bd133632165455746"
+    "sha256": "ca12635f0f9d33913fcb1e2099eb8d935eb4a42a8b9e7e0d480c45a17fe9e02f"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-fb4b71adbd.output.txt",
     "canonical_path": "results/bmd-f1-per-order-lean/lean-verification-subspace-reduction.txt",
-    "sha256": "9fa242199daa75fceb6b839e91074794e6e9c22e0f721264f17ad58f72c49a0f"
+    "sha256": "d5f5c68441bc2d3f37edff3875c83b11bbbdb0f24777657e233971aad38fdb01"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-70329d9f8e.output.txt",
     "canonical_path": "results/bmd-f1-per-order-lean/lean-verification-lower-bound.txt",
-    "sha256": "6c1fc391af136b0144237996481b7a77e04bbdb934c5273b6c0d87289127c633"
+    "sha256": "01728b5ffa7074564de02eb6122c47e8122934f4677c3490cb08998dc13b51ba"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-cb74362f90.output.txt",
     "archived_path": "outputs/bmd-f1-per-order-lean-cb74362f90.output.txt",
-    "sha256": "8b0470664a400f994f383cb6df5a030e4ff2172eb2ec5d7ba8390e374b789d52"
+    "sha256": "fe867707d36ad5b10c936ad11d7f4d0fbaaa31addc2a2b88f3602f2757cd9d5d"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-47b876c741.output.txt",
@@ -267,27 +267,27 @@
   {
     "original_path": "logs/bmd-f1-per-order-lean-ad81d2d727.output.txt",
     "canonical_path": "results/bmd-f1-per-order-lean/lean-verification-upper-bound.txt",
-    "sha256": "5f7397bb1e1ae1dfc95c0a783b5b9fa8250cde6d54d413451cbac8639a97b8bf"
+    "sha256": "c8694b9cd315f7ffea48578aca885d03a1d382a244261b93cfec089f7a802a13"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-14a81ca290.output.txt",
     "canonical_path": "results/bmd-f1-per-order-lean/lean-verification-per-order-value.txt",
-    "sha256": "c0035f75d4be4bff2323c85fbf4b1258a633182d94177d48a3e8dec527334e2e"
+    "sha256": "a950233eee76afc0e6db8e055315befd04635b00a096e5f3598cd54d9080a444"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-5875cb0596.output.txt",
     "canonical_path": "results/bmd-f1-per-order-lean/lean-verification-forms.txt",
-    "sha256": "800628fb23a2d0e084ee707ea4f1942db247daa6a91a38103b40b55a3e2d99a3"
+    "sha256": "668676a38a074efcf5058f8256013d222b64d8de8a624ffd8aa06dae50cd377d"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-7f8e5d5af8.output.txt",
     "canonical_path": "results/bmd-f1-per-order-lean/lean-verification-legendre.txt",
-    "sha256": "4162b543da23f9f67ba35b0fe0018b360638ce02d2477864ab1eb9ccbfae6c7d"
+    "sha256": "72b90e83c723407449edea7b4e4bdba93a70bed89a9777d9aa6055bcc2a3392e"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-729747b6ea.output.txt",
     "canonical_path": "results/bmd-f1-per-order-lean/lean-verification-ycoefficient.txt",
-    "sha256": "391f4c05fde8b4270bee1262bf599536bbd9a8e4470d1fa2185e9ede83206c0b"
+    "sha256": "5af66cd9d60533af090d280c2ea8bcb56472e597ee26ea6119b1b8002e260b81"
   },
   {
     "original_path": "logs/bmd-f1-per-order-lean-60daf83075.output.txt",

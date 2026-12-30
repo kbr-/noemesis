@@ -11,7 +11,7 @@
         "id": "prop:initial-kernel-intersection-gap",
         "summary": "For every r>=2, complete binary accuracy-one affine blocks on (A_i,B_i), where A1=x1,B1=x2 and Ai=x1+x_(2i-1),Bi=x2+x_(2i), have fixed row(1,1) companion errors AiBi. Over the Boolean-only base through D>=2r+3, their individual squarefree leading-kernel ideals in one graded-lex order all equal(t1,t2), while the actual intersection kernel has degree polynomial(2z+z²)^r and first degree r. Thus forming leading ideals does not commute with kernel intersection. A simultaneous affine coordinate change restores the cover model; known degree-one coefficient maps kill every companion with weight1.",
         "assessment": "Working all-parameter source-shaped control, with exact ordinary-degree ledger and polynomial-map repair. Refutes naive composition of separately simplified leading ideals at a fixed prefix choice; not a hard-base lower bound or an obstruction to all coordinate systems/allowed maps.",
-        "record": "[Initial kernel intersections](https://kbr.is-a.dev/math-research/#entry-2026-10-10-initial-kernel-intersections)",
+        "record": "[Initial kernel intersections](https://kbr.dev/noemesis/#entry-2026-10-10-initial-kernel-intersections)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -86,7 +86,7 @@
         "id": "lem:relative-kernel-complex",
         "summary": "For Boolean degree-D pseudoideal J over any field, surviving degree-b weight, errors of degree<=e and 1<=R<=n with b+e+R<=D, the actual weight and error kernels through R give nested ordinary squarefree leading ideals and complexes Delta1 subset Delta0. Relative faces through k<=R count the useful annihilator quotient exactly. Every minimal relative face has size<=R and lifts to an actual surviving annihilator of that degree. Complement reverses it to a relative Alexander-dual face; its induced simplex/boundary pair has one augmented relative class in degree size-1.",
         "assessment": "Faithful relative standard-family representation, credited to the existing intrinsic-shadow kernel construction. Formal completion beyond R is not old pseudoideal multiplication. The lift is membership in J, not automatically ordinary NS cofactors. Global relative homology and linear resolution alone do not yield the missing relative generator degree.",
-        "record": "[Relative kernel complex](https://kbr.is-a.dev/math-research/#entry-2026-10-10-relative-kernel-complex)",
+        "record": "[Relative kernel complex](https://kbr.dev/noemesis/#entry-2026-10-10-relative-kernel-complex)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
@@ -160,13 +160,13 @@
         "id": "lem:conjunction-cover-filtration",
         "summary": "Boolean conjunction kernels have a degree-compatible hitting-monomial basis and a hitting-set generating polynomial.",
         "assessment": "Elementary Boolean cover-ideal description over any field; it does not imply survival modulo old equations.",
-        "record": "[Dimension-valued polymer bounds](https://kbr.is-a.dev/math-research/#entry-2026-10-07-relative-dimension-polymer)",
+        "record": "[Dimension-valued polymer bounds](https://kbr.dev/noemesis/#entry-2026-10-07-relative-dimension-polymer)",
         "mathematical_status": "working_proof",
         "formalization": {
           "status": "not_started",
           "scope": "Informal proof or computation; no Lean verification.",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-relative-dimension-polymer"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-relative-dimension-polymer"
           ],
           "artifacts": []
         },
@@ -181,7 +181,7 @@
           "novelty": "not_claimed",
           "publication_status": "not_applicable",
           "references": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-relative-dimension-polymer"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-relative-dimension-polymer"
           ],
           "next_action": "Test how old equations affect survival and conditional dimensions."
         }
@@ -191,7 +191,7 @@
           "state": "reviewed",
           "note": "Status checked against the entry and its verification gate.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-relative-dimension-polymer"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-relative-dimension-polymer"
           ],
           "next_action": null
         },
@@ -199,7 +199,7 @@
           "state": "reviewed",
           "note": "No Lean artifact.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-relative-dimension-polymer"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-relative-dimension-polymer"
           ],
           "next_action": null
         },
@@ -207,7 +207,7 @@
           "state": "reviewed",
           "note": "Topics checked against the entry.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-relative-dimension-polymer"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-relative-dimension-polymer"
           ],
           "next_action": null
         },
@@ -215,7 +215,7 @@
           "state": "reviewed",
           "note": "Significance assessed at this checkpoint.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-relative-dimension-polymer"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-relative-dimension-polymer"
           ],
           "next_action": null
         },
@@ -223,7 +223,7 @@
           "state": "reviewed",
           "note": "New claim; relationships recorded. Conditional tilted contraction: new relationship with prop:conditioned-growth-gap. Branch compression cost: new relationship with lem:monomial-compression-cost. Coefficient-grid locality: new relationship with cor:parameter-grid-dependence. Initial kernel intersections: new relationship with prop:initial-kernel-intersection-gap.",
           "targets": [
-            "https://kbr.is-a.dev/math-research/#entry-2026-10-07-relative-dimension-polymer"
+            "https://kbr.dev/noemesis/#entry-2026-10-07-relative-dimension-polymer"
           ],
           "next_action": null
         }

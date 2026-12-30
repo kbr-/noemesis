@@ -1,5 +1,5 @@
 {
-  "source": {"record": "[Masked Pfaffian contraction](https://kbr.is-a.dev/math-research/#entry-2026-10-15-masked-pfaffian)", "label": "Masked Pfaffian contraction", "targets": ["../notebook.html#entry-2026-10-15-masked-pfaffian"]},
+  "source": {"record": "[Masked Pfaffian contraction](https://kbr.dev/noemesis/#entry-2026-10-15-masked-pfaffian)", "label": "Masked Pfaffian contraction", "targets": ["../notebook.html#entry-2026-10-15-masked-pfaffian"]},
   "date": "2026-10-15",
   "reviewer": "Codex and sole fresh-context GPT-6.1-Sol medium reviewer",
   "topics": ["degree-accounting", "frege-simulation", "affine-linear-algebra"],

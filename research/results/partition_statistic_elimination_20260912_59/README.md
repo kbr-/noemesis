@@ -1,6 +1,6 @@
 # Partition-statistic elimination: analytic evidence
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-partition-statistic-elimination)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-partition-statistic-elimination)
 contains the full theorem, projection, degree ledger, recognition criterion,
 and binary-label control. No new numerical run was performed for this cycle.
 
@@ -8,13 +8,13 @@ and binary-label control. No new numerical run was performed for this cycle.
 
 - A genuine matching removes every pigeon outside a largest partition class,
   leaving exactly s pigeons and s-1 holes when that class has size s.
-- The existing [occupancy-freezing projection](https://kbr-.github.io/math-research/#column-freezing-map)
+- The existing [occupancy-freezing projection](https://kbr-.github.io/noemesis/#column-freezing-map)
   maps this board to N=floor((s-1)/K)-1 holes for K=-1 modulo p. Its complete
   original-degree base certificates are unchanged.
-- The [constant-collapse argument](https://kbr-.github.io/math-research/#column-statistic-elimination)
+- The [constant-collapse argument](https://kbr-.github.io/noemesis/#column-statistic-elimination)
   removes the selected package level by level. Every class-column statistic is
   already constant; inputs may use only earlier coefficients of this package.
-- The [design pullback](https://kbr-.github.io/math-research/#column-freezing-joint-design)
+- The [design pullback](https://kbr-.github.io/noemesis/#column-freezing-joint-design)
   and the audited residual PC lower bound give the degree consequence.
 - Proper-normal-form orbit sums give the class-statistic recognition criterion.
   The existing input-replacement theorem supplies the required degree-safe pass.

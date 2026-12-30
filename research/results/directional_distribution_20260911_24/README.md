@@ -1,7 +1,7 @@
 # Distribution refinement and source support audit
 
 Recorded 11 September 2026. The full statements, proofs, and qualifications are
-in [the notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-11-distribution-refinement).
+in [the notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-11-distribution-refinement).
 This refines the existing DIST-H identity; it does not claim a new identity.
 
 ## Reproduce

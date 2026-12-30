@@ -13,23 +13,23 @@
     },
     {
       "path": "research/results/binary_block_inverse_20261015/claim-report.json",
-      "bytes": 6134,
-      "sha256": "002f3c337ecb037b8eb7b332be08b230eeb006ca1a77dae10209b4453d32e38f"
+      "bytes": 6129,
+      "sha256": "1ee1e4d2086848058cf5dcc096e7f0959b21658181c856faefcfb9a58eac5210"
     },
     {
       "path": "research/results/binary_block_inverse_20261015/claim-request.json",
-      "bytes": 21712,
-      "sha256": "ebe577284921264c51a6c3e0098926da832fbe687baef2ae21fae69c928736b6"
+      "bytes": 21672,
+      "sha256": "fd20f088bb312adb21e82fa7b8f166248e549f54a8ed8891534a431efb05daea"
     },
     {
       "path": "research/results/binary_block_inverse_20261015/claim-spec.json",
-      "bytes": 3557,
-      "sha256": "712ac53d9dac774f0e27e5065caf2784b559f252e2c9508132c14b3797bae3f6"
+      "bytes": 3547,
+      "sha256": "cb36733de7fe27442dfe2e88b5c4ab092920068473b905db620de9271bf6675f"
     },
     {
       "path": "research/results/binary_block_inverse_20261015/dependency-chart.html",
-      "bytes": 1776,
-      "sha256": "f9209ca94e839fe64fc32ed93f0f13008ca0f0c600a21d0d434cc7c5b76aa0c7"
+      "bytes": 1766,
+      "sha256": "6af7f5aca913cbf9770a505fa7909e8e5c02814867a0b535c46783fe93bbf8d0"
     },
     {
       "path": "research/results/binary_block_inverse_20261015/dependency-dividend.html",

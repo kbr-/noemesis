@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/binary_cover_actions_20261009/claim-spec.json",
-      "bytes": 2766,
-      "sha256": "5560a93059b5d9c5208aa2a97898a753d337ee69c40634e2f04dd0479e9857cd"
+      "bytes": 2756,
+      "sha256": "610c176b0d4ac3bc3ff8db69aa025cf4f60ab251a285c7f5c3f6452fb5906229"
     },
     {
       "path": "research/results/binary_cover_actions_20261009/entry.html",

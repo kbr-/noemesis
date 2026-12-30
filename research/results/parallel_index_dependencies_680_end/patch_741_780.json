@@ -10,38 +10,38 @@
       "id": "lem:adaptive-heavy-query-rule",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-rows",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#adaptive-heavy-query-rule"
+        "https://kbr.dev/noemesis/#two-role-rows",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#adaptive-heavy-query-rule"
       ],
       "note": "Original adaptive rule is explicitly refuted; correction-region links to affected theorems are not backward proof dependencies.",
       "next_action": null,
-      "source_fields_sha256": "7eeceaed9b3fa4239a3334d09493a2c4f7cd04d5a3037e451f3bafb724399e10"
+      "source_fields_sha256": "3e04b9c3399f2a287bc80d87deba0ca11713e48a78e731003dfa73fc9e9119b0"
     },
     {
       "position": 742,
       "id": "lem:matched-first-preference",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#matched-first-preference"
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#matched-first-preference"
       ],
       "note": "Matched-first selection is elementary; count statements are inventoried under the corrected hole-only and both-endpoints conventions.",
       "next_action": null,
-      "source_fields_sha256": "34c6e3f48886c36eacdfef150205a234b07aa4e2135f5feebafecd24cb23daf4"
+      "source_fields_sha256": "284837c465f8822ea9cfc126f46ca35e54d745d6faa0684a174d3bc2b8d11293"
     },
     {
       "position": 743,
       "id": "obs:window-height-budget",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#window-height-budget"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#window-height-budget"
       ],
       "note": "The weight-degree budget survives, but the blanket height/composition assertion is corrected; exact repaired scope must be separated.",
       "next_action": "Resolve the corrected composition/height scope against the later current-term repair, without promoting the original unconditional claim.",
@@ -52,58 +52,58 @@
       "id": "lem:alive-unmatched-comparison",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#alive-unmatched-comparison"
+        "https://kbr.dev/noemesis/#alive-unmatched-comparison"
       ],
       "note": "The proof explicitly invokes the same uniform-bijection negative-association inference in its large-mass bound; source applicability is disputed.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "f050858c2045d829705814599348f239bb233b2feab6d68593d9d2e4681d6f08"
+      "source_fields_sha256": "ad539dce04934e2a04d1bedaf9cd5310449e207e05499b2467826caaf99f95c7"
     },
     {
       "position": 745,
       "id": "lem:tail-comparison",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#tail-comparison"
+        "https://kbr.dev/noemesis/#tail-comparison"
       ],
       "note": "Direct light-tail counting is recorded without a named claim prerequisite; verify the conditional exposure hypotheses if using it outside this role-separated scope.",
       "next_action": null,
-      "source_fields_sha256": "1d868a8404e65888a8044de005978e1e7f97d7e13c3fb91feca53c16492a78a5"
+      "source_fields_sha256": "1dcd7522b2678dda6434adf0b4d1be6a17efb3355adc3625306fc03f2ccebd2a"
     },
     {
       "position": 746,
       "id": "cor:eligibility-expectation",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#eligibility-corollary"
+        "https://kbr.dev/noemesis/#eligibility-corollary"
       ],
       "note": "Expectation comparison uses the two preceding probability estimates and does not establish a high-probability correlated bound.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "e0bde46b8d2bae61684bbcb38714c20841f501a31a9415e407bd1314589a9d9c"
+      "source_fields_sha256": "45bd6eaedb522e318ef7fca10bcb899fbfb94dc43a151ddd21d40c2d9d2d25d7"
     },
     {
       "position": 747,
       "id": "thm:single-row-full-class-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#single-row-full-theorem",
-        "https://kbr.is-a.dev/math-research/#single-row-full-limits"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#single-row-full-theorem",
+        "https://kbr.dev/noemesis/#single-row-full-limits"
       ],
       "note": "Recorded proof uses negative association across distinct tail rows and a rank count; tree corrections are separate from the imported probability premise.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "6e2eb535b10e58698795712911a237077716989101c1a0f9fe573acd0226bdc3"
+      "source_fields_sha256": "f85c4fb56ce465e732bceeb15353a0cc2a345a517b8553954548b205acdf0ab0"
     },
     {
       "position": 748,
       "id": "thm:bounded-loading-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#bounded-loading-theorem"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#bounded-loading-theorem"
       ],
       "note": "Loading argument invokes row-event negative association; the corrected tree/rank scope does not resolve the imported probability hypothesis.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
@@ -114,7 +114,7 @@
       "id": "lem:out-loading-satisfaction",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#out-loading-lemma"
+        "https://kbr.dev/noemesis/#out-loading-lemma"
       ],
       "note": "Product over row-specific satisfaction events is explicitly justified by negative association; its applicability needs the source audit.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
@@ -125,10 +125,10 @@
       "id": "obs:full-class-holes-are-labels",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#label-set-observation"
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#label-set-observation"
       ],
       "note": "Distinct-trigger-hole and rank argument survives only under corrected tree and rank constants; later transfer links are applications.",
       "next_action": null,
@@ -139,12 +139,12 @@
       "id": "thm:single-row-full-class-window",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-18-srf-review",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#srf-theorem",
-        "https://kbr.is-a.dev/math-research/#srf-scope"
+        "https://kbr.dev/noemesis/#entry-2026-09-18-srf-review",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#srf-theorem",
+        "https://kbr.dev/noemesis/#srf-scope"
       ],
       "note": "Full-class proof uses loading/negative-association exclusions; preserving corrected constants does not discharge this newly identified source concern.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
@@ -155,342 +155,342 @@
       "id": "ex:mixed-tree-round-trip",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-tool",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-tool",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool",
-        "https://kbr.is-a.dev/math-research/#mixed-tool-results"
+        "https://kbr.dev/noemesis/#hole-only-tool",
+        "https://kbr.dev/noemesis/#both-endpoints-tool",
+        "https://kbr.dev/noemesis/#complete-term-tool",
+        "https://kbr.dev/noemesis/#mixed-tool-results"
       ],
       "note": "Finite decoder runs are applications to named rules; later variants and failures retain their finite scope.",
       "next_action": null,
-      "source_fields_sha256": "0090e3a105d91f854eaa64ae0b554108156311242ddeab68a75c8b12f4e3a010"
+      "source_fields_sha256": "bee315fdf00ab9c92c42a119463a1cac50e1fb8c5bc41e7712cb108615c6bc4d"
     },
     {
       "position": 753,
       "id": "ex:adaptive-rule-pigeon-counterexample",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-tool"
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#hole-only-tool"
       ],
       "note": "Explicit repeated-trigger-hole counterexample corrects the adaptive rule; downstream consequences do not become prerequisites.",
       "next_action": null,
-      "source_fields_sha256": "6458881d6bd133c3a24640983fd6a53735b893f31b116e5853d9214d9e1a6acb"
+      "source_fields_sha256": "d5894c333260ba0c71d33d7db35ed376dfb723bf3780b8dba86bb5de41b34e3b"
     },
     {
       "position": 754,
       "id": "lem:hole-only-rule",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule"
+        "https://kbr.dev/noemesis/#hole-only-sparse-failure",
+        "https://kbr.dev/noemesis/#hole-only-rule"
       ],
       "note": "Hole-only proof uses the actual hole-query branch identities and local counting; later sparse failure limits its application.",
       "next_action": null,
-      "source_fields_sha256": "42e1eaff32a43e1ad4646309bf9214a304e337bf6f9e984fe4f20e746de742a6"
+      "source_fields_sha256": "aa4633aa1a858e3cffa28a0dc89d35d856c94f8802b9403bcf8ef96d409932fb"
     },
     {
       "position": 755,
       "id": "lem:light-row-matching-satisfaction",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matching-lemma"
+        "https://kbr.dev/noemesis/#matching-lemma"
       ],
       "note": "Matching satisfaction applies a product bound to events involving disjoint rows and columns; the blanket permutation-NA justification needs audit.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "881520cbadbf259f2a2a7b28cede769994c75087cf37a1effee876fe2bc16202"
+      "source_fields_sha256": "6e70ca316e5054f3a0f92e3a7003e9091547530741bf8b0c1f199ae179409809"
     },
     {
       "position": 756,
       "id": "thm:bipartite-full-column-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#bipartite-theorem",
-        "https://kbr.is-a.dev/math-research/#bipartite-scope"
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#bipartite-theorem",
+        "https://kbr.dev/noemesis/#bipartite-scope"
       ],
       "note": "Full-column proof uses matching satisfaction and other product bounds, plus corrected rank constants and tree rule.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "c2fd8c135c7688fc9c74978f486ce254f91ea2a3724c8ad3e3a7c120d1ff9821"
+      "source_fields_sha256": "62111a59d658d1c781f94936778e75e3133b27a4a6f5fe04fb9291ea967496b7"
     },
     {
       "position": 757,
       "id": "ex:hole-only-sparse-failure",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-tool"
+        "https://kbr.dev/noemesis/#hole-only-sparse-failure",
+        "https://kbr.dev/noemesis/#both-endpoints-tool"
       ],
       "note": "Explicit one-row/all-label reader shows the hole-only tree can have N queries; it does not refute the distinct-hole lemma.",
       "next_action": null,
-      "source_fields_sha256": "f253d1ece6e1b7cfc9e8c8e76af9af2d788c65b8de5a6a9c84fe8edba80be74f"
+      "source_fields_sha256": "30a6f1b29d9180e595f6359e3ae3d36509a4e80af6d8d53ed1b8d0002f7d5c83"
     },
     {
       "position": 758,
       "id": "lem:both-endpoints-rule",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule"
+        "https://kbr.dev/noemesis/#both-endpoints-rule"
       ],
       "note": "Both endpoints are removed at every round, proving matching triggers locally; probability-bound transfer is application of earlier estimates.",
       "next_action": null,
-      "source_fields_sha256": "ea27b0c59e24fd6884729b20a36448aee16b603d8e2f738fdfd0d30e347db3a9"
+      "source_fields_sha256": "dd206b146df2282028e6c92a1a9692744f05e08d34127daad0a3b9f8bb2307d7"
     },
     {
       "position": 759,
       "id": "lem:two-tier-matching-satisfaction",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-tier-lemma"
+        "https://kbr.dev/noemesis/#two-tier-lemma"
       ],
       "note": "Dense-class matching satisfaction invokes the same disputed permutation-product mechanism and requires a separate valid bound.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "7197a4632e55b620d5e30442759d9915d462531febfacfc5ca6e37326a562fbe"
+      "source_fields_sha256": "5e08d949a0e99c6667416922cbcf37c0a4212d711ead1b42f8db5339ad22c29e"
     },
     {
       "position": 760,
       "id": "thm:two-tier-column-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-        "https://kbr.is-a.dev/math-research/#two-tier-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#two-tier-theorem",
+        "https://kbr.dev/noemesis/#two-tier-scope"
       ],
       "note": "Two-tier proof combines sparse matching with dense satisfaction and corrected rank steps; probability premises remain to audit.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "ae2625db04150dc02dffef60086239649eebb2b654bcdc010777ff30381c327e"
+      "source_fields_sha256": "62f53258ed78071df3a6e751e54a13c7b73a80630ba5f517ad1af6ed20e23e9a"
     },
     {
       "position": 761,
       "id": "lem:activated-sparse-matching-tail",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#activated-union-lemma",
-        "https://kbr.is-a.dev/math-research/#activated-sparse-lemma"
+        "https://kbr.dev/noemesis/#activated-union-lemma",
+        "https://kbr.dev/noemesis/#activated-sparse-lemma"
       ],
       "note": "Product-measure comparison assumes negative association of distinct row events, unlike the later conditional uniform-subset proof.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "ce7035fde02577e08a7f4de1b22768e0da1498f7069f0ca1de46baa1728d252b"
+      "source_fields_sha256": "b4adc6ee5d5c624aed1cc8e687c2d57dbc68e01b1be2c683860501fab89fdadc"
     },
     {
       "position": 762,
       "id": "thm:activation-bounded-column-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#activation-bounded-theorem"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#activation-bounded-theorem"
       ],
       "note": "Activation-bounded extension explicitly composes the two-tier proof with the activated tail estimate; both relevant premise scopes must be audited.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "22644e185ba0feec86596e874c4cf0c16ba90da6482f12017cc1cfe35ee9153a"
+      "source_fields_sha256": "39629e3cc67c05760a7b09c585e09677053c789b967d0bc32c5bb3f777a9deb6"
     },
     {
       "position": 763,
       "id": "lem:two-stage-exposure-reduction",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-stage-reduction"
+        "https://kbr.dev/noemesis/#two-stage-reduction"
       ],
       "note": "The two-stage weighted matching reduction explicitly multiplies row-specific events via negative association; exact conditional permutation scope is unresolved.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "2f2de5d8944a0b3751bcfbe82d03ac04ec464e85518e77117ca83a90a362ecfd"
+      "source_fields_sha256": "47b37be3cbd912f510731476e503a8d7a7dcd68c1596a986bee427c1d0287d24"
     },
     {
       "position": 764,
       "id": "conj:general-column-claim",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#general-column-claim",
-        "https://kbr.is-a.dev/math-research/#column-falsification"
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#general-column-claim",
+        "https://kbr.dev/noemesis/#column-falsification"
       ],
       "note": "Unproved conjecture with recorded partial cases; those cases are citations only, and their own proof audits do not prove or refute the conjecture.",
       "next_action": null,
-      "source_fields_sha256": "5c7d834c592e0b0883c6d9bc8c59992a08297b62d5e56cd949a48aed539e1e54"
+      "source_fields_sha256": "f262db30c1ee64ecea7763d017e06c1053c9f88a8ac65b1b2ca97f2b65ac5995"
     },
     {
       "position": 765,
       "id": "lem:activated-union-degree-tail",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#activated-union-lemma"
+        "https://kbr.dev/noemesis/#activated-union-lemma"
       ],
       "note": "Conditional on the flat and light exposure, residual pinned rows are a uniform subset; the elementary symmetric matching count is distinct from arbitrary permutation-entry NA.",
       "next_action": null,
-      "source_fields_sha256": "7831933467a2fc068b34a3c0f66c68093fb90dc3ca0c9f989906992956613ee2"
+      "source_fields_sha256": "cb1b33544785d913ec24d0bae87b087aa49844629caff96eb7ef206ff07eb1c6"
     },
     {
       "position": 766,
       "id": "thm:row-spread-column-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope"
       ],
       "note": "The many-label branch asserts NA and Chernoff for distinct-column occupant events; the source-scope concern applies directly.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "9ff7d84f8a5e83b6cb8f6983c0c8d9b7c28b38ca15cc7bd1743931f4e2243c35"
+      "source_fields_sha256": "f5c25c48915b7d742f8fc8c8e94b61510f1053937406848c47c521ed00002b50"
     },
     {
       "position": 767,
       "id": "thm:pattern-bounded-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#host-setting",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-scope"
+        "https://kbr.dev/noemesis/#multirow-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#host-setting",
+        "https://kbr.dev/noemesis/#pattern-bounded-scope"
       ],
       "note": "Heavy-host and large-union steps multiply avoidance probabilities across columns; the subset sampling steps must be distinguished from that questionable inference.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "48bea7787d8372810a1e023300d0fe86663065bea6552ba6e8431b71c63befc4"
+      "source_fields_sha256": "12f31e817d6e28a01dc661627768d37f22dbd98f073a5202a0d186008fb7d319"
     },
     {
       "position": 768,
       "id": "cor:rank-step-correction",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction"
+        "https://kbr.dev/noemesis/#rank-step-correction"
       ],
       "note": "Elementary rank exponent correction retains narrower theorems with larger constants; unaffected theorems in the same paragraph are not correction targets.",
       "next_action": null,
-      "source_fields_sha256": "a9717b4ed06ac8e96fb0cd604fbb4053793a995cfee7ea3155b0fe8c22a57980"
+      "source_fields_sha256": "d5392ca1cf58b9abfddb009d91a195b6aefbda7db47f5eee1289ae30b106dc37"
     },
     {
       "position": 769,
       "id": "thm:multirow-mass-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-host-setting",
-        "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#multirow-scope"
+        "https://kbr.dev/noemesis/#multirow-host-setting",
+        "https://kbr.dev/noemesis/#multirow-mass-theorem",
+        "https://kbr.dev/noemesis/#multirow-scope"
       ],
       "note": "H1/H4 use permutation-column avoidance and light-bijection satisfaction; H2 uses the separate valid uniform-subset matching count.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "4802b5a70969007f34249d6ce53af5bb204a658b8d9240a80cca205539cea7ca"
+      "source_fields_sha256": "8c7d0e7d51a9af4175c6964bbbeeb14e90334709189024db534aa0df3245b853"
     },
     {
       "position": 770,
       "id": "cor:multirow-size-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-size-corollary"
+        "https://kbr.dev/noemesis/#multirow-size-corollary"
       ],
       "note": "The size arithmetic is a direct consequence of the mass theorem; its required imported probability premises still need audit.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "33ba4bd9af539a7ec7ffe9b03df5d00797034892125e0fd2d0706b71d8f2cc42"
+      "source_fields_sha256": "d95537f57edf1ccb1c62c6b73040824292db8a6547b1d83d1b5b09128914fe0e"
     },
     {
       "position": 771,
       "id": "thm:few-light-rows-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#few-rows-setting",
-        "https://kbr.is-a.dev/math-research/#few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#few-rows-scope"
+        "https://kbr.dev/noemesis/#few-rows-setting",
+        "https://kbr.dev/noemesis/#few-rows-theorem",
+        "https://kbr.dev/noemesis/#few-rows-scope"
       ],
       "note": "K1 explicitly uses NA of decreasing distinct-column occupant events; K2 is a separate rank/matching count.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "547f5051720547ba1aec02bb96a862213f4d0838a0d25162aa5bd7d9cd37c77d"
+      "source_fields_sha256": "fc6f56784ddf9e65a7d7878f6c4b2f2f74b2e6800f4a228c6c38ed4993642856"
     },
     {
       "position": 772,
       "id": "thm:crowded-rows-exposed-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-setting",
-        "https://kbr.is-a.dev/math-research/#crowded-theorem",
-        "https://kbr.is-a.dev/math-research/#crowded-scope"
+        "https://kbr.dev/noemesis/#crowded-setting",
+        "https://kbr.dev/noemesis/#crowded-theorem",
+        "https://kbr.dev/noemesis/#crowded-scope"
       ],
       "note": "Exposed uniform-subset concentration is not itself challenged; inherited reduced-reader product steps still require the source audit.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "f55fdebfde99beb6d5e99314cdd3fb231fcf341a85f67dd5fecdf1d02e4b4f2f"
+      "source_fields_sha256": "74fbd45250d2946311a01f39e996c54b9b4aab0651b75bbd5786f720a61792d1"
     },
     {
       "position": 773,
       "id": "cor:crowded-size-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-size-corollary"
+        "https://kbr.dev/noemesis/#crowded-size-corollary"
       ],
       "note": "Size consequence inherits the combined theorem; no independent probability argument repairs its questioned premises.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "25adde6ba121b9cb8089e42594ff913bf35d114bed2cb7bc8ed26da44f72d297"
+      "source_fields_sha256": "53c100186fd1e39296a289e84baa705cd7fbb96c6e736b69f34ee0cd47354468"
     },
     {
       "position": 774,
       "id": "lem:complete-term-rule",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#complete-term-rule"
+        "https://kbr.dev/noemesis/#complete-term-rule"
       ],
       "note": "Local tree-order/matching facts are self-contained, while transfer clauses inherit the exact probability proofs of the named theorems.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "0d6ff9c7df22e9a3ccc91516aec5df9f885916f902c92eb8b7c8521cb7291b4b"
+      "source_fields_sha256": "81e7a5f369d1f844ed0020220efc3f7f0ab2a9605063a563c033d6a07e120812"
     },
     {
       "position": 775,
       "id": "lem:two-role-decoder",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-decoder",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool"
+        "https://kbr.dev/noemesis/#two-role-decoder",
+        "https://kbr.dev/noemesis/#complete-term-tool"
       ],
       "note": "Injective coding and hypergeometric richness are the two-role proof mechanisms; no permutation-column product is used in the decoder identity itself.",
       "next_action": null,
-      "source_fields_sha256": "2fdafd544b794a801442f5e3e58bc9cd80c2fc9e64296e7c26797e36cf8d5714"
+      "source_fields_sha256": "715baec751110b21f92f94858effa5642801908a258a31e0cc3b35915f59ab37"
     },
     {
       "position": 776,
       "id": "thm:two-role-few-rows-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#complete-term-scope"
+        "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
+        "https://kbr.dev/noemesis/#complete-term-scope"
       ],
       "note": "Exposure transfer and decoder preserve their explicit hypotheses; the inherited few-row probability argument needs the source audit.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "94e9abf073f2a938eaafd48ce739c39e02004a5e54a660627d85de4655320ecb"
+      "source_fields_sha256": "b418a88eb7fb140754c8f3fc60c957eaef685cf4c6cf82369cc8acf17e74d55b"
     },
     {
       "position": 777,
       "id": "thm:two-role-exposed-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-setting",
-        "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
-        "https://kbr.is-a.dev/math-research/#two-role-many-scope"
+        "https://kbr.dev/noemesis/#two-role-many-setting",
+        "https://kbr.dev/noemesis/#two-role-many-theorem",
+        "https://kbr.dev/noemesis/#two-role-many-scope"
       ],
       "note": "Reduced-reader product steps inherit the same permutation-event issue in H1/H4; decoder structure is separate.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "15250e593ae0263125ca848dc46e4316a87e10e8ed62a73762ea93d5e08ae76c"
+      "source_fields_sha256": "69fa90a7ca220f892a8fd9f234736a3bfc22b68a773ee7a2e3314c40916c55c9"
     },
     {
       "position": 778,
       "id": "cor:two-role-size-switching",
       "state": "pending",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-corollary"
+        "https://kbr.dev/noemesis/#two-role-many-corollary"
       ],
       "note": "Two size consequences use different source arguments, retained separately; the inherited probability scope remains pending.",
       "next_action": "Audit the precise permutation negative-association or inherited product-bound premise identified in the source; supply a valid replacement or record the scoped proof gap. Preserve independent tree/rank and uniform-subset arguments.",
-      "source_fields_sha256": "f783c2cb313d38d9e71c9771fc16218ca2d93edff75618d3ef451ac9bcd8be90"
+      "source_fields_sha256": "ab5fd4abf320e092287dafed0a4007072b34b994d3addba3ad7e9333f6101829"
     },
     {
       "position": 779,
       "id": "obs:composition-gap",
       "state": "reviewed",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "note": "Exact historical gap concerns compact versus slack probability spaces and undefined free-hole pins; it preserves round bounds and names later repair routes.",
       "next_action": null,
-      "source_fields_sha256": "d347784a487197f6cecee5ddaf3cc3283a54bb99d9fc22ab0f82eb74544f3f72"
+      "source_fields_sha256": "94a49c1364e6e2a5b76b2e99e0f0038099bb24d7a1ec019a782f6bb63862c72d"
     }
   ],
   "relationships": [
@@ -508,11 +508,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-rows",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#adaptive-heavy-query-rule"
+        "https://kbr.dev/noemesis/#two-role-rows",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#adaptive-heavy-query-rule"
       ],
       "review_status": "reviewed",
       "scope": "Original adaptive encoding was an attempted extension of the light decoder; no valid general consequence is retained from the refuted rule.",
@@ -537,11 +537,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-rows",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#adaptive-heavy-query-rule"
+        "https://kbr.dev/noemesis/#two-role-rows",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#adaptive-heavy-query-rule"
       ],
       "review_status": "reviewed",
       "scope": "Hole-query machinery motivates the attempted rule; unary switching is not a proof of the adaptive matching assertion.",
@@ -566,9 +566,9 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#matched-first-preference"
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#matched-first-preference"
       ],
       "review_status": "reviewed",
       "scope": "Adds matched-first preference to term selection; the original adaptive query-count assertion is separately refuted.",
@@ -593,9 +593,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#matched-first-preference"
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#matched-first-preference"
       ],
       "review_status": "reviewed",
       "scope": "The restored matching-number bound is for the both-endpoints tree, whose trigger pairs are disjoint.",
@@ -620,9 +620,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#matched-first-preference"
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#matched-first-preference"
       ],
       "review_status": "reviewed",
       "scope": "On the hole-only tree the appropriate bound is the hole count instead of matching number.",
@@ -647,10 +647,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#window-height-budget"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#window-height-budget"
       ],
       "review_status": "reviewed",
       "scope": "The surviving degree budget uses the compact-board weight ledger after a valid switching step.",
@@ -675,10 +675,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#window-height-budget"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#window-height-budget"
       ],
       "review_status": "reviewed",
       "scope": "The dimension/separation budget requires the recorded cube-volume window.",
@@ -703,10 +703,10 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#window-height-budget"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#window-height-budget"
       ],
       "review_status": "reviewed",
       "scope": "Hole-only replacement changes the query count but does not itself close composition.",
@@ -731,10 +731,10 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#window-height-budget"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#hole-only-rule",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#window-height-budget"
       ],
       "review_status": "reviewed",
       "scope": "Both-endpoints replacement changes heavy queries into twice the round count.",
@@ -759,7 +759,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#alive-unmatched-comparison"
+        "https://kbr.dev/noemesis/#alive-unmatched-comparison"
       ],
       "review_status": "reviewed",
       "scope": "The large-mass probability bound invokes the imported negative-association mechanism of dense satisfaction; that source premise is under audit.",
@@ -784,7 +784,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#eligibility-corollary"
+        "https://kbr.dev/noemesis/#eligibility-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Uses the alive-unmatched comparison conditionally after exposing the tail rows.",
@@ -809,7 +809,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#eligibility-corollary"
+        "https://kbr.dev/noemesis/#eligibility-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Uses the light-tail alive versus satisfied comparison for the expectation bound.",
@@ -834,7 +834,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#eligibility-corollary"
+        "https://kbr.dev/noemesis/#eligibility-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Only the disjoint-tail/pinned-row normalization is used; not the refuted adaptive matching count.",
@@ -859,11 +859,11 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#single-row-full-theorem",
-        "https://kbr.is-a.dev/math-research/#single-row-full-limits"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#single-row-full-theorem",
+        "https://kbr.dev/noemesis/#single-row-full-limits"
       ],
       "review_status": "reviewed",
       "scope": "Uses the independent-points refinement of the affine-rank bound, with the precise constants in the record.",
@@ -888,11 +888,11 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#single-row-full-theorem",
-        "https://kbr.is-a.dev/math-research/#single-row-full-limits"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#single-row-full-theorem",
+        "https://kbr.dev/noemesis/#single-row-full-limits"
       ],
       "review_status": "reviewed",
       "scope": "Matched-first selection identifies unmatched eligible classes under the corrected tree convention.",
@@ -917,11 +917,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#single-row-full-theorem",
-        "https://kbr.is-a.dev/math-research/#single-row-full-limits"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#single-row-full-theorem",
+        "https://kbr.dev/noemesis/#single-row-full-limits"
       ],
       "review_status": "reviewed",
       "scope": "General pair sets need the comparison lemma; the full-class theorem has a simpler equivalence.",
@@ -946,11 +946,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#single-row-full-theorem",
-        "https://kbr.is-a.dev/math-research/#single-row-full-limits"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#single-row-full-theorem",
+        "https://kbr.dev/noemesis/#single-row-full-limits"
       ],
       "review_status": "reviewed",
       "scope": "Multirow tails are a proposed extension, not part of the stated single-row theorem.",
@@ -975,10 +975,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#bounded-loading-theorem"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#bounded-loading-theorem"
       ],
       "review_status": "reviewed",
       "scope": "Uses affine-rank control of the survivor label sets in the flat.",
@@ -1003,10 +1003,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#bounded-loading-theorem"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#bounded-loading-theorem"
       ],
       "review_status": "reviewed",
       "scope": "Outside loading controls the event that no class is satisfied.",
@@ -1031,10 +1031,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#label-set-observation"
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#label-set-observation"
       ],
       "review_status": "reviewed",
       "scope": "Its corollary uses affine-rank control of the label-set intersection, with corrected rank parameter.",
@@ -1059,10 +1059,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#label-set-observation"
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#label-set-observation"
       ],
       "review_status": "reviewed",
       "scope": "The hole-only tree makes trigger holes distinct; the adaptive tree does not.",
@@ -1087,10 +1087,10 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#label-set-observation"
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#label-set-observation"
       ],
       "review_status": "reviewed",
       "scope": "For the both-endpoints variant the same count bounds rounds and incurs two queries per round.",
@@ -1115,12 +1115,12 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-18-srf-review",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#srf-theorem",
-        "https://kbr.is-a.dev/math-research/#srf-scope"
+        "https://kbr.dev/noemesis/#entry-2026-09-18-srf-review",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#srf-theorem",
+        "https://kbr.dev/noemesis/#srf-scope"
       ],
       "review_status": "reviewed",
       "scope": "Outside light loading supplies one of the six exclusion events.",
@@ -1145,12 +1145,12 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-18-srf-review",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#srf-theorem",
-        "https://kbr.is-a.dev/math-research/#srf-scope"
+        "https://kbr.dev/noemesis/#entry-2026-09-18-srf-review",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#srf-theorem",
+        "https://kbr.dev/noemesis/#srf-scope"
       ],
       "review_status": "reviewed",
       "scope": "Survivor sets are controlled using the explicit independent-points rank estimate.",
@@ -1175,12 +1175,12 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-18-srf-review",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#srf-theorem",
-        "https://kbr.is-a.dev/math-research/#srf-scope"
+        "https://kbr.dev/noemesis/#entry-2026-09-18-srf-review",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#srf-theorem",
+        "https://kbr.dev/noemesis/#srf-scope"
       ],
       "review_status": "reviewed",
       "scope": "Matched-first selection and the corrected tree determine which classes can trigger rounds.",
@@ -1205,12 +1205,12 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-18-srf-review",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#srf-theorem",
-        "https://kbr.is-a.dev/math-research/#srf-scope"
+        "https://kbr.dev/noemesis/#entry-2026-09-18-srf-review",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#srf-theorem",
+        "https://kbr.dev/noemesis/#srf-scope"
       ],
       "review_status": "reviewed",
       "scope": "General pair-set comparison belongs to the further extension, not the full-class theorem itself.",
@@ -1235,12 +1235,12 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-18-srf-review",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#srf-theorem",
-        "https://kbr.is-a.dev/math-research/#srf-scope"
+        "https://kbr.dev/noemesis/#entry-2026-09-18-srf-review",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#srf-theorem",
+        "https://kbr.dev/noemesis/#srf-scope"
       ],
       "review_status": "reviewed",
       "scope": "Tail comparison belongs to the further multirow extension rather than the core single-row argument.",
@@ -1265,10 +1265,10 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-tool",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-tool",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool",
-        "https://kbr.is-a.dev/math-research/#mixed-tool-results"
+        "https://kbr.dev/noemesis/#hole-only-tool",
+        "https://kbr.dev/noemesis/#both-endpoints-tool",
+        "https://kbr.dev/noemesis/#complete-term-tool",
+        "https://kbr.dev/noemesis/#mixed-tool-results"
       ],
       "review_status": "reviewed",
       "scope": "Finite positive and negative round trips test the original adaptive decoder without proving it universally.",
@@ -1293,10 +1293,10 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-tool",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-tool",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool",
-        "https://kbr.is-a.dev/math-research/#mixed-tool-results"
+        "https://kbr.dev/noemesis/#hole-only-tool",
+        "https://kbr.dev/noemesis/#both-endpoints-tool",
+        "https://kbr.dev/noemesis/#complete-term-tool",
+        "https://kbr.dev/noemesis/#mixed-tool-results"
       ],
       "review_status": "reviewed",
       "scope": "Later runs test the hole-only replacement on the stated finite instances.",
@@ -1321,10 +1321,10 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-tool",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-tool",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool",
-        "https://kbr.is-a.dev/math-research/#mixed-tool-results"
+        "https://kbr.dev/noemesis/#hole-only-tool",
+        "https://kbr.dev/noemesis/#both-endpoints-tool",
+        "https://kbr.dev/noemesis/#complete-term-tool",
+        "https://kbr.dev/noemesis/#mixed-tool-results"
       ],
       "review_status": "reviewed",
       "scope": "Later runs test the both-endpoints replacement and retain a failing two-role control.",
@@ -1349,10 +1349,10 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-tool",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-tool",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool",
-        "https://kbr.is-a.dev/math-research/#mixed-tool-results"
+        "https://kbr.dev/noemesis/#hole-only-tool",
+        "https://kbr.dev/noemesis/#both-endpoints-tool",
+        "https://kbr.dev/noemesis/#complete-term-tool",
+        "https://kbr.dev/noemesis/#mixed-tool-results"
       ],
       "review_status": "reviewed",
       "scope": "Complete-term runs resolve the recorded two-role finite control, not all reader instances.",
@@ -1377,8 +1377,8 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-tool"
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#hole-only-tool"
       ],
       "review_status": "reviewed",
       "scope": "An explicit full-column reader repeats one trigger hole after pigeon queries, refuting the adaptive matching bound.",
@@ -1403,8 +1403,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#hole-only-tool"
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#hole-only-tool"
       ],
       "review_status": "reviewed",
       "scope": "Independent round-trip records corroborate the failed-rule mechanism; they are not needed for the explicit adversary argument.",
@@ -1429,8 +1429,8 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule"
+        "https://kbr.dev/noemesis/#hole-only-sparse-failure",
+        "https://kbr.dev/noemesis/#hole-only-rule"
       ],
       "review_status": "reviewed",
       "scope": "Replaces the false adaptive matching claim by a distinct-hole bound for a different, hole-only rule.",
@@ -1455,8 +1455,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule"
+        "https://kbr.dev/noemesis/#hole-only-sparse-failure",
+        "https://kbr.dev/noemesis/#hole-only-rule"
       ],
       "review_status": "reviewed",
       "scope": "Empty hole-query branches have the required algebraic partition/annihilation interface.",
@@ -1481,8 +1481,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule"
+        "https://kbr.dev/noemesis/#hole-only-sparse-failure",
+        "https://kbr.dev/noemesis/#hole-only-rule"
       ],
       "review_status": "reviewed",
       "scope": "Later sparse-reader failure limits the new rule without refuting its distinct-hole bound.",
@@ -1507,8 +1507,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
-        "https://kbr.is-a.dev/math-research/#hole-only-rule"
+        "https://kbr.dev/noemesis/#hole-only-sparse-failure",
+        "https://kbr.dev/noemesis/#hole-only-rule"
       ],
       "review_status": "reviewed",
       "scope": "Finite role-separated decoder controls support the replacement, without universal computational verification.",
@@ -1533,10 +1533,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#bipartite-theorem",
-        "https://kbr.is-a.dev/math-research/#bipartite-scope"
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#bipartite-theorem",
+        "https://kbr.dev/noemesis/#bipartite-scope"
       ],
       "review_status": "reviewed",
       "scope": "Uses light-row matching satisfaction and the cover alternative in the full-column proof.",
@@ -1561,10 +1561,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#bipartite-theorem",
-        "https://kbr.is-a.dev/math-research/#bipartite-scope"
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#bipartite-theorem",
+        "https://kbr.dev/noemesis/#bipartite-scope"
       ],
       "review_status": "reviewed",
       "scope": "Uses the corrected affine-rank bounds on survivor sets.",
@@ -1589,10 +1589,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#bipartite-theorem",
-        "https://kbr.is-a.dev/math-research/#bipartite-scope"
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#bipartite-theorem",
+        "https://kbr.dev/noemesis/#bipartite-scope"
       ],
       "review_status": "reviewed",
       "scope": "The original theorem counts distinct hole triggers on the hole-only tree.",
@@ -1617,10 +1617,10 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#bipartite-theorem",
-        "https://kbr.is-a.dev/math-research/#bipartite-scope"
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#bipartite-theorem",
+        "https://kbr.dev/noemesis/#bipartite-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded transfer converts the statement to the both-endpoints round count.",
@@ -1645,8 +1645,8 @@
       },
       "type": "obstructs",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-tool"
+        "https://kbr.dev/noemesis/#hole-only-sparse-failure",
+        "https://kbr.dev/noemesis/#both-endpoints-tool"
       ],
       "review_status": "reviewed",
       "scope": "A single residual row pinned to all labels forces N hole queries, excluding a general small-height extrapolation but preserving the distinct-hole lemma.",
@@ -1671,8 +1671,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#hole-only-sparse-failure",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-tool"
+        "https://kbr.dev/noemesis/#hole-only-sparse-failure",
+        "https://kbr.dev/noemesis/#both-endpoints-tool"
       ],
       "review_status": "reviewed",
       "scope": "Adaptive rule solves this particular reader but remains invalid in general.",
@@ -1697,7 +1697,7 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule"
+        "https://kbr.dev/noemesis/#both-endpoints-rule"
       ],
       "review_status": "reviewed",
       "scope": "Querying both endpoints restores disjoint trigger pairs; it replaces the original adaptive rule rather than proving it.",
@@ -1722,7 +1722,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule"
+        "https://kbr.dev/noemesis/#both-endpoints-rule"
       ],
       "review_status": "reviewed",
       "scope": "Both-endpoints rounds include hole queries with the actual empty branch.",
@@ -1747,7 +1747,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule"
+        "https://kbr.dev/noemesis/#both-endpoints-rule"
       ],
       "review_status": "reviewed",
       "scope": "The sparse matching tail can bound rounds because the trigger pairs form a matching.",
@@ -1772,7 +1772,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule"
+        "https://kbr.dev/noemesis/#both-endpoints-rule"
       ],
       "review_status": "reviewed",
       "scope": "Matched-first preference retains the unmatched-class reduction with the corrected round count.",
@@ -1797,7 +1797,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-tier-lemma"
+        "https://kbr.dev/noemesis/#two-tier-lemma"
       ],
       "review_status": "reviewed",
       "scope": "Extends the matching-satisfaction mechanism to sufficiently dense two-tier classes with changed constants.",
@@ -1822,9 +1822,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-        "https://kbr.is-a.dev/math-research/#two-tier-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#two-tier-theorem",
+        "https://kbr.dev/noemesis/#two-tier-scope"
       ],
       "review_status": "reviewed",
       "scope": "Uses the two-tier matching-satisfaction lemma in the dense-class case.",
@@ -1849,9 +1849,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-        "https://kbr.is-a.dev/math-research/#two-tier-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#two-tier-theorem",
+        "https://kbr.dev/noemesis/#two-tier-scope"
       ],
       "review_status": "reviewed",
       "scope": "Sparse classes are handled by the sparse matching tail.",
@@ -1876,9 +1876,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-        "https://kbr.is-a.dev/math-research/#two-tier-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#two-tier-theorem",
+        "https://kbr.dev/noemesis/#two-tier-scope"
       ],
       "review_status": "reviewed",
       "scope": "Counts heavy rounds on the both-endpoints tree.",
@@ -1903,9 +1903,9 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-        "https://kbr.is-a.dev/math-research/#two-tier-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#two-tier-theorem",
+        "https://kbr.dev/noemesis/#two-tier-scope"
       ],
       "review_status": "reviewed",
       "scope": "Contains the bipartite full-column theorem with the explicitly corrected thresholds.",
@@ -1930,8 +1930,8 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#activated-union-lemma",
-        "https://kbr.is-a.dev/math-research/#activated-sparse-lemma"
+        "https://kbr.dev/noemesis/#activated-union-lemma",
+        "https://kbr.dev/noemesis/#activated-sparse-lemma"
       ],
       "review_status": "reviewed",
       "scope": "Adds activation by tail rows to the sparse matching count, relying on a product-measure comparison that needs source audit.",
@@ -1956,8 +1956,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#activation-bounded-theorem"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#activation-bounded-theorem"
       ],
       "review_status": "reviewed",
       "scope": "Keeps the dense part of the two-tier proof and its corrected constants.",
@@ -1982,8 +1982,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#activation-bounded-theorem"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#activation-bounded-theorem"
       ],
       "review_status": "reviewed",
       "scope": "Replaces the sparse-label hypothesis by an activated-degree bound.",
@@ -2008,7 +2008,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-stage-reduction"
+        "https://kbr.dev/noemesis/#two-stage-reduction"
       ],
       "review_status": "reviewed",
       "scope": "Reduces the general column conjecture to a weighted matching count; it does not establish the integrated estimate.",
@@ -2033,11 +2033,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#general-column-claim",
-        "https://kbr.is-a.dev/math-research/#column-falsification"
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#general-column-claim",
+        "https://kbr.dev/noemesis/#column-falsification"
       ],
       "review_status": "reviewed",
       "scope": "Two-tier labels are a recorded special case, not a proof of the general conjecture.",
@@ -2062,11 +2062,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#general-column-claim",
-        "https://kbr.is-a.dev/math-research/#column-falsification"
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#general-column-claim",
+        "https://kbr.dev/noemesis/#column-falsification"
       ],
       "review_status": "reviewed",
       "scope": "Activation-bounded labels are another restricted case.",
@@ -2091,11 +2091,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#general-column-claim",
-        "https://kbr.is-a.dev/math-research/#column-falsification"
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#general-column-claim",
+        "https://kbr.dev/noemesis/#column-falsification"
       ],
       "review_status": "reviewed",
       "scope": "Row-spread case is recorded as partial progress only.",
@@ -2120,11 +2120,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#general-column-claim",
-        "https://kbr.is-a.dev/math-research/#column-falsification"
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#general-column-claim",
+        "https://kbr.dev/noemesis/#column-falsification"
       ],
       "review_status": "reviewed",
       "scope": "Pattern-bounded case narrows the open hypothesis without settling arbitrary wide crowded patterns.",
@@ -2149,11 +2149,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#general-column-claim",
-        "https://kbr.is-a.dev/math-research/#column-falsification"
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#general-column-claim",
+        "https://kbr.dev/noemesis/#column-falsification"
       ],
       "review_status": "reviewed",
       "scope": "Size-restricted multirow consequence is a partial case of the general column obligation.",
@@ -2178,11 +2178,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#general-column-claim",
-        "https://kbr.is-a.dev/math-research/#column-falsification"
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#general-column-claim",
+        "https://kbr.dev/noemesis/#column-falsification"
       ],
       "review_status": "reviewed",
       "scope": "Few-light-row special case allows arbitrary size but not arbitrary row inventory.",
@@ -2207,11 +2207,11 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#general-column-claim",
-        "https://kbr.is-a.dev/math-research/#column-falsification"
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#general-column-claim",
+        "https://kbr.dev/noemesis/#column-falsification"
       ],
       "review_status": "reviewed",
       "scope": "Crowded size corollary extends the restricted size range, not all sizes.",
@@ -2236,7 +2236,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#activated-union-lemma"
+        "https://kbr.dev/noemesis/#activated-union-lemma"
       ],
       "review_status": "reviewed",
       "scope": "Conditional exposure replaces raw sparse degree by the activated union of pinned rows.",
@@ -2261,7 +2261,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#activated-union-lemma"
+        "https://kbr.dev/noemesis/#activated-union-lemma"
       ],
       "review_status": "reviewed",
       "scope": "Union over activated classes strengthens the product-measure version up to constants, avoiding its row-event comparison in this proof.",
@@ -2286,9 +2286,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope"
       ],
       "review_status": "reviewed",
       "scope": "Activated-union count controls rounds at activation-sparse labels.",
@@ -2313,9 +2313,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope"
       ],
       "review_status": "reviewed",
       "scope": "The few-middle-labels branch uses the corrected independent-point affine-rank bound.",
@@ -2340,9 +2340,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope"
       ],
       "review_status": "reviewed",
       "scope": "Matching trigger pairs are counted on the both-endpoints tree.",
@@ -2367,10 +2367,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#host-setting",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-scope"
+        "https://kbr.dev/noemesis/#multirow-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#host-setting",
+        "https://kbr.dev/noemesis/#pattern-bounded-scope"
       ],
       "review_status": "reviewed",
       "scope": "Small activated unions are bounded by the exposed uniform-row matching count.",
@@ -2395,10 +2395,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#host-setting",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-scope"
+        "https://kbr.dev/noemesis/#multirow-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#host-setting",
+        "https://kbr.dev/noemesis/#pattern-bounded-scope"
       ],
       "review_status": "reviewed",
       "scope": "Uses the corrected rank step when the number of relevant labels is small.",
@@ -2423,10 +2423,10 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#host-setting",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-scope"
+        "https://kbr.dev/noemesis/#multirow-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#host-setting",
+        "https://kbr.dev/noemesis/#pattern-bounded-scope"
       ],
       "review_status": "reviewed",
       "scope": "Heavy rounds are reduced to matching triggers.",
@@ -2451,10 +2451,10 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#host-setting",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-scope"
+        "https://kbr.dev/noemesis/#multirow-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#host-setting",
+        "https://kbr.dev/noemesis/#pattern-bounded-scope"
       ],
       "review_status": "reviewed",
       "scope": "Pattern bounds subsume the stated row-spread special case within the common hypotheses.",
@@ -2479,10 +2479,10 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#host-setting",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-scope"
+        "https://kbr.dev/noemesis/#multirow-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#host-setting",
+        "https://kbr.dev/noemesis/#pattern-bounded-scope"
       ],
       "review_status": "reviewed",
       "scope": "Contains the corresponding role-separated two-tier readers subject to the pattern bound.",
@@ -2507,7 +2507,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction"
+        "https://kbr.dev/noemesis/#rank-step-correction"
       ],
       "review_status": "reviewed",
       "scope": "Recomputes the independent-point rank exponent for polynomial-size label sets.",
@@ -2532,7 +2532,7 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction"
+        "https://kbr.dev/noemesis/#rank-step-correction"
       ],
       "review_status": "reviewed",
       "scope": "Changes the label-set corollary constant to 2^(3c+4), preserving the corrected tree-specific bound.",
@@ -2557,7 +2557,7 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction"
+        "https://kbr.dev/noemesis/#rank-step-correction"
       ],
       "review_status": "reviewed",
       "scope": "Raises the F4 constant and full-column threshold; does not retract the underlying theorem schema.",
@@ -2582,7 +2582,7 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction"
+        "https://kbr.dev/noemesis/#rank-step-correction"
       ],
       "review_status": "reviewed",
       "scope": "Raises the G4 constant and two-tier threshold.",
@@ -2607,7 +2607,7 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction"
+        "https://kbr.dev/noemesis/#rank-step-correction"
       ],
       "review_status": "reviewed",
       "scope": "Carries the corrected two-tier threshold into the activation-bounded extension.",
@@ -2632,7 +2632,7 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction"
+        "https://kbr.dev/noemesis/#rank-step-correction"
       ],
       "review_status": "reviewed",
       "scope": "Raises the few-middle-labels rank constant and row-spread threshold.",
@@ -2657,9 +2657,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-host-setting",
-        "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#multirow-scope"
+        "https://kbr.dev/noemesis/#multirow-host-setting",
+        "https://kbr.dev/noemesis/#multirow-mass-theorem",
+        "https://kbr.dev/noemesis/#multirow-scope"
       ],
       "review_status": "reviewed",
       "scope": "The small-light-union H2 estimate is the activated-union matching count.",
@@ -2684,9 +2684,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-host-setting",
-        "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#multirow-scope"
+        "https://kbr.dev/noemesis/#multirow-host-setting",
+        "https://kbr.dev/noemesis/#multirow-mass-theorem",
+        "https://kbr.dev/noemesis/#multirow-scope"
       ],
       "review_status": "reviewed",
       "scope": "Reuses the heavy-host mechanism and extends its argument to multirow tails.",
@@ -2711,9 +2711,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-host-setting",
-        "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#multirow-scope"
+        "https://kbr.dev/noemesis/#multirow-host-setting",
+        "https://kbr.dev/noemesis/#multirow-mass-theorem",
+        "https://kbr.dev/noemesis/#multirow-scope"
       ],
       "review_status": "reviewed",
       "scope": "Matched-first preference identifies the eligible unmatched hosts.",
@@ -2738,9 +2738,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-host-setting",
-        "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#multirow-scope"
+        "https://kbr.dev/noemesis/#multirow-host-setting",
+        "https://kbr.dev/noemesis/#multirow-mass-theorem",
+        "https://kbr.dev/noemesis/#multirow-scope"
       ],
       "review_status": "reviewed",
       "scope": "The both-endpoints tree supplies matching trigger pairs for the round count.",
@@ -2765,9 +2765,9 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-host-setting",
-        "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#multirow-scope"
+        "https://kbr.dev/noemesis/#multirow-host-setting",
+        "https://kbr.dev/noemesis/#multirow-mass-theorem",
+        "https://kbr.dev/noemesis/#multirow-scope"
       ],
       "review_status": "reviewed",
       "scope": "Multirow mass hypothesis contains the single-row pattern-bounded case with the recorded halved constant.",
@@ -2792,7 +2792,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-size-corollary"
+        "https://kbr.dev/noemesis/#multirow-size-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Derives the size consequence from the theorem's union-mass threshold.",
@@ -2817,9 +2817,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#few-rows-setting",
-        "https://kbr.is-a.dev/math-research/#few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#few-rows-scope"
+        "https://kbr.dev/noemesis/#few-rows-setting",
+        "https://kbr.dev/noemesis/#few-rows-theorem",
+        "https://kbr.dev/noemesis/#few-rows-scope"
       ],
       "review_status": "reviewed",
       "scope": "Uses the activated-union count after exposing the few light rows.",
@@ -2844,9 +2844,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#few-rows-setting",
-        "https://kbr.is-a.dev/math-research/#few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#few-rows-scope"
+        "https://kbr.dev/noemesis/#few-rows-setting",
+        "https://kbr.dev/noemesis/#few-rows-theorem",
+        "https://kbr.dev/noemesis/#few-rows-scope"
       ],
       "review_status": "reviewed",
       "scope": "Uses matching trigger pairs on the corrected tree.",
@@ -2871,9 +2871,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#few-rows-setting",
-        "https://kbr.is-a.dev/math-research/#few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#few-rows-scope"
+        "https://kbr.dev/noemesis/#few-rows-setting",
+        "https://kbr.dev/noemesis/#few-rows-theorem",
+        "https://kbr.dev/noemesis/#few-rows-scope"
       ],
       "review_status": "reviewed",
       "scope": "Matched-first preference excludes hosts with a matched pair.",
@@ -2898,9 +2898,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#few-rows-setting",
-        "https://kbr.is-a.dev/math-research/#few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#few-rows-scope"
+        "https://kbr.dev/noemesis/#few-rows-setting",
+        "https://kbr.dev/noemesis/#few-rows-theorem",
+        "https://kbr.dev/noemesis/#few-rows-scope"
       ],
       "review_status": "reviewed",
       "scope": "Reuses its host notation and threshold; the few-row proof removes its mass hypothesis rather than applying the full theorem unchanged.",
@@ -2925,9 +2925,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-setting",
-        "https://kbr.is-a.dev/math-research/#crowded-theorem",
-        "https://kbr.is-a.dev/math-research/#crowded-scope"
+        "https://kbr.dev/noemesis/#crowded-setting",
+        "https://kbr.dev/noemesis/#crowded-theorem",
+        "https://kbr.dev/noemesis/#crowded-scope"
       ],
       "review_status": "reviewed",
       "scope": "Runs the H1\u2013H4 multirow argument on the reduced reader after exposing crowded rows.",
@@ -2952,9 +2952,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-setting",
-        "https://kbr.is-a.dev/math-research/#crowded-theorem",
-        "https://kbr.is-a.dev/math-research/#crowded-scope"
+        "https://kbr.dev/noemesis/#crowded-setting",
+        "https://kbr.dev/noemesis/#crowded-theorem",
+        "https://kbr.dev/noemesis/#crowded-scope"
       ],
       "review_status": "reviewed",
       "scope": "Uses the few-exposed-rows probability and labeling-union mechanism.",
@@ -2979,9 +2979,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-setting",
-        "https://kbr.is-a.dev/math-research/#crowded-theorem",
-        "https://kbr.is-a.dev/math-research/#crowded-scope"
+        "https://kbr.dev/noemesis/#crowded-setting",
+        "https://kbr.dev/noemesis/#crowded-theorem",
+        "https://kbr.dev/noemesis/#crowded-scope"
       ],
       "review_status": "reviewed",
       "scope": "The reduced H2 step is the activated-union count.",
@@ -3006,7 +3006,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-size-corollary"
+        "https://kbr.dev/noemesis/#crowded-size-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Counts crowded rows from total light mass and invokes the combined theorem.",
@@ -3031,7 +3031,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#crowded-size-corollary"
+        "https://kbr.dev/noemesis/#crowded-size-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Improves the size exponent only with bounded-tail and auxiliary budget conditions.",
@@ -3056,7 +3056,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#complete-term-rule"
+        "https://kbr.dev/noemesis/#complete-term-rule"
       ],
       "review_status": "reviewed",
       "scope": "Reorders each round before all tail queries and preserves matching triggers.",
@@ -3081,7 +3081,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#complete-term-rule"
+        "https://kbr.dev/noemesis/#complete-term-rule"
       ],
       "review_status": "reviewed",
       "scope": "The term selection remains matched-first.",
@@ -3106,7 +3106,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#complete-term-rule"
+        "https://kbr.dev/noemesis/#complete-term-rule"
       ],
       "review_status": "reviewed",
       "scope": "Transfers its round argument to the complete-term tree using the declared structural facts.",
@@ -3131,7 +3131,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#complete-term-rule"
+        "https://kbr.dev/noemesis/#complete-term-rule"
       ],
       "review_status": "reviewed",
       "scope": "Transfers the exposed-row proof with charged exceptional rounds.",
@@ -3156,7 +3156,7 @@
       },
       "type": "applies",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#complete-term-rule"
+        "https://kbr.dev/noemesis/#complete-term-rule"
       ],
       "review_status": "reviewed",
       "scope": "Transfers the combined exposed-row proof with the same charging mechanism.",
@@ -3181,8 +3181,8 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-decoder",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool"
+        "https://kbr.dev/noemesis/#two-role-decoder",
+        "https://kbr.dev/noemesis/#complete-term-tool"
       ],
       "review_status": "reviewed",
       "scope": "Avoiding the moved row's pinned labels extends the light decoder to two-role readers under sparse-pinning richness.",
@@ -3207,8 +3207,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-decoder",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool"
+        "https://kbr.dev/noemesis/#two-role-decoder",
+        "https://kbr.dev/noemesis/#complete-term-tool"
       ],
       "review_status": "reviewed",
       "scope": "Complete-term ordering ensures the current pinned row cannot later be moved as a light row.",
@@ -3233,8 +3233,8 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-decoder",
-        "https://kbr.is-a.dev/math-research/#complete-term-tool"
+        "https://kbr.dev/noemesis/#two-role-decoder",
+        "https://kbr.dev/noemesis/#complete-term-tool"
       ],
       "review_status": "reviewed",
       "scope": "The old height-budget composition is an application claim subsequently corrected, not a prerequisite of injectivity.",
@@ -3259,8 +3259,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#complete-term-scope"
+        "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
+        "https://kbr.dev/noemesis/#complete-term-scope"
       ],
       "review_status": "reviewed",
       "scope": "Reuses the few-light-row exposure argument with two-role exceptions explicitly charged.",
@@ -3285,8 +3285,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#complete-term-scope"
+        "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
+        "https://kbr.dev/noemesis/#complete-term-scope"
       ],
       "review_status": "reviewed",
       "scope": "Round transfer supplies the complete-term tree's matching and charging facts.",
@@ -3311,8 +3311,8 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#complete-term-scope"
+        "https://kbr.dev/noemesis/#two-role-few-rows-theorem",
+        "https://kbr.dev/noemesis/#complete-term-scope"
       ],
       "review_status": "reviewed",
       "scope": "The switching clause uses the two-role decoder under sparse pinning.",
@@ -3337,9 +3337,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-setting",
-        "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
-        "https://kbr.is-a.dev/math-research/#two-role-many-scope"
+        "https://kbr.dev/noemesis/#two-role-many-setting",
+        "https://kbr.dev/noemesis/#two-role-many-theorem",
+        "https://kbr.dev/noemesis/#two-role-many-scope"
       ],
       "review_status": "reviewed",
       "scope": "Follows the crowded/exposed proof with a larger exposed set and an explicit two-role light-mass budget.",
@@ -3364,9 +3364,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-setting",
-        "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
-        "https://kbr.is-a.dev/math-research/#two-role-many-scope"
+        "https://kbr.dev/noemesis/#two-role-many-setting",
+        "https://kbr.dev/noemesis/#two-role-many-theorem",
+        "https://kbr.dev/noemesis/#two-role-many-scope"
       ],
       "review_status": "reviewed",
       "scope": "Uses matching rounds and the complete-term structural facts.",
@@ -3391,9 +3391,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-setting",
-        "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
-        "https://kbr.is-a.dev/math-research/#two-role-many-scope"
+        "https://kbr.dev/noemesis/#two-role-many-setting",
+        "https://kbr.dev/noemesis/#two-role-many-theorem",
+        "https://kbr.dev/noemesis/#two-role-many-scope"
       ],
       "review_status": "reviewed",
       "scope": "Applies the activated-union count to the pinned rows outside the exposed/light set.",
@@ -3418,9 +3418,9 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-setting",
-        "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
-        "https://kbr.is-a.dev/math-research/#two-role-many-scope"
+        "https://kbr.dev/noemesis/#two-role-many-setting",
+        "https://kbr.dev/noemesis/#two-role-many-theorem",
+        "https://kbr.dev/noemesis/#two-role-many-scope"
       ],
       "review_status": "reviewed",
       "scope": "Sparse-pinning decoder supports the qualified switching clause.",
@@ -3445,7 +3445,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-corollary"
+        "https://kbr.dev/noemesis/#two-role-many-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Corollary 1 uses the role-independent H1\u2013H3 mass/count argument.",
@@ -3470,7 +3470,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-corollary"
+        "https://kbr.dev/noemesis/#two-role-many-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Transfers the round argument to the complete-term tree.",
@@ -3495,7 +3495,7 @@
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-corollary"
+        "https://kbr.dev/noemesis/#two-role-many-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Corollary 2 is the size consequence of the exposed two-role theorem.",
@@ -3520,7 +3520,7 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-corollary"
+        "https://kbr.dev/noemesis/#two-role-many-corollary"
       ],
       "review_status": "reviewed",
       "scope": "A special few-row case is comparison, not the general proof of Corollary 1.",
@@ -3545,7 +3545,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-corollary"
+        "https://kbr.dev/noemesis/#two-role-many-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Gives the sparse-pinning two-role form of the first size corollary.",
@@ -3570,7 +3570,7 @@
       },
       "type": "refines",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-corollary"
+        "https://kbr.dev/noemesis/#two-role-many-corollary"
       ],
       "review_status": "reviewed",
       "scope": "Gives the exposed/two-role form of the larger size corollary under added hypotheses.",
@@ -3595,9 +3595,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Withdraws the unsupported composition sketch and its unconditional O(N) height conclusion.",
@@ -3622,9 +3622,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Swap repair must address the previously identified code-label ambiguity.",
@@ -3649,9 +3649,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "The previous window entropy claim must not be confused with an already proved compact-family composition.",
@@ -3676,9 +3676,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "The light/heavy dichotomy is explicitly unaffected by this separate mixed-term composition gap.",
@@ -3703,9 +3703,9 @@
       },
       "type": "cites",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Unary switching is explicitly outside this particular composition objection; that does not certify its independent probabilistic premises.",
@@ -3730,9 +3730,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3757,9 +3757,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3784,9 +3784,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3811,9 +3811,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3838,9 +3838,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3865,9 +3865,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3892,9 +3892,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3919,9 +3919,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3946,9 +3946,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -3973,9 +3973,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -4000,9 +4000,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -4027,9 +4027,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -4054,9 +4054,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -4081,9 +4081,9 @@
       },
       "type": "corrects",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#composition-gap-statement",
-        "https://kbr.is-a.dev/math-research/#composition-gap-status",
-        "https://kbr.is-a.dev/math-research/#composition-gap-routes"
+        "https://kbr.dev/noemesis/#composition-gap-statement",
+        "https://kbr.dev/noemesis/#composition-gap-status",
+        "https://kbr.dev/noemesis/#composition-gap-routes"
       ],
       "review_status": "reviewed",
       "scope": "Only the then-asserted mixed-term switching composition is withdrawn pending a common-family decoder; the stated round bound is preserved and later repairs have their own hypotheses.",
@@ -4104,11 +4104,11 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#alive-unmatched-comparison"
+        "https://kbr.dev/noemesis/#alive-unmatched-comparison"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4129,15 +4129,15 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#single-row-full-theorem",
-        "https://kbr.is-a.dev/math-research/#single-row-full-limits"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#single-row-full-theorem",
+        "https://kbr.dev/noemesis/#single-row-full-limits"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4158,14 +4158,14 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#bounded-loading-theorem"
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#bounded-loading-theorem"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4186,11 +4186,11 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#out-loading-lemma"
+        "https://kbr.dev/noemesis/#out-loading-lemma"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4211,16 +4211,16 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#entry-2026-09-18-srf-review",
-        "https://kbr.is-a.dev/math-research/#two-role-gap",
-        "https://kbr.is-a.dev/math-research/#adaptive-rule-gap",
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#srf-theorem",
-        "https://kbr.is-a.dev/math-research/#srf-scope"
+        "https://kbr.dev/noemesis/#entry-2026-09-18-srf-review",
+        "https://kbr.dev/noemesis/#two-role-gap",
+        "https://kbr.dev/noemesis/#adaptive-rule-gap",
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#srf-theorem",
+        "https://kbr.dev/noemesis/#srf-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4241,11 +4241,11 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#matching-lemma"
+        "https://kbr.dev/noemesis/#matching-lemma"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4266,14 +4266,14 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#both-endpoints-rule",
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#bipartite-theorem",
-        "https://kbr.is-a.dev/math-research/#bipartite-scope"
+        "https://kbr.dev/noemesis/#both-endpoints-rule",
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#bipartite-theorem",
+        "https://kbr.dev/noemesis/#bipartite-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4294,11 +4294,11 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-tier-lemma"
+        "https://kbr.dev/noemesis/#two-tier-lemma"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4319,13 +4319,13 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#two-tier-theorem",
-        "https://kbr.is-a.dev/math-research/#two-tier-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#two-tier-theorem",
+        "https://kbr.dev/noemesis/#two-tier-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4346,12 +4346,12 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#activated-union-lemma",
-        "https://kbr.is-a.dev/math-research/#activated-sparse-lemma"
+        "https://kbr.dev/noemesis/#activated-union-lemma",
+        "https://kbr.dev/noemesis/#activated-sparse-lemma"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4372,11 +4372,11 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-stage-reduction"
+        "https://kbr.dev/noemesis/#two-stage-reduction"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4397,13 +4397,13 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#rank-step-correction",
-        "https://kbr.is-a.dev/math-research/#row-spread-theorem",
-        "https://kbr.is-a.dev/math-research/#row-spread-scope"
+        "https://kbr.dev/noemesis/#rank-step-correction",
+        "https://kbr.dev/noemesis/#row-spread-theorem",
+        "https://kbr.dev/noemesis/#row-spread-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4424,14 +4424,14 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-scope",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-theorem",
-        "https://kbr.is-a.dev/math-research/#host-setting",
-        "https://kbr.is-a.dev/math-research/#pattern-bounded-scope"
+        "https://kbr.dev/noemesis/#multirow-scope",
+        "https://kbr.dev/noemesis/#pattern-bounded-theorem",
+        "https://kbr.dev/noemesis/#host-setting",
+        "https://kbr.dev/noemesis/#pattern-bounded-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4452,13 +4452,13 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#multirow-host-setting",
-        "https://kbr.is-a.dev/math-research/#multirow-mass-theorem",
-        "https://kbr.is-a.dev/math-research/#multirow-scope"
+        "https://kbr.dev/noemesis/#multirow-host-setting",
+        "https://kbr.dev/noemesis/#multirow-mass-theorem",
+        "https://kbr.dev/noemesis/#multirow-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4479,13 +4479,13 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#few-rows-setting",
-        "https://kbr.is-a.dev/math-research/#few-rows-theorem",
-        "https://kbr.is-a.dev/math-research/#few-rows-scope"
+        "https://kbr.dev/noemesis/#few-rows-setting",
+        "https://kbr.dev/noemesis/#few-rows-theorem",
+        "https://kbr.dev/noemesis/#few-rows-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",
@@ -4506,13 +4506,13 @@
       "target": {
         "namespace": "external",
         "id": "JoagDev-Proschan-1983-NA",
-        "locator": "https://kbr.is-a.dev/math-research/#dense-labels-satisfied"
+        "locator": "https://kbr.dev/noemesis/#dense-labels-satisfied"
       },
       "type": "depends_on",
       "evidence": [
-        "https://kbr.is-a.dev/math-research/#two-role-many-setting",
-        "https://kbr.is-a.dev/math-research/#two-role-many-theorem",
-        "https://kbr.is-a.dev/math-research/#two-role-many-scope"
+        "https://kbr.dev/noemesis/#two-role-many-setting",
+        "https://kbr.dev/noemesis/#two-role-many-theorem",
+        "https://kbr.dev/noemesis/#two-role-many-scope"
       ],
       "review_status": "reviewed",
       "scope": "Recorded permutation-event product/concentration step invokes imported negative association; applicability is under audit and is not certified by this reliance edge.",

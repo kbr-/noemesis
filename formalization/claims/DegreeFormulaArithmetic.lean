@@ -1,6 +1,6 @@
 /-
 Claim: lem:degree-formula-arithmetic
-Source: https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#degree-formula-arithmetic
+Source: https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#degree-formula-arithmetic
 Scope: Consequences of the value D(n,k) = degreeMin n k (2k + n − 2 − ⌊log₂k⌋ for k < 2^(n−1), else
 2k − ⌊k/2^(n−1)⌋) used in the preprint's remarks: (1) D(n,1) = n for n ≥ 2, D(n,4) = n + 4 for n ≥ 4,
 D(n,8) = n + 11 and D(n,15) = n + 25 for n ≥ 5; (2) for 1 ≤ k < 2^(n−2), D exceeds the Schwartz–Zippel

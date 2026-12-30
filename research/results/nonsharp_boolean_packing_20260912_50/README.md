@@ -1,6 +1,6 @@
 # Packing with nonsharp Booleanity witnesses
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-nonsharp-Boolean-packing)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-nonsharp-Boolean-packing)
 contains the complete ledgers, ordering argument, common-ceiling induction, and
 application to the new PHP endpoint. This was an analytic cycle with no new
 numerical suite.

@@ -8,13 +8,13 @@
     },
     {
       "path": "research/results/binary_canonical_projection_test_20261011/field-dependency.html",
-      "bytes": 21269,
-      "sha256": "07c923b94d562712b9da18675fc8b33021b18f06bcf659353cb3d8e2a7c21654"
+      "bytes": 21264,
+      "sha256": "2f128206046409ccb3fc6b732f0c2ee0992a723506023cd0153fbe07356b8795"
     },
     {
       "path": "research/results/binary_canonical_projection_test_20261011/normalization-dependency.html",
-      "bytes": 17657,
-      "sha256": "e163d440d7bf588dc3fa3b7f5f11a5629a8cab2cbe4085cbe402300c7ed335f5"
+      "bytes": 17652,
+      "sha256": "1ea36672c715428c3c5e20d9ce0f6d2f7f57d2686deb1508bf4a59053370930b"
     },
     {
       "path": "research/results/binary_canonical_projection_test_20261011/review.txt",

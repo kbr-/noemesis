@@ -1,8 +1,8 @@
 {
   "source": {
-    "record": "[Polynomial Frobenius splitting](https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-polynomial-frobenius-splitting)",
+    "record": "[Polynomial Frobenius splitting](https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-polynomial-frobenius-splitting)",
     "targets": [
-      "https://kbr.is-a.dev/math-research/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-polynomial-frobenius-splitting",
+      "https://kbr.dev/noemesis/branches/binary-multiplicity-degree/#entry-2026-10-05-cube-polynomial-frobenius-splitting",
       "tools/bmd_polynomial_frobenius_split_20261005.gp",
       "results/bmd-six-adaptive-coefficient-20261005/splitting.txt"
     ],

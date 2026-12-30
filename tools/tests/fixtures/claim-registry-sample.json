@@ -6,7 +6,7 @@
    "id": "local:zero-cofactor-pruning",
    "summary": "Remove a block with zero collected companion cofactors",
    "assessment": "Working proof",
-   "record": "[10 September record, preserved in the notebook](https://kbr.is-a.dev/math-research/#local-zero-cofactor-pruning)",
+   "record": "[10 September record, preserved in the notebook](https://kbr.dev/noemesis/#local-zero-cofactor-pruning)",
    "mathematical_status": "working_proof",
    "formalization": {
     "status": "no_record",
@@ -27,7 +27,7 @@
     "novelty": "not_claimed",
     "publication_status": "not_applicable",
     "references": [
-     "https://kbr.is-a.dev/math-research/#local-zero-cofactor-pruning"
+     "https://kbr.dev/noemesis/#local-zero-cofactor-pruning"
     ],
     "next_action": null
    },
@@ -39,12 +39,12 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Mechanical explicit-mapping census only; no inference from mathematical implication or proof nonexistence.",
      "next_action": null,
-     "claim_sha256": "d9ecabadd0596ce5551c53cae429275f2581087efd4e7b0b745bd12699426789",
+     "claim_sha256": "2df3aaf39bee265b2286e7551111e4f94044a8ea703676d6849bc2c4b37f3c0a",
      "value_sha256": "1b9454da15d78347632cd055e7148c9b5a84df84f92aa0d342e375dda57ae91c",
      "evidence": [
       {
        "target": "results/index_formalization_metadata_20260919/inventory.json",
-       "sha256": "3a6edf94db5538b6c07c6abf0bf682de28906b74e9dccc0f61c351cbcc247c83"
+       "sha256": "d25dbed4cbd711da7f574911cb513ff8b1138d4bc9269d4f89e50837fdabd339"
       }
      ],
      "inventory_sha256": "9abc8625917ccfcd46923cdc44359d1b8b6dc3d1def9ef22674cfd19736efce6"
@@ -56,12 +56,12 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
      "next_action": null,
-     "claim_sha256": "d9ecabadd0596ce5551c53cae429275f2581087efd4e7b0b745bd12699426789",
+     "claim_sha256": "2df3aaf39bee265b2286e7551111e4f94044a8ea703676d6849bc2c4b37f3c0a",
      "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#local-zero-cofactor-pruning",
-       "sha256": "9ba5c7b7cde333329a0c783bc3bef1f5a96ffe3ed2236c59f1142805f4eb39aa"
+       "target": "https://kbr.dev/noemesis/#local-zero-cofactor-pruning",
+       "sha256": "1979e3c813a6eb8469f7f80e94ad6d2e14804f5cb3099426d8db0376df6fd458"
       }
      ]
     },
@@ -72,12 +72,12 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
      "next_action": null,
-     "claim_sha256": "d9ecabadd0596ce5551c53cae429275f2581087efd4e7b0b745bd12699426789",
+     "claim_sha256": "2df3aaf39bee265b2286e7551111e4f94044a8ea703676d6849bc2c4b37f3c0a",
      "value_sha256": "1441b79c4613e7deb9431594aae1f842d85fdcbbc3fbdd4d225452bbad5bd8c6",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#local-zero-cofactor-pruning",
-       "sha256": "9ba5c7b7cde333329a0c783bc3bef1f5a96ffe3ed2236c59f1142805f4eb39aa"
+       "target": "https://kbr.dev/noemesis/#local-zero-cofactor-pruning",
+       "sha256": "1979e3c813a6eb8469f7f80e94ad6d2e14804f5cb3099426d8db0376df6fd458"
       }
      ]
     },
@@ -88,12 +88,12 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
      "next_action": null,
-     "claim_sha256": "d9ecabadd0596ce5551c53cae429275f2581087efd4e7b0b745bd12699426789",
-     "value_sha256": "3f3a5a16f41df87c518ae8b8eb820027a54b146b33ffda8e9709ca06f07430bb",
+     "claim_sha256": "2df3aaf39bee265b2286e7551111e4f94044a8ea703676d6849bc2c4b37f3c0a",
+     "value_sha256": "c8a4629f8386f14cc8f73b4b42d0653c0aef791e98b4706c1ef5cbad4a593aaa",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#local-zero-cofactor-pruning",
-       "sha256": "9ba5c7b7cde333329a0c783bc3bef1f5a96ffe3ed2236c59f1142805f4eb39aa"
+       "target": "https://kbr.dev/noemesis/#local-zero-cofactor-pruning",
+       "sha256": "1979e3c813a6eb8469f7f80e94ad6d2e14804f5cb3099426d8db0376df6fd458"
       }
      ]
     },
@@ -104,12 +104,12 @@
      "reviewer": "Codex parallel dependency integration (dry run)",
      "note": "Reviewed direct named claim-level uses and scoped obstructions in the source. Self-contained algebra and elementary PC/domain rules are not artificial claim nodes; historical links remain citations. Incoming edges also included in fingerprint. Incident metadata refreshed after scoped edge merge; outgoing scope unchanged.",
      "next_action": null,
-     "claim_sha256": "d9ecabadd0596ce5551c53cae429275f2581087efd4e7b0b745bd12699426789",
-     "value_sha256": "63a1e0058effdf8d4dbaeb3d56b64417e8b8bed91197a73832aad12166242e61",
+     "claim_sha256": "2df3aaf39bee265b2286e7551111e4f94044a8ea703676d6849bc2c4b37f3c0a",
+     "value_sha256": "86c1df088f9fc6ba46d1b78e6a8ad9d4dec65489394dd895b627a171cb68c59d",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#local-zero-cofactor-pruning",
-       "sha256": "9ba5c7b7cde333329a0c783bc3bef1f5a96ffe3ed2236c59f1142805f4eb39aa"
+       "target": "https://kbr.dev/noemesis/#local-zero-cofactor-pruning",
+       "sha256": "1979e3c813a6eb8469f7f80e94ad6d2e14804f5cb3099426d8db0376df6fd458"
       }
      ]
     }
@@ -119,14 +119,14 @@
    "id": "lem:mp-telescoping",
    "summary": "Explicit telescoping coefficients for an ENS product",
    "assessment": "Lean-verified identity and joint coefficient-degree bound; companion upper bound verified, exact companion equality refuted for a loose input-degree bound",
-   "record": "[Original statement](https://kbr.is-a.dev/math-research/#mp-telescoping), [Lean source](../formalization/claims/MpTelescoping.lean), [formalization and correction](https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping), [bounded downstream audit](https://kbr.is-a.dev/math-research/#entry-2026-09-14-bounded-companion-degree-audit)",
+   "record": "[Original statement](https://kbr.dev/noemesis/#mp-telescoping), [Lean source](../formalization/claims/MpTelescoping.lean), [formalization and correction](https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping), [bounded downstream audit](https://kbr.dev/noemesis/#entry-2026-09-14-bounded-companion-degree-audit)",
    "mathematical_status": "working_proof",
    "formalization": {
     "status": "partial",
     "scope": "Identity and ordinary product/coefficient/companion upper bounds verified. The original loose-bound exact companion-degree equality is refuted, not verified; downstream audit remains bounded.",
     "references": [
      "../formalization/claims/MpTelescoping.lean",
-     "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping"
+     "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping"
     ],
     "artifacts": [
      {
@@ -165,7 +165,7 @@
     "novelty": "not_claimed",
     "publication_status": "not_applicable",
     "references": [
-     "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping"
+     "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping"
     ],
     "next_action": null
    },
@@ -177,20 +177,20 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Source-reviewed metadata only; original summary and assessment retained, no new proof or kernel replay.",
      "next_action": null,
-     "claim_sha256": "dfa22bc6cb758554edd308641829d417f6f4974f626b0a3bf13635722e48c96d",
+     "claim_sha256": "940e376e9f4dd07c760c90f5eea4d3f46bd09ff048a937223879e71beaac3cce",
      "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping",
-       "sha256": "025b5aa4a47c8801183984aa39c9353dacd23dcbef3f34f50fc985d5047bfc21"
+       "target": "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping",
+       "sha256": "98915f39cc485e6967f647487ab0143fcb40fe4d7baa18ed31a64120275d3aef"
       },
       {
        "target": "../formalization/claims/MpTelescoping.lean",
-       "sha256": "05297281dacfb7ffad52b4d7cc7ce9be0d1838aeac468c69b643d56217527722"
+       "sha256": "982b782d07d92d474ddfc6b5241878e00de0ac55a1d80f17524cf7e088a99b98"
       },
       {
        "target": "results/lean_mp_telescoping_20260914_02/verification-final.txt",
-       "sha256": "d7ea59701317a7902fc944e579541d582dfccda950688231b01cd2b1394028d4"
+       "sha256": "eed160ac4dc86f0cd56a493e73b99500240f95f45e5580a56dd1d9d0c1ac37fb"
       }
      ]
     },
@@ -201,20 +201,20 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Source-reviewed metadata only; original summary and assessment retained, no new proof or kernel replay.",
      "next_action": null,
-     "claim_sha256": "dfa22bc6cb758554edd308641829d417f6f4974f626b0a3bf13635722e48c96d",
-     "value_sha256": "fd32550426e911b22e0dc4c0729c315e2c577240d3d68d9d86acdfadf6353215",
+     "claim_sha256": "940e376e9f4dd07c760c90f5eea4d3f46bd09ff048a937223879e71beaac3cce",
+     "value_sha256": "11e560ccf07a3ea6d52b08c0271cde00571b8bd91574a40f463f68389fe9432f",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping",
-       "sha256": "025b5aa4a47c8801183984aa39c9353dacd23dcbef3f34f50fc985d5047bfc21"
+       "target": "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping",
+       "sha256": "98915f39cc485e6967f647487ab0143fcb40fe4d7baa18ed31a64120275d3aef"
       },
       {
        "target": "../formalization/claims/MpTelescoping.lean",
-       "sha256": "05297281dacfb7ffad52b4d7cc7ce9be0d1838aeac468c69b643d56217527722"
+       "sha256": "982b782d07d92d474ddfc6b5241878e00de0ac55a1d80f17524cf7e088a99b98"
       },
       {
        "target": "results/lean_mp_telescoping_20260914_02/verification-final.txt",
-       "sha256": "d7ea59701317a7902fc944e579541d582dfccda950688231b01cd2b1394028d4"
+       "sha256": "eed160ac4dc86f0cd56a493e73b99500240f95f45e5580a56dd1d9d0c1ac37fb"
       }
      ]
     },
@@ -225,20 +225,20 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Source-reviewed metadata only; original summary and assessment retained, no new proof or kernel replay.",
      "next_action": null,
-     "claim_sha256": "dfa22bc6cb758554edd308641829d417f6f4974f626b0a3bf13635722e48c96d",
+     "claim_sha256": "940e376e9f4dd07c760c90f5eea4d3f46bd09ff048a937223879e71beaac3cce",
      "value_sha256": "3c57b5f83be3a057e7e1796410faf7cc0624ec4d0cc90100b35df5897a45606c",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping",
-       "sha256": "025b5aa4a47c8801183984aa39c9353dacd23dcbef3f34f50fc985d5047bfc21"
+       "target": "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping",
+       "sha256": "98915f39cc485e6967f647487ab0143fcb40fe4d7baa18ed31a64120275d3aef"
       },
       {
        "target": "../formalization/claims/MpTelescoping.lean",
-       "sha256": "05297281dacfb7ffad52b4d7cc7ce9be0d1838aeac468c69b643d56217527722"
+       "sha256": "982b782d07d92d474ddfc6b5241878e00de0ac55a1d80f17524cf7e088a99b98"
       },
       {
        "target": "results/lean_mp_telescoping_20260914_02/verification-final.txt",
-       "sha256": "d7ea59701317a7902fc944e579541d582dfccda950688231b01cd2b1394028d4"
+       "sha256": "eed160ac4dc86f0cd56a493e73b99500240f95f45e5580a56dd1d9d0c1ac37fb"
       }
      ]
     },
@@ -249,20 +249,20 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Source-reviewed metadata only; original summary and assessment retained, no new proof or kernel replay.",
      "next_action": null,
-     "claim_sha256": "dfa22bc6cb758554edd308641829d417f6f4974f626b0a3bf13635722e48c96d",
-     "value_sha256": "7b45411c7bbf3615e66b1e2ded7a84ad41f64f8c9048bab9d0545107c7723455",
+     "claim_sha256": "940e376e9f4dd07c760c90f5eea4d3f46bd09ff048a937223879e71beaac3cce",
+     "value_sha256": "ee7d82c3f365a05d6850360a9f30c2efb006a8d3e19a154839e92c1d4f8322b1",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping",
-       "sha256": "025b5aa4a47c8801183984aa39c9353dacd23dcbef3f34f50fc985d5047bfc21"
+       "target": "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping",
+       "sha256": "98915f39cc485e6967f647487ab0143fcb40fe4d7baa18ed31a64120275d3aef"
       },
       {
        "target": "../formalization/claims/MpTelescoping.lean",
-       "sha256": "05297281dacfb7ffad52b4d7cc7ce9be0d1838aeac468c69b643d56217527722"
+       "sha256": "982b782d07d92d474ddfc6b5241878e00de0ac55a1d80f17524cf7e088a99b98"
       },
       {
        "target": "results/lean_mp_telescoping_20260914_02/verification-final.txt",
-       "sha256": "d7ea59701317a7902fc944e579541d582dfccda950688231b01cd2b1394028d4"
+       "sha256": "eed160ac4dc86f0cd56a493e73b99500240f95f45e5580a56dd1d9d0c1ac37fb"
       }
      ]
     },
@@ -273,31 +273,31 @@
      "reviewer": "Codex parallel dependency integration (dry run)",
      "note": "Retain the previously reviewed absence of claim-level prerequisites; review the newly recorded incoming MP uses with upper-bound scope. Incoming usage/citation from this batch reviewed; prior outgoing inventory retained. The outgoing refinement recorded in this cluster was reviewed; full inventory status retained. Incident metadata refreshed after scoped edge merge; outgoing scope unchanged.",
      "next_action": null,
-     "claim_sha256": "dfa22bc6cb758554edd308641829d417f6f4974f626b0a3bf13635722e48c96d",
+     "claim_sha256": "940e376e9f4dd07c760c90f5eea4d3f46bd09ff048a937223879e71beaac3cce",
      "value_sha256": "8e5f12b3b42633cfe69c25f02251aede6d83db9e8bcc8646833404fdfffc819e",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#mp-two-cases",
+       "target": "https://kbr.dev/noemesis/#mp-two-cases",
        "sha256": "90323fba93b15109c61e5fa275d0faf8c6ee0bb7592bd0ec4e9ddb7c9260afda"
       },
       {
-       "target": "https://kbr.is-a.dev/math-research/#mp-booleanity",
+       "target": "https://kbr.dev/noemesis/#mp-booleanity",
        "sha256": "e9cd29731a0f2615e83f47ae6012de182be43493ad6f90c00e91c2802c18f841"
       },
       {
-       "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-bounded-companion-degree-audit",
-       "sha256": "fcb023ba656830a6d718c22d27fe027a53a081590b7a57bd1fe1ee7fe33f3dbd"
+       "target": "https://kbr.dev/noemesis/#entry-2026-09-14-bounded-companion-degree-audit",
+       "sha256": "1fd47746ed257664ea3b8919df76f80d266ba86de7c10298ccd9dc7cc2ea5f3b"
       },
       {
-       "target": "https://kbr.is-a.dev/math-research/#axiom-covered-disjunction",
+       "target": "https://kbr.dev/noemesis/#axiom-covered-disjunction",
        "sha256": "3119eeceea976fee8cb1df0892453ee8db0c991b5360adf581a33c2753e3439f"
       },
       {
-       "target": "https://kbr.is-a.dev/math-research/#axiom-booleanity",
+       "target": "https://kbr.dev/noemesis/#axiom-booleanity",
        "sha256": "22c455f969c69ce8f5acb4c6291bbb539bf402ac8eabc36ee75df1119011d13f"
       },
       {
-       "target": "https://kbr.is-a.dev/math-research/#axiom-distribution",
+       "target": "https://kbr.dev/noemesis/#axiom-distribution",
        "sha256": "b7444c864e84a1726c226aaf75945b08c436c865cf1d5678f2c485e2aa10c7fc"
       }
      ]
@@ -308,7 +308,7 @@
    "id": "lem:mp-identities",
    "summary": "Exact MP identities for disjunction and other conclusions",
    "assessment": "Working proof",
-   "record": "[Statement and proof](https://kbr-.github.io/math-research/#mp-two-cases)",
+   "record": "[Statement and proof](https://kbr-.github.io/noemesis/#mp-two-cases)",
    "mathematical_status": "working_proof",
    "formalization": {
     "status": "no_record",
@@ -328,7 +328,7 @@
     "novelty": "not_claimed",
     "publication_status": "not_applicable",
     "references": [
-     "https://kbr.is-a.dev/math-research/#mp-two-cases"
+     "https://kbr.dev/noemesis/#mp-two-cases"
     ],
     "next_action": null
    },
@@ -340,12 +340,12 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Mechanical explicit-mapping census only; no inference from mathematical implication or proof nonexistence.",
      "next_action": null,
-     "claim_sha256": "dd7346c4ee73d5485d26644bf0cb0d6c4bc98117ac6ed37f2c47966a2f57cc71",
+     "claim_sha256": "56415a984e0b472cd84920c3d506805acb614d1d407352e4fb74571dba4b0d78",
      "value_sha256": "1b9454da15d78347632cd055e7148c9b5a84df84f92aa0d342e375dda57ae91c",
      "evidence": [
       {
        "target": "results/index_formalization_metadata_20260919/inventory.json",
-       "sha256": "3a6edf94db5538b6c07c6abf0bf682de28906b74e9dccc0f61c351cbcc247c83"
+       "sha256": "d25dbed4cbd711da7f574911cb513ff8b1138d4bc9269d4f89e50837fdabd339"
       }
      ],
      "inventory_sha256": "9abc8625917ccfcd46923cdc44359d1b8b6dc3d1def9ef22674cfd19736efce6"
@@ -357,11 +357,11 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
      "next_action": null,
-     "claim_sha256": "dd7346c4ee73d5485d26644bf0cb0d6c4bc98117ac6ed37f2c47966a2f57cc71",
+     "claim_sha256": "56415a984e0b472cd84920c3d506805acb614d1d407352e4fb74571dba4b0d78",
      "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#mp-two-cases",
+       "target": "https://kbr.dev/noemesis/#mp-two-cases",
        "sha256": "90323fba93b15109c61e5fa275d0faf8c6ee0bb7592bd0ec4e9ddb7c9260afda"
       }
      ]
@@ -373,11 +373,11 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
      "next_action": null,
-     "claim_sha256": "dd7346c4ee73d5485d26644bf0cb0d6c4bc98117ac6ed37f2c47966a2f57cc71",
+     "claim_sha256": "56415a984e0b472cd84920c3d506805acb614d1d407352e4fb74571dba4b0d78",
      "value_sha256": "ff8eafadc749e6ed7b8d5ea95e692eae45597e860c48e54b0f77a4af87997e67",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#mp-two-cases",
+       "target": "https://kbr.dev/noemesis/#mp-two-cases",
        "sha256": "90323fba93b15109c61e5fa275d0faf8c6ee0bb7592bd0ec4e9ddb7c9260afda"
       }
      ]
@@ -389,11 +389,11 @@
      "reviewer": "Codex GPT-6 Astra",
      "note": "Reviewed exact indexed source passage and original qualifications. Classification records its stated scope; no new theorem, proof certification or novelty claim.",
      "next_action": null,
-     "claim_sha256": "dd7346c4ee73d5485d26644bf0cb0d6c4bc98117ac6ed37f2c47966a2f57cc71",
-     "value_sha256": "62d401044ae97de7b0194527891986b0fbb4e76d5775d7943ceae57b2115bda6",
+     "claim_sha256": "56415a984e0b472cd84920c3d506805acb614d1d407352e4fb74571dba4b0d78",
+     "value_sha256": "476eb79e114ecbd2e134ccb784bd08b4f5a270943e60a9f2a69663e0f55d484c",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#mp-two-cases",
+       "target": "https://kbr.dev/noemesis/#mp-two-cases",
        "sha256": "90323fba93b15109c61e5fa275d0faf8c6ee0bb7592bd0ec4e9ddb7c9260afda"
       }
      ]
@@ -405,11 +405,11 @@
      "reviewer": "Codex parallel dependency integration (dry run)",
      "note": "Reviewed direct named claim-level uses and scoped obstructions in the source. Self-contained algebra and elementary PC/domain rules are not artificial claim nodes; historical links remain citations. Incoming edges also included in fingerprint. Incident metadata refreshed after scoped edge merge; outgoing scope unchanged.",
      "next_action": null,
-     "claim_sha256": "dd7346c4ee73d5485d26644bf0cb0d6c4bc98117ac6ed37f2c47966a2f57cc71",
-     "value_sha256": "dea0c76cea00714635f2eeaa102f013a272804444c64f640a95bfbf4b6d043cb",
+     "claim_sha256": "56415a984e0b472cd84920c3d506805acb614d1d407352e4fb74571dba4b0d78",
+     "value_sha256": "fa6db982d7a3efa7ee4db3ef3db7aafab459006aaaed84ea7d0b11858aeb7d2a",
      "evidence": [
       {
-       "target": "https://kbr.is-a.dev/math-research/#mp-two-cases",
+       "target": "https://kbr.dev/noemesis/#mp-two-cases",
        "sha256": "90323fba93b15109c61e5fa275d0faf8c6ee0bb7592bd0ec4e9ddb7c9260afda"
       }
      ]
@@ -432,7 +432,7 @@
    },
    "type": "depends_on",
    "evidence": [
-    "https://kbr.is-a.dev/math-research/#mp-two-cases"
+    "https://kbr.dev/noemesis/#mp-two-cases"
    ],
    "review_status": "reviewed",
    "scope": "Uses the telescoping coefficient identities in both conclusion cases.",
@@ -539,7 +539,7 @@
  "dependency_decisions": [
   {
    "candidate_id": "ba9f0e8df88ec0a13f29bf5f",
-   "candidate_sha256": "8ce4cb52a7c12606c4eebb636eedf6662dfe0678488215e53ffb2c3d45bb3bb9",
+   "candidate_sha256": "9915431cde24e75e82fc01750cb8df71f5001c3b45a25457b58065b6af598eb6",
    "state": "accepted",
    "reason": "The exact declaration occurrence matches the exclusion step already read in the full proof and recorded in the preceding curated relationship.",
    "reviewer": "Codex GPT-6 Astra",
@@ -547,8 +547,8 @@
    "relation_id": "thm:publication-Res-parity-bit-PHP::depends_on::audit:ordinary-restriction-affine-family"
   },
   {
-   "candidate_id": "fe512ca422339f266ab17ec0",
-   "candidate_sha256": "bc6bebfc2917159ad6331fd2e10c4ee7cf2c1d135214db4c50c7ed119929cdf6",
+   "candidate_id": "feb3728a78bbb0d4c130a1c3",
+   "candidate_sha256": "8df2c845999c2123b3d22cbf2daaa60a1675a304df97a627a06259160bf28291",
    "state": "accepted",
    "reason": "The proof explicitly applies RA to all graph spaces and matchings; the bound is supplied by normalization-affine-cut.",
    "reviewer": "Codex GPT-6 Astra",
@@ -556,8 +556,8 @@
    "relation_id": "thm:spread-matching-avoidance::depends_on::lem:normalization-affine-cut"
   },
   {
-   "candidate_id": "ec5ed8cea12a6263eb8fd926",
-   "candidate_sha256": "e39f366edff754e2d490406cf8334a79967eef7677ffe102634fe5d0f0ea2104",
+   "candidate_id": "4ee38a36d771b192fa389195",
+   "candidate_sha256": "715c0098c529e7e3c29d3dedcf839c7bf19aa8fc04ca7a2080083853be795a35",
    "state": "accepted",
    "reason": "Exact source argument uses QA-7 in the reviewed finite obstruction proof.",
    "reviewer": "Codex GPT-6 Astra",
@@ -565,8 +565,8 @@
    "relation_id": "ex:spread-companion-substitution-obstruction::depends_on::ex:spread-three-input-annihilators"
   },
   {
-   "candidate_id": "98bf90c9341d3e416a20b5cd",
-   "candidate_sha256": "6e78819359363f6a237100ba9bb014b9fc0309422252776e0aa559b3328e9ede",
+   "candidate_id": "ae41af34d50a733741bccb1b",
+   "candidate_sha256": "1ba55775cd1ea48706ff36f8a4f64387b39ef6c4e959219f6312e736c88843a6",
    "state": "accepted",
    "reason": "Exact source argument uses C3-7 in the reviewed finite obstruction proof.",
    "reviewer": "Codex GPT-6 Astra",
@@ -574,8 +574,8 @@
    "relation_id": "ex:spread-companion-substitution-obstruction::depends_on::ex:php7-degree-three-pc-space"
   },
   {
-   "candidate_id": "6e7a6197e642615c3644caf0",
-   "candidate_sha256": "15802ffca6143dcc307039055aec456217846b022185ee635012fc6c5cf363d7",
+   "candidate_id": "c0a804a4a99a3f70bd0f975c",
+   "candidate_sha256": "ea0a3dd6df26fa5f9098433f7dff7107eb218f1887eab7c2692d726a0feff32c",
    "state": "accepted",
    "reason": "Exact source argument uses CAD in the reviewed finite obstruction proof.",
    "reviewer": "Codex GPT-6 Astra",

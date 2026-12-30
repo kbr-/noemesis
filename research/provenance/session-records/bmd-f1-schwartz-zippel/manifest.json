@@ -72,11 +72,11 @@
   {
     "original_path": "logs/bmd-f1-schwartz-zippel-b38dcc2b71.output.txt",
     "canonical_path": "results/bmd-f1-schwartz-zippel/lean-verification.txt",
-    "sha256": "b2eedb59248f56d1702dd30b1e644c3f04b17409d408123ac9645d50e3c99a29"
+    "sha256": "7c63469bb6b4896b79746fc09692fdaa076d4fc0daee3a8227b2e03ee50bdf01"
   },
   {
     "original_path": "logs/bmd-f1-schwartz-zippel-a617de192f.output.txt",
     "canonical_path": "results/bmd-f1-schwartz-zippel/lean-verification-hasse-multiplicity.txt",
-    "sha256": "a30762068c0a666cf1809bdfc18503baefbe345f2a9e97835ddd289c855d05fa"
+    "sha256": "4587ae95dd864bfe67ebafcedb452f8a1569d3862cf16d4d3e58ff5ba0cc064a"
   }
 ]

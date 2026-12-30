@@ -27,11 +27,11 @@
   {
     "original_path": "logs/r_boolean_matching_20260915_06-68dcb2bedb.output.txt",
     "canonical_path": "results/r_boolean_matching_20260915_06/verification.txt",
-    "sha256": "0c638a7b942f4acf9058b1bf7a0b4515ac1074e93240aaf59e28eb9c33ec89b2"
+    "sha256": "726f3f41f6982bf094e04788b863148cc89c51450e2eeda0be41fc30f779ef55"
   },
   {
     "original_path": "logs/r_boolean_matching_20260915_06-c6149825ba.output.txt",
     "canonical_path": "results/r_boolean_matching_20260915_06/generalized-verification.txt",
-    "sha256": "809e2b03d10d2f9b2e04187f296c6b04c46eb77ce0ee2d839362752265a5d9bd"
+    "sha256": "c37ff490b8d9de70f379f34bb55a7b2d0711c194119643e8ecbd6b9edbcfb6a8"
   }
 ]

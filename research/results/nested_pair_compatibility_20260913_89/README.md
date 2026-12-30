@@ -1,6 +1,6 @@
 # Faithful affine pairs and coherent singleton components
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-13-faithful-pair-coordination)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-13-faithful-pair-coordination)
 contains the complete working proofs, exact hypotheses, degree accounting,
 finite application, and remaining source gap. This directory preserves the
 computational evidence and its reproduction instructions.

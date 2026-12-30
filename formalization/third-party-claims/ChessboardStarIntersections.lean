@@ -1,6 +1,6 @@
 /-
 Claim: third-party:chessboard-star-intersections
-Source: https://kbr.is-a.dev/math-research/#lean-chessboard-star-intersections
+Source: https://kbr.dev/noemesis/#lean-chessboard-star-intersections
 Scope: Intersections of at least two distinct first-row stars are exactly smaller rectangular boards, with boundary-compatible augmented chain equivalences, including zero remaining columns.
 Declarations: MathResearch.ThirdParty.Augmented.star_intersection_faces MathResearch.ThirdParty.Augmented.starIntersectionChainEquiv MathResearch.ThirdParty.Augmented.differential_starIntersectionChainEquiv MathResearch.ThirdParty.Augmented.starIntersection_exactAt
 -/

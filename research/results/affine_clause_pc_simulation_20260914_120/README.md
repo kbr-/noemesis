@@ -1,6 +1,6 @@
 # Direct affine-clause PC simulation
 
-The [notebook entry](https://kbr.is-a.dev/math-research/#entry-2026-09-14-affine-clause-PC-simulation)
+The [notebook entry](https://kbr.dev/noemesis/#entry-2026-09-14-affine-clause-PC-simulation)
 contains the complete resolution, weakening, binary-semantic, initial-clause,
 and global DAG arguments, plus the working bit-PHP lower-bound corollary.
 The asymptotic conclusion relies on the explicitly linked internal one-level

@@ -13,7 +13,7 @@
         "references": [
           {
             "label": "Original statement",
-            "target": "https://kbr.is-a.dev/math-research/#mp-telescoping",
+            "target": "https://kbr.dev/noemesis/#mp-telescoping",
             "field": "record"
           },
           {
@@ -23,18 +23,18 @@
           },
           {
             "label": "formalization and correction",
-            "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping",
+            "target": "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping",
             "field": "record"
           },
           {
             "label": "bounded downstream audit",
-            "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-bounded-companion-degree-audit",
+            "target": "https://kbr.dev/noemesis/#entry-2026-09-14-bounded-companion-degree-audit",
             "field": "record"
           }
         ],
         "passages": [
           {
-            "target": "https://kbr.is-a.dev/math-research/#mp-telescoping",
+            "target": "https://kbr.dev/noemesis/#mp-telescoping",
             "source_sha256": "ff80e51ba29b500752f8f4b1788bbaba6eb914761cccc874f22d3e583b1e2ee6",
             "widened": false,
             "excerpts": [
@@ -49,8 +49,8 @@
             "included_blocks": 1
           },
           {
-            "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-lean-mp-telescoping",
-            "source_sha256": "025b5aa4a47c8801183984aa39c9353dacd23dcbef3f34f50fc985d5047bfc21",
+            "target": "https://kbr.dev/noemesis/#entry-2026-09-14-lean-mp-telescoping",
+            "source_sha256": "98915f39cc485e6967f647487ab0143fcb40fe4d7baa18ed31a64120275d3aef",
             "widened": false,
             "excerpts": [
               {
@@ -74,8 +74,8 @@
             "included_blocks": 3
           },
           {
-            "target": "https://kbr.is-a.dev/math-research/#entry-2026-09-14-bounded-companion-degree-audit",
-            "source_sha256": "fcb023ba656830a6d718c22d27fe027a53a081590b7a57bd1fe1ee7fe33f3dbd",
+            "target": "https://kbr.dev/noemesis/#entry-2026-09-14-bounded-companion-degree-audit",
+            "source_sha256": "1fd47746ed257664ea3b8919df76f80d266ba86de7c10298ccd9dc7cc2ea5f3b",
             "widened": false,
             "excerpts": [
               {
@@ -123,14 +123,14 @@
         "references": [
           {
             "label": "Statement and proof",
-            "target": "https://kbr-.github.io/math-research/#mp-elimination-gap",
+            "target": "https://kbr-.github.io/noemesis/#mp-elimination-gap",
             "field": "record"
           }
         ],
         "passages": [
           {
-            "target": "https://kbr.is-a.dev/math-research/#mp-elimination-gap",
-            "source_sha256": "edf6872f27c4184582097f4e69926b06fa07d6cad6496e4163a93aeae34ee97f",
+            "target": "https://kbr.dev/noemesis/#mp-elimination-gap",
+            "source_sha256": "05f5d95e9696a07272d68bcfe32927b57db7377478f28765a68d52db226b5982",
             "widened": false,
             "excerpts": [
               {
@@ -177,23 +177,23 @@
         "references": [
           {
             "label": "Gap",
-            "target": "https://kbr.is-a.dev/math-research/#composition-gap-statement",
+            "target": "https://kbr.dev/noemesis/#composition-gap-statement",
             "field": "record"
           },
           {
             "label": "status",
-            "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+            "target": "https://kbr.dev/noemesis/#composition-gap-status",
             "field": "record"
           },
           {
             "label": "routes",
-            "target": "https://kbr.is-a.dev/math-research/#composition-gap-routes",
+            "target": "https://kbr.dev/noemesis/#composition-gap-routes",
             "field": "record"
           }
         ],
         "passages": [
           {
-            "target": "https://kbr.is-a.dev/math-research/#composition-gap-statement",
+            "target": "https://kbr.dev/noemesis/#composition-gap-statement",
             "source_sha256": "28dc4e9614b48607c069094fa612278b22076da80fdd3cde62ddf4cab58ee91a",
             "widened": false,
             "excerpts": [
@@ -218,7 +218,7 @@
             "included_blocks": 3
           },
           {
-            "target": "https://kbr.is-a.dev/math-research/#composition-gap-status",
+            "target": "https://kbr.dev/noemesis/#composition-gap-status",
             "source_sha256": "3b92a62d5a27ed187192b2ac51300c276d66b7952b9b3a84ca92a19fe0ca95a8",
             "widened": false,
             "excerpts": [
@@ -233,7 +233,7 @@
             "included_blocks": 1
           },
           {
-            "target": "https://kbr.is-a.dev/math-research/#composition-gap-routes",
+            "target": "https://kbr.dev/noemesis/#composition-gap-routes",
             "source_sha256": "d4dd43fc0abc88f6a14ca1937cb4d122d68110dc83f723eac35e8e988780d627",
             "widened": false,
             "excerpts": [
@@ -282,23 +282,23 @@
         "references": [
           {
             "label": "Results",
-            "target": "https://kbr.is-a.dev/math-research/#php-relative-images-results",
+            "target": "https://kbr.dev/noemesis/#php-relative-images-results",
             "field": "record"
           },
           {
             "label": "method",
-            "target": "https://kbr.is-a.dev/math-research/#php-relative-images-method",
+            "target": "https://kbr.dev/noemesis/#php-relative-images-method",
             "field": "record"
           },
           {
             "label": "scope",
-            "target": "https://kbr.is-a.dev/math-research/#php-relative-images-meaning",
+            "target": "https://kbr.dev/noemesis/#php-relative-images-meaning",
             "field": "record"
           }
         ],
         "passages": [
           {
-            "target": "https://kbr.is-a.dev/math-research/#php-relative-images-results",
+            "target": "https://kbr.dev/noemesis/#php-relative-images-results",
             "source_sha256": "7444a8961574762b58c2ca3bc81e0246b56339056a025f9007a22003623df12d",
             "widened": false,
             "excerpts": [
@@ -313,7 +313,7 @@
             "included_blocks": 1
           },
           {
-            "target": "https://kbr.is-a.dev/math-research/#php-relative-images-method",
+            "target": "https://kbr.dev/noemesis/#php-relative-images-method",
             "source_sha256": "a2572e93abe6128d74d73ff19da6344c7f33eb4b796ce33d895f12a9277e1b1f",
             "widened": false,
             "excerpts": [
@@ -333,7 +333,7 @@
             "included_blocks": 2
           },
           {
-            "target": "https://kbr.is-a.dev/math-research/#php-relative-images-meaning",
+            "target": "https://kbr.dev/noemesis/#php-relative-images-meaning",
             "source_sha256": "d17e8a5349dcdb50e6e265414e8d6a131a1c75268c696574243e49e1cc5e90c0",
             "widened": false,
             "excerpts": [
@@ -372,14 +372,14 @@
         "references": [
           {
             "label": "Statement and proof",
-            "target": "https://kbr-.github.io/math-research/#overlap-matching-rigidity",
+            "target": "https://kbr-.github.io/noemesis/#overlap-matching-rigidity",
             "field": "record"
           }
         ],
         "passages": [
           {
-            "target": "https://kbr.is-a.dev/math-research/#overlap-matching-rigidity",
-            "source_sha256": "83284fe60e9420d23debd3edc882ae7c188dd851568f05a208b44449372079fb",
+            "target": "https://kbr.dev/noemesis/#overlap-matching-rigidity",
+            "source_sha256": "a0f7d5c24b41539bff8e2c536f2991b28d177cd429ddfb6ce6cfc079720efa40",
             "widened": false,
             "excerpts": [
               {

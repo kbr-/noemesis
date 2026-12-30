@@ -1,7 +1,7 @@
 {
   "source": {
-    "record": "[Resonance-free bandwidth](https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-resonance-free-bandwidth)",
-    "targets": ["https://kbr.is-a.dev/math-research/branches/riemann/#entry-2026-10-11-resonance-free-bandwidth"],
+    "record": "[Resonance-free bandwidth](https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-resonance-free-bandwidth)",
+    "targets": ["https://kbr.dev/noemesis/branches/riemann/#entry-2026-10-11-resonance-free-bandwidth"],
     "label": "Cancellation among close off-line pairs as a resonance in the bandwidth"
   },
   "reviewer": "Claude Code proof assessment; fresh medium reviewer",

@@ -1,6 +1,6 @@
 # Compact source certificates and the remaining restricted-query question
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-compact-source-query-interface)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-compact-source-query-interface)
 contains the full source audit, circuit-size argument, and restricted criterion.
 
 For a fixed scalar specialization of a degree-D ENS/NS certificate with S

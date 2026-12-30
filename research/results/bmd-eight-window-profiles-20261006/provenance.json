@@ -8,8 +8,8 @@
     },
     {
       "path": "research/results/bmd-eight-window-profiles-20261006/claim-spec.json",
-      "bytes": 9975,
-      "sha256": "b84fb1e1aa823734810159097236ff646e158be0d3aa3ef01acd944d1703aac7"
+      "bytes": 9925,
+      "sha256": "ca80ab4d72c42afcaac9b8817ad121a9a849938577e6965237099192090435f4"
     },
     {
       "path": "research/results/bmd-eight-window-profiles-20261006/normalization-control.txt",

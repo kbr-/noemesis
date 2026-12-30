@@ -18,13 +18,13 @@
     },
     {
       "path": "research/results/proof_dependent_batching_20260912_73/README.md",
-      "bytes": 2590,
-      "sha256": "ff2860926b892634ba0295c8e3f0c4f462f790e053a6ad2c0471f19c156db092"
+      "bytes": 2585,
+      "sha256": "321ff29635d62a1aba62fd58d3502bc95dfbb5a132d23fd140ee06d90fde54e9"
     },
     {
       "path": "research/results/route_viability_audit_20260912_72/provenance.json",
       "bytes": 870,
-      "sha256": "fc2bc46bce08bbea6e62e6fb431d71ca2666f9612c19fe54ceadf6076160b3ec"
+      "sha256": "d637ea706bd9fc5c6aa7b134a55d3c0af8e03facfec360874d13607fbefe5334"
     }
   ],
   "session": "proof_dependent_batching_20260912_73"

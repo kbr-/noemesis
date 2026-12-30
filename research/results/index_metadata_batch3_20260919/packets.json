@@ -12,13 +12,13 @@
       "references": [
         {
           "label": "Identity and simulation",
-          "target": "https://kbr-.github.io/math-research/#copy-aware-mp",
+          "target": "https://kbr-.github.io/noemesis/#copy-aware-mp",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-aware-mp",
+          "target": "https://kbr.dev/noemesis/#copy-aware-mp",
           "source_sha256": "90c5877842ee347673f809947dcd373af70c9073e1ba379fe7c69fdadb7cb1c8",
           "widened": false,
           "excerpts": [
@@ -62,13 +62,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#copy-matched-core-cover",
+          "target": "https://kbr-.github.io/noemesis/#copy-matched-core-cover",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-matched-core-cover",
+          "target": "https://kbr.dev/noemesis/#copy-matched-core-cover",
           "source_sha256": "a3ea4ffc6e1689ab73eff5a385cec92fd1b3b180f9662fe4029a2d10d12da629",
           "widened": false,
           "excerpts": [
@@ -112,13 +112,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#copy-proof-line-chains",
+          "target": "https://kbr-.github.io/noemesis/#copy-proof-line-chains",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-proof-line-chains",
+          "target": "https://kbr.dev/noemesis/#copy-proof-line-chains",
           "source_sha256": "0bda3279ab480ec27365859cbe1962dbcc205790ddb8c2323e6420295fc2458e",
           "widened": false,
           "excerpts": [
@@ -162,13 +162,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#copy-pc-core-cover",
+          "target": "https://kbr-.github.io/noemesis/#copy-pc-core-cover",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-pc-core-cover",
+          "target": "https://kbr.dev/noemesis/#copy-pc-core-cover",
           "source_sha256": "e66a3dd18c098f40146b93c07c497366d57e8142d6e60ffc86deddae53978a66",
           "widened": false,
           "excerpts": [
@@ -202,13 +202,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#copy-weighted-refutation",
+          "target": "https://kbr-.github.io/noemesis/#copy-weighted-refutation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-weighted-refutation",
+          "target": "https://kbr.dev/noemesis/#copy-weighted-refutation",
           "source_sha256": "a23c60c953e4766aa979662a8b93637358aac69c25b16464b5633be5337248c7",
           "widened": false,
           "excerpts": [
@@ -242,13 +242,13 @@
       "references": [
         {
           "label": "Invariant and full proof",
-          "target": "https://kbr-.github.io/math-research/#copy-signed-boundary-elimination",
+          "target": "https://kbr-.github.io/noemesis/#copy-signed-boundary-elimination",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination",
+          "target": "https://kbr.dev/noemesis/#copy-signed-boundary-elimination",
           "source_sha256": "3e2249c036d3d98be83cf7d7e293239fbcc94695938496b795346390bd9b46d8",
           "widened": false,
           "excerpts": [
@@ -292,13 +292,13 @@
       "references": [
         {
           "label": "Construction and bound",
-          "target": "https://kbr-.github.io/math-research/#copy-shared-proper",
+          "target": "https://kbr-.github.io/noemesis/#copy-shared-proper",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-signed-boundary-elimination",
+          "target": "https://kbr.dev/noemesis/#copy-signed-boundary-elimination",
           "source_sha256": "3e2249c036d3d98be83cf7d7e293239fbcc94695938496b795346390bd9b46d8",
           "widened": true,
           "excerpts": [
@@ -342,13 +342,13 @@
       "references": [
         {
           "label": "Transfer and remaining gap",
-          "target": "https://kbr-.github.io/math-research/#copy-php-proper-only",
+          "target": "https://kbr-.github.io/noemesis/#copy-php-proper-only",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-php-proper-only",
+          "target": "https://kbr.dev/noemesis/#copy-php-proper-only",
           "source_sha256": "f5baebac2ab1a1eb5b73cf2d9753257fa458cb64b4af41c04b085652e364589b",
           "widened": false,
           "excerpts": [
@@ -392,13 +392,13 @@
       "references": [
         {
           "label": "Fact and scope",
-          "target": "https://kbr-.github.io/math-research/#copy-degree-obligation",
+          "target": "https://kbr-.github.io/noemesis/#copy-degree-obligation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-degree-obligation",
+          "target": "https://kbr.dev/noemesis/#copy-degree-obligation",
           "source_sha256": "83afdce5f5715c743e2647342aa271063947fe683473e5369d74fa87e97008b1",
           "widened": false,
           "excerpts": [
@@ -442,14 +442,14 @@
       "references": [
         {
           "label": "Complete finite proof",
-          "target": "https://kbr-.github.io/math-research/#copy-ns-pc-separation",
+          "target": "https://kbr-.github.io/noemesis/#copy-ns-pc-separation",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-ns-pc-separation",
-          "source_sha256": "10c0c4b1ce36951cd56187a19afc7f3f02f421c56534b72e28662b2dd8081487",
+          "target": "https://kbr.dev/noemesis/#copy-ns-pc-separation",
+          "source_sha256": "8a2d9b0c5294b0dc8d09f491a6a944c7068b2892e5d04f6d9c1b994a525ab06a",
           "widened": false,
           "excerpts": [
             {
@@ -482,14 +482,14 @@
       "references": [
         {
           "label": "Construction and proof",
-          "target": "https://kbr-.github.io/math-research/#copy-design-control",
+          "target": "https://kbr-.github.io/noemesis/#copy-design-control",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#copy-ns-pc-separation",
-          "source_sha256": "10c0c4b1ce36951cd56187a19afc7f3f02f421c56534b72e28662b2dd8081487",
+          "target": "https://kbr.dev/noemesis/#copy-ns-pc-separation",
+          "source_sha256": "8a2d9b0c5294b0dc8d09f491a6a944c7068b2892e5d04f6d9c1b994a525ab06a",
           "widened": true,
           "excerpts": [
             {
@@ -522,13 +522,13 @@
       "references": [
         {
           "label": "Fixtures and degree ledger",
-          "target": "https://kbr-.github.io/math-research/#signed-fixture-setup",
+          "target": "https://kbr-.github.io/noemesis/#signed-fixture-setup",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#signed-fixture-setup",
+          "target": "https://kbr.dev/noemesis/#signed-fixture-setup",
           "source_sha256": "be025038c600db8a2311ef178e0e326fc7f9c972ec630d409939e5ce7e526cc9",
           "widened": false,
           "excerpts": [
@@ -562,13 +562,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#signed-learned-input-pruning",
+          "target": "https://kbr-.github.io/noemesis/#signed-learned-input-pruning",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#signed-learned-input-pruning",
+          "target": "https://kbr.dev/noemesis/#signed-learned-input-pruning",
           "source_sha256": "8dcf616a0471e249ffa9062e9ab74029e2da75abb4d2529f87813b88372d705f",
           "widened": false,
           "excerpts": [
@@ -612,18 +612,18 @@
       "references": [
         {
           "label": "Original entry",
-          "target": "https://kbr-.github.io/math-research/#signed-negative-leaf-pruning",
+          "target": "https://kbr-.github.io/noemesis/#signed-negative-leaf-pruning",
           "field": "record"
         },
         {
           "label": "repair",
-          "target": "https://kbr-.github.io/math-research/#levels-leaf-pruning",
+          "target": "https://kbr-.github.io/noemesis/#levels-leaf-pruning",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#signed-negative-leaf-pruning",
+          "target": "https://kbr.dev/noemesis/#signed-negative-leaf-pruning",
           "source_sha256": "c8303a92422d11acc0c0e5fb1fcb47272587aef973ca86205e8e8aaed4641964",
           "widened": false,
           "excerpts": [
@@ -653,7 +653,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-leaf-pruning",
+          "target": "https://kbr.dev/noemesis/#levels-leaf-pruning",
           "source_sha256": "63fbb71246adf26ac656984d446c7e89d614cee5ff8eed2d7d2d9ef8dd628f03",
           "widened": false,
           "excerpts": [
@@ -697,13 +697,13 @@
       "references": [
         {
           "label": "Extraction and bounds",
-          "target": "https://kbr-.github.io/math-research/#leaf-positive-extraction",
+          "target": "https://kbr-.github.io/noemesis/#leaf-positive-extraction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#leaf-positive-extraction",
+          "target": "https://kbr.dev/noemesis/#leaf-positive-extraction",
           "source_sha256": "094e565f89c44d466bf9b29f086c1de7aa6a620f6186e3e456119d8ff7fd8bb8",
           "widened": false,
           "excerpts": [
@@ -742,13 +742,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#leaf-triangular-pc",
+          "target": "https://kbr-.github.io/noemesis/#leaf-triangular-pc",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#leaf-triangular-pc",
+          "target": "https://kbr.dev/noemesis/#leaf-triangular-pc",
           "source_sha256": "a71518451ed0ff5c3cad15a03b507d5d8aa90c889b87fc35307e0c2b1f93d880",
           "widened": false,
           "excerpts": [
@@ -792,18 +792,18 @@
       "references": [
         {
           "label": "Original entry",
-          "target": "https://kbr-.github.io/math-research/#leaf-all-boundary-pruning",
+          "target": "https://kbr-.github.io/noemesis/#leaf-all-boundary-pruning",
           "field": "record"
         },
         {
           "label": "repair",
-          "target": "https://kbr-.github.io/math-research/#levels-leaf-pruning",
+          "target": "https://kbr-.github.io/noemesis/#levels-leaf-pruning",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#leaf-all-boundary-pruning",
+          "target": "https://kbr.dev/noemesis/#leaf-all-boundary-pruning",
           "source_sha256": "6eaaffe7cd195f3e77d914063f1c54a9ff696018f19ac62b8f0c12580bec559a",
           "widened": false,
           "excerpts": [
@@ -833,7 +833,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-leaf-pruning",
+          "target": "https://kbr.dev/noemesis/#levels-leaf-pruning",
           "source_sha256": "63fbb71246adf26ac656984d446c7e89d614cee5ff8eed2d7d2d9ef8dd628f03",
           "widened": false,
           "excerpts": [
@@ -877,14 +877,14 @@
       "references": [
         {
           "label": "Construction and checks",
-          "target": "https://kbr-.github.io/math-research/#leaf-extraction-checks",
+          "target": "https://kbr-.github.io/noemesis/#leaf-extraction-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#leaf-extraction-checks",
-          "source_sha256": "9ec8e9c6934cbda8496d5c9991643c35c50c9bcefa8a76ec3b7b9fc92b5720f1",
+          "target": "https://kbr.dev/noemesis/#leaf-extraction-checks",
+          "source_sha256": "744ef045852aa8a32217ce9d5e16d212cd442976090a36101872d777f64e984c",
           "widened": false,
           "excerpts": [
             {
@@ -922,13 +922,13 @@
       "references": [
         {
           "label": "Clarification",
-          "target": "https://kbr-.github.io/math-research/#ports-syntax-clarification",
+          "target": "https://kbr-.github.io/noemesis/#ports-syntax-clarification",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-syntax-clarification",
+          "target": "https://kbr.dev/noemesis/#ports-syntax-clarification",
           "source_sha256": "d102ff19824f18102937eee086f873e2e49f02a3718c688d3edc35320a63933b",
           "widened": false,
           "excerpts": [
@@ -957,13 +957,13 @@
       "references": [
         {
           "label": "Identities and scope",
-          "target": "https://kbr-.github.io/math-research/#ports-projection",
+          "target": "https://kbr-.github.io/noemesis/#ports-projection",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-projection",
+          "target": "https://kbr.dev/noemesis/#ports-projection",
           "source_sha256": "6666a12dd4c7ddf5d7211cb9346cbfb8a9aaae337facab6bd10fc63245a11c5b",
           "widened": false,
           "excerpts": [
@@ -1002,13 +1002,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#ports-specialized-booleanity",
+          "target": "https://kbr-.github.io/noemesis/#ports-specialized-booleanity",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-specialized-booleanity",
+          "target": "https://kbr.dev/noemesis/#ports-specialized-booleanity",
           "source_sha256": "69506ae999b9a544ba91be782affeeae5acbce5a74a62f1522decf2b504e7d88",
           "widened": false,
           "excerpts": [
@@ -1052,13 +1052,13 @@
       "references": [
         {
           "label": "Statement, proof, and limitations",
-          "target": "https://kbr-.github.io/math-research/#ports-removal",
+          "target": "https://kbr-.github.io/noemesis/#ports-removal",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#ports-removal",
+          "target": "https://kbr.dev/noemesis/#ports-removal",
           "source_sha256": "8faac43b7f10406c663f018fc986875b5b8aa331edce7280e613102e0629369c",
           "widened": false,
           "excerpts": [
@@ -1102,13 +1102,13 @@
       "references": [
         {
           "label": "Construction",
-          "target": "https://kbr-.github.io/math-research/#requests-booleanity-insufficient",
+          "target": "https://kbr-.github.io/noemesis/#requests-booleanity-insufficient",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-booleanity-insufficient",
+          "target": "https://kbr.dev/noemesis/#requests-booleanity-insufficient",
           "source_sha256": "c5af89816528bd6f1c0f008b0c5576c05ec5e47122a15a809fdb2889a8d33097",
           "widened": false,
           "excerpts": [
@@ -1142,13 +1142,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#requests-normalizer-lower-bound",
+          "target": "https://kbr-.github.io/noemesis/#requests-normalizer-lower-bound",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-normalizer-lower-bound",
+          "target": "https://kbr.dev/noemesis/#requests-normalizer-lower-bound",
           "source_sha256": "80f13dac552b8d83d571f01bfb52b736cc0626235788c1facfea8e935f207269",
           "widened": false,
           "excerpts": [
@@ -1192,14 +1192,14 @@
       "references": [
         {
           "label": "Parameters and scope",
-          "target": "https://kbr-.github.io/math-research/#requests-pebbling-obstruction",
+          "target": "https://kbr-.github.io/noemesis/#requests-pebbling-obstruction",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-pebbling-obstruction",
-          "source_sha256": "71dd432fb8128151f9b5cf4018dcfb99cfdd7a47bd8accf104e09c00bf2332fd",
+          "target": "https://kbr.dev/noemesis/#requests-pebbling-obstruction",
+          "source_sha256": "8df721383a366937991e90c7f95646a59f69ab51d0cd2d8316f83ed29631620f",
           "widened": false,
           "excerpts": [
             {
@@ -1237,18 +1237,18 @@
       "references": [
         {
           "label": "Degrees",
-          "target": "https://kbr-.github.io/math-research/#requests-path-control",
+          "target": "https://kbr-.github.io/noemesis/#requests-path-control",
           "field": "record"
         },
         {
           "label": "normalizer tradeoff",
-          "target": "https://kbr-.github.io/math-research/#requests-constant-accuracy",
+          "target": "https://kbr-.github.io/noemesis/#requests-constant-accuracy",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-path-control",
+          "target": "https://kbr.dev/noemesis/#requests-path-control",
           "source_sha256": "076e34ab1a6415c4d7c16bd3ff6d2a17e6adfbcc0f2ad864ada4b26e1d733965",
           "widened": false,
           "excerpts": [
@@ -1263,7 +1263,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#requests-constant-accuracy",
+          "target": "https://kbr.dev/noemesis/#requests-constant-accuracy",
           "source_sha256": "72c8980d2c8bb5297b23e78b357b641b47ce81ce7ea0f8a22b040325c5747b6f",
           "widened": false,
           "excerpts": [
@@ -1292,13 +1292,13 @@
       "references": [
         {
           "label": "Convention and affected claims",
-          "target": "https://kbr-.github.io/math-research/#levels-flat-depth",
+          "target": "https://kbr-.github.io/noemesis/#levels-flat-depth",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-flat-depth",
+          "target": "https://kbr.dev/noemesis/#levels-flat-depth",
           "source_sha256": "76c08ea15a1eaccb52874734871334546e74a0c239ae15a01f41227b601d4c87",
           "widened": false,
           "excerpts": [
@@ -1337,23 +1337,23 @@
       "references": [
         {
           "label": "Statement",
-          "target": "https://kbr-.github.io/math-research/#levels-strict-leaf-support",
+          "target": "https://kbr-.github.io/noemesis/#levels-strict-leaf-support",
           "field": "record"
         },
         {
           "label": "positive proof",
-          "target": "https://kbr-.github.io/math-research/#levels-positive-support",
+          "target": "https://kbr-.github.io/noemesis/#levels-positive-support",
           "field": "record"
         },
         {
           "label": "negative proof",
-          "target": "https://kbr-.github.io/math-research/#levels-negative-support",
+          "target": "https://kbr-.github.io/noemesis/#levels-negative-support",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-strict-leaf-support",
+          "target": "https://kbr.dev/noemesis/#levels-strict-leaf-support",
           "source_sha256": "6a450c4c9af1b85f6901c947be12633765d635dc3e502878265e83806aa45e48",
           "widened": false,
           "excerpts": [
@@ -1368,7 +1368,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-positive-support",
+          "target": "https://kbr.dev/noemesis/#levels-positive-support",
           "source_sha256": "064c3b7f283cdcb44d8a06f48fb43a6902b2daba7159960d2275ff5015b5573d",
           "widened": false,
           "excerpts": [
@@ -1398,7 +1398,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#levels-negative-support",
+          "target": "https://kbr.dev/noemesis/#levels-negative-support",
           "source_sha256": "62b21fb4b3c21ec545d005251abb3778631c2f487e9ddb132ff1e1d8dd33f496",
           "widened": false,
           "excerpts": [
@@ -1437,18 +1437,18 @@
       "references": [
         {
           "label": "Convention",
-          "target": "https://kbr-.github.io/math-research/#occurrence-copy-convention",
+          "target": "https://kbr-.github.io/noemesis/#occurrence-copy-convention",
           "field": "record"
         },
         {
           "label": "proof",
-          "target": "https://kbr-.github.io/math-research/#occurrence-copy-agreement",
+          "target": "https://kbr-.github.io/noemesis/#occurrence-copy-agreement",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#occurrence-copy-convention",
+          "target": "https://kbr.dev/noemesis/#occurrence-copy-convention",
           "source_sha256": "dcedc2a6c9b0c6c53ade620ac0c7d0f81e6b55705014336f8392ba8b0b616910",
           "widened": false,
           "excerpts": [
@@ -1473,7 +1473,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#occurrence-copy-agreement",
+          "target": "https://kbr.dev/noemesis/#occurrence-copy-agreement",
           "source_sha256": "9974e14d23d8256619559e2a67392d3f6a5bc5a6ab753b413cc3394df7acb9ae",
           "widened": false,
           "excerpts": [
@@ -1517,13 +1517,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#occurrence-interface-freshness",
+          "target": "https://kbr-.github.io/noemesis/#occurrence-interface-freshness",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#occurrence-interface-freshness",
+          "target": "https://kbr.dev/noemesis/#occurrence-interface-freshness",
           "source_sha256": "3d7cc14f80950db6d672b12a82d2733e84bc39ed3f11e94045144ed7be5824c4",
           "widened": false,
           "excerpts": [
@@ -1557,18 +1557,18 @@
       "references": [
         {
           "label": "Invariant and proof",
-          "target": "https://kbr-.github.io/math-research/#occurrence-interface-transfer",
+          "target": "https://kbr-.github.io/noemesis/#occurrence-interface-transfer",
           "field": "record"
         },
         {
           "label": "checks",
-          "target": "https://kbr-.github.io/math-research/#occurrence-replay-checks",
+          "target": "https://kbr-.github.io/noemesis/#occurrence-replay-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#occurrence-interface-transfer",
+          "target": "https://kbr.dev/noemesis/#occurrence-interface-transfer",
           "source_sha256": "d4a4dab341ee469f19b52ccb10f116555c50c66de02c48df6e58a48c4d94235d",
           "widened": false,
           "excerpts": [
@@ -1598,8 +1598,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#occurrence-replay-checks",
-          "source_sha256": "fb21eb064daccec07f2eed89ec2cb7fcaad04d4f44bb9165cd6084974077af68",
+          "target": "https://kbr.dev/noemesis/#occurrence-replay-checks",
+          "source_sha256": "3f3afa97972ed6b0d195351c6150c9a3ca80b330484e237d6e5b9cf6314592bf",
           "widened": false,
           "excerpts": [
             {
@@ -1637,13 +1637,13 @@
       "references": [
         {
           "label": "Transfer and scope",
-          "target": "https://kbr-.github.io/math-research/#occurrence-php-transfer",
+          "target": "https://kbr-.github.io/noemesis/#occurrence-php-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#occurrence-php-transfer",
+          "target": "https://kbr.dev/noemesis/#occurrence-php-transfer",
           "source_sha256": "7d346d2bb117d0f6427fab0f95d27a93753b7bc2e1217972a0350eb9d06f1757",
           "widened": false,
           "excerpts": [
@@ -1687,18 +1687,18 @@
       "references": [
         {
           "label": "Representation",
-          "target": "https://kbr-.github.io/math-research/#inherit-representation",
+          "target": "https://kbr-.github.io/noemesis/#inherit-representation",
           "field": "record"
         },
         {
           "label": "invariant",
-          "target": "https://kbr-.github.io/math-research/#inherit-live-forest",
+          "target": "https://kbr-.github.io/noemesis/#inherit-live-forest",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#inherit-representation",
+          "target": "https://kbr.dev/noemesis/#inherit-representation",
           "source_sha256": "ebdd6f7519fb519ae5ecbb6fe6e297d50ea126c1a0dc90624b304e399eb9cb3c",
           "widened": false,
           "excerpts": [
@@ -1723,7 +1723,7 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#inherit-live-forest",
+          "target": "https://kbr.dev/noemesis/#inherit-live-forest",
           "source_sha256": "06723d97450a564fa4bb64042c86fc8c208a07e68093f87d471ed21d9736ffee",
           "widened": false,
           "excerpts": [
@@ -1767,13 +1767,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#inherit-positive-zero",
+          "target": "https://kbr-.github.io/noemesis/#inherit-positive-zero",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#inherit-positive-zero",
+          "target": "https://kbr.dev/noemesis/#inherit-positive-zero",
           "source_sha256": "77b7fc00c896cbb0008513e12872b2e424a42d4987e09108f9dfb3842bda357c",
           "widened": false,
           "excerpts": [
@@ -1817,18 +1817,18 @@
       "references": [
         {
           "label": "Recurrence",
-          "target": "https://kbr-.github.io/math-research/#inherit-pc-transfer",
+          "target": "https://kbr-.github.io/noemesis/#inherit-pc-transfer",
           "field": "record"
         },
         {
           "label": "PHP endpoint",
-          "target": "https://kbr-.github.io/math-research/#inherit-php-and-scope",
+          "target": "https://kbr-.github.io/noemesis/#inherit-php-and-scope",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#inherit-pc-transfer",
+          "target": "https://kbr.dev/noemesis/#inherit-pc-transfer",
           "source_sha256": "d956a0e479e72484741b543da4b0853dcacac812452b3fa7e5d8d0e46ca45b35",
           "widened": false,
           "excerpts": [
@@ -1858,7 +1858,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#inherit-php-and-scope",
+          "target": "https://kbr.dev/noemesis/#inherit-php-and-scope",
           "source_sha256": "47d793044429f7bd0f2f275fc585cea5d2fa8b67386b575c3958c627d425d807",
           "widened": false,
           "excerpts": [
@@ -1897,13 +1897,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#frontier-mod-booleanity",
+          "target": "https://kbr-.github.io/noemesis/#frontier-mod-booleanity",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#frontier-mod-booleanity",
+          "target": "https://kbr.dev/noemesis/#frontier-mod-booleanity",
           "source_sha256": "c9c5caa871949dc32c6720e4a686d8144a6fb3ba8c754585b89a1586ba01882b",
           "widened": false,
           "excerpts": [
@@ -1947,13 +1947,13 @@
       "references": [
         {
           "label": "Sharper node-degree bound and proof",
-          "target": "https://kbr-.github.io/math-research/#frontier-copy-pc",
+          "target": "https://kbr-.github.io/noemesis/#frontier-copy-pc",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#frontier-copy-pc",
+          "target": "https://kbr.dev/noemesis/#frontier-copy-pc",
           "source_sha256": "86b251632c7028b7ccd747b327930f5c62d5045c5cb0b87efbf8d80f8e56d684",
           "widened": false,
           "excerpts": [
@@ -1997,13 +1997,13 @@
       "references": [
         {
           "label": "Construction and scope",
-          "target": "https://kbr-.github.io/math-research/#frontier-support-lower-bound",
+          "target": "https://kbr-.github.io/noemesis/#frontier-support-lower-bound",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#frontier-support-lower-bound",
+          "target": "https://kbr.dev/noemesis/#frontier-support-lower-bound",
           "source_sha256": "1ca9ebcf66e7c70d36f010fc9d7b8261e23eb0d7b1a31cec85ebf692a200ad0f",
           "widened": false,
           "excerpts": [
@@ -2047,13 +2047,13 @@
       "references": [
         {
           "label": "Conversions and control",
-          "target": "https://kbr-.github.io/math-research/#scalar-mod-conversions",
+          "target": "https://kbr-.github.io/noemesis/#scalar-mod-conversions",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#scalar-mod-conversions",
+          "target": "https://kbr.dev/noemesis/#scalar-mod-conversions",
           "source_sha256": "1609aea404ef743383238bbeae53bb3cba0bc6def5a0fd58858ee4b10fb79692",
           "widened": false,
           "excerpts": [
@@ -2097,18 +2097,18 @@
       "references": [
         {
           "label": "Invariant",
-          "target": "https://kbr-.github.io/math-research/#scalar-signed-invariant",
+          "target": "https://kbr-.github.io/noemesis/#scalar-signed-invariant",
           "field": "record"
         },
         {
           "label": "MP proof",
-          "target": "https://kbr-.github.io/math-research/#scalar-mod-mp",
+          "target": "https://kbr-.github.io/noemesis/#scalar-mod-mp",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#scalar-signed-invariant",
+          "target": "https://kbr.dev/noemesis/#scalar-signed-invariant",
           "source_sha256": "9fe09b349b85da2caf56835ffca0a53330121370cacdb544e03cb0ec481b21b1",
           "widened": false,
           "excerpts": [
@@ -2123,7 +2123,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#scalar-mod-mp",
+          "target": "https://kbr.dev/noemesis/#scalar-mod-mp",
           "source_sha256": "7853c4943154a4b4cb53f66a329fd4207c392a955eb4765535bdd27031a346d7",
           "widened": false,
           "excerpts": [
@@ -2167,13 +2167,13 @@
       "references": [
         {
           "label": "Construction and scope",
-          "target": "https://kbr-.github.io/math-research/#scalar-support-control",
+          "target": "https://kbr-.github.io/noemesis/#scalar-support-control",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#scalar-support-control",
+          "target": "https://kbr.dev/noemesis/#scalar-support-control",
           "source_sha256": "feff71f585995eea1b4853d5e8720fa499013de381449e670b84c368306e8e34",
           "widened": false,
           "excerpts": [
@@ -2207,13 +2207,13 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#share-survivor-quotient",
+          "target": "https://kbr-.github.io/noemesis/#share-survivor-quotient",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#share-survivor-quotient",
+          "target": "https://kbr.dev/noemesis/#share-survivor-quotient",
           "source_sha256": "d49d1ca51ed62004e57f12aa3231d2c46d7bbaa75bd5153c0148948fdf704add",
           "widened": false,
           "excerpts": [
@@ -2257,13 +2257,13 @@
       "references": [
         {
           "label": "Construction and proof",
-          "target": "https://kbr-.github.io/math-research/#share-private-cut",
+          "target": "https://kbr-.github.io/noemesis/#share-private-cut",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#share-private-cut",
+          "target": "https://kbr.dev/noemesis/#share-private-cut",
           "source_sha256": "74aa6d833990afa48165e055d7a2d423e3e883ad337107724ad3e120bbe94ecd",
           "widened": false,
           "excerpts": [
@@ -2307,13 +2307,13 @@
       "references": [
         {
           "label": "Identity and scope",
-          "target": "https://kbr-.github.io/math-research/#share-mod-multiplicity",
+          "target": "https://kbr-.github.io/noemesis/#share-mod-multiplicity",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#share-mod-multiplicity",
+          "target": "https://kbr.dev/noemesis/#share-mod-multiplicity",
           "source_sha256": "057f3a0cb969dbc850069e237778f7f975a776cf2725ca95ccc6f0ce076f8285",
           "widened": false,
           "excerpts": [
@@ -2357,18 +2357,18 @@
       "references": [
         {
           "label": "Modes",
-          "target": "https://kbr-.github.io/math-research/#mixed-global-modes",
+          "target": "https://kbr-.github.io/noemesis/#mixed-global-modes",
           "field": "record"
         },
         {
           "label": "proof",
-          "target": "https://kbr-.github.io/math-research/#mixed-sharp-booleanity",
+          "target": "https://kbr-.github.io/noemesis/#mixed-sharp-booleanity",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-global-modes",
+          "target": "https://kbr.dev/noemesis/#mixed-global-modes",
           "source_sha256": "5f7468af726b3397177285f7532168de06379031664943ef3d77f333b6265039",
           "widened": false,
           "excerpts": [
@@ -2383,7 +2383,7 @@
           "included_blocks": 1
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-sharp-booleanity",
+          "target": "https://kbr.dev/noemesis/#mixed-sharp-booleanity",
           "source_sha256": "d897fbe7a478c577f5149c34ecc6989d392e41c978b4fddd5a82bc0492928368",
           "widened": false,
           "excerpts": [
@@ -2422,18 +2422,18 @@
       "references": [
         {
           "label": "Transfer",
-          "target": "https://kbr-.github.io/math-research/#mixed-degree-transfer",
+          "target": "https://kbr-.github.io/noemesis/#mixed-degree-transfer",
           "field": "record"
         },
         {
           "label": "role example",
-          "target": "https://kbr-.github.io/math-research/#mixed-role-example",
+          "target": "https://kbr-.github.io/noemesis/#mixed-role-example",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-degree-transfer",
+          "target": "https://kbr.dev/noemesis/#mixed-degree-transfer",
           "source_sha256": "c087987c563bbd99c7dd1bffbd8817f1e63aa54532a952887b345836bf0a411e",
           "widened": false,
           "excerpts": [
@@ -2463,7 +2463,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-role-example",
+          "target": "https://kbr.dev/noemesis/#mixed-role-example",
           "source_sha256": "1a59a1bdc50dbf12511c0cf0da38ef37062290430d4854e0da1513fabca37140",
           "widened": false,
           "excerpts": [
@@ -2497,13 +2497,13 @@
       "references": [
         {
           "label": "Assignments and proof",
-          "target": "https://kbr-.github.io/math-research/#mixed-php-modes",
+          "target": "https://kbr-.github.io/noemesis/#mixed-php-modes",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-php-modes",
+          "target": "https://kbr.dev/noemesis/#mixed-php-modes",
           "source_sha256": "fec99d56feaf2884918cb481b64678b32947cc421738dee83962f7743e1d76af",
           "widened": false,
           "excerpts": [
@@ -2547,13 +2547,13 @@
       "references": [
         {
           "label": "Identity, lower bound, and scope",
-          "target": "https://kbr-.github.io/math-research/#mixed-wide-product",
+          "target": "https://kbr-.github.io/noemesis/#mixed-wide-product",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mixed-wide-product",
+          "target": "https://kbr.dev/noemesis/#mixed-wide-product",
           "source_sha256": "e5e09519c098f6a34245a9a30728cc3bb227e83f673e06cafbdf4b8f46c4e2cd",
           "widened": false,
           "excerpts": [
@@ -2582,13 +2582,13 @@
       "references": [
         {
           "label": "Construction and bound",
-          "target": "https://kbr-.github.io/math-research/#wide-composed-product",
+          "target": "https://kbr-.github.io/noemesis/#wide-composed-product",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-composed-product",
+          "target": "https://kbr.dev/noemesis/#wide-composed-product",
           "source_sha256": "bd9d7d6cc77c63d4df1ee3fcdee0f637f86e68b4d549e73e517242012c5a11cb",
           "widened": false,
           "excerpts": [
@@ -2622,13 +2622,13 @@
       "references": [
         {
           "label": "Proof, assumptions, and controls",
-          "target": "https://kbr-.github.io/math-research/#wide-weighted-factor-optimum",
+          "target": "https://kbr-.github.io/noemesis/#wide-weighted-factor-optimum",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-weighted-factor-optimum",
+          "target": "https://kbr.dev/noemesis/#wide-weighted-factor-optimum",
           "source_sha256": "e6d63280e62329329a85dbd864144df30f2f980f7ee3f865d7965ff6a1c68b84",
           "widened": false,
           "excerpts": [
@@ -2672,13 +2672,13 @@
       "references": [
         {
           "label": "Construction and proof",
-          "target": "https://kbr-.github.io/math-research/#wide-Boolean-input-basis",
+          "target": "https://kbr-.github.io/noemesis/#wide-Boolean-input-basis",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-Boolean-input-basis",
+          "target": "https://kbr.dev/noemesis/#wide-Boolean-input-basis",
           "source_sha256": "75588d41d11a791fbe274d987130b8d2d1f6ee7cf7010391453cc2e6c9cf6698",
           "widened": false,
           "excerpts": [
@@ -2722,13 +2722,13 @@
       "references": [
         {
           "label": "Criterion and proof",
-          "target": "https://kbr-.github.io/math-research/#wide-Boolean-ideal-cover",
+          "target": "https://kbr-.github.io/noemesis/#wide-Boolean-ideal-cover",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-Boolean-ideal-cover",
+          "target": "https://kbr.dev/noemesis/#wide-Boolean-ideal-cover",
           "source_sha256": "36a15dd9e1b391ad507b52262b8709065596b6ebd4469b90682496603256cb88",
           "widened": false,
           "excerpts": [
@@ -2772,13 +2772,13 @@
       "references": [
         {
           "label": "Criterion and example",
-          "target": "https://kbr-.github.io/math-research/#wide-ideal-retained-core",
+          "target": "https://kbr-.github.io/noemesis/#wide-ideal-retained-core",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-ideal-retained-core",
+          "target": "https://kbr.dev/noemesis/#wide-ideal-retained-core",
           "source_sha256": "eb4823b9caf19bfbc13b58353927934984045a26d1976026539a40c14a6548c5",
           "widened": false,
           "excerpts": [
@@ -2822,13 +2822,13 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr-.github.io/math-research/#wide-ns-copy-refinement",
+          "target": "https://kbr-.github.io/noemesis/#wide-ns-copy-refinement",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-ns-copy-refinement",
+          "target": "https://kbr.dev/noemesis/#wide-ns-copy-refinement",
           "source_sha256": "24e1e3c01bd8f91f5a45111c29c0291aa85958a63e53c22a9ab671daea921cf9",
           "widened": false,
           "excerpts": [
@@ -2867,23 +2867,23 @@
       "references": [
         {
           "label": "Original identity",
-          "target": "https://kbr-.github.io/math-research/#axiom-distribution",
+          "target": "https://kbr-.github.io/noemesis/#axiom-distribution",
           "field": "record"
         },
         {
           "label": "later derivation",
-          "target": "https://kbr-.github.io/math-research/#wide-directional-unit",
+          "target": "https://kbr-.github.io/noemesis/#wide-directional-unit",
           "field": "record"
         },
         {
           "label": "audit",
-          "target": "https://kbr-.github.io/math-research/#dist-refined-local",
+          "target": "https://kbr-.github.io/noemesis/#dist-refined-local",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#axiom-distribution",
+          "target": "https://kbr.dev/noemesis/#axiom-distribution",
           "source_sha256": "b7444c864e84a1726c226aaf75945b08c436c865cf1d5678f2c485e2aa10c7fc",
           "widened": false,
           "excerpts": [
@@ -2913,7 +2913,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#wide-directional-unit",
+          "target": "https://kbr.dev/noemesis/#wide-directional-unit",
           "source_sha256": "0e4b8930a0b24e66fc9f6d4376950ca5a0ea0db4c27233da2965b9eb23111ee1",
           "widened": false,
           "excerpts": [
@@ -2943,7 +2943,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#dist-refined-local",
+          "target": "https://kbr.dev/noemesis/#dist-refined-local",
           "source_sha256": "3d0defc4409120fdb01974d36f3ec1bd493b37e519c042cb3f713cd903211746",
           "widened": false,
           "excerpts": [
@@ -2977,13 +2977,13 @@
       "references": [
         {
           "label": "Proof and scope",
-          "target": "https://kbr-.github.io/math-research/#dist-refined-local",
+          "target": "https://kbr-.github.io/noemesis/#dist-refined-local",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dist-refined-local",
+          "target": "https://kbr.dev/noemesis/#dist-refined-local",
           "source_sha256": "3d0defc4409120fdb01974d36f3ec1bd493b37e519c042cb3f713cd903211746",
           "widened": false,
           "excerpts": [
@@ -3017,13 +3017,13 @@
       "references": [
         {
           "label": "Invariant and proof",
-          "target": "https://kbr-.github.io/math-research/#dist-weighted-prefix",
+          "target": "https://kbr-.github.io/noemesis/#dist-weighted-prefix",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#dist-weighted-prefix",
+          "target": "https://kbr.dev/noemesis/#dist-weighted-prefix",
           "source_sha256": "853c3db0e5e261662d169bc7cbd15125d0f8f3ded7e9662f8c3e2fbd1c5c3300",
           "widened": false,
           "excerpts": [
@@ -3067,13 +3067,13 @@
       "references": [
         {
           "label": "Hypotheses and induction",
-          "target": "https://kbr-.github.io/math-research/#source-highest-or-layer",
+          "target": "https://kbr-.github.io/noemesis/#source-highest-or-layer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#source-highest-or-layer",
+          "target": "https://kbr.dev/noemesis/#source-highest-or-layer",
           "source_sha256": "1e08175d228aba68b66dde2ac725719c71b7cc5092a1a4beabdbf2be8b94f166",
           "widened": false,
           "excerpts": [
@@ -3117,13 +3117,13 @@
       "references": [
         {
           "label": "Witness conditions and proof",
-          "target": "https://kbr-.github.io/math-research/#mod-two-earlier-zero",
+          "target": "https://kbr-.github.io/noemesis/#mod-two-earlier-zero",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mod-two-earlier-zero",
+          "target": "https://kbr.dev/noemesis/#mod-two-earlier-zero",
           "source_sha256": "906427bd30165960ffe2a6f4162dcb4b1ae265b851ec946431cedd01f62f86dd",
           "widened": false,
           "excerpts": [
@@ -3167,13 +3167,13 @@
       "references": [
         {
           "label": "Assignments and proof",
-          "target": "https://kbr-.github.io/math-research/#mod-two-six-gates",
+          "target": "https://kbr-.github.io/noemesis/#mod-two-six-gates",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mod-two-six-gates",
+          "target": "https://kbr.dev/noemesis/#mod-two-six-gates",
           "source_sha256": "a04b2968f86c47b54fb65baeb0d763e19272d79892d860cb67df05120a015815",
           "widened": false,
           "excerpts": [
@@ -3212,13 +3212,13 @@
       "references": [
         {
           "label": "Identity and degree ledger",
-          "target": "https://kbr-.github.io/math-research/#mod-two-axiom-certificate",
+          "target": "https://kbr-.github.io/noemesis/#mod-two-axiom-certificate",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#mod-two-axiom-certificate",
+          "target": "https://kbr.dev/noemesis/#mod-two-axiom-certificate",
           "source_sha256": "9175aa6b5cee8745cb823418cead0d1ce68f447d7b5839c12e0116bb7671c8f1",
           "widened": false,
           "excerpts": [
@@ -3252,18 +3252,18 @@
       "references": [
         {
           "label": "Proof",
-          "target": "https://kbr-.github.io/math-research/#frontier-goal-zero",
+          "target": "https://kbr-.github.io/noemesis/#frontier-goal-zero",
           "field": "record"
         },
         {
           "label": "source rule and scope",
-          "target": "https://kbr-.github.io/math-research/#frontier-goal-source-rule",
+          "target": "https://kbr-.github.io/noemesis/#frontier-goal-source-rule",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#frontier-goal-zero",
+          "target": "https://kbr.dev/noemesis/#frontier-goal-zero",
           "source_sha256": "df50be663d0fbf937fcfa53aec2d6d79781862b774e32c143711abebfe2c6c8e",
           "widened": false,
           "excerpts": [
@@ -3293,7 +3293,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#frontier-goal-source-rule",
+          "target": "https://kbr.dev/noemesis/#frontier-goal-source-rule",
           "source_sha256": "3acf7ab94a23afe328d1d6ca372b509e0aa1fb0b7505b77d6b98afc1f803f397",
           "widened": false,
           "excerpts": [
@@ -3337,18 +3337,18 @@
       "references": [
         {
           "label": "Identities",
-          "target": "https://kbr-.github.io/math-research/#frontier-goal-source-rule",
+          "target": "https://kbr-.github.io/noemesis/#frontier-goal-source-rule",
           "field": "record"
         },
         {
           "label": "degree/support audit",
-          "target": "https://kbr-.github.io/math-research/#frontier-goal-checks",
+          "target": "https://kbr-.github.io/noemesis/#frontier-goal-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#frontier-goal-source-rule",
+          "target": "https://kbr.dev/noemesis/#frontier-goal-source-rule",
           "source_sha256": "3acf7ab94a23afe328d1d6ca372b509e0aa1fb0b7505b77d6b98afc1f803f397",
           "widened": false,
           "excerpts": [
@@ -3378,8 +3378,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#frontier-goal-checks",
-          "source_sha256": "647e2467d9438e1f8ba745b813ee04941c850269f229a0900263b854d39c418f",
+          "target": "https://kbr.dev/noemesis/#frontier-goal-checks",
+          "source_sha256": "24b2d55f881077d4ec8c3092d18ecd61dd9e2567242f145223572f173a95b83b",
           "widened": false,
           "excerpts": [
             {
@@ -3422,13 +3422,13 @@
       "references": [
         {
           "label": "Schedule and proof",
-          "target": "https://kbr-.github.io/math-research/#private-mod-cut-plan",
+          "target": "https://kbr-.github.io/noemesis/#private-mod-cut-plan",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-mod-cut-plan",
+          "target": "https://kbr.dev/noemesis/#private-mod-cut-plan",
           "source_sha256": "177bf2ad7672431ba0c44f39a3d4077261bf336701d637d479cb18ed97d9b5b9",
           "widened": false,
           "excerpts": [
@@ -3472,18 +3472,18 @@
       "references": [
         {
           "label": "Input repair",
-          "target": "https://kbr-.github.io/math-research/#private-mod-input-repair",
+          "target": "https://kbr-.github.io/noemesis/#private-mod-input-repair",
           "field": "record"
         },
         {
           "label": "transfer",
-          "target": "https://kbr-.github.io/math-research/#private-mod-pc-transfer",
+          "target": "https://kbr-.github.io/noemesis/#private-mod-pc-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-mod-input-repair",
+          "target": "https://kbr.dev/noemesis/#private-mod-input-repair",
           "source_sha256": "bfeca06d36b6d6f6ebb5f2c1a4a3b5ba1f40e30550228ec396ffb81c561b8324",
           "widened": false,
           "excerpts": [
@@ -3513,7 +3513,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-mod-pc-transfer",
+          "target": "https://kbr.dev/noemesis/#private-mod-pc-transfer",
           "source_sha256": "5f470021ada0dc5fc0d565b7be8353b28d0478c6a863051fe8192efe00a41c00",
           "widened": false,
           "excerpts": [
@@ -3557,14 +3557,14 @@
       "references": [
         {
           "label": "Checks and limitations",
-          "target": "https://kbr-.github.io/math-research/#private-mod-checks",
+          "target": "https://kbr-.github.io/noemesis/#private-mod-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-mod-checks",
-          "source_sha256": "a4aebce1b87774e502d9b97c7128496e6cb36dacfaa6715cfb131460821b5d26",
+          "target": "https://kbr.dev/noemesis/#private-mod-checks",
+          "source_sha256": "6a0143228ea8f5b8fcb804ae4bca52ffa6112d7e967471f117936b6f685023b7",
           "widened": false,
           "excerpts": [
             {
@@ -3607,23 +3607,23 @@
       "references": [
         {
           "label": "Local rule",
-          "target": "https://kbr-.github.io/math-research/#partial-mod-local",
+          "target": "https://kbr-.github.io/noemesis/#partial-mod-local",
           "field": "record"
         },
         {
           "label": "copy and residual scalar",
-          "target": "https://kbr-.github.io/math-research/#partial-mod-copy",
+          "target": "https://kbr-.github.io/noemesis/#partial-mod-copy",
           "field": "record"
         },
         {
           "label": "source integration",
-          "target": "https://kbr-.github.io/math-research/#partial-mod-global",
+          "target": "https://kbr-.github.io/noemesis/#partial-mod-global",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#partial-mod-local",
+          "target": "https://kbr.dev/noemesis/#partial-mod-local",
           "source_sha256": "11bc57db73ce0e8a60b639dd26f342e5b1fa7215e8535b1f2a635f1c8180e0a9",
           "widened": false,
           "excerpts": [
@@ -3653,7 +3653,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#partial-mod-copy",
+          "target": "https://kbr.dev/noemesis/#partial-mod-copy",
           "source_sha256": "6af665880dfc670ffe30109152298e4c495034092329baf62d5586ce1656673b",
           "widened": false,
           "excerpts": [
@@ -3683,7 +3683,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#partial-mod-global",
+          "target": "https://kbr.dev/noemesis/#partial-mod-global",
           "source_sha256": "fb7ca15c497ce2a67d06cc9fcf32bad556d7311e68a1156ac93a6bb1c8b5878e",
           "widened": false,
           "excerpts": [
@@ -3727,14 +3727,14 @@
       "references": [
         {
           "label": "Fixtures, models, and scope",
-          "target": "https://kbr-.github.io/math-research/#partial-mod-fixtures",
+          "target": "https://kbr-.github.io/noemesis/#partial-mod-fixtures",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#partial-mod-fixtures",
-          "source_sha256": "af17a3b95e160cf47af39b6f1491c73b8999d2b61e1a96642bce1ad2cfe5246c",
+          "target": "https://kbr.dev/noemesis/#partial-mod-fixtures",
+          "source_sha256": "9527acdddaabda0ce9b85a920f069f279915029c32ae5ecd3aca5fb87b461f71",
           "widened": false,
           "excerpts": [
             {
@@ -3777,18 +3777,18 @@
       "references": [
         {
           "label": "Schedule",
-          "target": "https://kbr-.github.io/math-research/#goal-cleanup-plan",
+          "target": "https://kbr-.github.io/noemesis/#goal-cleanup-plan",
           "field": "record"
         },
         {
           "label": "input witnesses",
-          "target": "https://kbr-.github.io/math-research/#goal-cleanup-witnesses",
+          "target": "https://kbr-.github.io/noemesis/#goal-cleanup-witnesses",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#goal-cleanup-plan",
+          "target": "https://kbr.dev/noemesis/#goal-cleanup-plan",
           "source_sha256": "1e3237ad2e7075f1a9d6ace98da66f9e65a6c17b526e4ca2d86a7775ae2b16e8",
           "widened": false,
           "excerpts": [
@@ -3818,7 +3818,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#goal-cleanup-witnesses",
+          "target": "https://kbr.dev/noemesis/#goal-cleanup-witnesses",
           "source_sha256": "a3f68b2ee7238f06244a2c906eee465e07aa1a81c94a857fca06d7491d1da092",
           "widened": false,
           "excerpts": [
@@ -3862,13 +3862,13 @@
       "references": [
         {
           "label": "Source integration and scope",
-          "target": "https://kbr-.github.io/math-research/#goal-cleanup-global",
+          "target": "https://kbr-.github.io/noemesis/#goal-cleanup-global",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#goal-cleanup-global",
+          "target": "https://kbr.dev/noemesis/#goal-cleanup-global",
           "source_sha256": "66bb216acf88f6d0d1f4df910d61eecc28360686e31c7e11b37b4f805d7e1e75",
           "widened": false,
           "excerpts": [
@@ -3912,14 +3912,14 @@
       "references": [
         {
           "label": "Construction and controls",
-          "target": "https://kbr-.github.io/math-research/#goal-cleanup-checks",
+          "target": "https://kbr-.github.io/noemesis/#goal-cleanup-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#goal-cleanup-checks",
-          "source_sha256": "3067d5909c9108c7016b49a78666eac7d81105962d17a708739618ad150f1fc7",
+          "target": "https://kbr.dev/noemesis/#goal-cleanup-checks",
+          "source_sha256": "db037771413f3463d73823407ae2f26dcb8d6fe0552a8d574c1dc861213bec4d",
           "widened": false,
           "excerpts": [
             {
@@ -3962,13 +3962,13 @@
       "references": [
         {
           "label": "Hypotheses and proof",
-          "target": "https://kbr-.github.io/math-research/#goal-cleanup-virtual-copy",
+          "target": "https://kbr-.github.io/noemesis/#goal-cleanup-virtual-copy",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#goal-cleanup-virtual-copy",
+          "target": "https://kbr.dev/noemesis/#goal-cleanup-virtual-copy",
           "source_sha256": "341046fc08926744765a8d0a8aa6b32375f8a4a394584f2950c3aa54cdc28079",
           "widened": false,
           "excerpts": [
@@ -4012,13 +4012,13 @@
       "references": [
         {
           "label": "Calculation and limitation",
-          "target": "https://kbr-.github.io/math-research/#goal-cleanup-pointwise-lift",
+          "target": "https://kbr-.github.io/noemesis/#goal-cleanup-pointwise-lift",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#goal-cleanup-pointwise-lift",
+          "target": "https://kbr.dev/noemesis/#goal-cleanup-pointwise-lift",
           "source_sha256": "c8f1f419b49c53034d7689442c54fa363620de01045bd0ea472ff74b04dd4b89",
           "widened": false,
           "excerpts": [
@@ -4062,19 +4062,19 @@
       "references": [
         {
           "label": "Splitting identity",
-          "target": "https://kbr-.github.io/math-research/#assignment-tree-split",
+          "target": "https://kbr-.github.io/noemesis/#assignment-tree-split",
           "field": "record"
         },
         {
           "label": "complete proof",
-          "target": "https://kbr-.github.io/math-research/#assignment-tree-php",
+          "target": "https://kbr-.github.io/noemesis/#assignment-tree-php",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#assignment-tree-split",
-          "source_sha256": "4ec048ed18cd71f3bfb8159a992a0be8f74e443827a303e3acca641f8ccab7d9",
+          "target": "https://kbr.dev/noemesis/#assignment-tree-split",
+          "source_sha256": "89921c75eb194cc28f0004abbf0c722bc5fda151ddb76332b5cfabc28bd44dbf",
           "widened": false,
           "excerpts": [
             {
@@ -4103,7 +4103,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#assignment-tree-php",
+          "target": "https://kbr.dev/noemesis/#assignment-tree-php",
           "source_sha256": "519118cfd91053dedb04a45cd625ab4fffc32155fa393fb85bb6d53f5c7cad1e",
           "widened": false,
           "excerpts": [
@@ -4142,18 +4142,18 @@
       "references": [
         {
           "label": "Parameters and scope",
-          "target": "https://kbr-.github.io/math-research/#assignment-tree-php",
+          "target": "https://kbr-.github.io/noemesis/#assignment-tree-php",
           "field": "record"
         },
         {
           "label": "finite-check scope",
-          "target": "https://kbr-.github.io/math-research/#assignment-tree-checks",
+          "target": "https://kbr-.github.io/noemesis/#assignment-tree-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#assignment-tree-php",
+          "target": "https://kbr.dev/noemesis/#assignment-tree-php",
           "source_sha256": "519118cfd91053dedb04a45cd625ab4fffc32155fa393fb85bb6d53f5c7cad1e",
           "widened": false,
           "excerpts": [
@@ -4178,8 +4178,8 @@
           "included_blocks": 3
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#assignment-tree-checks",
-          "source_sha256": "c78f0c9ebf12d22b9b192075d62c48814b1b51e221fce4c2490d3d4143c958f7",
+          "target": "https://kbr.dev/noemesis/#assignment-tree-checks",
+          "source_sha256": "44c6ffce6b6d751d8694874ee05cecf7a55ca6a6abc38042434292bd493e3a88",
           "widened": false,
           "excerpts": [
             {
@@ -4222,18 +4222,18 @@
       "references": [
         {
           "label": "Statement and proof",
-          "target": "https://kbr-.github.io/math-research/#modified-ancestor-local",
+          "target": "https://kbr-.github.io/noemesis/#modified-ancestor-local",
           "field": "record"
         },
         {
           "label": "intact-copy criterion",
-          "target": "https://kbr-.github.io/math-research/#modified-ancestor-input-copy",
+          "target": "https://kbr-.github.io/noemesis/#modified-ancestor-input-copy",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#modified-ancestor-local",
+          "target": "https://kbr.dev/noemesis/#modified-ancestor-local",
           "source_sha256": "f9424f9a5b71527f435095773a06a6a1fadd742e3860e36b8b310299ad0d5385",
           "widened": false,
           "excerpts": [
@@ -4263,7 +4263,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#modified-ancestor-input-copy",
+          "target": "https://kbr.dev/noemesis/#modified-ancestor-input-copy",
           "source_sha256": "34b56be07752c9264017c46b711ea91464fa1920e21bd4efa1ce67261b9e33b0",
           "widened": false,
           "excerpts": [
@@ -4302,18 +4302,18 @@
       "references": [
         {
           "label": "Construction",
-          "target": "https://kbr-.github.io/math-research/#modified-ancestor-fixture",
+          "target": "https://kbr-.github.io/noemesis/#modified-ancestor-fixture",
           "field": "record"
         },
         {
           "label": "checks and scope",
-          "target": "https://kbr-.github.io/math-research/#modified-ancestor-checks",
+          "target": "https://kbr-.github.io/noemesis/#modified-ancestor-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#modified-ancestor-fixture",
+          "target": "https://kbr.dev/noemesis/#modified-ancestor-fixture",
           "source_sha256": "f6fe2d00d76ee9d76c4a9bbbe6f78ac00bf411b3be29696351182dd89216dedc",
           "widened": false,
           "excerpts": [
@@ -4343,8 +4343,8 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#modified-ancestor-checks",
-          "source_sha256": "62ce164e1895f286f372ccef4b2b84cfd2e6dffbbdac64640d5aa9087b2d0f36",
+          "target": "https://kbr.dev/noemesis/#modified-ancestor-checks",
+          "source_sha256": "df6cccf9511a4d691e621dd4ec5555aa45097ffb02e66e33ec86b8d5096ff002",
           "widened": false,
           "excerpts": [
             {
@@ -4387,23 +4387,23 @@
       "references": [
         {
           "label": "Plan",
-          "target": "https://kbr-.github.io/math-research/#private-modified-plan",
+          "target": "https://kbr-.github.io/noemesis/#private-modified-plan",
           "field": "record"
         },
         {
           "label": "invariant",
-          "target": "https://kbr-.github.io/math-research/#private-modified-invariant",
+          "target": "https://kbr-.github.io/noemesis/#private-modified-invariant",
           "field": "record"
         },
         {
           "label": "degree proof",
-          "target": "https://kbr-.github.io/math-research/#private-modified-transfer",
+          "target": "https://kbr-.github.io/noemesis/#private-modified-transfer",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-modified-plan",
+          "target": "https://kbr.dev/noemesis/#private-modified-plan",
           "source_sha256": "eef742d7a923d5fcf5f606adac0ea9778c0f75e7fc9505fb6e4c8e8ec331d4f6",
           "widened": false,
           "excerpts": [
@@ -4433,7 +4433,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-modified-invariant",
+          "target": "https://kbr.dev/noemesis/#private-modified-invariant",
           "source_sha256": "35ef2541820ff39fd5fd23465b71b772a426dac405d321f61f84bb70e81986cf",
           "widened": false,
           "excerpts": [
@@ -4463,7 +4463,7 @@
           "included_blocks": 4
         },
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-modified-transfer",
+          "target": "https://kbr.dev/noemesis/#private-modified-transfer",
           "source_sha256": "ef6498e67328c1a21552619c94611217717514bff479d6d2b32fdc0ce336703d",
           "widened": false,
           "excerpts": [
@@ -4507,13 +4507,13 @@
       "references": [
         {
           "label": "Transfer and scope",
-          "target": "https://kbr-.github.io/math-research/#private-modified-endpoint",
+          "target": "https://kbr-.github.io/noemesis/#private-modified-endpoint",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-modified-endpoint",
+          "target": "https://kbr.dev/noemesis/#private-modified-endpoint",
           "source_sha256": "f52cab88b6f3d30de420d911166ea93ffa36bc6e1872da31aec2794d971d3580",
           "widened": false,
           "excerpts": [
@@ -4547,14 +4547,14 @@
       "references": [
         {
           "label": "Construction and evidence",
-          "target": "https://kbr-.github.io/math-research/#private-modified-checks",
+          "target": "https://kbr-.github.io/noemesis/#private-modified-checks",
           "field": "record"
         }
       ],
       "passages": [
         {
-          "target": "https://kbr.is-a.dev/math-research/#private-modified-checks",
-          "source_sha256": "fc736c369621c295b9294500169135d5ab5b6e5e92590126a6ae97a77a21a843",
+          "target": "https://kbr.dev/noemesis/#private-modified-checks",
+          "source_sha256": "8dde40abaeaf5d13956c9cd30e52e77b3aaa7e2c43cdf01ffdc713dbc72e4d2d",
           "widened": false,
           "excerpts": [
             {

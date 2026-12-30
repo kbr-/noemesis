@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "research/results/bmd-six-marked-matrix-20261005/claim-spec.json",
-      "bytes": 4168,
-      "sha256": "d78948cd72879cceafd379556c72dc6d18de3634f3ead414cf9d6f0308d93aec"
+      "bytes": 4148,
+      "sha256": "dee596ce10181f242741c208bc9e8c2a3b281a0c7c501f0c09755b9872e1cca1"
     },
     {
       "path": "research/results/bmd-six-marked-matrix-20261005/encoding-audit.txt",

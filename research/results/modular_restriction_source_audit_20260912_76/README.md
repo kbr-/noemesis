@@ -1,6 +1,6 @@
 # Modular source audit and adaptive conflict probability
 
-The [notebook entry](https://kbr-.github.io/math-research/#entry-2026-09-12-modular-source-and-probability-audit)
+The [notebook entry](https://kbr-.github.io/noemesis/#entry-2026-09-12-modular-source-and-probability-audit)
 contains the complete mathematical record. The targeted literature search
 identified relevant parity-resolution techniques but no direct transfer to the
 project's ENS endpoint. Krajicek's pseudo-solution argument gives a source-backed
